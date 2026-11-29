@@ -1,6 +1,7 @@
 # Audio for the HP British English reel: Mark's voice + trailer audio per segment, synthesised magic SFX,
 # optional music bed (owner-supplied Harry Potter music) ducked under speech. Loudness -14 LUFS.
-# usage: python3 mix.py out.wav [music.mp3] [music_db]
+# usage: python3 mix.py out.wav [music.mp3] [music_db] [offset_s]
+# HP reel: python3 mix.py work/mix.wav music/hp-music.mp3 -8 18.9  (the track's crescendo peak, 62.0 s, lands on the FOLLOW NOW card)
 import json, os, subprocess, sys
 import numpy as np, soundfile as sf, pyloudnorm as pyln
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '../2026-11-paper-explainer/anim/audio'))
@@ -9,6 +10,7 @@ from audiolib import SR, tt, lp, hp, bp, noise, whoosh, shimmer, pop, click, bel
 HERE = os.path.dirname(os.path.abspath(__file__)); RAW = f'{HERE}/../../raw-footage/hp'
 P = json.load(open(f'{HERE}/work/segments.json')); FPS = P['fps']
 OUT = sys.argv[1]; MUSIC = sys.argv[2] if len(sys.argv) > 2 else None; MDB = float(sys.argv[3]) if len(sys.argv) > 3 else -17
+MOFF = float(sys.argv[4]) if len(sys.argv) > 4 else 0.0   # seconds into the track at reel 0
 D = P['frames'] / FPS; N = int(D * SR) + SR
 
 def load(path):
@@ -51,7 +53,7 @@ for s in segs:
         x = clip('mark', s['a'], s['a'] + d); put(voice, t0, x); speech[int(t0 * SR):int((t0 + d) * SR)] = 1
     elif s['kind'] == 'film':
         x = clip('t1' if s['src'] == 't1' else 't3', s['a'], s['b']); put(film, t0, x, 1.0)
-        speech[int(t0 * SR):int((t0 + d) * SR)] = 0.6
+        speech[int(t0 * SR):int((t0 + d) * SR)] = 1.4   # trailers carry their own score: dip ours further
     elif s['kind'] == 'quiz':
         put(fx, t0, sweep_noise(0.35, 3000, 600, 0.5), 1.0)
         for k in range(3): put(fx, t0 + k * d / 3, tick(0.55))
@@ -75,10 +77,15 @@ for s in segs:
 # music: owner's track under everything, ducked under speech, up on the end card
 mus = np.zeros((N, 2))
 if MUSIC:
-    m = load(MUSIC)
+    m = load(MUSIC)[int(MOFF * SR):]
     while len(m) < N: m = np.concatenate([m, m])
-    mus = m[:N] * 10 ** (MDB / 20)
-    env = np.convolve(speech, np.ones(int(0.25 * SR)) / int(0.25 * SR), 'same')
+    m = m[:N]
+    # auto-level: the track starts very quietly, so even it out (1.5 s windows, up to +20 dB) before ducking
+    w = int(1.5 * SR); c = np.concatenate([[0], np.cumsum(np.mean(m ** 2, 1))]); idx = np.arange(len(m)); lo = np.clip(idx - w // 2, 0, len(m)); hi = np.clip(idx + w // 2, 0, len(m))
+    e = np.sqrt((c[hi] - c[lo]) / np.maximum(hi - lo, 1)) + 1e-6
+    g = np.clip(10 ** (-20 / 20) / e, 0.3, 10.0); m = m * g[:, None]
+    mus = m * 10 ** (MDB / 20)
+    k = int(0.25 * SR); cs = np.concatenate([[0], np.cumsum(speech)]); ii = np.arange(N); env = (cs[np.clip(ii + k // 2, 0, N)] - cs[np.clip(ii - k // 2, 0, N)]) / k
     duck = 10 ** (-(6 * env) / 20); mus *= duck[:, None]
     e0 = int(segs[-1]['start'] / FPS * SR); mus[e0:] *= 10 ** (5 / 20)
     k = int(1.2 * SR); mus[-k:] *= np.linspace(1, 0, k)[:, None]
