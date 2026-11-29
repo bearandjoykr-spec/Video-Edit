@@ -51,10 +51,10 @@ for name, cx, side, en, ko, pron, n, say, sko in [
     panels.append((p, f'{n} 장면 2–3초 → 멈춤 + 카드 쾅 → 마크가 장면 안에서 예문'))
 p = scene('read', 0.5); mark(p, 'right', 700); sub(p, 420, '“Oh, come on — don’t you two read?”', '“둘 다 책 안 읽어?”'); sub(p, 1080, '“We do! Read together.”', '우리는 읽어요! 함께 읽어요.'); credit(p); badge(p)
 panels.append((p, '33–37 s 헤르미온느 → 마크 웃으며 답 (독서로 연결)'))
-p = scene('title', 0.5, 0); shadow_text(p, (W // 2, 1100), '12.25 HBO Max 공개', F('ExtraBold', 52), 'white')
-shadow_text(p, (W // 2, 1220), '팔로우하고', F('Black', 90), SKY); shadow_text(p, (W // 2, 1330), '내일 표현도 같이 봐요!', F('Black', 80), BUTTER)
-d = ImageDraw.Draw(p); d.rounded_rectangle((290, 1420, 790, 1530), 55, fill=BUTTER); d.text((540, 1475), '＋ 팔로우', font=F('Black', 56), fill=NIGHT, anchor='mm')
-d.text((540, 1600), '프로필 링크에서 Book 1 미리보기 ↗', font=F('Bold', 40), fill=CREAM, anchor='mm'); panels.append((p, '37–42 s 엔드카드 · 팔로우 · 링크'))
+p = scene('title', 0.5, 0); mark(p, 'right', 640); sub(p, 1020, '“Oi! Are you following us? You’d better be… or I’ll put a spell on you!”'.replace('us? ', 'us?\n') if False else '“Oi! Are you following us?”', '어이! 우리 팔로우했어?'); sub(p, 1160, '“…or I’ll put a spell on you!”', '안 하면… 마법 걸어버린다!')
+shadow_text(p, (W // 2, 560), '12.25 HBO Max 공개', F('ExtraBold', 52), 'white')
+d = ImageDraw.Draw(p); d.rounded_rectangle((60, 1330, 500, 1440), 55, fill=BUTTER); d.text((280, 1385), '＋ 팔로우', font=F('Black', 56), fill=NIGHT, anchor='mm')
+d.text((280, 1500), '프로필 링크 ↗', font=F('Bold', 40), fill=CREAM, anchor='mm'); panels.append((p, '37–43 s 마크: Oi! 팔로우 안 하면 마법! 지팡이 휙 → 반짝 → 팔로잉 ✓'))
 
 sw, sh_, cap = 405, 720, 70
 sheet = Image.new('RGB', (sw * 4 + 50, (sh_ + cap) * 2 + 30), '#f3efe6'); d = ImageDraw.Draw(sheet)
