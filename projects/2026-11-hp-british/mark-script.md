@@ -11,7 +11,7 @@ Do 2–3 takes of each line, with a short pause between them. Big energy, and pl
 | 3 | after "He is the spit of James." | "The spit of means you look exactly alike. 'You're the spit of your mum!'" |
 | 4 | after Ron's family "Oi!" | (shout it, then smile) "Oi! That's my biscuit!" |
 | 5 | reaction to Hermione's "Don't you two read?" | (laugh) "We do! Read together, and English comes alive." |
-| 6 | end card (owner's line) | (lean into the lens, point a wand/pencil) "Oi! Are you following us? You'd better be… or I'll put a spell on you!" (flick the wand on "spell") |
+| 6 | end card (owner's line) | (lean into the lens, holding a pen like a wand) "Oi! Are you following us? You'd better be… or I'll put a spell on you!" On "spell", flick the pen tip straight at the lens and **hold it still for 1 s** (the zap shoots out of the tip). |
 
 Optional extra take: the same lines a little shorter, in case we need to hit 30 s.
 
