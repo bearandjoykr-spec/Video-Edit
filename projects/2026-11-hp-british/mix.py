@@ -94,8 +94,17 @@ if MUSIC:
 
 mix = voice * 1.0 + film * 0.85 + fx * 0.6 + mus
 mix = mix[:int(D * SR)]
+# loudness to -14 LUFS with a peak limiter (a plain peak scale let one zap transient pull the whole mix to -23 LUFS)
+from scipy.ndimage import minimum_filter1d
+from scipy.signal import lfilter
+def limit(x, ceil=0.84):
+    g = np.minimum(1.0, ceil / (np.max(np.abs(x), 1) + 1e-9))
+    need = minimum_filter1d(g, int(0.006 * SR))                    # look-ahead/hold so the gain is down before the peak
+    a = np.exp(-1 / (0.06 * SR)); sm = 1 - lfilter([1 - a], [1, -a], 1 - need)   # smooth release
+    g = np.minimum(need, sm)                                       # never less reduction than a peak needs
+    return x * g[:, None]
 meter = pyln.Meter(SR); L = meter.integrated_loudness(mix)
-mix = pyln.normalize.loudness(mix, L, -14.0)
-pk = np.max(np.abs(mix));
-if pk > 0.97: mix *= 0.97 / pk
+for _ in range(4):
+    mix = limit(pyln.normalize.loudness(mix, meter.integrated_loudness(mix), -14.0))
+mix = np.clip(mix, -0.97, 0.97)
 sf.write(OUT, mix, SR, subtype='PCM_16'); print(f'{OUT}: {D:.2f} s, was {L:.1f} LUFS -> -14, peak {20*np.log10(np.max(np.abs(mix))):.1f} dB')
