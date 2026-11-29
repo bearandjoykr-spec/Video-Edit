@@ -1,0 +1,434 @@
+{
+ "fps": 30,
+ "frames": 1392,
+ "dn": 25,
+ "segs": [
+  {
+   "kind": "mark",
+   "a": 76.05,
+   "b": 76.95,
+   "ko": "야!",
+   "en": "Oi!",
+   "cold": true,
+   "bgFrom": [
+    "t1",
+    0.5,
+    0.55
+   ],
+   "start": 0,
+   "frames": 27,
+   "bg": "hpbritish/bg0.jpg"
+  },
+  {
+   "kind": "film",
+   "src": "t1",
+   "a": 0.3,
+   "b": 2.3,
+   "cx": [
+    [
+     0,
+     0.55
+    ]
+   ],
+   "ko": "",
+   "en": "",
+   "hook": true,
+   "start": 27,
+   "frames": 60,
+   "cxk": [
+    [
+     0,
+     0.55
+    ]
+   ]
+  },
+  {
+   "kind": "mark",
+   "a": 5.8,
+   "b": 8.8,
+   "ko": "이번 크리스마스 공개! 완전 영국 그 자체예요",
+   "en": "This Christmas… and it couldn’t be more British.",
+   "bgFrom": [
+    "t1",
+    2.3,
+    0.55
+   ],
+   "start": 87,
+   "frames": 90,
+   "bg": "hpbritish/bg2.jpg"
+  },
+  {
+   "kind": "film",
+   "src": "t1",
+   "a": 13.9,
+   "b": 16.9,
+   "cx": [
+    [
+     13.9,
+     0.46
+    ],
+    [
+     14.75,
+     0.36
+    ],
+    [
+     16.6,
+     0.36
+    ],
+    [
+     16.9,
+     0.5
+    ]
+   ],
+   "ko": "덤블도어 좀 이상해? / 응, 완전 off his rocker야",
+   "en": "Is Dumbledore a bit mad? / Yep, totally off his rocker.",
+   "phrase": 1,
+   "start": 177,
+   "frames": 90,
+   "cxk": [
+    [
+     0.0,
+     0.46
+    ],
+    [
+     0.8499999999999996,
+     0.36
+    ],
+    [
+     2.700000000000001,
+     0.36
+    ],
+    [
+     2.9999999999999982,
+     0.5
+    ]
+   ]
+  },
+  {
+   "kind": "quiz",
+   "phrase": "off his rocker",
+   "n": 1,
+   "d": 0.85,
+   "start": 267,
+   "frames": 26,
+   "bg": "hpbritish/q1.jpg"
+  },
+  {
+   "kind": "mark",
+   "a": 19.4,
+   "b": 23.35,
+   "ko": "아빠 또 춤춰… 완전 엉뚱하다니까!",
+   "en": "Dad’s dancing again. He’s off his rocker!",
+   "card": {
+    "n": 1,
+    "en": "off his rocker",
+    "ko": "완전 엉뚱해!",
+    "sub": "살짝 미친 듯 (재밌는 뜻)"
+   },
+   "score": 1,
+   "start": 293,
+   "frames": 119,
+   "bg": "hpbritish/bg5.jpg"
+  },
+  {
+   "kind": "film",
+   "src": "t1",
+   "a": 46.3,
+   "b": 48.6,
+   "cx": [
+    [
+     46.3,
+     0.63
+    ],
+    [
+     47.6,
+     0.63
+    ],
+    [
+     48.3,
+     0.4
+    ]
+   ],
+   "ko": "크림 먹은 고양이 같네?",
+   "en": "The cat that got the cream?",
+   "phrase": 2,
+   "start": 412,
+   "frames": 69,
+   "cxk": [
+    [
+     0.0,
+     0.63
+    ],
+    [
+     1.3000000000000043,
+     0.63
+    ],
+    [
+     2.0,
+     0.4
+    ]
+   ]
+  },
+  {
+   "kind": "quiz",
+   "phrase": "the cat that got the cream",
+   "n": 2,
+   "d": 0.85,
+   "start": 481,
+   "frames": 26,
+   "bg": "hpbritish/q2.jpg"
+  },
+  {
+   "kind": "mark",
+   "a": 34.15,
+   "b": 38.6,
+   "ko": "만점? 아주 의기양양하네!",
+   "en": "Full marks? Look at you, the cat that got the cream!",
+   "card": {
+    "n": 2,
+    "en": "the cat that got the cream",
+    "ko": "아주 흐뭇~ 의기양양",
+    "sub": "잘돼서 신난 얼굴"
+   },
+   "score": 2,
+   "start": 507,
+   "frames": 134,
+   "bg": "hpbritish/bg8.jpg"
+  },
+  {
+   "kind": "film",
+   "src": "t1",
+   "a": 54.0,
+   "b": 56.9,
+   "cx": [
+    [
+     54.0,
+     0.38
+    ]
+   ],
+   "ko": "제임스랑 판박이예요",
+   "en": "He is the spit of James.",
+   "phrase": 3,
+   "start": 641,
+   "frames": 87,
+   "cxk": [
+    [
+     0.0,
+     0.38
+    ]
+   ]
+  },
+  {
+   "kind": "quiz",
+   "phrase": "the spit of…",
+   "n": 3,
+   "d": 0.85,
+   "start": 728,
+   "frames": 26,
+   "bg": "hpbritish/q3.jpg"
+  },
+  {
+   "kind": "mark",
+   "a": 57.1,
+   "b": 60.0,
+   "ko": "엄마랑 완전 붕어빵이네!",
+   "en": "You’re the spit of your mum!",
+   "card": {
+    "n": 3,
+    "en": "the spit of…",
+    "ko": "판박이 · 붕어빵",
+    "sub": "똑 닮았어!"
+   },
+   "score": 3,
+   "start": 754,
+   "frames": 87,
+   "bg": "hpbritish/bg11.jpg"
+  },
+  {
+   "kind": "film",
+   "src": "t3",
+   "a": 25.0,
+   "b": 26.8,
+   "cx": [
+    [
+     25.0,
+     0.56
+    ],
+    [
+     25.7,
+     0.56
+    ],
+    [
+     25.75,
+     0.45
+    ]
+   ],
+   "ko": "야!",
+   "en": "Oi!",
+   "phrase": 4,
+   "start": 841,
+   "frames": 54,
+   "cxk": [
+    [
+     0.0,
+     0.56
+    ],
+    [
+     0.6999999999999993,
+     0.56
+    ],
+    [
+     0.75,
+     0.45
+    ]
+   ]
+  },
+  {
+   "kind": "mark",
+   "a": 63.75,
+   "b": 65.7,
+   "ko": "야, 그거 내 과자야!",
+   "en": "Oi, that’s my biscuit!",
+   "card": {
+    "n": 4,
+    "en": "Oi!",
+    "ko": "야! · 어이!",
+    "sub": "영국식 “야!”"
+   },
+   "score": 4,
+   "stamp": true,
+   "start": 895,
+   "frames": 59,
+   "bg": "hpbritish/bg13.jpg"
+  },
+  {
+   "kind": "film",
+   "src": "t3",
+   "a": 136.9,
+   "b": 139.3,
+   "cx": [
+    [
+     136.9,
+     0.47
+    ]
+   ],
+   "ko": "아 진짜, 너희 둘은 책도 안 읽어?",
+   "en": "Oh, come on — don’t you two read?",
+   "start": 954,
+   "frames": 72,
+   "cxk": [
+    [
+     0.0,
+     0.47
+    ]
+   ]
+  },
+  {
+   "kind": "mark",
+   "a": 70.35,
+   "b": 72.65,
+   "ko": "우린 같이 읽어요!",
+   "en": "We do read together!",
+   "start": 1026,
+   "frames": 69,
+   "bg": "hpbritish/bg15.jpg"
+  },
+  {
+   "kind": "mark",
+   "a": 76.95,
+   "b": 83.55,
+   "ko": "야! 우리 팔로우했어? / 해야 할 걸… / 안 하면 마법 걸어버린다!",
+   "en": "Oi! Are you following us? / You’d better be… / or I’ll put a spell on you!",
+   "lines": [
+    [
+     76.95,
+     78.45
+    ],
+    [
+     78.45,
+     79.45
+    ],
+    [
+     79.45,
+     81.75
+    ]
+   ],
+   "zap": true,
+   "bgFrom": [
+    "t3",
+    139.9,
+    0.5
+   ],
+   "start": 1095,
+   "frames": 198,
+   "bg": "hpbritish/bg16.jpg"
+  },
+  {
+   "kind": "end",
+   "d": 3.3,
+   "laugh": [
+    84.35,
+    86.85
+   ],
+   "start": 1293,
+   "frames": 99
+  }
+ ],
+ "tip": [
+  [
+   82.5,
+   600,
+   400
+  ],
+  [
+   82.6,
+   480,
+   400
+  ],
+  [
+   82.7,
+   630,
+   380
+  ],
+  [
+   82.8,
+   735,
+   365
+  ],
+  [
+   82.9,
+   756,
+   345
+  ],
+  [
+   83.0,
+   780,
+   310
+  ],
+  [
+   83.1,
+   710,
+   290
+  ],
+  [
+   83.2,
+   650,
+   250
+  ],
+  [
+   83.3,
+   430,
+   250
+  ],
+  [
+   83.4,
+   380,
+   150
+  ],
+  [
+   83.55,
+   380,
+   120
+  ]
+ ]
+}
