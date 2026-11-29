@@ -11,9 +11,9 @@ import {
 
 type Seg = {
   kind: 'film' | 'mark' | 'quiz' | 'end'; start: number; frames: number; src?: string; a?: number; b?: number;
-  cxk?: number[][]; ko?: string; en?: string; hook?: boolean; cold?: boolean; phrase?: number; n?: number;
+  cxk?: number[][]; ko?: string; en?: string; hook?: number; cold?: boolean; phrase?: number; n?: number;
   card?: {n: number; en: string; ko: string; sub: string}; score?: number; stamp?: boolean; bg?: string;
-  lines?: number[][]; zap?: boolean; laugh?: number[];
+  lines?: number[][]; zap?: boolean; laugh?: number[]; live?: [string, number, number];
 };
 export type HPPlan = {fps: number; frames: number; dn: number; segs: Seg[]; tip: number[][]};
 
@@ -99,7 +99,8 @@ const Mark: React.FC<{s: Seg; plan: HPPlan}> = ({s, plan}) => {
   }
   return (
     <AbsoluteFill style={{overflow: 'hidden', background: '#000'}}>
-      <Img src={staticFile(s.bg!)} style={{position: 'absolute', inset: 0, width: 1080, height: 1920, transform: `scale(${z})`, transformOrigin: '50% 30%', filter: 'blur(3px) brightness(.62) saturate(1.1)', WebkitMaskImage: 'linear-gradient(180deg, #000 70%, transparent 84%)'}} />
+      {s.live ? <LiveBg live={s.live} z={z} /> :
+        <Img src={staticFile(s.bg!)} style={{position: 'absolute', inset: 0, width: 1080, height: 1920, transform: `scale(${z})`, transformOrigin: '50% 30%', filter: 'blur(3px) brightness(.62) saturate(1.1)', WebkitMaskImage: 'linear-gradient(180deg, #000 70%, transparent 84%)'}} />}
       <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 60%, rgba(255,210,120,.18), transparent 60%)'}} />
       <Dust f={f + s.start} seed={'d' + s.start} n={14} />
       <div style={{position: 'absolute', inset: 0, transform: `translate(${sx}px, ${sy}px) scale(${pz})`, transformOrigin: '50% 45%'}}>
@@ -110,6 +111,17 @@ const Mark: React.FC<{s: Seg; plan: HPPlan}> = ({s, plan}) => {
       </div>
       <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,.45), transparent 18%, transparent 66%, rgba(0,0,0,.55))'}} />
     </AbsoluteFill>
+  );
+};
+
+const LiveBg: React.FC<{live: [string, number, number]; z: number}> = ({live, z}) => {
+  const {fps} = useVideoConfig(); const sc = 1920 / 872, W = 1920 * sc, H = 1080 * sc;
+  const left = Math.min(0, Math.max(1080 - W, 540 - live[2] * W));
+  return (
+    <div style={{position: 'absolute', inset: 0, transform: `scale(${z})`, transformOrigin: '50% 30%', WebkitMaskImage: 'linear-gradient(180deg, #000 70%, transparent 84%)'}}>
+      <OffthreadVideo src={staticFile('hpbritish/' + live[0] + '.mp4')} muted startFrom={Math.round(live[1] * fps)}
+        style={{position: 'absolute', width: W, height: H, left, top: -104 * sc, filter: 'blur(2px) brightness(.6) saturate(1.1)'}} />
+    </div>
   );
 };
 
@@ -200,7 +212,7 @@ const Lines: React.FC<{s: Seg}> = ({s}) => {   // ' / ' separated lines, spread 
     : ko.map((_, i) => [Math.round(i * s.frames / ko.length), Math.round((i + 1) * s.frames / ko.length)]);
   return <>{ko.map((k, i) => (
     <Sequence key={i} from={spans[i][0]} durationInFrames={Math.max(1, spans[i][1] - spans[i][0])} layout="none">
-      <Caption ko={k} en={en[i] || ''} big={s.cold} y={s.kind === 'mark' ? (s.cold ? 420 : s.card ? 690 : 560) : 1300} />
+      <Caption ko={k} en={en[i] || ''} big={s.cold} y={s.kind === 'mark' ? (s.hook === 1 ? 760 : s.hook === 2 ? 560 : s.card ? 690 : 560) : 1300} />
     </Sequence>
   ))}</>;
 };
@@ -241,18 +253,19 @@ const Quiz: React.FC<{s: Seg}> = ({s}) => {
 };
 
 // ── hook text over the Great Hall chant ──
-const Hook: React.FC = () => {
-  const f = useCurrentFrame(), a = spring({frame: f, fps: 30, config: {damping: 12, stiffness: 200}}), b = spring({frame: f - 7, fps: 30, config: {damping: 9, stiffness: 180}});
-  const c = spring({frame: f - 22, fps: 30, config: {damping: 12}});
+const Hook: React.FC<{part: number}> = ({part}) => {
+  const f = useCurrentFrame(), a = spring({frame: f + 6, fps: 30, config: {damping: 12, stiffness: 200}}), b = spring({frame: f + 3, fps: 30, config: {damping: 9, stiffness: 180}});
+  const c = spring({frame: f - 2, fps: 30, config: {damping: 12}});
   return (
-    <div style={{position: 'absolute', top: 360, left: 40, right: 40, textAlign: 'center'}}>
+    <div style={{position: 'absolute', top: 300, left: 40, right: 40, textAlign: 'center'}}>
+      {part === 1 ? <>
       <div style={{font: `900 46px Pretendard`, color: '#fff', textShadow: shadow, opacity: a, transform: `translateY(${(1 - a) * 30}px)`}}>12월 25일 공개 · 새 해리포터 드라마</div>
       <div style={{font: `700 104px ${KO}`, color: BUTTER, textShadow: glow(), marginTop: 26, lineHeight: 1.15, transform: `scale(${0.4 + 0.6 * b})`, opacity: Math.min(1, b * 1.5), wordBreak: 'keep-all'}}>
         이 영국 영어 4개<br /><span style={{color: '#fff'}}>모르면 못 알아들어요</span>
-      </div>
-      <div style={{display: 'inline-block', marginTop: 34, padding: '14px 30px', borderRadius: 40, background: 'rgba(30,45,77,.85)', border: `2px solid ${GOLD}`, font: `900 44px Pretendard`, color: GOLD, opacity: c, transform: `scale(${0.6 + 0.4 * c})`}}>
+      </div></> :
+      <div style={{display: 'inline-block', marginTop: 60, padding: '14px 30px', borderRadius: 40, background: 'rgba(30,45,77,.85)', border: `2px solid ${GOLD}`, font: `900 44px Pretendard`, color: GOLD, opacity: c, transform: `scale(${0.6 + 0.4 * c})`}}>
         몇 개 알아요? 끝까지 맞혀보세요 👀
-      </div>
+      </div>}
     </div>
   );
 };
@@ -302,16 +315,11 @@ const End: React.FC<{s: Seg}> = ({s}) => {
         <div style={{position: 'absolute', left: 640, top: 760 + (1 - fin) * 260, font: `100px Pretendard`, opacity: fin * (f < tap + 14 ? 1 : 0)}}>👆</div>
         <div style={{font: `800 38px Pretendard`, color: CREAM, marginTop: 40, opacity: b}}>몇 개 알았어요? 댓글로 <span style={{color: BUTTER}}>n/4</span> 남겨주세요 👇</div>
       </div>
-      {/* Mark laughing in a bubble: "Just joking!" */}
-      <div style={{position: 'absolute', left: 60, top: 1290, width: 300, height: 300, borderRadius: 150, overflow: 'hidden', border: `6px solid ${GOLD}`, background: '#2a3a60', transform: `scale(${bub})`, boxShadow: '0 10px 30px rgba(0,0,0,.5)'}}>
-        <OffthreadVideo src={staticFile('hpbritish/mark-matte.webm')} transparent muted startFrom={Math.round(s.laugh![0] * fps)}
-          style={{position: 'absolute', width: 560, height: 996, left: -130, top: -170}} />
+      <div style={{position: 'absolute', left: 0, right: 0, top: 1300, textAlign: 'center', opacity: bub, transform: `scale(${0.8 + 0.2 * bub})`}}>
+        <div style={{font: `700 54px ${KO}`, color: '#fff', textShadow: shadow}}>농담이에요 ㅋㅋ</div>
+        <div style={{font: `400 44px ${EN}`, color: GOLD, textShadow: shadow}}>“Just joking!”</div>
       </div>
-      <div style={{position: 'absolute', left: 390, top: 1350, opacity: bub, transform: `translateX(${(1 - bub) * -30}px)`}}>
-        <div style={{font: `700 50px ${KO}`, color: '#fff', textShadow: shadow}}>농담이에요 ㅋㅋ</div>
-        <div style={{font: `400 42px ${EN}`, color: GOLD, textShadow: shadow}}>“Just joking!”</div>
-      </div>
-      <Img src={staticFile('hpbritish/logo.png')} style={{position: 'absolute', left: 390, top: 1490, width: 300, opacity: b}} />
+      <Img src={staticFile('hpbritish/logo.png')} style={{position: 'absolute', left: 390, top: 1470, width: 300, opacity: b}} />
     </AbsoluteFill>
   );
 };
@@ -330,14 +338,14 @@ export const HPBritish: React.FC<{plan: HPPlan}> = ({plan}) => {
     <AbsoluteFill style={{background: '#000'}}>
       {plan.segs.map((s, i) => (
         <Sequence key={i} from={s.start} durationInFrames={s.frames}>
-          {s.kind === 'film' && <><Film s={s} />{s.hook ? <Hook /> : <Lines s={s} />}</>}
-          {s.kind === 'mark' && <><Mark s={s} plan={plan} />{s.card && <Card c={s.card} />}<Lines s={s} />{s.stamp && <Stamp />}</>}
+          {s.kind === 'film' && <><Film s={s} /><Lines s={s} /></>}
+          {s.kind === 'mark' && <><Mark s={s} plan={plan} />{s.hook ? <Hook part={s.hook} /> : null}{s.card && <Card c={s.card} />}<Lines s={s} />{s.stamp && <Stamp />}</>}
           {s.kind === 'quiz' && <Quiz s={s} />}
           {s.kind === 'end' && <End s={s} />}
           {i > 0 && s.kind !== 'end' && <CutFlash />}
         </Sequence>
       ))}
-      {f >= plan.segs[1].start && f < endSeg.start && <Chrome plan={plan} f={f} />}
+      {f < endSeg.start && <Chrome plan={plan} f={f} />}
       {zapSeg && <Sequence from={endSeg.start - 7} durationInFrames={16}><ImpactWrap /></Sequence>}
     </AbsoluteFill>
   );

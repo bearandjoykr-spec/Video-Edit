@@ -1,7 +1,7 @@
 # Audio for the HP British English reel: Mark's voice + trailer audio per segment, synthesised magic SFX,
 # optional music bed (owner-supplied Harry Potter music) ducked under speech. Loudness -14 LUFS.
 # usage: python3 mix.py out.wav [music.mp3] [music_db] [offset_s]
-# HP reel: python3 mix.py work/mix.wav music/hp-music.mp3 -8 18.9  (the track's crescendo peak, 62.0 s, lands on the FOLLOW NOW card)
+# HP reel: python3 mix.py work/mix.wav music/hp-music.mp3 -8 16.33  (the track's crescendo peak, 62.0 s, lands on the FOLLOW NOW card)
 import json, os, subprocess, sys
 import numpy as np, soundfile as sf, pyloudnorm as pyln
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '../2026-11-paper-explainer/anim/audio'))
@@ -51,6 +51,8 @@ for s in segs:
     t0 = s['start'] / FPS; d = s['frames'] / FPS
     if s['kind'] == 'mark':
         x = clip('mark', s['a'], s['a'] + d); put(voice, t0, x); speech[int(t0 * SR):int((t0 + d) * SR)] = 1
+        if s.get('live'):   # the Great Hall chant quietly behind the intro
+            lv = s['live']; put(film, t0, clip(lv[0], lv[1], lv[1] + d), 0.22)
     elif s['kind'] == 'film':
         x = clip('t1' if s['src'] == 't1' else 't3', s['a'], s['b']); put(film, t0, x, 1.0)
         speech[int(t0 * SR):int((t0 + d) * SR)] = 1.4   # trailers carry their own score: dip ours further

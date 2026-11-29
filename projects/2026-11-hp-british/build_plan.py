@@ -18,9 +18,11 @@ def film(src, a, b, cx, ko, en, **k): S.append(dict(kind='film', src=src, a=a, b
 def mark(a, b, ko, en, **k): S.append(dict(kind='mark', a=a, b=b, ko=ko, en=en, **k))
 def quiz(phrase, n, d=0.85): S.append(dict(kind='quiz', phrase=phrase, n=n, d=d))
 
-mark(76.05, 76.95, '야!', 'Oi!', cold=True, bgFrom=('t1', 0.5, 0.55))                                                          # cold open, pattern interrupt
-film('t1', 0.30, 2.30, [[0, 0.55]], '', '', hook=True)                                                # Great Hall chant + hook text
-mark(5.80, 8.80, '이번 크리스마스 공개! 완전 영국 그 자체예요', 'This Christmas… and it couldn’t be more British.', bgFrom=('t1', 2.3, 0.55))
+# opens with Mark's scripted intro (owner, 29 Nov 2026: "it should open with the script as agreed"), hook text on top,
+# the Great Hall chant playing behind him
+mark(3.27, 8.80, '새 해리포터가 이번 크리스마스에 나와요 / 완전 영국 그 자체예요!', 'The new Harry Potter is coming out this Christmas / and it couldn’t be more British.',
+     hook=1, live=('t1', 0.30, 0.55), lines=[[3.27, 6.45], [6.45, 8.80]], bgFrom=('t1', 0.5, 0.55))
+mark(9.25, 12.20, '공개 전에 이 표현 4개만 알아두세요!', 'Learn these four phrases before it comes out.', hook=2, live=('t1', 5.85, 0.55), bgFrom=('t1', 6.0, 0.55))
 film('t1', 13.90, 16.90, [[13.9, 0.46], [14.75, 0.36], [16.6, 0.36], [16.9, 0.5]], '덤블도어 좀 이상해? / 응, 완전 off his rocker야', 'Is Dumbledore a bit mad? / Yep, totally off his rocker.', phrase=1)
 quiz('off his rocker', 1)
 mark(19.40, 23.35, '아빠 또 춤춰… 완전 엉뚱하다니까!', 'Dad’s dancing again. He’s off his rocker!', card=dict(n=1, en='off his rocker', ko='완전 엉뚱해!', sub='살짝 미친 듯 (재밌는 뜻)'), score=1)
