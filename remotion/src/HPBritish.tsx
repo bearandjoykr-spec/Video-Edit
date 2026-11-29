@@ -189,8 +189,8 @@ const Caption: React.FC<{ko: string; en: string; y?: number; big?: boolean}> = (
   const f = useCurrentFrame(), sp = spring({frame: f, fps: 30, config: {damping: 14, stiffness: 180}});
   return (
     <div style={{position: 'absolute', left: 60, right: 60, top: y, textAlign: 'center', transform: `scale(${0.9 + 0.1 * sp})`, opacity: sp}}>
-      {ko && <div style={{font: `700 ${big ? 92 : 54}px ${KO}`, color: CREAM, textShadow: shadow, lineHeight: 1.25, wordBreak: 'keep-all'}}>{ko}</div>}
-      {en && <div style={{font: `400 ${big ? 54 : 40}px ${EN}`, color: GOLD, textShadow: shadow, marginTop: 10, lineHeight: 1.2}}>{en}</div>}
+      {ko && <div style={{font: `700 ${big ? 92 : 54}px ${KO}`, color: CREAM, textShadow: shadow, lineHeight: 1.25, wordBreak: 'keep-all', textWrap: 'balance'} as React.CSSProperties}>{ko}</div>}
+      {en && <div style={{font: `400 ${big ? 54 : 40}px ${EN}`, color: GOLD, textShadow: shadow, marginTop: 10, lineHeight: 1.2, textWrap: 'balance'} as React.CSSProperties}>{en}</div>}
     </div>
   );
 };
