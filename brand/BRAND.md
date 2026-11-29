@@ -208,3 +208,7 @@ No logo in the top-left of this film (owner, 5 Nov 2026): the version cut from t
   Gowun Batang for narration and Nanum Brush Script for titles. Soft piano (licensed, credited in the caption).
   The story: parents practise with the pronunciation guide, "아하!", then take the conversation starters into the park, dinner and bedtime —
   "완벽하지 않아도 괜찮아요. 즐거우면 돼요." Reference for technique only: github.com/eeselapp/claude-paper-animation (boiling ink lines).
+
+## Harry Potter British English reel (owner, 29 Nov 2026)
+- Lesson format with short official-trailer clips (2–3 s each, about 12 s in total), credited "© HBO 공식 예고편"; never the HBO logo or poster as our branding.
+- Every scene fills the full 9:16 frame (trailer letterbox bars cropped away). Mark is cut out (AI matte) and composited over the scenes with a white sticker edge, a soft sky-blue glow and sparkles ("magically put me on top of the scenes").
