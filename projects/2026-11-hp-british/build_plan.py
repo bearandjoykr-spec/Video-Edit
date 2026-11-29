@@ -33,9 +33,9 @@ film('t1', 54.00, 56.90, [[54.0, 0.38]], '제임스랑 판박이예요', 'He is 
 quiz('the spit of…', 3)
 mark(57.10, 60.00, '엄마랑 완전 붕어빵이네!', 'You’re the spit of your mum!', card=dict(n=3, en='the spit of…', ko='판박이 · 붕어빵', sub='똑 닮았어!'), score=3)
 film('t3', 25.00, 26.80, [[25.0, 0.56], [25.7, 0.56], [25.75, 0.45]], '야!', 'Oi!', phrase=4)
-mark(63.75, 65.70, '야, 그거 내 과자야!', 'Oi, that’s my biscuit!', card=dict(n=4, en='Oi!', ko='야! · 어이!', sub='영국식 “야!”'), score=4, stamp=True)
+mark(63.75, 66.55, '야, 그거 내 과자야!', 'Oi, that’s my biscuit!', card=dict(n=4, en='Oi!', ko='야! · 어이!', sub='영국식 “야!”'), score=4, stamp=True)
 film('t3', 136.90, 139.30, [[136.9, 0.47]], '아 진짜, 너희 둘은 책도 안 읽어?', 'Oh, come on — don’t you two read?')
-mark(70.35, 72.65, '우린 같이 읽어요!', 'We do read together!')
+mark(70.35, 75.35, '우린 같이 읽어요! / 그러면 영어가 살아나요', 'We do read together / and English comes alive.', lines=[[70.35, 72.70], [72.70, 75.35]])
 mark(76.95, 83.55, '야! 우리 팔로우했어? / 해야 할 걸… / 안 하면 마법 걸어버린다!', 'Oi! Are you following us? / You’d better be… / or I’ll put a spell on you!',
      lines=[[76.95, 78.45], [78.45, 79.45], [79.45, 81.75]], zap=True, bgFrom=('t3', 139.9, 0.5))
 S.append(dict(kind='end', d=3.3, laugh=[84.35, 86.85]))

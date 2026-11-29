@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "frames": 1469,
+ "frames": 1575,
  "dn": 26,
  "segs": [
   {
@@ -268,7 +268,7 @@
   {
    "kind": "mark",
    "a": 63.75,
-   "b": 65.7,
+   "b": 66.55,
    "ko": "야, 그거 내 과자야!",
    "en": "Oi, that’s my biscuit!",
    "card": {
@@ -280,7 +280,7 @@
    "score": 4,
    "stamp": true,
    "start": 972,
-   "frames": 59,
+   "frames": 84,
    "bg": "hpbritish/bg12.jpg"
   },
   {
@@ -296,7 +296,7 @@
    ],
    "ko": "아 진짜, 너희 둘은 책도 안 읽어?",
    "en": "Oh, come on — don’t you two read?",
-   "start": 1031,
+   "start": 1056,
    "frames": 72,
    "cxk": [
     [
@@ -308,11 +308,21 @@
   {
    "kind": "mark",
    "a": 70.35,
-   "b": 72.65,
-   "ko": "우린 같이 읽어요!",
-   "en": "We do read together!",
-   "start": 1103,
-   "frames": 69,
+   "b": 75.35,
+   "ko": "우린 같이 읽어요! / 그러면 영어가 살아나요",
+   "en": "We do read together / and English comes alive.",
+   "lines": [
+    [
+     70.35,
+     72.7
+    ],
+    [
+     72.7,
+     75.35
+    ]
+   ],
+   "start": 1128,
+   "frames": 150,
    "bg": "hpbritish/bg14.jpg"
   },
   {
@@ -341,7 +351,7 @@
     139.9,
     0.5
    ],
-   "start": 1172,
+   "start": 1278,
    "frames": 198,
    "bg": "hpbritish/bg15.jpg"
   },
@@ -352,7 +362,7 @@
     84.35,
     86.85
    ],
-   "start": 1370,
+   "start": 1476,
    "frames": 99
   }
  ],

@@ -1,7 +1,7 @@
 # Audio for the HP British English reel: Mark's voice + trailer audio per segment, synthesised magic SFX,
 # optional music bed (owner-supplied Harry Potter music) ducked under speech. Loudness -14 LUFS.
 # usage: python3 mix.py out.wav [music.mp3] [music_db] [offset_s]
-# HP reel: python3 mix.py work/mix.wav music/hp-music.mp3 -8 16.33  (the track's crescendo peak, 62.0 s, lands on the FOLLOW NOW card)
+# HP reel: python3 mix.py work/mix.wav music/hp-music.mp3 -8 12.8  (the track's crescendo peak, 62.0 s, lands on the FOLLOW NOW card)
 import json, os, subprocess, sys
 import numpy as np, soundfile as sf, pyloudnorm as pyln
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '../2026-11-paper-explainer/anim/audio'))
