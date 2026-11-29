@@ -305,7 +305,7 @@ const End: React.FC<{s: Seg}> = ({s}) => {
       {/* Mark laughing in a bubble: "Just joking!" */}
       <div style={{position: 'absolute', left: 60, top: 1290, width: 300, height: 300, borderRadius: 150, overflow: 'hidden', border: `6px solid ${GOLD}`, background: '#2a3a60', transform: `scale(${bub})`, boxShadow: '0 10px 30px rgba(0,0,0,.5)'}}>
         <OffthreadVideo src={staticFile('hpbritish/mark-matte.webm')} transparent muted startFrom={Math.round(s.laugh![0] * fps)}
-          style={{position: 'absolute', width: 560, height: 996, left: -130, top: -60}} />
+          style={{position: 'absolute', width: 560, height: 996, left: -130, top: -170}} />
       </div>
       <div style={{position: 'absolute', left: 390, top: 1350, opacity: bub, transform: `translateX(${(1 - bub) * -30}px)`}}>
         <div style={{font: `700 50px ${KO}`, color: '#fff', textShadow: shadow}}>농담이에요 ㅋㅋ</div>

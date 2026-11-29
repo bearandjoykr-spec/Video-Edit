@@ -24,7 +24,7 @@ mark(5.80, 8.80, '이번 크리스마스 공개! 완전 영국 그 자체예요'
 film('t1', 13.90, 16.90, [[13.9, 0.46], [14.75, 0.36], [16.6, 0.36], [16.9, 0.5]], '덤블도어 좀 이상해? / 응, 완전 off his rocker야', 'Is Dumbledore a bit mad? / Yep, totally off his rocker.', phrase=1)
 quiz('off his rocker', 1)
 mark(19.40, 23.35, '아빠 또 춤춰… 완전 엉뚱하다니까!', 'Dad’s dancing again. He’s off his rocker!', card=dict(n=1, en='off his rocker', ko='완전 엉뚱해!', sub='살짝 미친 듯 (재밌는 뜻)'), score=1)
-film('t1', 46.30, 48.60, [[46.3, 0.63], [47.6, 0.63], [48.3, 0.40]], '크림 먹은 고양이 같네?', 'The cat that got the cream?', phrase=2)
+film('t1', 46.30, 48.60, [[46.3, 0.40]], '크림 먹은 고양이 같네?', 'The cat that got the cream?', phrase=2)
 quiz('the cat that got the cream', 2)
 mark(34.15, 38.60, '만점? 아주 의기양양하네!', 'Full marks? Look at you, the cat that got the cream!', card=dict(n=2, en='the cat that got the cream', ko='아주 흐뭇~ 의기양양', sub='잘돼서 신난 얼굴'), score=2)
 film('t1', 54.00, 56.90, [[54.0, 0.38]], '제임스랑 판박이예요', 'He is the spit of James.', phrase=3)
