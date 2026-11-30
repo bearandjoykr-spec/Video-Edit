@@ -165,7 +165,8 @@
    "a": 67.92,
    "b": 73.81,
    "bg": "porch",
-   "line": "Learning through what you love",
+   "caps": "My belief",
+   "line": "Learning through|what you love.",
    "cue": 69.76
   },
   {
@@ -189,19 +190,21 @@
    "cue2": 87.14
   },
   {
-   "kind": "cta",
+   "kind": "plain",
    "a": 89.08,
-   "b": 98.39,
+   "b": 95.67,
    "bg": "porch",
-   "cue": 92.74,
-   "cue2": 97.76
+   "caps": "Your English journey",
+   "line": "Let's take it|together.",
+   "cue": 14.92
   },
   {
-   "kind": "outro",
-   "a": 98.39,
+   "kind": "endcard",
+   "a": 95.67,
    "b": 102.67,
    "bg": "porch",
-   "cue": 101.03
+   "cue": 97.76,
+   "cue2": 101.03
   }
  ],
  "subtitles": [

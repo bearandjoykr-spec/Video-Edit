@@ -81,11 +81,14 @@ scene('levels', t_work - 0.2, t_want - 0.3, bg='porch', cue=at('beginners'), cue
 scene('pair', t_want - 0.3, t_that - 0.2, bg='porch', cues=[at('enjoyable'), at('effective')])
 scene('method', t_that - 0.2, t_outside - 0.3, bg='porch', cues=[at('practical'), at('cultural')])
 scene('life', t_outside - 0.3, t_believe - 0.3, bg='porch', cues=[at('sports'), at('dogs'), at('golden')])
-scene('plain', t_believe - 0.3, t_if - 0.3, bg='porch', line='Learning through what you love', cue=at('interests'))
+scene('plain', t_believe - 0.3, t_if - 0.3, bg='porch', caps='My belief', line='Learning through|what you love.', cue=at('interests'))
 scene('checklist', t_if - 0.3, t_tackle - 0.3, bg='porch', cues=[at('pronunciation'), at('grammar'), at('preparing')], cue4=at('covered'))
 scene('steps', t_tackle - 0.3, t_looking - 0.3, bg='porch', cue=at('step'), cue2=at('tools'))
-scene('cta', t_looking - 0.3, t_thank - 0.2, bg='porch', cue=t_ready, cue2=at('button'))
-scene('outro', t_thank - 0.2, DUR, bg='porch', cue=at('meet'))
+# owner, 30 Nov 2026: the last 7 s are a CTA end card ("book a 25 min trial, let's see if I can help you") with IELTS,
+# Business English and accent coaching; the earlier "Book a trial lesson" panel became a journey line so it isn't said twice
+END = DUR - 7.0
+scene('plain', t_looking - 0.3, END, bg='porch', caps='Your English journey', line='Let\'s take it|together.', cue=at('journey'))
+scene('endcard', END, DUR, bg='porch', cue=at('button'), cue2=at('meet'))
 
 # ── jump cuts: framing alternates 100% / 105% (only where Mark is on the plain footage) ──
 cuts, t = [], 0.0

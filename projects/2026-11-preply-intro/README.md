@@ -19,6 +19,12 @@ Mark's personal Preply profile video — **not** a Bear & Joy video (owner: "thi
    then `python3 projects/2026-11-preply-intro/cut.py matte-only matte` → remotion/public/preply/matte.webm
 3. whisper `-ml 1 -sow -ojf` on work/voice.wav → work/words_cut.json; `subtitles.txt` holds the hand-set phrase breaks
 4. `python3 projects/2026-11-preply-intro/build_plan.py` → remotion/src/preplyintro.json
-5. `python3 projects/2026-11-preply-intro/mix.py work/mix.wav [music.mp3 dB offset] [--nofx]` (-14 LUFS, ≤ -1 dBTP)
+5. `python3 projects/2026-11-preply-intro/mix.py work/mix.wav projects/2026-11-preply-intro/music/lofi.mp3 -17 0 --nofx` (-14 LUFS, ≤ -1 dBTP). **No sound effects** (owner, 30 Nov 2026: "the sound effects are terrible")
 6. Remotion comp `PreplyIntro` (1920×1080) → `bash projects/2026-11-preply-intro/export.sh`
 Storyboard stills: `cd remotion && node stills-preply.mjs <outdir> <seconds…>`.
+
+## Owner feedback on the first preview (30 Nov 2026)
+- Sound effects removed entirely (voice + lofi music only).
+- The last 7 s are a CTA end card: Mark's video shrinks into a framed card on the left; right side "Book a 25-minute trial lesson.",
+  "Let's see how I can help you.", chips IELTS preparation · Business English · Accent coaching, and a bouncing ↓ "Book with the button below".
+- The earlier "Book a trial lesson" panel became "Your English journey — Let's take it together." so the CTA is not said twice.

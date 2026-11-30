@@ -13,7 +13,7 @@ import {feature} from 'topojson-client';
 import land110 from 'world-atlas/land-110m.json';
 
 type Scene = {
-  kind: string; a: number; b: number; bg: string; title?: string; sub?: string; coord?: string; line?: string; n?: number;
+  kind: string; a: number; b: number; bg: string; title?: string; sub?: string; coord?: string; line?: string; caps?: string; n?: number;
   cue?: number; cue2?: number; cue3?: number; cue4?: number; cues?: number[];
 };
 type Sub = {a: number; b: number; w: [number, number, string][]};
@@ -80,6 +80,7 @@ const IC = {
 
 // ── right-hand panel: navy gradient + content column ──
 const PANEL_X = 1190;
+const END_CARD = {x: 110, y: 150, w: 860, h: 740, r: 26}; // Mark's video shrinks into this card for the end CTA
 const Panel: React.FC<{p: number; children: React.ReactNode; top?: number; strength?: number}> = ({p, children, top = 0, strength = 0.9}) => (
   <>
     <AbsoluteFill style={{background: `linear-gradient(270deg, rgba(4,16,36,${strength}) 0%, rgba(4,16,36,${strength * 0.8}) 28%, rgba(4,16,36,0) 58%)`, opacity: p}} />
@@ -360,10 +361,10 @@ const SceneFx: React.FC<{s: Scene}> = ({s}) => {
       return (
         <div style={{opacity: out}}>
           <Panel p={R(c - 0.5)} strength={0.7}>
-            <Caps p={R(c - 0.2)}>My belief</Caps>
+            <Caps p={R(c - 0.2)}>{s.caps}</Caps>
             <div style={{height: 18}} />
-            <Title p={R(c, 0.9)} size={72} italic>Learning through</Title>
-            <Title p={R(c + 0.25, 0.9)} size={72} italic color={GOLD2}>what you love.</Title>
+            <Title p={R(c, 0.9)} size={72} italic>{s.line!.split('|')[0]}</Title>
+            <Title p={R(c + 0.25, 0.9)} size={72} italic color={GOLD2}>{s.line!.split('|')[1]}</Title>
           </Panel>
         </div>
       );
@@ -453,6 +454,43 @@ const SceneFx: React.FC<{s: Scene}> = ({s}) => {
         </>
       );
     }
+    case 'endcard': {
+      const b = L(s.cue);
+      const bounce = f / fps > b ? Math.abs(Math.sin((f / fps - b) * Math.PI * 1.6)) * 16 : 0;
+      const pulse = f / fps > b ? ((f / fps - b) * 0.9) % 1 : 0;
+      const chip = (p: number, t: string) => (
+        <div style={{display: 'inline-block', padding: '10px 20px', borderRadius: 999, border: '1px solid rgba(217,184,114,.7)', background: 'rgba(217,184,114,.08)',
+          fontFamily: SANS, fontWeight: 700, fontSize: 22, color: CREAM, letterSpacing: '0.02em', marginRight: 10, whiteSpace: 'nowrap',
+          opacity: p, transform: `translateY(${(1 - p) * 14}px)`}}>{t}</div>
+      );
+      return (
+        <>
+          <div style={{position: 'absolute', left: END_CARD.x + 28, top: END_CARD.y + END_CARD.h - 74, opacity: R(0.9)}}>
+            <div style={{fontFamily: SERIF, fontWeight: 600, fontSize: 30, color: CREAM, textShadow: SHADOW}}>Mark T. <span style={{fontFamily: SANS, fontWeight: 700, fontSize: 15, letterSpacing: '0.28em', color: GOLD, marginLeft: 10}}>BRITISH ENGLISH TUTOR</span></div>
+          </div>
+          <div style={{position: 'absolute', left: 1040, top: 0, bottom: 0, width: 800, display: 'flex', flexDirection: 'column', justifyContent: 'center', marginTop: -50}}>
+            <Caps p={R(0.5)}>Ready when you are</Caps>
+            <div style={{height: 18}} />
+            <Title p={R(0.65, 0.9)} size={80}>Book a 25-minute</Title>
+            <Title p={R(0.85, 0.9)} size={80} italic color={GOLD2}>trial lesson.</Title>
+            <div style={{height: 20}} />
+            <Body p={R(1.4)} size={32}>Let&apos;s see how I can help you.</Body>
+            <Hair p={R(1.6, 0.9)} w={140} />
+            <div style={{whiteSpace: 'nowrap'}}>{chip(R(2.0), 'IELTS preparation')}{chip(R(2.2), 'Business English')}{chip(R(2.4), 'Accent coaching')}</div>
+            <div style={{height: 26}} />
+            <div style={{display: 'flex', alignItems: 'center', gap: 22, opacity: R(Math.min(b, 2.6) - 0.3, 0.6)}}>
+              <div style={{position: 'relative', width: 78, height: 78, transform: `translateY(${bounce}px)`}}>
+                <div style={{position: 'absolute', inset: 0, borderRadius: '50%', border: `2px solid ${GOLD}`, transform: `scale(${1 + pulse * 0.7})`, opacity: f / fps > b ? 1 - pulse : 0}} />
+                <div style={{position: 'absolute', inset: 0, borderRadius: '50%', background: `linear-gradient(180deg, ${GOLD2}, ${GOLD})`, display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 10px 30px rgba(217,184,114,.4)'}}>
+                  <svg width={36} height={36} viewBox="0 0 44 44"><path d="M22 8 V34 M10 23 L22 35 L34 23" fill="none" stroke={NAVY} strokeWidth={4} strokeLinecap="round" strokeLinejoin="round" /></svg>
+                </div>
+              </div>
+              <div style={{fontFamily: SANS, fontWeight: 700, fontSize: 24, color: 'rgba(247,242,232,.9)', letterSpacing: '0.04em'}}>Book with the button below</div>
+            </div>
+          </div>
+        </>
+      );
+    }
     default:
       return null;
   }
@@ -498,12 +536,25 @@ export const PreplyIntro: React.FC<{plan: PreplyPlan; subtitles?: boolean}> = ({
   for (let i = 0; i < plan.cuts.length; i++) if (t >= plan.cuts[i]) seg = i;
   const zoom = (seg % 2 ? 1.05 : 1.0) + 0.012 * Math.sin(t / 7);
   const camera: React.CSSProperties = {position: 'absolute', inset: 0, transform: `scale(${zoom})`, transformOrigin: '36% 30%'};
+  // end card: the footage frame morphs into a rounded card on the left over Oxford blue
+  const endS = plan.scenes.find((x) => x.kind === 'endcard');
+  const ek = endS ? interpolate(t, [endS.a, endS.a + 0.8], [0, 1], {...clamp, easing: EASE_IO}) : 0;
+  const C = END_CARD, vs = 0.72;                       // video scale inside the card (1382x778), face centred
+  const box = {left: C.x * ek, top: C.y * ek, width: 1920 + (C.w - 1920) * ek, height: 1080 + (C.h - 1080) * ek};
+  const inner = {x: (C.w / 2 - 0.40 * 1920 * vs) * ek, y: ((C.h - 1080 * vs) / 2) * ek, s: 1 + (vs - 1) * ek};
   const GRADE = 'contrast(1.06) saturate(0.94) brightness(1.02)';
 
   return (
     <AbsoluteFill style={{background: NAVY}}>
-      <div style={camera}>
-        <OffthreadVideo src={staticFile('preply/cut.mp4')} muted style={{width: 1920, height: 1080, filter: GRADE}} />
+      {ek > 0 && <AbsoluteFill style={{background: `radial-gradient(ellipse at 70% 45%, #10305C 0%, ${OXF} 45%, #020D20 100%)`, opacity: ek}} />}
+      <div style={{position: 'absolute', ...box, overflow: 'hidden', borderRadius: C.r * ek, boxShadow: ek > 0 ? `0 30px 80px rgba(0,0,0,${0.5 * ek})` : 'none',
+        outline: ek > 0 ? `1px solid rgba(217,184,114,${0.7 * ek})` : 'none'}}>
+        <div style={{position: 'absolute', left: inner.x, top: inner.y, width: 1920, height: 1080, transform: `scale(${inner.s})`, transformOrigin: '0 0'}}>
+          <div style={camera}>
+            <OffthreadVideo src={staticFile('preply/cut.mp4')} muted style={{width: 1920, height: 1080, filter: GRADE}} />
+          </div>
+        </div>
+        {ek > 0 && <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0) 70%, rgba(2,10,26,.75) 100%)', opacity: ek}} />}
       </div>
       {plan.scenes.map((s, i) => s.bg === 'porch' ? null : (
         <Sequence key={'bg' + i} from={Math.round((s.a - 0.25) * fps)} durationInFrames={Math.round((s.b - s.a + 0.5) * fps)}>
@@ -515,7 +566,7 @@ export const PreplyIntro: React.FC<{plan: PreplyPlan; subtitles?: boolean}> = ({
           <OffthreadVideo src={staticFile('preply/matte.webm')} transparent muted style={{width: 1920, height: 1080, filter: `${GRADE} drop-shadow(0 18px 40px rgba(0,0,0,.45))`}} />
         </div>
       )}
-      <AbsoluteFill style={{background: 'radial-gradient(ellipse at 40% 45%, rgba(0,0,0,0) 55%, rgba(2,10,26,.42) 100%)', pointerEvents: 'none'}} />
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse at 40% 45%, rgba(0,0,0,0) 55%, rgba(2,10,26,.42) 100%)', pointerEvents: 'none', opacity: 1 - ek}} />
       {plan.scenes.map((s, i) => (
         <Sequence key={'fx' + i} from={Math.round(s.a * fps)} durationInFrames={Math.max(1, Math.round((s.b - s.a) * fps))}>
           <SceneFx s={s} />
