@@ -1,0 +1,24 @@
+# Mark's Preply tutor intro (owner, 30 Nov 2026)
+
+Mark's personal Preply profile video — **not** a Bear & Joy video (owner: "this is for my preply teachers profile",
+"it can be whatever works for preply", "I am a premium teacher so it needs to feel premium", "use all the visuals you can to make it wow").
+
+- Preply rules (help.preply.com, "video introduction guidelines"): horizontal, 30 s – 2 min, eye level, steady, good light/sound;
+  upload to YouTube as **unlisted** (not private); no contact details or links. Final cut is 1:42.7.
+- Source: `raw-footage/preply/clean.mov` (1080p30 single take, no captions — Drive id 19Ak1oUHgzdc7IbYN-9601-O50Na_YaUF).
+  `preply_raw.mov` is the same take with CapCut-style captions burned in (not used).
+- Look: Oxford blue / cream / muted gold, Playfair Display titles + Pretendard text, fine gold line icons, slow eased motion,
+  info panels on the right third, subtitles bottom with the spoken word in gold. Mark's AI matte stands over Oxford, a
+  globe (d3-geo) and Japan / South Korea / Thailand photos (`STOCK.md`). The cut-out stays full size: the take crops his head.
+- Dropped "Let me share you a bit about myself" (grammar slip in a tutor video); pauses > 0.3 s tightened to 0.25 s.
+
+## Pipeline (repo root)
+1. `python3 projects/2026-11-preply-intro/cut.py` → work/segments.json, work/cut.mov, work/voice.wav, remotion/public/preply/cut.mp4
+2. `npx --prefix remotion hyperframes remove-background raw-footage/preply/clean.mov -o renders/preply/mark_matte.webm --device cpu --quality best`
+   (needs onnxruntime-node: `npm install onnxruntime-node@1.21.1 --onnxruntime-node-install-cuda=skip --prefix ~/.cache/hyperframes/optional/onnxruntime-node@1.21.1`; ~50 min on 4 cloud cores)
+   then `python3 projects/2026-11-preply-intro/cut.py matte-only matte` → remotion/public/preply/matte.webm
+3. whisper `-ml 1 -sow -ojf` on work/voice.wav → work/words_cut.json; `subtitles.txt` holds the hand-set phrase breaks
+4. `python3 projects/2026-11-preply-intro/build_plan.py` → remotion/src/preplyintro.json
+5. `python3 projects/2026-11-preply-intro/mix.py work/mix.wav [music.mp3 dB offset] [--nofx]` (-14 LUFS, ≤ -1 dBTP)
+6. Remotion comp `PreplyIntro` (1920×1080) → `bash projects/2026-11-preply-intro/export.sh`
+Storyboard stills: `cd remotion && node stills-preply.mjs <outdir> <seconds…>`.
