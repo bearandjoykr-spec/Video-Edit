@@ -18,3 +18,9 @@ Globe: Natural Earth land outlines via the `world-atlas` npm package (public dom
 Photos (Wikimedia Commons): Radcliffe Camera — Julian Herzog, CC BY 4.0 · Mount Fuji — Midori, CC BY 3.0 ·
 Gyeongbokgung — Frank Schulenburg, CC BY-SA 4.0 · Wat Arun — Diego Delso, CC BY-SA 3.0 ·
 Golden retriever — Dietmar Rabich, CC BY-SA 4.0. Map data: Natural Earth.
+
+## Music
+- "Lofi Hip Hop" (Pixabay id 578608), supplied by the owner via Drive, 30 Nov 2026 (`music/lofi.mp3`, git-ignored). 89 BPM, 2:16;
+  soft intro, beat in at 11 s. Played from 0 s under the whole video, -17 dB (~17 dB under the voice, 4 dB more ducking under speech),
+  1 s fade-in, 2 s fade-out. Licence: Pixabay Content License (owner's track, also used on the accent-question reel).
+- Mix: `python3 projects/2026-11-preply-intro/mix.py work/mix.wav projects/2026-11-preply-intro/music/lofi.mp3 -17 0`
