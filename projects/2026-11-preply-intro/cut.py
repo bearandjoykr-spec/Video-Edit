@@ -46,6 +46,11 @@ print(f'{len(segs)} segments, {total:.2f} s (from {END - START:.2f} s)')
 
 
 def cut(src, dst, video_args, audio=True, in_args=()):
+    if not audio:   # one decode pass, keep only the frames inside the segments (42 parallel trims of RGBA ran out of memory)
+        expr = '+'.join(f'between(t,{a - 0.001:.4f},{b - 0.017:.4f})' for a, b in segs)
+        cmd = ['ffmpeg', '-nostdin', '-v', 'error', '-y', *in_args, '-i', src, '-vf', f"select='{expr}',setpts=N/30/TB", '-an']
+        subprocess.run(cmd + video_args + [dst], check=True)
+        return
     parts, labels = [], ''
     for i, (a, b) in enumerate(segs):
         parts.append(f'[0:v]trim={a}:{b},setpts=PTS-STARTPTS[v{i}]')
