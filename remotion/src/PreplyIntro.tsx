@@ -231,8 +231,8 @@ const SceneFx: React.FC<{s: Scene}> = ({s}) => {
     }
     case 'creds': {
       const card = (p: number, icon: string[], t: string, sub: string) => (
-        <div style={{display: 'flex', gap: 26, alignItems: 'center', padding: '28px 34px', borderRadius: 18, background: 'rgba(6,20,44,.62)', border: '1px solid rgba(217,184,114,.55)',
-          backdropFilter: 'blur(10px)', boxShadow: '0 20px 50px rgba(0,0,0,.35)', opacity: p, transform: `translateX(${(1 - p) * 60}px)`, width: 600}}>
+        <div style={{display: 'flex', gap: 26, alignItems: 'center', padding: '28px 34px', borderRadius: 18, background: 'rgba(6,20,44,.74)', border: '1px solid rgba(217,184,114,.55)',
+          boxShadow: '0 20px 50px rgba(0,0,0,.35)', opacity: p, transform: `translateX(${(1 - p) * 60}px)`, width: 600}}>
           <Icon d={icon} size={64} p={p} />
           <div>
             <div style={{fontFamily: SERIF, fontWeight: 600, fontSize: 40, color: CREAM, lineHeight: 1.12}}>{t}</div>
@@ -325,7 +325,7 @@ const SceneFx: React.FC<{s: Scene}> = ({s}) => {
           {circ(cx - gap, R(a - 0.2, 0.8), 'Practical', 'communication')}
           {circ(cx + gap, R(b - 0.2, 0.8), 'Cultural', 'insight')}
           <div style={{position: 'absolute', left: cx - 30, top: 530, width: 60, height: 60, borderRadius: '50%', background: `radial-gradient(circle, ${GOLD2}, rgba(217,184,114,0) 70%)`, opacity: m * 0.9}} />
-          <div style={{position: 'absolute', left: PANEL_X, top: 790, width: 600, textAlign: 'center'}}><Title p={R(b + 0.9, 0.9)} size={46} italic color={GOLD2}>English for real life</Title></div>
+          <div style={{position: 'absolute', left: PANEL_X, top: 790, width: 600, textAlign: 'center'}}><Title p={R(b + 0.25, 0.7)} size={46} italic color={GOLD2}>English for real life</Title></div>
         </div>
       );
     }
@@ -467,7 +467,7 @@ const Subtitles: React.FC<{subs: Sub[]}> = ({subs}) => {
   return (
     <div style={{position: 'absolute', left: 0, right: 0, bottom: 64, display: 'flex', justifyContent: 'center', opacity: o}}>
       <div style={{maxWidth: 1240, textAlign: 'center', fontFamily: SANS, fontWeight: 700, fontSize: 40, lineHeight: 1.3, padding: '10px 26px', borderRadius: 12,
-        background: 'rgba(4,14,32,.38)', backdropFilter: 'blur(6px)', letterSpacing: '0.005em'}}>
+        background: 'rgba(4,14,32,.46)', letterSpacing: '0.005em'}}>
         {s.w.map(([a, , w], i) => {
           const cur = s.w.reduce((k, x, j) => (t >= x[0] - 0.04 ? j : k), -1);
           const on = i === cur;
