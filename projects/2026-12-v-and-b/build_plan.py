@@ -6,6 +6,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(f'{HER
 FPS = 30; DAY = sys.argv[1] if len(sys.argv) > 1 else ''
 words = json.load(open(f'{ROOT}/raw-footage/vb/markw.json'))['transcription']
 W = [(s['offsets']['from'] / 1000, s['offsets']['to'] / 1000, s['text'].strip()) for s in words if s['text'].strip()]
+W = sorted(W + [(57.62, 58.2, 'Follow')]) ; W = [x for x in W if x[0] < 61.75]   # whisper dropped 'Follow'; 'Good luck' is cut
 
 # scripted part only: from "Is it very or berry?" to "…next mirror practice." (the unscripted warm-up pairs and "Good luck" are left out)
 A, B = 5.62, 61.90
