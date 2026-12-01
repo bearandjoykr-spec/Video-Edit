@@ -28,3 +28,11 @@ Storyboard stills: `cd remotion && node stills-preply.mjs <outdir> <seconds…>`
 - The last 7 s are a CTA end card: Mark's video shrinks into a framed card on the left; right side "Book a 25-minute trial lesson.",
   "Let's see how I can help you.", chips IELTS preparation · Business English · Accent coaching, and a bouncing ↓ "Book with the button below".
 - The earlier "Book a trial lesson" panel became "Your English journey — Let's take it together." so the CTA is not said twice.
+
+## Owner feedback on preview v2 (1 Dec 2026)
+- Counter: 0→15 in ~1 s with a scale-up (the "0" sat too long); label "years of teaching" (caps "Experience").
+- Oxford: a different shot (Radcliffe Camera, blue sky) with a Union Jack beside "United Kingdom".
+- Places: Mark was blocking the photos, so his video shrinks into a framed corner card (bottom-left) over Oxford, the globe and
+  the countries; the AI matte is no longer used. All seven countries he has taught in: Japan, South Korea, Thailand, Costa Rica,
+  India, Nepal, Bali (Indonesia) — globe arcs from Oxford to each, then a photo montage with flags ("Taught in · n / 07").
+- Dogs: Mark's own photo of his two golden retrievers (`remotion/public/preply/photos/dogs.jpg`).

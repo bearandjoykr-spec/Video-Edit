@@ -57,7 +57,7 @@
    "kind": "place",
    "a": 4.21,
    "b": 9.79,
-   "bg": "photos/oxford.jpg",
+   "bg": "photos/oxford2.jpg",
    "title": "Oxford",
    "sub": "United Kingdom",
    "coord": "51.7520\u00b0 N \u00b7 1.2577\u00b0 W",
@@ -83,7 +83,10 @@
    "b": 18.93,
    "bg": "photos/japan.jpg",
    "title": "Japan",
-   "n": 1
+   "sub": "",
+   "flag": "\ud83c\uddef\ud83c\uddf5",
+   "n": 1,
+   "of": 7
   },
   {
    "kind": "country",
@@ -91,19 +94,69 @@
    "b": 19.93,
    "bg": "photos/korea.jpg",
    "title": "South Korea",
-   "n": 2
+   "sub": "",
+   "flag": "\ud83c\uddf0\ud83c\uddf7",
+   "n": 2,
+   "of": 7
   },
   {
    "kind": "country",
    "a": 19.93,
-   "b": 21.49,
+   "b": 20.86,
    "bg": "photos/thailand.jpg",
    "title": "Thailand",
-   "n": 3
+   "sub": "",
+   "flag": "\ud83c\uddf9\ud83c\udded",
+   "n": 3,
+   "of": 7
+  },
+  {
+   "kind": "country",
+   "a": 20.86,
+   "b": 21.64,
+   "bg": "photos/costarica.jpg",
+   "title": "Costa Rica",
+   "sub": "",
+   "flag": "\ud83c\udde8\ud83c\uddf7",
+   "n": 4,
+   "of": 7
+  },
+  {
+   "kind": "country",
+   "a": 21.64,
+   "b": 22.42,
+   "bg": "photos/india.jpg",
+   "title": "India",
+   "sub": "",
+   "flag": "\ud83c\uddee\ud83c\uddf3",
+   "n": 5,
+   "of": 7
+  },
+  {
+   "kind": "country",
+   "a": 22.42,
+   "b": 23.2,
+   "bg": "photos/nepal.jpg",
+   "title": "Nepal",
+   "sub": "",
+   "flag": "\ud83c\uddf3\ud83c\uddf5",
+   "n": 6,
+   "of": 7
+  },
+  {
+   "kind": "country",
+   "a": 23.2,
+   "b": 24.13,
+   "bg": "photos/bali.jpg",
+   "title": "Bali",
+   "sub": "Indonesia",
+   "flag": "\ud83c\uddee\ud83c\udde9",
+   "n": 7,
+   "of": 7
   },
   {
    "kind": "creds",
-   "a": 21.49,
+   "a": 24.13,
    "b": 28.25,
    "bg": "porch",
    "cue": 20.66,

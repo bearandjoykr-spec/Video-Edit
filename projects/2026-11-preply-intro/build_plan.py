@@ -68,14 +68,25 @@ t_ready = at('ready')
 t_thank = at('thank', 98)
 
 scene('title', 0, t_oxf - 0.15, bg='porch')
-scene('place', t_oxf - 0.15, t_teach - 0.1, bg='photos/oxford.jpg', title='Oxford', sub='United Kingdom', coord='51.7520° N · 1.2577° W',
+scene('place', t_oxf - 0.15, t_teach - 0.1, bg='photos/oxford2.jpg', title='Oxford', sub='United Kingdom', coord='51.7520° N · 1.2577° W',
       cue=at('Oxford'), cue2=at('Kingdom'))
 scene('years', t_teach - 0.1, t_journey - 0.4, bg='porch', cue=at('15'))
 scene('globe', t_journey - 0.4, t_japan - 0.1, bg='navy')
-scene('country', t_japan - 0.1, t_korea - 0.05, bg='photos/japan.jpg', title='Japan', n=1)
-scene('country', t_korea - 0.05, t_thai - 0.05, bg='photos/korea.jpg', title='South Korea', n=2)
-scene('country', t_thai - 0.05, t_hold + 0.9, bg='photos/thailand.jpg', title='Thailand', n=3)
-scene('creds', t_hold + 0.9, t_these - 0.1, bg='porch', cue=at('bachelor\'s') - 0.3, cue2=at('teaching', 23))
+# owner, 1 Dec 2026: show every country Mark has taught in (he names Japan, Korea and Thailand; the other four follow
+# as a quick montage while he moves on to his degree), with his video in a corner card so each place shows in full
+COUNTRIES = [('Japan', 'japan', '\U0001F1EF\U0001F1F5', ''), ('South Korea', 'korea', '\U0001F1F0\U0001F1F7', ''),
+             ('Thailand', 'thailand', '\U0001F1F9\U0001F1ED', ''), ('Costa Rica', 'costarica', '\U0001F1E8\U0001F1F7', ''),
+             ('India', 'india', '\U0001F1EE\U0001F1F3', ''), ('Nepal', 'nepal', '\U0001F1F3\U0001F1F5', ''),
+             ('Bali', 'bali', '\U0001F1EE\U0001F1E9', 'Indonesia')]
+starts = [t_japan - 0.1, t_korea - 0.05, t_thai - 0.05]
+STEP = 0.78
+for i in range(3, len(COUNTRIES)):
+    starts.append(starts[-1] + (STEP + 0.15 if i == 3 else STEP))
+starts.append(starts[-1] + STEP + 0.15)
+for i, (name, img, flag, sub) in enumerate(COUNTRIES):
+    scene('country', starts[i], starts[i + 1], bg=f'photos/{img}.jpg', title=name, sub=sub, flag=flag, n=i + 1, of=len(COUNTRIES))
+t_creds = starts[-1]
+scene('creds', t_creds, t_these - 0.1, bg='porch', cue=at('bachelor\'s') - 0.3, cue2=at('teaching', 23))
 scene('approach', t_these - 0.1, t_work - 0.2, bg='porch', cues=[at('dynamic'), at('interactive'), at('tailored')])
 scene('levels', t_work - 0.2, t_want - 0.3, bg='porch', cue=at('beginners'), cue2=at('advanced'), cue3=at('goals'))
 scene('pair', t_want - 0.3, t_that - 0.2, bg='porch', cues=[at('enjoyable'), at('effective')])
