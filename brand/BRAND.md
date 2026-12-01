@@ -212,3 +212,10 @@ No logo in the top-left of this film (owner, 5 Nov 2026): the version cut from t
 ## Harry Potter British English reel (owner, 29 Nov 2026)
 - Lesson format with short official-trailer clips (2–3 s each, about 12 s in total), credited "© HBO 공식 예고편"; never the HBO logo or poster as our branding.
 - Every scene fills the full 9:16 frame (trailer letterbox bars cropped away). Mark is cut out (AI matte) and composited over the scenes with a white sticker edge, a soft sky-blue glow and sparkles ("magically put me on top of the scenes").
+
+## DAY 43 V vs B mirror challenge (owner, 1 Dec 2026) — `projects/2026-12-v-and-b/`
+- Hook: "🇬🇧 영국 원어민 선생님의 / 30초 발음 교정" from frame 1 (kept off Mark's face), plus a 30-second countdown ring from the start of the explanation.
+- Sound effects: never synthesised bells or tinkles ("awful"). Use free public-domain (CC0) SFX (sources in `raw-footage/vb/sfx/SOURCE.md`: Kenney UI, OpenGameArt swishes and pops).
+- Music: louder whenever Mark isn't speaking, from the fun part of the track (drop on the key moment).
+- End card: big "follow + save for more", the cream wordmark on navy (the navy logo was invisible), and a Kakao card: send your attempt and Mark will help fix your sound; "카카오 채널 링크는 프로필에".
+- Pronunciation videos: the hand-held mic hid Mark's mouth, so mouth-shape cards carried the lesson.
