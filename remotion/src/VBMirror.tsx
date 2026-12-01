@@ -244,7 +244,7 @@ const Teaser: React.FC<{ev: Ev; t: number; fps: number}> = ({ev, t, fps}) => {
   );
 };
 const DayBadge: React.FC<{day: string; t: number; fps: number}> = ({day, t, fps}) => {
-  if (!day) return null; const p = pop(t, 1.2, fps, 12);
+  if (!day) return null; const p = pop(t, 6.6, fps, 12);   // not over the hook (BRAND.md)
   return <div style={{position: 'absolute', right: 70, top: 310, padding: '10px 22px', borderRadius: 30, background: 'rgba(20,32,58,.82)', font: `800 30px ${PRE}`, color: CREAM, transform: `scale(${p})`}}>🔥 DAY {day}</div>;
 };
 
@@ -273,7 +273,7 @@ const End: React.FC<{plan: VBPlan; t: number; fps: number}> = ({plan, t, fps}) =
         boxShadow: '0 14px 40px rgba(0,0,0,.45)', opacity: k, transform: `translateY(${(1 - k) * 40}px) scale(${0.9 + 0.1 * k})`}}>
         <div style={{font: `900 46px ${PRE}`}}>💬 내 챌린지, 카카오톡 채널로 보내주세요!</div>
         <div style={{font: `800 40px ${PRE}`, marginTop: 10}}>마크 선생님이 발음을 직접 봐드려요 👨‍🏫</div>
-        <div style={{font: `800 32px ${PRE}`, marginTop: 10, opacity: 0.75}}>채널 링크는 프로필에 ☝️</div>
+        <div style={{font: `800 32px ${PRE}`, marginTop: 10, opacity: 0.75}}>카카오 채널 링크는 프로필에 ☝️</div>
       </div>
     </AbsoluteFill>
   );

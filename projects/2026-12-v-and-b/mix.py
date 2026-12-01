@@ -11,7 +11,8 @@ from audiolib import SR, tt, bp, hp, noise, whoosh, shimmer, pop, click, bell, m
 HERE = os.path.dirname(os.path.abspath(__file__)); RAW = f'{HERE}/../../raw-footage/vb'
 P = json.load(open(f'{HERE}/work/plan.json')); FPS = P['fps']
 OUT = sys.argv[1]; MUSIC = sys.argv[2] if len(sys.argv) > 2 else None
-MDB = float(sys.argv[3]) if len(sys.argv) > 3 else -12; MOFF = float(sys.argv[4]) if len(sys.argv) > 4 else 0
+MDB = float(sys.argv[3]) if len(sys.argv) > 3 else -7
+MOFF = float(sys.argv[4]) if len(sys.argv) > 4 else 109.10 - next(e['s'] for e in P['events'] if e['kind'] == 'challenge')   # drop on the challenge
 D = P['frames'] / FPS; N = int(D * SR) + SR
 def load(path, af=None):
     tmp = f'{HERE}/work/_a.wav'
@@ -26,29 +27,34 @@ for c in P['cuts']:
     a = int(c['src'] * SR); n = int(c['frames'] / FPS * SR); x = src[a:a + n].copy(); k = int(0.012 * SR)
     x[:k] *= np.linspace(0, 1, k)[:, None]; x[-k:] *= np.linspace(1, 0, k)[:, None]
     put(voice, c['start'] / FPS, x); speech[int(c['start'] / FPS * SR):int(c['start'] / FPS * SR) + n] = 1
-def ding(g):
-    a, b = bell(mf(88), 1.2), bell(mf(95), 1.2); n = min(len(a), len(b)); return (a[:n] + 0.6 * b[:n]) * g
-def tick(g): return (np.sin(2 * np.pi * 1600 * tt(0.06)) * np.exp(-tt(0.06) * 70)) * g
+# CC0 sound effects (owner, 1 Dec 2026: no synth bells/tinkles; free public-domain SFX). Sources: sfx/SOURCE.md
+SFXD = f'{RAW}/sfx'; _c = {}
+def sx(name):
+    if name not in _c: _c[name] = load(f'{SFXD}/{name}')
+    return _c[name]
+SW = ['swish-1.wav', 'swish-3.wav', 'swish-5.wav', 'swish-9.wav']
 E = {e['kind']: e for e in P['events']}
-put(fx, E['hook']['s'] + 0.02, pop(0.7)); put(fx, E['hook']['s'] + 0.37, pop(0.7)); put(fx, E['hook']['s'] + 1.4, click(0.6))
-for k in ('nov', 'mouthB', 'mouthV', 'pairs', 'challenge', 'close'): put(fx, E[k]['s'], whoosh(0.35, True, 0.35)); put(fx, E[k]['s'] + 0.08, pop(0.5))
-put(fx, E['nov']['s'] + 1.4, hp(noise(0.12), 900) * np.exp(-tt(0.12) * 30) * 0.5)          # the ✕
-put(fx, E['mouthB']['pop'], pop(0.9))
-put(fx, E['mouthV']['check'], pop(0.6))
-for at, w, k in E['pairs']['items']: put(fx, at, pop(0.45 if k == 'b' else 0.35))
-for i in range(3): put(fx, E['challenge']['three'][0] + i * 0.75, tick(0.5))
-put(fx, E['close']['follow'], pop(0.7)); put(fx, E['close']['save'], pop(0.7))
-se = P['speechEnd']; put(fx, se, whoosh(0.4, True, 0.4)); put(fx, se + 1.2, click(0.8)); put(fx, se + 1.9, click(0.8)); put(fx, se + 2.6, pop(0.7))
+put(fx, E['hook']['s'] + 0.02, sx('pop1.ogg'), 0.9); put(fx, E['hook']['s'] + 0.37, sx('pop3.ogg'), 0.9); put(fx, E['hook']['s'] + 1.4, sx('click1.wav'), 0.8)
+for i, k in enumerate(('nov', 'mouthB', 'mouthV', 'pairs', 'challenge', 'close')):
+    put(fx, E[k]['s'] - 0.05, sx(SW[i % 4]), 0.8); put(fx, E[k]['s'] + 0.08, sx('bubble.ogg'), 0.7)
+put(fx, E['nov']['s'] + 1.4, sx('bung.mp3'), 0.6)                     # the ✕ on V
+put(fx, E['mirror']['s'], sx('switch7.wav'), 0.7)
+put(fx, E['mouthB']['pop'], sx('pop1.ogg'), 1.0)
+put(fx, E['mouthV']['check'], sx('switch2.wav'), 0.8)
+for at, w, k in E['pairs']['items']: put(fx, at, sx('pop2.ogg' if k == 'b' else 'pop4.ogg'), 0.8)
+for i in range(3): put(fx, E['challenge']['three'][0] + i * 0.75, sx('click3.wav'), 0.9)
+put(fx, E['close']['follow'], sx('pop3.ogg'), 0.9); put(fx, E['close']['save'], sx('pop1.ogg'), 0.9)
+se = P['speechEnd']; put(fx, se - 0.05, sx('swish-9.wav'), 0.8); put(fx, se + 1.2, sx('click1.wav'), 1.0); put(fx, se + 1.9, sx('click1.wav'), 1.0); put(fx, se + 2.2, sx('bubble.ogg'), 0.8)
 mus = np.zeros((N, 2))
 if MUSIC:
     m = load(MUSIC, 'bass=g=5:f=90,treble=g=3:f=6000,acompressor=threshold=-18dB:ratio=3:attack=10:release=120:makeup=3')[int(MOFF * SR):]   # owner: louder, more pop
     while len(m) < N: m = np.concatenate([m, m])
     mus = m[:N] * 10 ** (MDB / 20)
-    k = int(0.25 * SR); cs = np.concatenate([[0], np.cumsum(speech)]); ii = np.arange(N)
+    k = int(0.15 * SR); cs = np.concatenate([[0], np.cumsum(speech)]); ii = np.arange(N)
     env = (cs[np.clip(ii + k // 2, 0, N)] - cs[np.clip(ii - k // 2, 0, N)]) / k
-    mus *= (10 ** (-(4 * env) / 20))[:, None]; e0 = int(se * SR); mus[e0:] *= 10 ** (5 / 20)
+    mus *= (10 ** (-(10 * env) / 20))[:, None]; e0 = int(se * SR); mus[e0:] *= 10 ** (3 / 20)   # owner: music up whenever Mark isn't speaking
     f = int(1.0 * SR); mus[int(D * SR) - f:int(D * SR)] *= np.linspace(1, 0, f)[:, None]
-mix = (voice + fx * 0.55 + mus)[:int(D * SR)]
+mix = (voice + fx * 0.6 + mus)[:int(D * SR)]
 def limit(x, ceil=0.84):
     g = np.minimum(1.0, ceil / (np.max(np.abs(x), 1) + 1e-9)); need = minimum_filter1d(g, int(0.006 * SR))
     a = np.exp(-1 / (0.06 * SR)); sm = 1 - lfilter([1 - a], [1, -a], 1 - need); return x * np.minimum(need, sm)[:, None]
