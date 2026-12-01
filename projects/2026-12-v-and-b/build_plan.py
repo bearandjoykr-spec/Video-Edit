@@ -71,7 +71,7 @@ EVENTS = [
     ev('close', 52.40, 61.90, save=round(out_t(58.25), 3), follow=round(out_t(57.6), 3)),
     ev('teaser', 5.62, 42.90, at=round(out_t(42.97), 3)),     # "🪞 끝까지: 거울 챌린지" progress pill until the challenge
 ]
-END = 3.0
+END = 4.5   # owner: bigger CTA + Kakao channel line
 total = round((speech_end + END) * FPS)
 plan = dict(fps=FPS, frames=total, speechEnd=round(speech_end, 3), day=DAY, cuts=cuts, captions=caps, events=EVENTS)
 json.dump(plan, open(f'{ROOT}/remotion/src/vbmirror.json', 'w'), ensure_ascii=False, indent=1)

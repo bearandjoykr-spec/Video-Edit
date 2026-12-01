@@ -1,4 +1,4 @@
-# Audio for the V vs B reel: Mark's voice on the plan's cuts (2-frame fades on every cut), light SFX on cards / pairs / 1-2-3,
+# Audio for the V vs B reel: Mark's voice on the plan's cuts (2-frame fades on every cut), light pops/ticks (owner: no bell or tinkle sounds),
 # the owner-approved lofi track ducked under speech and up on the end card; -14 LUFS with a peak limiter.
 # usage: python3 mix.py out.wav [music.mp3] [music_db] [offset_s]
 import json, os, subprocess, sys
@@ -11,11 +11,11 @@ from audiolib import SR, tt, bp, hp, noise, whoosh, shimmer, pop, click, bell, m
 HERE = os.path.dirname(os.path.abspath(__file__)); RAW = f'{HERE}/../../raw-footage/vb'
 P = json.load(open(f'{HERE}/work/plan.json')); FPS = P['fps']
 OUT = sys.argv[1]; MUSIC = sys.argv[2] if len(sys.argv) > 2 else None
-MDB = float(sys.argv[3]) if len(sys.argv) > 3 else -20; MOFF = float(sys.argv[4]) if len(sys.argv) > 4 else 0
+MDB = float(sys.argv[3]) if len(sys.argv) > 3 else -12; MOFF = float(sys.argv[4]) if len(sys.argv) > 4 else 0
 D = P['frames'] / FPS; N = int(D * SR) + SR
-def load(path):
+def load(path, af=None):
     tmp = f'{HERE}/work/_a.wav'
-    subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', path, '-ac', '2', '-ar', str(SR), tmp], check=True)
+    subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', path] + (['-af', af] if af else []) + ['-ac', '2', '-ar', str(SR), tmp], check=True)
     return sf.read(tmp)[0]
 src = load(f'{RAW}/mark.mov')
 voice, fx = np.zeros((N, 2)), np.zeros((N, 2)); speech = np.zeros(N)
@@ -33,22 +33,20 @@ E = {e['kind']: e for e in P['events']}
 put(fx, E['hook']['s'] + 0.02, pop(0.7)); put(fx, E['hook']['s'] + 0.37, pop(0.7)); put(fx, E['hook']['s'] + 1.4, click(0.6))
 for k in ('nov', 'mouthB', 'mouthV', 'pairs', 'challenge', 'close'): put(fx, E[k]['s'], whoosh(0.35, True, 0.35)); put(fx, E[k]['s'] + 0.08, pop(0.5))
 put(fx, E['nov']['s'] + 1.4, hp(noise(0.12), 900) * np.exp(-tt(0.12) * 30) * 0.5)          # the ✕
-put(fx, E['mirror']['s'], shimmer(1.4, 0.45))
 put(fx, E['mouthB']['pop'], pop(0.9))
-put(fx, E['mouthV']['check'], ding(0.3))
+put(fx, E['mouthV']['check'], pop(0.6))
 for at, w, k in E['pairs']['items']: put(fx, at, pop(0.45 if k == 'b' else 0.35))
 for i in range(3): put(fx, E['challenge']['three'][0] + i * 0.75, tick(0.5))
-put(fx, E['challenge']['s'] + 0.1, shimmer(1.2, 0.5))
-put(fx, E['close']['follow'], pop(0.6)); put(fx, E['close']['save'], ding(0.3))
-se = P['speechEnd']; put(fx, se, shimmer(1.8, 0.5)); put(fx, se + 1.4, click(0.7)); put(fx, se + 1.42, ding(0.3))
+put(fx, E['close']['follow'], pop(0.7)); put(fx, E['close']['save'], pop(0.7))
+se = P['speechEnd']; put(fx, se, whoosh(0.4, True, 0.4)); put(fx, se + 1.2, click(0.8)); put(fx, se + 1.9, click(0.8)); put(fx, se + 2.6, pop(0.7))
 mus = np.zeros((N, 2))
 if MUSIC:
-    m = load(MUSIC)[int(MOFF * SR):]
+    m = load(MUSIC, 'bass=g=5:f=90,treble=g=3:f=6000,acompressor=threshold=-18dB:ratio=3:attack=10:release=120:makeup=3')[int(MOFF * SR):]   # owner: louder, more pop
     while len(m) < N: m = np.concatenate([m, m])
     mus = m[:N] * 10 ** (MDB / 20)
     k = int(0.25 * SR); cs = np.concatenate([[0], np.cumsum(speech)]); ii = np.arange(N)
     env = (cs[np.clip(ii + k // 2, 0, N)] - cs[np.clip(ii - k // 2, 0, N)]) / k
-    mus *= (10 ** (-(5 * env) / 20))[:, None]; e0 = int(se * SR); mus[e0:] *= 10 ** (6 / 20)
+    mus *= (10 ** (-(4 * env) / 20))[:, None]; e0 = int(se * SR); mus[e0:] *= 10 ** (5 / 20)
     f = int(1.0 * SR); mus[int(D * SR) - f:int(D * SR)] *= np.linspace(1, 0, f)[:, None]
 mix = (voice + fx * 0.55 + mus)[:int(D * SR)]
 def limit(x, ceil=0.84):

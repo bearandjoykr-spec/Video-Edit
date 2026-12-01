@@ -223,8 +223,8 @@ const Close: React.FC<{ev: Ev; t: number; fps: number}> = ({ev, t, fps}) => {
     <div style={{position: 'absolute', left: 70, right: 70, top: 790, textAlign: 'center'}}>
       <div style={{font: `900 64px ${PRE}`, color: '#fff', textShadow: soft, transform: `scale(${a})`}}>작은 변화 → <span style={{color: BUT}}>큰 자신감</span> ✨</div>
       <div style={{display: 'flex', justifyContent: 'center', gap: 24, marginTop: 30}}>
-        <div style={{padding: '18px 34px', borderRadius: 50, background: SKY, color: INK, font: `900 50px ${PRE}`, transform: `scale(${f})`, opacity: f}}>＋ 팔로우</div>
-        <div style={{padding: '18px 34px', borderRadius: 50, background: BUT, color: INK, font: `900 50px ${PRE}`, transform: `scale(${s}) rotate(${(1 - s) * 10}deg)`, opacity: s}}>📌 저장</div>
+        <div style={{padding: '22px 44px', borderRadius: 60, background: SKY, color: INK, font: `900 60px ${PRE}`, transform: `scale(${f})`, opacity: f}}>＋ 팔로우</div>
+        <div style={{padding: '22px 44px', borderRadius: 60, background: BUT, color: INK, font: `900 60px ${PRE}`, transform: `scale(${s}) rotate(${(1 - s) * 10}deg)`, opacity: s}}>📌 저장</div>
       </div>
     </div>
   );
@@ -248,19 +248,32 @@ const DayBadge: React.FC<{day: string; t: number; fps: number}> = ({day, t, fps}
   return <div style={{position: 'absolute', right: 70, top: 310, padding: '10px 22px', borderRadius: 30, background: 'rgba(20,32,58,.82)', font: `800 30px ${PRE}`, color: CREAM, transform: `scale(${p})`}}>🔥 DAY {day}</div>;
 };
 
-// ── end card ──
+// ── end card (owner, 1 Dec 2026): visible logo, big "follow + save for more", Kakao channel line ──
 const End: React.FC<{plan: VBPlan; t: number; fps: number}> = ({plan, t, fps}) => {
-  const s = plan.speechEnd, a = pop(t, s, fps, 12), b = pop(t, s + 0.25, fps, 9), tap = s + 1.4, tapped = t >= tap;
-  const fin = interpolate(t, [s + 0.7, tap], [0, 1], {...clamp, easing: Easing.out(Easing.cubic)});
+  const s = plan.speechEnd, a = pop(t, s, fps, 12), b = pop(t, s + 0.2, fps, 8), btn = pop(t, s + 0.45, fps, 8), k = pop(t, s + 2.2, fps, 9);
+  const tapF = s + 1.2, tapS = s + 1.9;
+  const press = (at: number) => interpolate(t, [at - 0.1, at, at + 0.12], [1, 0.88, 1], clamp);
+  const fx = interpolate(t, [s + 0.6, tapF, tapF + 0.25, tapS], [0, 1, 1, 1], clamp), fingerX = t < tapF + 0.25 ? 300 : interpolate(t, [tapF + 0.25, tapS], [300, 720], clamp);
   return (
-    <AbsoluteFill style={{background: `radial-gradient(circle at 50% 40%, #2f4a7a, ${NAVY} 60%, #0f1830)`, opacity: interpolate(t, [s, s + 0.3], [0, 1], clamp)}}>
-      <Img src={staticFile('vbmirror/logo.png')} style={{position: 'absolute', left: 340, top: 330, width: 400, opacity: a}} />
-      <div style={{position: 'absolute', left: 70, right: 70, top: 640, textAlign: 'center'}}>
-        <div style={{font: `900 70px ${PRE}`, color: '#fff', lineHeight: 1.2, transform: `scale(${b})`}}>오늘 밤 거울 앞에서<br /><span style={{color: BUT}}>3번만!</span> ✨</div>
-        <div style={{font: `800 40px ${PRE}`, color: SKY, marginTop: 26}}><BV text="Bear’s best vest is very blue." /></div>
-        <div style={{display: 'inline-block', marginTop: 46, padding: '22px 64px', borderRadius: 60, background: tapped ? 'rgba(255,255,255,.14)' : BUT, border: `3px solid ${tapped ? SKY : BUT}`, font: `900 60px ${PRE}`, color: tapped ? '#fff' : INK, transform: `scale(${interpolate(t, [tap - 0.12, tap, tap + 0.12], [1, 0.9, 1], clamp)})`}}>{tapped ? '팔로잉 ✓' : '＋ 팔로우'}</div>
-        <div style={{position: 'absolute', left: 560, top: 480 + (1 - fin) * 200, font: `100px ${PRE}`, opacity: fin * (t < tap + 0.5 ? 1 : 0)}}>👆</div>
-        <div style={{font: `800 42px ${PRE}`, color: '#fff', marginTop: 34}}>📌 저장하고 매일 연습해요</div>
+    <AbsoluteFill style={{background: `radial-gradient(circle at 50% 38%, #34528a, ${NAVY} 58%, #0f1830)`, opacity: interpolate(t, [s, s + 0.25], [0, 1], clamp)}}>
+      <div style={{position: 'absolute', left: 0, right: 0, top: 300, textAlign: 'center', opacity: a, transform: `translateY(${(1 - a) * 20}px)`}}>
+        <Img src={staticFile('vbmirror/bear.png')} style={{height: 150}} />
+        <div><Img src={staticFile('vbmirror/wordmark-cream.png')} style={{width: 440, marginTop: 6}} /></div>
+      </div>
+      <div style={{position: 'absolute', left: 70, right: 70, top: 590, textAlign: 'center'}}>
+        <div style={{font: `900 96px ${PRE}`, color: '#fff', lineHeight: 1.1, textShadow: soft, transform: `scale(${b})`}}>팔로우 & 저장!</div>
+        <div style={{font: `900 64px ${PRE}`, color: BUT, marginTop: 10, textShadow: soft, transform: `scale(${b})`}}>발음 꿀팁 더 받아가세요</div>
+        <div style={{display: 'flex', justifyContent: 'center', gap: 30, marginTop: 40, transform: `scale(${btn})`}}>
+          <div style={{padding: '26px 50px', borderRadius: 70, background: t >= tapF ? 'rgba(255,255,255,.15)' : SKY, border: `4px solid ${SKY}`, color: t >= tapF ? '#fff' : INK, font: `900 64px ${PRE}`, transform: `scale(${press(tapF)})`}}>{t >= tapF ? '팔로잉 ✓' : '＋ 팔로우'}</div>
+          <div style={{padding: '26px 50px', borderRadius: 70, background: t >= tapS ? 'rgba(255,255,255,.15)' : BUT, border: `4px solid ${BUT}`, color: t >= tapS ? '#fff' : INK, font: `900 64px ${PRE}`, transform: `scale(${press(tapS)})`}}>{t >= tapS ? '저장됨 ✓' : '📌 저장'}</div>
+        </div>
+        <div style={{position: 'absolute', left: fingerX, top: 390, font: `110px ${PRE}`, opacity: fx * (t < tapS + 0.4 ? 1 : 0)}}>👆</div>
+      </div>
+      <div style={{position: 'absolute', left: 80, right: 80, top: 1090, padding: '26px 30px', borderRadius: 36, background: '#FEE500', color: '#191600', textAlign: 'center',
+        boxShadow: '0 14px 40px rgba(0,0,0,.45)', opacity: k, transform: `translateY(${(1 - k) * 40}px) scale(${0.9 + 0.1 * k})`}}>
+        <div style={{font: `900 46px ${PRE}`}}>💬 내 챌린지, 카카오톡 채널로 보내주세요!</div>
+        <div style={{font: `800 40px ${PRE}`, marginTop: 10}}>마크 선생님이 발음을 직접 봐드려요 👨‍🏫</div>
+        <div style={{font: `800 32px ${PRE}`, marginTop: 10, opacity: 0.75}}>채널 링크는 프로필에 ☝️</div>
       </div>
     </AbsoluteFill>
   );
