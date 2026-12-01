@@ -65,15 +65,12 @@ const Caption: React.FC<{c: Cap; t: number; fps: number; top: number}> = ({c, t,
 const Headline: React.FC<{ev: Ev; t: number; fps: number}> = ({ev, t, fps}) => {
   const a = pop(t, ev.s - 0.6, fps, 9), b = pop(t, ev.s - 0.5, fps, 7), c = pop(t, ev.s - 0.4, fps, 8), o = out(t, ev.e, 0.3);   // full size on frame 1 (the cover)
   return (
-    <div style={{position: 'absolute', left: 60, right: 60, top: 300, textAlign: 'center', opacity: o}}>
+    <div style={{position: 'absolute', left: 60, right: 60, top: 880, textAlign: 'center', opacity: o}}>
       <div style={{display: 'inline-block', padding: '10px 28px', borderRadius: 40, background: '#fff', color: INK, font: `900 44px ${PRE}`, boxShadow: '0 8px 22px rgba(0,0,0,.4)', transform: `scale(${a}) rotate(-2deg)`}}>
         🇬🇧 영국 원어민 선생님의
       </div>
       <div style={{font: `900 132px ${PRE}`, color: BUT, lineHeight: 1.02, marginTop: 10, textShadow: '0 6px 0 #14203A, 0 10px 30px rgba(0,0,0,.6)', transform: `scale(${b}) rotate(${Math.sin(t * 6) * 0.6}deg)`}}>
         30초 발음 교정
-      </div>
-      <div style={{display: 'inline-block', marginTop: 10, padding: '8px 26px', borderRadius: 30, ...card, font: `900 50px ${PRE}`, color: '#fff', transform: `scale(${c})`}}>
-        <span style={{color: SKY}}>B</span> vs <span style={{color: BUT}}>V</span> · 거울만 있으면 OK
       </div>
     </div>
   );
@@ -81,8 +78,8 @@ const Headline: React.FC<{ev: Ev; t: number; fps: number}> = ({ev, t, fps}) => {
 const HookFront: React.FC<{ev: Ev; t: number; fps: number}> = ({ev, t, fps}) => {
   const eq = t > ev.s + 2.1, p = pop(t, ev.s + (eq ? 2.1 : 0.5), fps, 7), o = out(t, ev.e);
   return (
-    <div style={{position: 'absolute', left: 0, right: 0, top: 800, textAlign: 'center', opacity: o}}>
-      <span style={{display: 'inline-block', padding: '18px 48px', borderRadius: 70, ...card, font: `900 84px ${PRE}`, color: '#fff', transform: `scale(${p})`}}>
+    <div style={{position: 'absolute', left: 0, right: 0, top: 300, textAlign: 'center', opacity: o}}>
+      <span style={{display: 'inline-block', padding: '12px 40px', borderRadius: 70, ...card, font: `900 70px ${PRE}`, color: '#fff', transform: `scale(${p})`}}>
         {eq ? <>똑같이 들려요? <span style={{color: BUT}}>🤔</span></> : <>very <span style={{color: BUT}}>=</span> berry ?</>}
       </span>
     </div>
