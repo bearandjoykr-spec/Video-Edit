@@ -61,22 +61,28 @@ const Caption: React.FC<{c: Cap; t: number; fps: number; top: number}> = ({c, t,
   );
 };
 
-// ── hook: VERY vs BERRY, huge, behind Mark's head ──
-const HookBehind: React.FC<{ev: Ev; t: number; fps: number}> = ({ev, t, fps}) => {
-  const a = pop(t, ev.s, fps, 8), b = pop(t, ev.s + 0.35, fps, 8), eq = t > ev.s + 1.4;
-  const o = out(t, ev.e);
+// ── hook (owner, 1 Dec 2026): "British teacher fixes your pronunciation in 30 s" headline + very = berry? ──
+const Headline: React.FC<{ev: Ev; t: number; fps: number}> = ({ev, t, fps}) => {
+  const a = pop(t, ev.s - 0.6, fps, 9), b = pop(t, ev.s - 0.5, fps, 7), c = pop(t, ev.s - 0.4, fps, 8), o = out(t, ev.e, 0.3);   // full size on frame 1 (the cover)
   return (
-    <div style={{position: 'absolute', top: 300, left: 0, right: 0, height: 380, opacity: o}}>
-      <div style={{position: 'absolute', left: 40, top: 0, font: `900 190px ${PRE}`, color: BUT, textShadow: soft, transform: `rotate(-6deg) scale(${a})`, transformOrigin: 'left center'}}>VERY</div>
-      <div style={{position: 'absolute', right: 40, top: 170, font: `900 190px ${PRE}`, color: SKY, textShadow: soft, transform: `rotate(5deg) scale(${b})`, transformOrigin: 'right center'}}>BERRY</div>
+    <div style={{position: 'absolute', left: 60, right: 60, top: 300, textAlign: 'center', opacity: o}}>
+      <div style={{display: 'inline-block', padding: '10px 28px', borderRadius: 40, background: '#fff', color: INK, font: `900 44px ${PRE}`, boxShadow: '0 8px 22px rgba(0,0,0,.4)', transform: `scale(${a}) rotate(-2deg)`}}>
+        🇬🇧 영국 원어민 선생님의
+      </div>
+      <div style={{font: `900 132px ${PRE}`, color: BUT, lineHeight: 1.02, marginTop: 10, textShadow: '0 6px 0 #14203A, 0 10px 30px rgba(0,0,0,.6)', transform: `scale(${b}) rotate(${Math.sin(t * 6) * 0.6}deg)`}}>
+        30초 발음 교정
+      </div>
+      <div style={{display: 'inline-block', marginTop: 10, padding: '8px 26px', borderRadius: 30, ...card, font: `900 50px ${PRE}`, color: '#fff', transform: `scale(${c})`}}>
+        <span style={{color: SKY}}>B</span> vs <span style={{color: BUT}}>V</span> · 거울만 있으면 OK
+      </div>
     </div>
   );
 };
 const HookFront: React.FC<{ev: Ev; t: number; fps: number}> = ({ev, t, fps}) => {
-  const eq = t > ev.s + 1.4, p = pop(t, ev.s + (eq ? 1.4 : 0.6), fps, 7), o = out(t, ev.e);
+  const eq = t > ev.s + 2.1, p = pop(t, ev.s + (eq ? 2.1 : 0.5), fps, 7), o = out(t, ev.e);
   return (
     <div style={{position: 'absolute', left: 0, right: 0, top: 800, textAlign: 'center', opacity: o}}>
-      <span style={{display: 'inline-block', padding: '14px 40px', borderRadius: 60, ...card, font: `900 64px ${PRE}`, color: '#fff', transform: `scale(${p})`}}>
+      <span style={{display: 'inline-block', padding: '18px 48px', borderRadius: 70, ...card, font: `900 84px ${PRE}`, color: '#fff', transform: `scale(${p})`}}>
         {eq ? <>똑같이 들려요? <span style={{color: BUT}}>🤔</span></> : <>very <span style={{color: BUT}}>=</span> berry ?</>}
       </span>
     </div>
@@ -230,19 +236,28 @@ const Close: React.FC<{ev: Ev; t: number; fps: number}> = ({ev, t, fps}) => {
   );
 };
 
-// ── top chrome: teaser countdown to the challenge + DAY badge ──
-const Teaser: React.FC<{ev: Ev; t: number; fps: number}> = ({ev, t, fps}) => {
-  const p = pop(t, ev.s + 6.6, fps, 12), o = out(t, ev.e), left = Math.max(0, Math.ceil(ev.at - t));   // after the VERY/BERRY hook
-  const prog = interpolate(t, [ev.s, ev.at], [0, 1], clamp);
+// ── 30-second countdown ring (owner: count down from 30 s when Mark starts explaining V and B) ──
+const Countdown: React.FC<{ev: Ev; t: number; fps: number}> = ({ev, t, fps}) => {
+  const p = pop(t, ev.s, fps, 9), el = t - ev.s, left = Math.max(0, 30 - el), n = Math.ceil(left), done = left <= 0;
+  const d = pop(t, ev.s + 30, fps, 7), o = done ? out(t, ev.s + 31.6, 0.3) : 1, tickP = 1 - (el % 1);
+  const R = 70, C2 = 2 * Math.PI * R;
   return (
-    <div style={{position: 'absolute', left: 70, top: 310, opacity: Math.min(1, p) * o, transform: `translateX(${(1 - p) * -40}px)`}}>
-      <div style={{padding: '10px 22px', borderRadius: 30, background: 'rgba(20,32,58,.82)', font: `800 32px ${PRE}`, color: '#fff', boxShadow: '0 6px 16px rgba(0,0,0,.35)'}}>
-        ✨ 거울 챌린지까지 <span style={{color: BUT}}>{left}초</span>
-        <div style={{height: 8, borderRadius: 4, background: 'rgba(255,255,255,.18)', marginTop: 8}}><div style={{height: 8, borderRadius: 4, width: `${prog * 100}%`, background: BUT}} /></div>
+    <div style={{position: 'absolute', left: 60, top: 300, width: 190, height: 190, opacity: o, transform: `scale(${p})`}}>
+      <svg width={190} height={190} style={{position: 'absolute', inset: 0, filter: 'drop-shadow(0 6px 14px rgba(0,0,0,.45))'}}>
+        <circle cx={95} cy={95} r={86} fill="rgba(20,32,58,.88)" />
+        <circle cx={95} cy={95} r={R} fill="none" stroke="rgba(255,255,255,.15)" strokeWidth={14} />
+        <circle cx={95} cy={95} r={R} fill="none" stroke={left <= 5 ? '#ff8a8a' : BUT} strokeWidth={14} strokeLinecap="round"
+          strokeDasharray={C2} strokeDashoffset={C2 * (1 - left / 30)} transform="rotate(-90 95 95)" />
+      </svg>
+      <div style={{position: 'absolute', inset: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center'}}>
+        {done ? <div style={{font: `900 46px ${PRE}`, color: BUT, transform: `scale(${d})`}}>완료 ✅</div> : <>
+          <div style={{font: `900 78px ${PRE}`, color: '#fff', lineHeight: 1, transform: `scale(${1 + 0.12 * tickP * tickP})`}}>{n}</div>
+          <div style={{font: `800 24px ${PRE}`, color: SKY, marginTop: 2}}>초</div></>}
       </div>
     </div>
   );
 };
+
 const DayBadge: React.FC<{day: string; t: number; fps: number}> = ({day, t, fps}) => {
   if (!day) return null; const p = pop(t, 6.6, fps, 12);   // not over the hook (BRAND.md)
   return <div style={{position: 'absolute', right: 70, top: 310, padding: '10px 22px', borderRadius: 30, background: 'rgba(20,32,58,.82)', font: `800 30px ${PRE}`, color: CREAM, transform: `scale(${p})`}}>🔥 DAY {day}</div>;
@@ -290,18 +305,16 @@ export const VBMirror: React.FC<{plan: VBPlan}> = ({plan}) => {
     <AbsoluteFill style={{background: `linear-gradient(180deg, #2b2420, ${NAVY} 92%)`}}>
       <Footage plan={plan} src="vbmirror/mark.mov" />
       <AbsoluteFill style={{top: 1920 - LIFT - 120, background: `linear-gradient(180deg, transparent, ${INK} 60%)`}} />
-      {live(E('hook')) && <HookBehind ev={E('hook')} t={t} fps={fps} />}
-      {live(E('hook')) && <AbsoluteFill><Footage plan={plan} src="vbmirror/mark-matte.webm" transparent /></AbsoluteFill>}
-      <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,.25), transparent 22%, transparent 55%, rgba(8,12,24,.55) 78%, rgba(8,12,24,.7))'}} />
+            <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,.25), transparent 22%, transparent 55%, rgba(8,12,24,.55) 78%, rgba(8,12,24,.7))'}} />
       {live(E('mirror')) && <Mirror ev={E('mirror')} t={t} fps={fps} />}
-      {live(E('hook')) && <HookFront ev={E('hook')} t={t} fps={fps} />}
+      {live(E('hook')) && <><Headline ev={E('hook')} t={t} fps={fps} /><HookFront ev={E('hook')} t={t} fps={fps} /></>}
       {live(E('nov')) && <NoV ev={E('nov')} t={t} fps={fps} />}
       {live(E('mouthB')) && <MouthB ev={E('mouthB')} t={t} fps={fps} />}
       {live(E('mouthV')) && <MouthV ev={E('mouthV')} t={t} fps={fps} />}
       {live(E('pairs')) && <Pairs ev={E('pairs')} t={t} fps={fps} />}
       {live(E('challenge')) && <Challenge ev={E('challenge')} t={t} fps={fps} />}
       {live(E('close')) && <Close ev={E('close')} t={t} fps={fps} />}
-      {live(E('teaser')) && <Teaser ev={E('teaser')} t={t} fps={fps} />}
+      {t >= E('nov').s && t < E('nov').s + 32 && <Countdown ev={E('nov')} t={t} fps={fps} />}
       {t < plan.speechEnd && <DayBadge day={plan.day} t={t} fps={fps} />}
       {cap && <Caption key={cap.s} c={cap} t={t} fps={fps} top={capTop} />}
       {t >= plan.speechEnd && <End plan={plan} t={t} fps={fps} />}
