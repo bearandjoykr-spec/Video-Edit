@@ -3,6 +3,8 @@ import {AbsoluteFill, Composition, interpolate, useCurrentFrame} from 'remotion'
 import {BearJoyReel, Plan} from './BearJoyReel';
 import {PaperThink} from './PaperThink';
 import {HPBritish, HPPlan} from './HPBritish';
+import {VBMirror, VBPlan} from './VBMirror';
+import vbPlan from './vbmirror.json';
 import hpPlan from './hpbritish.json';
 import {PreplyIntro, PreplyPlan} from './PreplyIntro';
 import preplyPlan from './preplyintro.json';
@@ -144,6 +146,7 @@ export const Root: React.FC = () => (
       <Composition id="Day42" component={Bookshelf} durationInFrames={Math.round(D42.duration * 30)} fps={30} width={1080} height={1920} />
       <Composition id="Day41" component={HomeEnglish} durationInFrames={day41plan.frames} fps={30} width={1080} height={1920} />
       <Composition id="Day40Phrases" component={AfterSchool} durationInFrames={day40plan.frames} fps={30} width={1080} height={1920} />
+      <Composition id="VBMirror" component={VBMirror} durationInFrames={(vbPlan as unknown as VBPlan).frames} fps={30} width={1080} height={1920} defaultProps={{plan: vbPlan as unknown as VBPlan}} />
       <Composition id="HPBritish" component={HPBritish} durationInFrames={(hpPlan as unknown as HPPlan).frames} fps={30} width={1080} height={1920} defaultProps={{plan: hpPlan as unknown as HPPlan}} />
       <Composition id="PreplyIntro" component={PreplyIntro} durationInFrames={(preplyPlan as unknown as PreplyPlan).frames} fps={30} width={1920} height={1080} defaultProps={{plan: preplyPlan as unknown as PreplyPlan, subtitles: true}} />
       <Composition id="PaperThink" component={PaperThink} durationInFrames={ptPlan.frames} fps={30} width={1080} height={1920} />
