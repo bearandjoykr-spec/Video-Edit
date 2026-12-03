@@ -219,3 +219,9 @@ No logo in the top-left of this film (owner, 5 Nov 2026): the version cut from t
 - Music: louder whenever Mark isn't speaking, from the fun part of the track (drop on the key moment).
 - End card: big "follow + save for more", the cream wordmark on navy (the navy logo was invisible), and a Kakao card: send your attempt and Mark will help fix your sound; "카카오 채널 링크는 프로필에".
 - Pronunciation videos: the hand-held mic hid Mark's mouth, so mouth-shape cards carried the lesson.
+
+## DAY 44: 『하루 한 문장 100일 영어』 book reel (owner, 3 Dec 2026) — `projects/2026-12-100days-day3/`
+- Format: "Let me teach you real British English in 30 seconds, stay till the end" → a 30 s lesson from one book page → "for more, link in bio".
+- On "put 30 seconds on the clock" a clock pops above Mark's raised hand with a "wow" sound, then counts 30 → 0 in the corner.
+- Use the book's own page crops (from the owner's proof PDF, git-ignored) as the visuals while Mark teaches.
+- CTA: link in bio + "댓글에 BEAR → 디지털 에디션 50% 할인". Digital and paperback are both live when the video posts.
