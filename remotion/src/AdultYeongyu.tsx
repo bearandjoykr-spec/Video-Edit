@@ -103,18 +103,23 @@ export const AdultYeongyu: React.FC = () => {
       </div>}
 
       {/* her curriculum page */}
-      {pg && <Img src={staticFile(`adult/pages/${pg}.png`)} style={{position: 'absolute', left: 676, top: 985, width: 372, height: 465, borderRadius: 14, border: '5px solid #fff',
+      {pg && <Img src={staticFile(`adult/pages/${pg}.png`)} style={{position: 'absolute', left: 610, top: 990, width: 370, height: 463, borderRadius: 14, border: '5px solid #fff',
         boxShadow: '0 16px 34px rgba(0,0,0,.4)', transform: `translateY(${(1 - pk) * 120}px) rotate(${3 * pk}deg) scale(${.85 + .15 * pk})`, opacity: Math.min(1, pk * 1.5)}} />}
 
       {/* captions */}
-      {cap && sty && !spinning && (() => { const lines = sty.t.split('\n'); const narrow = !!pg; const size = sty.big ? 78 : narrow ? 52 : 62; const k = sp(cap.s, 16, 260);
+      {cap && sty && !spinning && (() => { const lines = sty.t.split('\n'); const narrow = !!pg;
+        // Joy (4 Dec): nothing may run off the sides on Instagram — keep 70 px margins and shrink a line that would not fit
+        const avail = narrow ? 610 - 30 - 90 : 1080 - 180;
+        const units = (l: string) => { let u = 0; l.split(/(\[[^\]]+\]|\{[^}]+\})/).filter(Boolean).forEach((p) => { const w = Array.from(p.replace(/[[\]{}]/g, '')).reduce((n, ch) => n + (/[\u3131-\uD79D]/.test(ch) ? 1 : .55), 0); u += /^[[{]/.test(p) ? w * 1.38 : w; }); return u; };
+        const fit = avail / (Math.max(...lines.map(units)) * .86);
+        const size = Math.min(sty.big ? 78 : narrow ? 52 : 62, fit); const k = sp(cap.s, 16, 260);
         const blocks = ci === 7;
         const h = lines.length * size * 1.5 + (sty.aside ? 52 : 0) + (sty.chip ? 74 : 0);
-        return <div key={cap.s} style={{position: 'absolute', left: narrow ? 20 : 30, right: narrow ? 410 : 30, top: blocks ? 1170 : Math.min(1450 - h, 1040), textAlign: 'center', fontFamily: CAP,
+        return <div key={cap.s} style={{position: 'absolute', left: 90, right: narrow ? 500 : 90, top: blocks ? 1170 : Math.min(1450 - h, 1040), textAlign: 'center', fontFamily: CAP,
           letterSpacing: -1.5, textShadow: SHADOW, opacity: Math.min(1, k * 1.6), transform: `translateY(${(1 - k) * 8}px)`}}>
           {sty.chip && <div style={{marginBottom: 14}}><span style={{display: 'inline-block', fontFamily: CAP, fontSize: 44, color: '#1E2A22', background: sty.chip[1], padding: '2px 16px',
             textShadow: 'none', transform: `scale(${sp(cap.s, 10, 240)})`}}>{sty.chip[0]}</span></div>}
-          {sty.aside && <div style={{fontSize: 40, color: MINT, marginBottom: 4}}>{sty.aside}</div>}
+          {sty.aside && <div style={{fontSize: Math.min(40, size * .8), color: MINT, marginBottom: 4, whiteSpace: 'nowrap'}}>{sty.aside}</div>}
           {lines.map((l, i) => { const show = i === 0 || !cap.l2 || t >= cap.l2; const lk = i > 0 && cap.l2 ? sp(cap.l2, 14, 260) : 1;
             return <div key={i} style={{fontSize: size, lineHeight: 1.22, visibility: show ? 'visible' : 'hidden', opacity: Math.min(1, lk * 1.6), transform: `translateY(${(1 - lk) * 10}px)`}}>
               <Line text={l} size={size} t={t} /></div>; })}

@@ -2,7 +2,8 @@
 shortened (jump cuts, soft endings kept). Joy (4 Dec): the "2027년 1월 개강… 이번 달에 바로 시작해요" part is cut out; the pause before
 "맞아요" is kept whole (the picture spins there); captions start when she actually speaks (Whisper stamps snapped to the voice onset),
 and a caption's second line appears when she reaches it. Cues for her curriculum pages (curriculum/, rendered to remotion/public/adult/pages).
-Word stamps: Whisper per 10 s chunk (words_raw.txt). Run (repo root): .venv/bin/python projects/2026-12-adult-yeongyu/build.py"""
+Word stamps: Whisper per 10 s chunk (words_raw.txt). Run (repo root): .venv/bin/python projects/2026-12-adult-yeongyu/build.py,
+THEN sync.py (Joy, 4 Dec: the caption times are re-measured on the final cut itself; the ones written here are only a first guess)."""
 import json, os, subprocess, wave
 import numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); R = f"{H}/../.."
@@ -22,7 +23,7 @@ merged = [runs[0]]
 for s, e in runs[1:]:
     if s - merged[-1][1] < .4: merged[-1][1] = e
     else: merged.append([s, e])
-END = 66.0                                                          # after "그럼 안녕" and the wave
+END = 66.9                                                          # after "그럼 안녕" and the wave
 CUT = (53.92, 59.18)                                                # Joy: no "2027년 1월 개강이 목표지만, 12명이 모이면 이번 달에 바로 시작해요"
 KEEP = (13.7, 14.62)                                                # the pause before "맞아요" stays (the spin)
 merged = [[s0, e0] for s0, e0 in merged if not (s0 >= CUT[0] and e0 <= CUT[1])]
@@ -43,16 +44,22 @@ for k in range(1, len(segs)):
     if segs[k][0] < segs[k - 1][1]: segs[k][0] = segs[k - 1][1]
 segs = [s for s in segs if s[1] - s[0] > .15]
 segs[-1][1] = END
+HOLD = (2.47, .75)                                                  # Joy: a beat after "모집합니다!" before the checklist starts (freeze + silence)
+sp2 = []
+for s0, e0 in segs:
+    if s0 < HOLD[0] < e0: sp2 += [[s0, HOLD[0], HOLD[1]], [HOLD[0], e0, 0]]
+    else: sp2.append([s0, e0, 0])
 tl, t = [], 0.0
-for s, e in segs: tl.append((s, e, t)); t += e - s
+for s0, e0, hold in sp2: tl.append((s0, e0, t, hold)); t += e0 - s0 + hold
 total = round(t, 3)
 def m(x):
-    for s, e, o in tl:
-        if x <= e: return round(o + max(0, x - s), 3)
+    for s0, e0, o, hold in tl:
+        if x <= e0: return round(o + max(0, x - s0), 3)
     return total
 fc, cat = [], ""
-for k, (s, e, _) in enumerate(tl):
-    fc.append(f"[0:v]trim={s:.3f}:{e:.3f},setpts=PTS-STARTPTS[v{k}];[0:a]atrim={s:.3f}:{e:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.01,afade=t=out:st={e - s - .02:.3f}:d=0.02[a{k}]")
+for k, (s0, e0, _, hold) in enumerate(tl):
+    vh = f",tpad=stop_mode=clone:stop_duration={hold}" if hold else ""; ah = f",apad=pad_dur={hold}" if hold else ""
+    fc.append(f"[0:v]trim={s0:.3f}:{e0:.3f},setpts=PTS-STARTPTS{vh}[v{k}];[0:a]atrim={s0:.3f}:{e0:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.01,afade=t=out:st={e0 - s0 - .02:.3f}:d=0.02{ah}[a{k}]")
     cat += f"[v{k}][a{k}]"
 fc.append(cat + f"concat=n={len(tl)}:v=1:a=1[v][a]")
 os.makedirs(f"{R}/remotion/public/adult", exist_ok=True)
