@@ -3,9 +3,10 @@ sparkle on 어른이 영유, whoosh, chime on KEEP GOING and the guide), -14 LUF
 Usage (repo root): .venv/bin/python projects/2026-12-adult-yeongyu/mix.py PICTURE OUT"""
 import json, re, subprocess, sys
 pic, out = sys.argv[1:3]; p = json.load(open("remotion/src/adult.json")); C = p["c"]; dur = p["duration"]
-S = [(.25, "impact", -12), *[(c + .2, "pop", -12) for c in C["check"]], (C["me"], "pop", -14), (C["made"] + .1, "sparkle", -12), (C["clock"], "whoosh", -16),
-     (C["day"], "whoosh", -16), (C["keep"] - .2, "chime", -11), (C["mark"], "pop", -13), (C["joy"], "pop", -13), (C["coffee"], "pop", -14),
-     (C["seats"], "sparkle", -14), (C["now"] + .6, "impact", -13), (C["cta"] + .5, "pop", -12), (C["guide"], "chime", -13)]
+caps = p["caps"]
+S = [(.1, "sparkle", -14), *[(c, "pop", -13) for c in C["check"]], (caps[4]["s"], "whoosh", -17), (C["made"] + .1, "sparkle", -12), (caps[8]["s"], "whoosh", -18),
+     (caps[10]["s"], "whoosh", -17), (caps[12]["s"], "pop", -13), (C["keep"] - .2, "chime", -12), (C["mark"], "pop", -13), (C["joy"], "pop", -13),
+     (C["seats"], "pop", -13), (C["now"], "chime", -13), (C["cta"], "pop", -12), (C["guide"], "chime", -14)]   # pops on chips, whoosh on pull-backs, chime on push-ins
 ins = ["-i", "remotion/public/adult/main.mp4"]; fc = [f"[0:a]aformat=sample_rates=48000:channel_layouts=stereo,apad=whole_dur={dur},atrim=0:{dur}[v]"]; lab = ["[v]"]
 for k, (t, snd, g) in enumerate(S):
     ms = int(max(0, t) * 1000); ins += ["-i", f"projects/2026-11-day34-bookguide/versions/main/audio/sfx_{snd}.wav"]
