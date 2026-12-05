@@ -14,6 +14,7 @@ import {AfterSchool} from './AfterSchool';
 import {HomeEnglish} from './HomeEnglish';
 import {Bookshelf, D42} from './Bookshelf';
 import {AdultYeongyu} from './AdultYeongyu';
+import {AdultPromo, PR} from './AdultPromo';
 import {CurriculumPage} from './CurriculumPage';
 import adultPlan from './adult.json';
 import day41plan from './day41.json';
@@ -150,6 +151,7 @@ export const Root: React.FC = () => (
       defaultProps={{plan: day29ja as unknown as Day29Plan}} />
       <Composition id="CurriculumPage" component={CurriculumPage} durationInFrames={1} fps={30} width={1080} height={1350} defaultProps={{name: 'Main'}} />
       <Composition id="AdultYeongyu" component={AdultYeongyu} durationInFrames={adultPlan.frames} fps={30} width={1080} height={1920} />
+      <Composition id="AdultPromo" component={AdultPromo} durationInFrames={Math.round(PR.duration * 30)} fps={30} width={1080} height={1920} />
       <Composition id="Day42" component={Bookshelf} durationInFrames={Math.round(D42.duration * 30)} fps={30} width={1080} height={1920} />
       <Composition id="Day41" component={HomeEnglish} durationInFrames={day41plan.frames} fps={30} width={1080} height={1920} />
       <Composition id="Day40Phrases" component={AfterSchool} durationInFrames={day40plan.frames} fps={30} width={1080} height={1920} />
