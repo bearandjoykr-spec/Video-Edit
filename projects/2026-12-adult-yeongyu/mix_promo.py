@@ -2,7 +2,7 @@
 the cuts and pop-ins. Usage (repo root): .venv/bin/python projects/2026-12-adult-yeongyu/mix_promo.py PICTURE OUT"""
 import subprocess, sys
 pic, out = sys.argv[1:3]
-PR = {"hook": 0, "dm": 4.6, "show": 8.2, "teach": 11.4, "goal": 16.0, "day": 20.4, "prep": 24.6, "price": 28.8, "cta": 33.0}; dur = 38.5
+PR = {"hook": 0, "dm": 4.6, "show": 8.2, "teach": 11.4, "goal": 16.0, "day": 20.4, "prep": 24.6, "price": 28.8, "cta": 34.0}; dur = 39.5
 S = [(.2, "sparkle", -12), (1.0, "pop", -15), (1.45, "pop", -15), (1.9, "pop", -15),
      (PR["dm"], "whoosh", -17), (PR["dm"] + .9, "chime", -15),
      (PR["show"], "whoosh", -17), (PR["show"] + .9, "sparkle", -13),
@@ -10,7 +10,7 @@ S = [(.2, "sparkle", -12), (1.0, "pop", -15), (1.45, "pop", -15), (1.9, "pop", -
      (PR["goal"], "whoosh", -17), (PR["goal"] + 1.6, "pop", -15), (PR["goal"] + 2.8, "pop", -15),
      (PR["day"], "whoosh", -17), (PR["day"] + 1.95, "pop", -14),
      (PR["prep"], "whoosh", -17), (PR["prep"] + 2.5, "sparkle", -13),
-     (PR["price"], "whoosh", -17), (PR["price"] + 2.3, "impact", -16), *[(PR["price"] + 2.9 + i * .07 * 3, "pop", -20) for i in range(4)],
+     (PR["price"], "whoosh", -17), (PR["price"] + .15, "pop", -13), (PR["price"] + 2.4, "whoosh", -15), *[(PR["price"] + 3.4 + i * .27, "pop", -19) for i in range(4)],
      (PR["cta"], "whoosh", -17), (PR["cta"] + .7, "chime", -13)]
 ins, fc, lab = [], [f"anullsrc=r=48000:cl=stereo,atrim=0:{dur}[z]"], ["[z]"]
 for k, (t, snd, g) in enumerate(S):

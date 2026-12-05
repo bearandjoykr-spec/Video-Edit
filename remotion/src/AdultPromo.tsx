@@ -22,8 +22,8 @@ const useFonts = () => {
 };
 
 // scenes (seconds)
-export const PR = {fps: 30, duration: 38.5,
-  hook: [0, 4.6], dm: [4.6, 8.2], show: [8.2, 11.4], teach: [11.4, 16.0], goal: [16.0, 20.4], day: [20.4, 24.6], prep: [24.6, 28.8], price: [28.8, 33.0], cta: [33.0, 38.5]};
+export const PR = {fps: 30, duration: 39.5,
+  hook: [0, 4.6], dm: [4.6, 8.2], show: [8.2, 11.4], teach: [11.4, 16.0], goal: [16.0, 20.4], day: [20.4, 24.6], prep: [24.6, 28.8], price: [28.8, 34.0], cta: [34.0, 39.5]};
 const inS = (t: number, s: number[]) => t >= s[0] && t < s[1];
 
 // a caption: [..] keyword (mint, bigger)
@@ -143,18 +143,40 @@ export const AdultPromo: React.FC = () => {
         <Caption t={t} at={PR.prep[0] + .1} top={330} text={'첫 등원 전부터\n[12월 예습 키트] 22장 🎁'} l2={PR.prep[0] + .7} />
       </AbsoluteFill>}
 
-      {/* 8. price and the 12 seats */}
+      {/* 8. price as "a cup of coffee a day" (Joy: no 99,000원), then the yellow 영유 bus with 12 seats (Joy: 반은 최대 12명) */}
       {inS(t, PR.price) && <AbsoluteFill>
         <Paper />
-        <Page t={t} at={PR.price[0] + .1} name="Guide10" x={250} y={640} w={580} rot={-2} out={PR.price[0] + 2.3} />
-        <Caption t={t} at={PR.price[0] + .1} top={330} text={'4주 [99,000원]'} aside="(하루 약 3,500원, 커피 한 잔 값)" out={PR.price[0] + 2.3} />
-        {t >= PR.price[0] + 2.3 && <>
-          <Caption t={t} at={PR.price[0] + 2.3} top={340} size={70} text={'[150명]이 좋아한 성인 영유\n반은 [최대 12명]만'} l2={PR.price[0] + 2.9} />
-          <Caption t={t} at={PR.price[0] + 3.5} top={1400} size={50} text={"(신청이 많으면 [반을 더] 열어요)"} />
-          <div style={{position: 'absolute', left: 150, top: 830, width: 780, display: 'flex', flexWrap: 'wrap', gap: 30, justifyContent: 'center'}}>
-            {Array.from({length: 12}, (_, i) => { const k = sp(PR.price[0] + 2.9 + i * .07, 9, 260);
-              return <div key={i} style={{width: 150, height: 150, borderRadius: 30, background: PAL[i % 5], boxShadow: '0 10px 20px rgba(0,0,0,.25)', display: 'flex', alignItems: 'center',
-                justifyContent: 'center', fontFamily: HEAD, fontSize: 70, color: '#fff', transform: `scale(${k}) rotate(${[-5, 4, -3, 6][i % 4] * k}deg)`}}>{i + 1}</div>; })}</div></>}
+        {t < PR.price[0] + 2.4 && (() => { const k = sp(PR.price[0] + .15, 9, 200); const o = interpolate(t, [PR.price[0] + 2.2, PR.price[0] + 2.4], [1, 0], clamp);
+          return <div style={{position: 'absolute', left: 0, right: 0, top: 720, textAlign: 'center', opacity: o}}>
+            {[0, 1, 2].map((j) => { const ph = ((t - PR.price[0]) * .8 + j / 3) % 1;
+              return <div key={j} style={{position: 'absolute', left: 500 + (j - 1) * 50 + Math.sin(ph * 6 + j) * 12, top: 40 - ph * 140, width: 26, height: 70, borderRadius: 20,
+                background: 'rgba(255,255,255,.75)', filter: 'blur(6px)', opacity: Math.sin(ph * Math.PI) * k}} />; })}
+            <div style={{fontSize: 330, lineHeight: 1, fontFamily: CAP, transform: `scale(${k}) rotate(${-6 + 6 * k}deg)`}}>☕</div></div>; })()}
+        <Caption t={t} at={PR.price[0] + .1} top={360} size={74} text={'하루 [커피 한 잔] 값으로\n다니는 영유'} l2={PR.price[0] + .7} out={PR.price[0] + 2.4} />
+        {t >= PR.price[0] + 2.4 && (() => { const T0 = PR.price[0] + 2.4; const d = spring({frame: Math.round((t - T0) * fps), fps, config: {damping: 18, stiffness: 90, mass: 1}});
+          const x = (1 - d) * -1150; const spin = x * .9;
+          const wheel = (cx: number) => <g transform={`translate(${cx} 352) rotate(${spin})`}><circle r={58} fill="#2B2F36" /><circle r={30} fill="#C9CED6" />
+            {[0, 60, 120].map((a) => <rect key={a} x={-4} y={-28} width={8} height={56} fill="#7D8590" transform={`rotate(${a})`} />)}</g>;
+          const wins = [80, 190, 300, 410, 520, 630];
+          return <>
+            <Caption t={t} at={T0 + .1} top={330} size={70} text={'[150명]이 좋아한 성인 영유\n반은 [최대 12명]만'} l2={T0 + .7} />
+            <svg viewBox="0 0 920 430" style={{position: 'absolute', left: 80, top: 760, width: 920, height: 430, transform: `translateX(${x}px) translateY(${Math.sin(t * 18) * (1 - d) * 4}px)`}}>
+              <ellipse cx={450} cy={410} rx={420} ry={16} fill="rgba(20,40,70,.18)" />
+              <rect x={20} y={40} width={800} height={300} rx={40} fill="#FFC929" />
+              <path d="M820 120 Q890 130 895 200 L895 300 Q895 340 860 340 L820 340 Z" fill="#FFC929" />
+              <rect x={20} y={206} width={875} height={14} fill="#2B2F36" opacity={.85} />
+              <rect x={745} y={70} width={60} height={240} rx={10} fill="#FFE07A" stroke="#E0A800" strokeWidth={4} />
+              <path d="M830 140 Q880 148 884 200 L830 200 Z" fill="#BFE3F7" />
+              <circle cx={880} cy={275} r={13} fill="#FFF6C8" />
+              {wins.map((wx) => <rect key={wx} x={wx - 30} y={70} width={100} height={110} rx={14} fill="#BFE3F7" stroke="#fff" strokeWidth={6} />)}
+              {Array.from({length: 12}, (_, i) => { const wx = wins[Math.floor(i / 2)] - 30; const cx = wx + (i % 2 ? 75 : 25); const k = sp(T0 + 1.0 + i * .09, 9, 260);
+                return <g key={i} transform={`translate(${cx} 142) scale(${k})`}><circle r={27} fill={PAL[i % 5]} stroke="#fff" strokeWidth={4} />
+                  <text y={11} textAnchor="middle" fontFamily="Black Han Sans" fontSize={i > 8 ? 26 : 32} fill="#fff">{i + 1}</text></g>; })}
+              <text x={380} y={300} textAnchor="middle" fontFamily="Black Han Sans" fontSize={68} fill={NAVY}>어른이 영유</text>
+              {wheel(190)}{wheel(660)}
+            </svg>
+            <Caption t={t} at={T0 + 2.3} top={1300} size={50} text={'(신청이 많으면 [반을 더] 열어요)'} />
+          </>; })()}
       </AbsoluteFill>}
 
       {/* 9. CTA over Joy's goodbye wave */}
