@@ -22,8 +22,8 @@ const useFonts = () => {
 };
 
 // scenes (seconds)
-export const PR = {fps: 30, duration: 39.5,
-  hook: [0, 4.6], dm: [4.6, 8.2], show: [8.2, 11.4], teach: [11.4, 16.0], goal: [16.0, 20.4], day: [20.4, 24.6], prep: [24.6, 28.8], price: [28.8, 34.0], cta: [34.0, 39.5]};
+import P from './promo.json';
+export const PR = P;   // scene times (s), shared with projects/2026-12-adult-yeongyu/mix_promo.py
 const inS = (t: number, s: number[]) => t >= s[0] && t < s[1];
 
 // a caption: [..] keyword (mint, bigger)
@@ -69,13 +69,13 @@ export const AdultPromo: React.FC = () => {
         {(() => { const k = sp(0, 12, 200); const k2 = sp(.25, 11, 220);
           return <div style={{position: 'absolute', left: 90, right: 90, top: 520, textAlign: 'center', fontFamily: CAP, color: '#fff', textShadow: SHADOW}}>
             <div style={{display: 'inline-block', fontSize: 46, color: '#1E2A22', background: PINK, padding: '2px 18px', textShadow: 'none', transform: `scale(${k})`}}>2027 · 1기</div>
-            <div style={{fontFamily: HEAD, fontSize: 196, lineHeight: 1.08, color: MINT, marginTop: 18, transform: `scale(${.8 + .2 * k2})`, opacity: Math.min(1, k2 * 1.6)}}>성인 영유</div>
+            <div style={{fontFamily: HEAD, fontSize: 196, lineHeight: 1.08, color: '#FFD23F', WebkitTextStroke: '6px #173B5C', paintOrder: 'stroke fill', textShadow: '0 10px 0 #173B5C, 0 18px 30px rgba(0,0,0,.45)', marginTop: 18, transform: `scale(${.8 + .2 * k2})`, opacity: Math.min(1, k2 * 1.6)}}>성인 영유</div>
             <div style={{fontFamily: HEAD, fontSize: 150, lineHeight: 1.05, transform: `scale(${.8 + .2 * k2})`, opacity: Math.min(1, k2 * 1.6)}}>모집</div></div>; })()}
         {/* three tidy "저요" comments rising in under the title */}
         {['저요 🙋', '저요!! 🙌', '저요 ❤️'].map((c, i) => { const at = 1.0 + i * .45; if (t < at) return null; const k = sp(at, 13, 220);
           return <div key={i} style={{position: 'absolute', left: [170, 380, 590][i], top: 1150 + [0, 90, 0][i], fontFamily: CAP, fontSize: 48, background: '#fff', color: NAVY,
             borderRadius: 28, padding: '8px 26px', boxShadow: '0 8px 18px rgba(0,0,0,.25)', opacity: Math.min(1, k * 1.5), transform: `translateY(${(1 - k) * 40}px)`}}>{c}</div>; })}
-        <Caption t={t} at={2.6} top={1340} size={54} text={"'저요' 댓글, 정말 [감사해요]"} />
+        <Caption t={t} at={2.6} top={1340} size={56} text={"하루 만에 ['저요']가 쏟아진 수업"} />
       </AbsoluteFill>}
       {/* 2. every one of them got the admissions guide by DM */}
       {inS(t, PR.dm) && <AbsoluteFill>
@@ -87,28 +87,35 @@ export const AdultPromo: React.FC = () => {
         <Caption t={t} at={PR.dm[0] + .1} top={330} text={'감사합니다!\n[입학 안내서] 모두 보내 드렸어요 💌'} l2={PR.dm[0] + .7} />
       </AbsoluteFill>}
 
-      {/* 3. "still thinking? here's a look inside" + the 어른이 영유 blocks over Joy */}
+      {/* 3. Joy (with her voice): "그래서 만들었습니다. 어른이들을 위한 영유!" — the 어른이 영유 blocks drop as she says it */}
       {inS(t, PR.show) && <AbsoluteFill>
-        <OffthreadVideo src={staticFile('promo/joy-made.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${1 + (t - PR.show[0]) * .03})`}} />
+        <Sequence from={f(PR.show[0])} layout="none">
+          <OffthreadVideo src={staticFile('promo/joy-made.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${1 + (t - PR.show[0]) * .02})`}} /></Sequence>
         <div style={{position: 'absolute', top: 1080, left: 0, right: 0, display: 'flex', justifyContent: 'center', gap: 14}}>
-          {Array.from('어른이영유').map((ch, i) => { const k = sp(PR.show[0] + .9 + .08 * i, 9, 220);
+          {Array.from('어른이영유').map((ch, i) => { const k = sp(PR.show[0] + 1.8 + .08 * i, 9, 220); if (t < PR.show[0] + 1.8) return null;
             return <div key={i} style={{width: 150, height: 150, borderRadius: 24, background: PAL[i], display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: HEAD, fontSize: 104,
               color: '#fff', textShadow: '0 4px 0 rgba(0,0,0,.18)', boxShadow: '0 12px 24px rgba(0,0,0,.3)', marginLeft: i === 3 ? 26 : 0, opacity: Math.min(1, k * 2),
               transform: `translateY(${(1 - k) * -220 + Math.sin(t * 2 + i) * 3}px) rotate(${[-6, 4, -3, 5, -4][i] * k}deg)`}}>{ch}</div>; })}</div>
-        <Caption t={t} at={PR.show[0] + .1} top={1290} size={60} text={'아직 고민 중이라면, [안을] 보여 드릴게요'} aside="(궁금하셨죠?)" />
+        <Caption t={t} at={PR.show[0] + .12} top={1290} size={66} text={'그래서 [만들었습니다]'} out={PR.show[0] + 1.76} />
+        <Caption t={t} at={PR.show[0] + 1.76} top={1290} size={66} text={'[어른이들을] 위한 영유!'} />
       </AbsoluteFill>}
 
-      {/* 4. the two teachers */}
+      {/* 4. the two teachers, each in their own voice: Mark ("Hello everyone, my name is Mark…"), then Joy ("그리고 영유 강사 출신인 제가…") */}
       {inS(t, PR.teach) && <AbsoluteFill>
         <Paper />
-        {(() => { const k = sp(PR.teach[0], 13); return <div style={{position: 'absolute', left: 70, top: 330, width: 460, height: 640, borderRadius: 28, overflow: 'hidden', border: '6px solid #fff',
-          background: '#F5F0E6', boxShadow: '0 18px 36px rgba(0,0,0,.3)', transform: `translateY(${(1 - k) * 200}px) rotate(${-3 * k}deg)`, opacity: Math.min(1, k * 1.5)}}>
-          <Sequence from={f(PR.teach[0])} layout="none"><OffthreadVideo src={staticFile('day42/mark-clean.webm')} transparent muted style={{position: 'absolute', left: -200, top: -440, width: 920}} /></Sequence></div>; })()}
-        {(() => { const k = sp(PR.teach[0] + .35, 13); return <div style={{position: 'absolute', left: 550, top: 380, width: 460, height: 640, borderRadius: 28, overflow: 'hidden', border: '6px solid #fff',
-          boxShadow: '0 18px 36px rgba(0,0,0,.3)', transform: `translateY(${(1 - k) * 200}px) rotate(${3 * k}deg)`, opacity: Math.min(1, k * 1.5)}}>
-          <Sequence from={f(PR.teach[0] + .35)} layout="none"><OffthreadVideo src={staticFile('promo/joy-teacher.mp4')} muted style={{position: 'absolute', left: -150, top: -160, width: 760}} /></Sequence></div>; })()}
-        <Caption t={t} at={PR.teach[0] + .5} top={1040} size={58} chip={['Mark 🇬🇧', MINT]} text={'교육 경력 [20년] 영국인 선생님'} />
-        <Caption t={t} at={PR.teach[0] + 2.0} top={1250} size={58} chip={['Joy 🇰🇷', PINK]} text={'[영유 강사] 출신 한국인 담임'} />
+        {(() => { const k = sp(PR.teach[0], 13); const on = t < PR.joyAt; const lift = on ? 1 : 0;
+          return <div style={{position: 'absolute', left: 70, top: 330, width: 460, height: 640, borderRadius: 28, overflow: 'hidden', border: '6px solid #fff', background: '#F5F0E6',
+            boxShadow: '0 18px 36px rgba(0,0,0,.3)', opacity: Math.min(1, k * 1.5) * (on ? 1 : .55), transform: `translateY(${(1 - k) * 200 - lift * 16}px) rotate(${-3 * k}deg) scale(${on ? 1.04 : .96})`}}>
+          {on ? <Sequence from={f(PR.teach[0])} layout="none"><OffthreadVideo src={staticFile('promo/mark-hello.webm')} transparent muted style={{position: 'absolute', left: -200, top: -440, width: 920}} /></Sequence>
+            : <Freeze frame={f(PR.joyAt - PR.teach[0]) - 2}><OffthreadVideo src={staticFile('promo/mark-hello.webm')} transparent muted style={{position: 'absolute', left: -200, top: -440, width: 920}} /></Freeze>}</div>; })()}
+        {(() => { const k = sp(PR.teach[0] + .35, 13); const on = t >= PR.joyAt;
+          const v = <OffthreadVideo src={staticFile('promo/joy-teacher.mp4')} muted style={{position: 'absolute', left: -150, top: -160, width: 760}} />;
+          return <div style={{position: 'absolute', left: 550, top: 380, width: 460, height: 640, borderRadius: 28, overflow: 'hidden', border: '6px solid #fff',
+            boxShadow: '0 18px 36px rgba(0,0,0,.3)', opacity: Math.min(1, k * 1.5) * (on ? 1 : .55), transform: `translateY(${(1 - k) * 200 - (on ? 16 : 0)}px) rotate(${3 * k}deg) scale(${on ? 1.04 : .96})`}}>
+            {on ? <Sequence from={f(PR.joyAt)} layout="none">{v}</Sequence> : <Freeze frame={0}>{v}</Freeze>}</div>; })()}
+        <Caption t={t} at={PR.teach[0] + .2} top={1040} size={48} chip={['Mark 🇬🇧 교육 경력 20년', MINT]} text={'Hello everyone, my name is Mark,\nI\'m a [British teacher]\nbased here in Seoul.'} l2={PR.teach[0] + 2.2} out={PR.joyAt} />
+        <Caption t={t} at={PR.teach[0] + .2} top={1335} size={44} text={'안녕하세요, 마크예요.\n서울에 사는 [영국인] 선생님이에요.'} l2={PR.teach[0] + 2.2} out={PR.joyAt} />
+        <Caption t={t} at={PR.joyAt + .12} top={1040} size={64} chip={['Joy 🇰🇷', PINK]} text={'그리고 [영유 강사] 출신인 제가\n여러분의 [담임]이 될 거예요'} l2={PR.joyAt + 2.3} />
       </AbsoluteFill>}
 
       {/* 5. the goal: one minute about yourself in 4 weeks */}
@@ -181,12 +188,13 @@ export const AdultPromo: React.FC = () => {
 
       {/* 9. CTA over Joy's goodbye wave */}
       {inS(t, PR.cta) && <AbsoluteFill>
-        {/* her goodbye wave ends the video: held on its first frame until it can play to the end */}
-        {(() => { const W0 = PR.cta[1] - 2.6; const v = <OffthreadVideo src={staticFile('promo/joy-wave.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />;
+        {/* Joy (with her voice): "입학 안내서 보내 드릴게요! 안녕!" and her wave end the video; held on its first frame until then */}
+        {(() => { const W0 = PR.cta[1] - PR.ctaClip; const v = <OffthreadVideo src={staticFile('promo/joy-cta.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />;
           return t < W0 ? <Freeze frame={0}>{v}</Freeze> : <Sequence from={f(W0)} layout="none">{v}</Sequence>; })()}
-        <Page t={t} at={PR.cta[0] + .2} name="Guide12" x={720} y={380} w={300} rot={5} />
-        <Caption t={t} at={PR.cta[0] + .1} top={1000} size={64} text={'아직 못 받으셨다면\n댓글에 ["저요"]'} l2={PR.cta[0] + .7} chip={['입학 안내서', PINK]} />
-        <Caption t={t} at={PR.cta[0] + 1.6} top={1340} size={52} text={'입학 안내서 보내 드릴게요 💌'} />
+        <Page t={t} at={PR.cta[0] + .2} name="Guide12" x={720} y={380} w={300} rot={5} out={PR.cta[1] - PR.ctaClip + 2.3} />
+        <Caption t={t} at={PR.cta[0] + .1} top={1000} size={64} text={'아직 못 받으셨다면\n댓글에 ["저요"]'} l2={PR.cta[0] + .7} chip={['입학 안내서', PINK]} out={PR.cta[1] - PR.ctaClip + 2.3} />
+        <Caption t={t} at={PR.cta[1] - PR.ctaClip + .06} top={1340} size={54} text={'[입학 안내서] 보내 드릴게요! 💌'} out={PR.cta[1] - PR.ctaClip + 2.3} />
+        <Caption t={t} at={PR.cta[1] - PR.ctaClip + 2.36} top={1200} size={80} text={'안녕! 👋'} />
       </AbsoluteFill>}
     </AbsoluteFill>
   );
