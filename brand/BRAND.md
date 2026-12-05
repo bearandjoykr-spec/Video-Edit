@@ -225,3 +225,13 @@ No logo in the top-left of this film (owner, 5 Nov 2026): the version cut from t
 - On "put 30 seconds on the clock" a clock pops above Mark's raised hand with a "wow" sound, then counts 30 → 0 in the corner.
 - Use the book's own page crops (from the owner's proof PDF, git-ignored) as the visuals while Mark teaches.
 - CTA: link in bio + "댓글에 BEAR → 디지털 에디션 50% 할인". Digital and paperback are both live when the video posts.
+
+## ★ Proven style: 2027 성인 영유 모집 reel (Joy, 5 Dec 2026) — `projects/2026-12-adult-yeongyu/`
+Joy: about 40 comments and the best views in a long while. **Remember this editing style and reuse it** for talking-head reels (promos especially).
+- Joy's own talking head, full frame, pauses jump-cut. A short beat (hold) after the hook line before the next part.
+- Caption-led: big condensed Do Hyeon captions in y 300–1450, **90 px side margins** with auto-fit (nothing cut on Instagram), keywords in mint and larger, small (aside) lines, label chips (`Mark 🇬🇧`, `Joy 🇰🇷`). Line 2 appears when she reaches it.
+- **Sync on the final cut:** run `sync.py` after the cut (Whisper DTW word times on the finished audio, snapped to her voice onsets). Never map stamps from the raw footage.
+- Restrained motion: smooth push-in on emphasis, at most one pull-back (sky-blue #AECCE6 paper behind, not the reference's olive), one spin into a reveal ("맞아요"), one wiggling keyword (영어만), toy blocks for the key phrase (어른이 영유).
+- Her real material (curriculum pages) pops up bottom-right on the lines it explains.
+- A clear comment CTA ("댓글에 '저요'") with a reward (입학 안내서), and the full goodbye wave at the end.
+- Light SFX (pops, whooshes, chimes), no music (Joy adds her own).
