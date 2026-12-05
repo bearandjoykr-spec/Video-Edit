@@ -62,21 +62,21 @@ export const AdultPromo: React.FC = () => {
   const f = (s: number) => Math.round(s * fps);
   return (
     <AbsoluteFill style={{background: SKY, overflow: 'hidden'}}>
-      {/* 1. hook: the comment flood (IDs and photos mosaicked), counter to 150 */}
+      {/* 1. hook (Joy, 5 Dec: cleaner, "성인 영유 모집" big for the thumbnail, no head count): her blurred comment flood behind one title */}
       {inS(t, PR.hook) && <AbsoluteFill>
-        <OffthreadVideo src={staticFile('promo/comments.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
-        <AbsoluteFill style={{background: 'rgba(23,59,92,.42)'}} />
-        {Array.from({length: 14}, (_, i) => { const at = .35 + i * .26; if (t < at) return null; const k = sp(at, 9, 260);
-          const x = [120, 640, 330, 760, 90, 520, 800, 210, 610, 380, 720, 130, 470, 820][i], y = [340, 420, 1010, 1080, 1180, 1120, 1250, 1330, 1380, 1260, 1400, 1060, 330, 1180][i];
-          return <div key={i} style={{position: 'absolute', left: x, top: y, transform: `scale(${k}) rotate(${[-6, 5, -3, 7, -5, 4, -7, 3, -4, 6, -2, 5, -6, 4][i]}deg)`, fontFamily: CAP, fontSize: 46,
-            background: '#fff', color: NAVY, borderRadius: 26, padding: '6px 22px', boxShadow: '0 8px 18px rgba(0,0,0,.3)', opacity: .95}}>{['저요 🙋', '저요!', '저요 🙌', '저요❤️'][i % 4]}</div>; })}
-        {(() => { const n = Math.round(interpolate(t, [.3, 3.4], [0, 150], {...clamp, easing: (x) => 1 - Math.pow(1 - x, 3)})); const k = sp(.1, 12);
-          return <div style={{position: 'absolute', left: 90, right: 90, top: 640, textAlign: 'center', fontFamily: CAP, color: '#fff', textShadow: SHADOW, transform: `scale(${.85 + .15 * k})`}}>
-            <div style={{fontSize: 66}}><Line text="영상 올린 지 [24시간]도 안 돼서" size={66} /></div>
-            <div style={{fontSize: 150, color: MINT, lineHeight: 1.1}}>{n}명</div>
-            <div style={{fontSize: 74}}>이 &apos;저요&apos; 했어요 🙋</div></div>; })()}
+        <OffthreadVideo src={staticFile('promo/comments.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover', filter: 'blur(7px)', transform: 'scale(1.04)'}} />
+        <AbsoluteFill style={{background: 'rgba(23,59,92,.6)'}} />
+        {(() => { const k = sp(0, 12, 200); const k2 = sp(.25, 11, 220);
+          return <div style={{position: 'absolute', left: 90, right: 90, top: 520, textAlign: 'center', fontFamily: CAP, color: '#fff', textShadow: SHADOW}}>
+            <div style={{display: 'inline-block', fontSize: 46, color: '#1E2A22', background: PINK, padding: '2px 18px', textShadow: 'none', transform: `scale(${k})`}}>2027 · 1기</div>
+            <div style={{fontFamily: HEAD, fontSize: 196, lineHeight: 1.08, color: MINT, marginTop: 18, transform: `scale(${.8 + .2 * k2})`, opacity: Math.min(1, k2 * 1.6)}}>성인 영유</div>
+            <div style={{fontFamily: HEAD, fontSize: 150, lineHeight: 1.05, transform: `scale(${.8 + .2 * k2})`, opacity: Math.min(1, k2 * 1.6)}}>모집</div></div>; })()}
+        {/* three tidy "저요" comments rising in under the title */}
+        {['저요 🙋', '저요!! 🙌', '저요 ❤️'].map((c, i) => { const at = 1.0 + i * .45; if (t < at) return null; const k = sp(at, 13, 220);
+          return <div key={i} style={{position: 'absolute', left: [170, 380, 590][i], top: 1150 + [0, 90, 0][i], fontFamily: CAP, fontSize: 48, background: '#fff', color: NAVY,
+            borderRadius: 28, padding: '8px 26px', boxShadow: '0 8px 18px rgba(0,0,0,.25)', opacity: Math.min(1, k * 1.5), transform: `translateY(${(1 - k) * 40}px)`}}>{c}</div>; })}
+        <Caption t={t} at={2.6} top={1340} size={54} text={"'저요' 댓글, 정말 [감사해요]"} />
       </AbsoluteFill>}
-
       {/* 2. every one of them got the admissions guide by DM */}
       {inS(t, PR.dm) && <AbsoluteFill>
         <Paper />
@@ -149,7 +149,8 @@ export const AdultPromo: React.FC = () => {
         <Page t={t} at={PR.price[0] + .1} name="Guide10" x={250} y={640} w={580} rot={-2} out={PR.price[0] + 2.3} />
         <Caption t={t} at={PR.price[0] + .1} top={330} text={'4주 [99,000원]'} aside="(하루 약 3,500원, 커피 한 잔 값)" out={PR.price[0] + 2.3} />
         {t >= PR.price[0] + 2.3 && <>
-          <Caption t={t} at={PR.price[0] + 2.3} top={340} size={70} text={'그리고 1기는\n[딱 12명]'} l2={PR.price[0] + 2.7} chip={['150명이 저요 🙋', PINK]} />
+          <Caption t={t} at={PR.price[0] + 2.3} top={340} size={70} text={'[150명]이 좋아한 성인 영유\n반은 [최대 12명]만'} l2={PR.price[0] + 2.9} />
+          <Caption t={t} at={PR.price[0] + 3.5} top={1400} size={50} text={"(신청이 많으면 [반을 더] 열어요)"} />
           <div style={{position: 'absolute', left: 150, top: 830, width: 780, display: 'flex', flexWrap: 'wrap', gap: 30, justifyContent: 'center'}}>
             {Array.from({length: 12}, (_, i) => { const k = sp(PR.price[0] + 2.9 + i * .07, 9, 260);
               return <div key={i} style={{width: 150, height: 150, borderRadius: 30, background: PAL[i % 5], boxShadow: '0 10px 20px rgba(0,0,0,.25)', display: 'flex', alignItems: 'center',
