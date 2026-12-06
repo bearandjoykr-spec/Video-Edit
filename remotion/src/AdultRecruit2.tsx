@@ -13,11 +13,12 @@ const YEL = '#FFEBA6', SKYT = '#BFE4FF', PINKT = '#FFD3E2', WHITE = '#FFFFFF', S
 const PAL = ['#F7B7B2', '#F9D98A', '#A9DDF3', '#B3C4F5', '#D5BFF2'];  // pastel (Joy, 6 Dec)
 const clamp = {extrapolateLeft: 'clamp' as const, extrapolateRight: 'clamp' as const};
 const EMO = "'Apple Color Emoji', 'Noto Color Emoji', sans-serif";  // iOS emoji like Instagram: the yellow 🚌, flags
+const HAND = "'Gaegu', 'Apple Color Emoji', sans-serif";  // (aside) lines in handwriting (Joy, 6 Dec)
 const SHADOW = '0 0 3px rgba(0,0,0,.95), 0 2px 6px rgba(0,0,0,.85), 0 4px 16px rgba(0,0,0,.45)';
 const useFonts = () => {
   const [h] = useState(() => delayRender('fonts'));
   useEffect(() => {
-    Promise.all([new FontFace('Do Hyeon', `url(${staticFile('fonts/DoHyeon-Regular.ttf')})`).load(), new FontFace('Black Han Sans', `url(${staticFile('fonts/BlackHanSans-Regular.ttf')})`).load(),
+    Promise.all([new FontFace('Do Hyeon', `url(${staticFile('fonts/DoHyeon-Regular.ttf')})`).load(), new FontFace('Gaegu', `url(${staticFile('fonts/Gaegu-Bold.ttf')})`).load(), new FontFace('Black Han Sans', `url(${staticFile('fonts/BlackHanSans-Regular.ttf')})`).load(),
       new FontFace('Noto Color Emoji', `url(${staticFile('fonts/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFab4.ttf')})`).load()])
       .then((fs) => { fs.forEach((x) => document.fonts.add(x)); continueRender(h); }).catch(() => continueRender(h));
   }, [h]);
@@ -152,7 +153,7 @@ export const AdultRecruit2: React.FC = () => {
           letterSpacing: -1.5, textShadow: SHADOW, opacity: Math.min(1, k * 1.6), transform: `translateY(${(1 - k) * 8}px)`}}>
           {sty.chip && <div style={{marginBottom: 14}}><span style={{display: 'inline-block', fontFamily: CAP, fontSize: 44, color: INK, background: sty.chip[1], padding: '2px 16px',
             textShadow: 'none', whiteSpace: 'nowrap', transform: `scale(${sp(cap.s, 10, 240)})`}}>{sty.chip[0]}</span></div>}
-          {sty.aside && <div style={{fontSize: Math.min(40, size * .8), color: SKYT, marginBottom: 4, whiteSpace: 'nowrap'}}>{sty.aside}</div>}
+          {sty.aside && <div style={{fontFamily: HAND, fontSize: Math.min(48, size * .9), letterSpacing: -3, color: SKYT, marginBottom: 4, whiteSpace: 'nowrap'}}>{sty.aside}</div>}
           {lines.map((l, i) => { const show = i === 0 || !cap.l2 || t >= cap.l2; const lk = i > 0 && cap.l2 ? sp(cap.l2, 14, 260) : 1;
             return <div key={i} style={{fontSize: size, lineHeight: 1.22, visibility: show ? 'visible' : 'hidden', opacity: Math.min(1, lk * 1.6), transform: `translateY(${(1 - lk) * 10}px)`}}>
               <Line text={l} size={size} /></div>; })}
