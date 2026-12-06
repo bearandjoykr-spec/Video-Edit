@@ -45,7 +45,7 @@ def phone(room, sub, body, clock="7:00", w=390, h=720):
 <div style="height:58px;background:#fff;display:flex;align-items:center;gap:10px;padding:0 14px 6px"><span style="font-size:20px;color:#889">＋</span>
 <div style="flex:1;height:34px;border-radius:17px;background:#F1F2F4"></div><span style="font-size:18px">🙂</span><span style="font-size:18px">#</span></div></div></div>'''
 day = lambda s: f'<div style="text-align:center;margin:10px 0 4px"><span style="background:rgba(0,0,0,.18);color:#fff;font-size:11px;border-radius:10px;padding:3px 10px">{s}</span></div>'
-ROOM, ROOMSUB = "어른이 영유 1기 공지방", "👥 14 · 선생님만 글쓰기"
+ROOM, ROOMSUB = "어른이 영유 1기 공지방", "👥 12 · 선생님만 글쓰기"
 def sentence_card(tag, color, big, small, extra=""):
     return card(f'<div style="background:{color};color:#fff;font-family:Jua;font-size:15px;padding:6px 12px">{tag}</div>'
                 f'<div style="padding:12px 14px 14px"><div style="font-family:Jua;font-size:27px;line-height:1.15">{big}</div>'
