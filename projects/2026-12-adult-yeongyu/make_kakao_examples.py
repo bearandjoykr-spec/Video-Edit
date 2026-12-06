@@ -68,12 +68,12 @@ S[3] = ("12:00", GRN, "🍪 간식 시간", "Snack time", "점심에 1분! 오�
                              '<div style="font-size:11.5px;color:#8A958A;margin-top:6px">Jenny 자리에 내 이름 넣기 ✏️</div></div>'),
                    txt("🔈 작게라도 꼭 소리 내서!<br>세 번 하셨으면 💚 눌러 주세요"), t="오후 12:00", react="💚 11") +
               them("M", txt("Lovely! Say it with a smile 😄"), t="오후 12:04"), "12:04"))
-S[4] = ("~21:00", PINK, "🎙️ 숙제", "Homework", "밤 9시 전 숙제방에 3분 녹음 → Joy쌤·Mark쌤이 체크하고 도장 쾅! 음성 피드백은 토요일에", "Send a 3-min voice note; Joy & Mark check it and stamp it. Voice feedback comes on Saturday",
+S[4] = ("~21:00", PINK, "🎙️ 숙제", "Homework", "평일엔 Joy쌤·Mark쌤이 체크 ✅ + 도장만! 음성 피드백은 매일이 아니라 토요일에 한 번", "Weekdays: a check and a stamp. Voice feedback comes once a week, on Saturday",
         phone("숙제방 · Jenny", "👥 3 · Joy쌤 · Mark쌤 · 나", day("2027년 1월 4일 월요일") +
               me(mytxt("Day 1 · Jenny"), voice("0:21", "", "#FEE500"), t="오후 8:41") +
               them("J", txt("⭐ <b>Jenny님, Day 1 도장 쾅!</b><br><br>👍 좋았던 것: \"I'm a mum!\"까지 붙인 거 최고예요. 진짜 내 문장!<br><br>🔧 딱 하나만: apple의 /æ/, 입을 양옆으로 더 크게!"), t="오후 9:20") +
               them("M", txt("Great job, Jenny! 👏<br>Lovely and clear. ✅"), t="오후 9:24") +
-              them("J", txt("🎧 이번 주 <b>음성 피드백은 토요일</b>에 보내 드려요!"), t="오후 9:25") +
+              them("J", txt("🎧 음성 피드백은 매일이 아니라<br><b>토요일에 한 번</b>, 이번 주 배운 걸 모아서 보내 드려요!"), t="오후 9:25") +
               me(mytxt("감사합니다!! 내일도 할게요 💪"), t="오후 9:28") +
               '<div style="margin:6px 0 0 46px;font-size:11px;color:#445">🔒 Joy쌤·Mark쌤만 들어요 · Only Joy &amp; Mark hear it</div>', "9:28"))
 S[5] = ("21:30~", PUR, "🌙 굿나잇 스토리", "Goodnight story", "자기 전, 마크쌤이 1분짜리 이야기를 읽어 줘요. 오늘 배운 문장이 나와요", "A 1-min bedtime story from Mark, using today's sentence",
@@ -90,14 +90,14 @@ fri_a = phone(ROOM, ROOMSUB, day("2027년 1월 8일 금요일 · 발표회") +
               them("J", card('<div style="padding:12px 14px"><div style="font-family:Jua;font-size:17px;color:#3F78C9">🎤 1주 발표 대본</div>'
                              '<div style="font-size:13px;line-height:1.6;margin-top:4px">Hello! I\'m <u>Jenny</u>.<br>I\'m from <u>Busan</u>. I live in <u>Seoul</u>.<br>I like <u>coffee</u>. I don\'t like <u>Mondays</u>.<br>I have <u>two kids</u>.<br>Nice to meet you!</div>'
                              '<div style="font-size:11.5px;color:#8A958A;margin-top:5px">밑줄을 내 이야기로 바꾸기</div></div>', "#EAF1FD"), t="오전 7:01"), "7:01", 360, 760)
-fri_b = phone("숙제방 · Jenny", "👥 3 · Joy쌤 · Mark쌤 · 나", day("2027년 1월 9일 토요일 · 음성 피드백") +
-              them("J", voice("0:40", "이번 주 숙제 🇰🇷"), t="오전 10:05") +
+fri_b = phone("숙제방 · Jenny", "👥 3 · Joy쌤 · Mark쌤 · 나", day("2027년 1월 9일 토요일 · 1주차 음성 피드백") +
+              them("J", voice("0:40", "1주차 복습"), t="오전 10:05") +
               them("M", voice("0:48", "Jenny, lovely!"),
                    txt("Your \"Nice to meet you\" was so natural 👏<br>Next week: try <b>I'm from</b> a little slower 🙂"), t="오전 10:12") +
               me(mytxt("Thank you, Mark & Joy! 😭🙏<br>제 이름 불러 주시니 너무 신기해요"), t="오전 10:15"), "10:15", 360, 760)
-S[6] = ("금 · Fri", BLU, "🎤 금요일 발표회", "Friday show", "아침에 마크쌤 시범 + 대본 틀 → 밤 9시까지 내 발표 → 토요일에 Joy쌤·Mark쌤 음성 피드백", "Model + script on Friday → send yours → voice feedback from Joy & Mark on Saturday",
+S[6] = ("금 · Fri", BLU, "🎤 금요일 발표회", "Friday show", "금요일 발표 → 토요일에 한 주 배운 것을 Joy쌤·Mark쌤이 음성으로 피드백 (일주일에 한 번)", "Friday show → on Saturday, Joy & Mark send voice feedback on the whole week (once a week)",
         f'<div style="display:flex;gap:34px;align-items:flex-start;transform:scale(1.18);transform-origin:top center"><div>{fri_a}<div style="text-align:center;font-family:Jua;font-size:20px;margin-top:10px">① 금 07:00 공지방</div></div>'
-        f'<div>{fri_b}<div style="text-align:center;font-family:Jua;font-size:20px;margin-top:10px">② 토요일 숙제방 음성 피드백</div></div></div>')
+        f'<div>{fri_b}<div style="text-align:center;font-family:Jua;font-size:20px;margin-top:10px">② 토요일 · 한 주 배운 것 음성 피드백</div></div></div>')
 for k, (t, c, ko, en, d, de, ph) in S.items():
     scale = "" if k == 6 else "transform:scale(1.42);transform-origin:top center;"
     html = f"""<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>Kakao {k}</title>

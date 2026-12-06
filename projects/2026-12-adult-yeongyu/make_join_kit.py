@@ -48,7 +48,7 @@ Q = [("😳", "완전 왕초보인데 괜찮을까요?", "I'm a total beginner. 
      ("🙈", "얼굴이나 목소리가 공개되나요?", "Will others see or hear me?", "아니요. 숙제는 <b>Joy쌤·Mark쌤만</b> 들어요. 공지방은 선생님만 글을 써요. 닉네임은 영어 이름.", "No. Only Joy & Mark hear your homework; the group room is teachers-only."),
      ("📱", "앱을 깔아야 하나요?", "Do I need an app?", "<b>카카오톡만</b> 있으면 돼요.", "Just KakaoTalk."),
      ("😅", "숙제를 놓치면요?", "What if I miss my homework?", "<b>다음 날까지는</b> 꼭 보내 주세요! 영어는 복습이 쌓여야 입에 붙어요. 숙제가 곧 복습이에요.", "Send it by the next day. Homework is your review, and review is what makes it stick."),
-     ("🇬🇧", "마크쌤한테 직접 배우나요?", "Do I learn from Mark himself?", "<b>월~금</b> 마크쌤 음성·영상, 숙제는 <b>Joy쌤·Mark쌤이 함께 체크</b>, 매주 <b>토요일 음성 피드백</b>.", "Mark Mon–Fri; Joy & Mark check your homework; voice feedback every Saturday."),
+     ("🇬🇧", "마크쌤한테 직접 배우나요?", "Do I learn from Mark himself?", "<b>월~금</b> 마크쌤 음성·영상. 숙제는 Joy쌤·Mark쌤이 평일에 체크하고, <b>음성 피드백은 토요일에 한 주 배운 것을 모아서</b> 보내 드려요.", "Mark Mon–Fri. Joy & Mark check homework on weekdays; voice feedback on the whole week comes on Saturday."),
      ("💸", "환불은요?", "Refunds?", "개강 전에는 <b>전액 환불</b>, 개강 후 첫 주 안에는 남은 기간만큼.", "Full refund before 4 Jan; pro-rata in week 1.")]
 qa = "".join(f'''<div style="display:flex;gap:16px;padding:21px 24px;border-radius:22px;background:#fff">
 <div style="font-size:36px;flex:none;width:46px;text-align:center">{e}</div>
