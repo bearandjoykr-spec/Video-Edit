@@ -51,7 +51,7 @@ def sentence_card(tag, color, big, small, extra=""):
                 f'<div style="padding:12px 14px 14px"><div style="font-family:Jua;font-size:27px;line-height:1.15">{big}</div>'
                 f'<div style="font-size:12.5px;color:#5A6659;margin-top:5px;line-height:1.45">{small}</div>{extra}</div>')
 S = {}
-S[1] = ("07:00", PINK, "🔔 등원", "Morning check-in", "매일 아침 공지방에 마크쌤 음성과 오늘의 문장 카드가 와요", "Every morning: Mark's voice note + today's sentence card",
+S[1] = ("07:00", PINK, "🔔 등원", "Morning check-in", "월~금 아침 공지방에 마크쌤 음성과 오늘의 문장 카드가 와요", "Mon–Fri mornings: Mark's voice note + today's sentence card",
         phone(ROOM, ROOMSUB, day("2027년 1월 4일 월요일") +
               them("M", voice("0:35", "Good morning, class!"), react="❤️ 12") +
               them("J", sentence_card("DAY 1 · 오늘의 문장", PINK, "Hello!<br>I'm ___.", "처음 만난 사람에게 내 이름 말하기<br>Today's sound <b>/æ/</b> apple · cat · bag"),
