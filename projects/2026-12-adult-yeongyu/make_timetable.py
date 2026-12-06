@@ -28,7 +28,7 @@ html = f"""<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>하
 <div style="font-size:22px;font-weight:700;color:#5A6659;margin:2px 4px 4px">평일 하루 <span style="color:#E0605F">약 30분</span>이면 충분해요 <span style="color:#8A958A">· About 30 minutes a day</span></div>
 {rows}
 <div style="display:flex;gap:12px;margin-top:4px">
-{box("#DDE9FB", "🎤 금요일 발표회", "Friday show", "07:00 마크쌤 시범 + 대본 틀<br>~21:00 내 발표 보내기 → 숙제방<br>토 🎧 한 주 배운 것 음성 피드백<br><span style='color:#6A7A6A;font-size:16px'>Model + script → send yours by 9 pm → Sat: voice feedback on the week</span>")}
+{box("#DDE9FB", "🎤 금요일 발표회", "Friday show", "07:00 마크쌤 시범 + 대본 틀<br>~21:00 내 발표를 🎥 영상 또는 🎙️ 녹음으로 → 숙제방<br>토 🎧 한 주 배운 것 음성 피드백<br><span style='color:#6A7A6A;font-size:16px'>Model + script → send a video or voice note by 9 pm → Sat: voice feedback on the week</span>")}
 {box("#F3ECFB", "🧺 주말", "Weekend", "토 🎧 Joy쌤·Mark쌤 음성 피드백 (주 1회)<br>토 (선택) 섞어 말하기 30초<br>일 휴원, 주말 한 줄만 적어 두기<br><span style='color:#6A7A6A;font-size:16px'>Sat: weekly voice feedback · optional free talk<br>Sun: no class, jot one line</span>")}
 </div>
 <div style="text-align:right;font-family:Jua;font-size:24px;color:#2F7D47;margin-top:auto">Bear &amp; Joy</div>
