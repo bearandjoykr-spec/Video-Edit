@@ -45,10 +45,10 @@ open(OUT + "Join4Steps.html", "w").write(html)
 # 2 · FAQ
 Q = [("😳", "완전 왕초보인데 괜찮을까요?", "I'm a total beginner. Is that OK?", "그래서 만들었어요. 첫날은 <b>\"Hello! I'm ___.\"</b> 한 문장만 해요.", "Yes! Day 1 is just one sentence."),
      ("⏰", "회사 다니느라 바빠요", "I'm busy with work", "평일 하루 <b>약 30분</b>. 출근길 영상 + 밤에 3분 녹음이면 끝.", "About 30 min a day: a video on the way, a 3-min recording at night."),
-     ("🙈", "얼굴이나 목소리가 공개되나요?", "Will others see or hear me?", "아니요. 숙제는 <b>Joy쌤과 1:1</b>, 공지방은 선생님만 글을 써요. 닉네임은 영어 이름.", "No. Homework is 1:1 with Joy; the group room is teachers-only."),
+     ("🙈", "얼굴이나 목소리가 공개되나요?", "Will others see or hear me?", "아니요. 숙제는 <b>Joy쌤·Mark쌤만</b> 들어요. 공지방은 선생님만 글을 써요. 닉네임은 영어 이름.", "No. Only Joy & Mark hear your homework; the group room is teachers-only."),
      ("📱", "앱을 깔아야 하나요?", "Do I need an app?", "<b>카카오톡만</b> 있으면 돼요.", "Just KakaoTalk."),
      ("😅", "하루 놓치면요?", "What if I miss a day?", "그 주 <b>일요일 밤까지</b> 보내면 도장 인정. 지난 영상은 언제든 다시 봐요.", "Send it by Sunday night and it still counts."),
-     ("🇬🇧", "마크쌤한테 직접 배우나요?", "Do I learn from Mark himself?", "매일 마크쌤 음성·영상 + 매주 금요일 발표에 <b>마크쌤 1:1 음성 피드백</b>.", "Mark's voice every day, and his 1:1 feedback every Friday."),
+     ("🇬🇧", "마크쌤한테 직접 배우나요?", "Do I learn from Mark himself?", "매일 마크쌤 음성·영상, 숙제는 <b>Joy쌤·Mark쌤이 함께 체크</b>, 매주 <b>토요일 음성 피드백</b>.", "Mark every day; Joy & Mark check your homework; voice feedback every Saturday."),
      ("💸", "환불은요?", "Refunds?", "개강 전에는 <b>전액 환불</b>, 개강 후 첫 주 안에는 남은 기간만큼.", "Full refund before 4 Jan; pro-rata in week 1.")]
 qa = "".join(f'''<div style="display:flex;gap:16px;padding:21px 24px;border-radius:22px;background:#fff">
 <div style="font-size:36px;flex:none;width:46px;text-align:center">{e}</div>

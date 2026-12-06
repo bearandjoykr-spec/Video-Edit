@@ -6,7 +6,7 @@ R = [("07:00", "🔔", "등원", "Check-in", "마크쌤 음성 + 오늘의 문�
      ("출근길", "🎬", "수업 영상", "Class video", "오늘의 소리 1개 + 오늘의 문장 1개", "Today's sound + today's sentence", "8–10분 · min", YEL),
      ("12:00", "🍪", "간식 시간", "Snack time", "오늘의 문장, 소리 내서 세 번", "Say today's sentence out loud × 3", "1분 · 1 min", GRN),
      ("틈틈이", "💬", "영어 혼잣말", "Self-talk", "\"Time to eat!\" 하루 일과를 영어로", "Say your day in English", "수시로 · anytime", BLU),
-     ("~21:00", "🎙️", "숙제 녹음 → Joy쌤 1:1", "Homework → Joy", "① 소리 ② 따라 말하기 ③ 내 문장", "① Sounds ② Repeat ③ My own sentence", "3분 · 3 min", PINK),
+     ("~21:00", "🎙️", "숙제 녹음 → 숙제방", "Homework", "① 소리 ② 따라 말하기 ③ 내 문장 · Joy쌤·Mark쌤이 체크 ✅", "① Sounds ② Repeat ③ My sentence · checked by Joy & Mark", "3분 · 3 min", PINK),
      ("21:30~", "🌙", "굿나잇 스토리", "Goodnight story", "듣고 따라 읽기 + (선택) 한 줄 일기", "Listen & read along + (optional) diary", "5–10분 · min", PUR)]
 rows = "".join(f"""<div style="display:flex;align-items:center;gap:18px;padding:23px 22px;border-radius:22px;background:#fff">
 <div style="width:128px;flex:none;border-radius:16px;background:{c};color:#fff;text-align:center;padding:10px 0;font-family:Jua;font-size:{34 if t[0].isdigit() or t[0]=='~' else 30}px;line-height:1.1">{t}</div>
@@ -28,7 +28,7 @@ html = f"""<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>하
 <div style="font-size:22px;font-weight:700;color:#5A6659;margin:2px 4px 4px">평일 하루 <span style="color:#E0605F">약 30분</span>이면 충분해요 <span style="color:#8A958A">· About 30 minutes a day</span></div>
 {rows}
 <div style="display:flex;gap:12px;margin-top:4px">
-{box("#DDE9FB", "🎤 금요일 발표회", "Friday show", "07:00 마크쌤 시범 + 대본 틀<br>~21:00 내 발표 보내기 → Joy쌤 1:1<br>토 오전 마크쌤 1:1 음성 피드백<br><span style='color:#6A7A6A;font-size:16px'>Model + script → send yours by 9 pm → Mark's voice feedback on Sat</span>")}
+{box("#DDE9FB", "🎤 금요일 발표회", "Friday show", "07:00 마크쌤 시범 + 대본 틀<br>~21:00 내 발표 보내기 → 숙제방<br>토 🎧 Joy쌤·Mark쌤 음성 피드백<br><span style='color:#6A7A6A;font-size:16px'>Model + script → send yours by 9 pm → voice feedback from Joy &amp; Mark on Sat</span>")}
 {box("#F3ECFB", "🧺 주말", "Weekend", "토 (선택) 섞어 말하기 30초<br>일 휴원, 주말 한 줄만 적어 두기<br><span style='color:#6A7A6A;font-size:16px'>Sat: optional 30-sec free talk<br>Sun: no class, jot one line</span>")}
 </div>
 <div style="text-align:right;font-family:Jua;font-size:24px;color:#2F7D47;margin-top:auto">Bear &amp; Joy</div>

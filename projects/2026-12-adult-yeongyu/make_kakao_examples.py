@@ -68,13 +68,14 @@ S[3] = ("12:00", GRN, "🍪 간식 시간", "Snack time", "점심에 1분! 오�
                              '<div style="font-size:11.5px;color:#8A958A;margin-top:6px">Jenny 자리에 내 이름 넣기 ✏️</div></div>'),
                    txt("🔈 작게라도 꼭 소리 내서!<br>세 번 하셨으면 💚 눌러 주세요"), t="오후 12:00", react="💚 11") +
               them("M", txt("Lovely! Say it with a smile 😄"), t="오후 12:04"), "12:04"))
-S[4] = ("~21:00", PINK, "🎙️ 숙제", "Homework → Joy", "밤 9시 전에 Joy쌤과 1:1 톡으로 3분 녹음을 보내면, 칭찬 1개 + 고칠 것 1개가 와요", "Send a 3-min voice note to Joy 1:1; get one praise + one fix",
-        phone("Joy쌤 🇰🇷", "1:1 숙제방", day("2027년 1월 4일 월요일") +
+S[4] = ("~21:00", PINK, "🎙️ 숙제", "Homework", "밤 9시 전 숙제방에 3분 녹음 → Joy쌤·Mark쌤이 체크하고 도장 쾅! 음성 피드백은 토요일에", "Send a 3-min voice note; Joy & Mark check it and stamp it. Voice feedback comes on Saturday",
+        phone("숙제방 · Jenny", "👥 3 · Joy쌤 · Mark쌤 · 나", day("2027년 1월 4일 월요일") +
               me(mytxt("Day 1 · Jenny"), voice("0:21", "", "#FEE500"), t="오후 8:41") +
-              them("J", txt("⭐ <b>Jenny님, Day 1 등원 도장 쾅!</b><br><br>👍 좋았던 것: \"I'm a mum!\"까지 붙인 거 최고예요. 진짜 내 문장!<br><br>🔧 딱 하나만: apple의 /æ/, 입을 양옆으로 더 크게 벌려 보세요."),
-                   voice("0:03", "apple 🍎"), t="오후 9:26") +
+              them("J", txt("⭐ <b>Jenny님, Day 1 도장 쾅!</b><br><br>👍 좋았던 것: \"I'm a mum!\"까지 붙인 거 최고예요. 진짜 내 문장!<br><br>🔧 딱 하나만: apple의 /æ/, 입을 양옆으로 더 크게!"), t="오후 9:20") +
+              them("M", txt("Great job, Jenny! 👏<br>Lovely and clear. ✅"), t="오후 9:24") +
+              them("J", txt("🎧 이번 주 <b>음성 피드백은 토요일</b>에 보내 드려요!"), t="오후 9:25") +
               me(mytxt("감사합니다!! 내일도 할게요 💪"), t="오후 9:28") +
-              '<div style="margin:6px 0 0 46px;font-size:11px;color:#445">🔒 다른 사람에겐 안 보여요 · Only Joy hears it</div>', "9:28"))
+              '<div style="margin:6px 0 0 46px;font-size:11px;color:#445">🔒 Joy쌤·Mark쌤만 들어요 · Only Joy &amp; Mark hear it</div>', "9:28"))
 S[5] = ("21:30~", PUR, "🌙 굿나잇 스토리", "Goodnight story", "자기 전, 마크쌤이 1분짜리 이야기를 읽어 줘요. 오늘 배운 문장이 나와요", "A 1-min bedtime story from Mark, using today's sentence",
         phone(ROOM, ROOMSUB, day("2027년 1월 4일 월요일") +
               them("M", voice("1:02", "A Bag, a Map… and a Cat?"),
@@ -83,19 +84,20 @@ S[5] = ("21:30~", PUR, "🌙 굿나잇 스토리", "Goodnight story", "자기 �
                         '<div style="font-size:12.5px;line-height:1.55">I grab my <b>bag</b>. In my bag: an <b>apple</b>, a map… and a <b>cat</b>?<br>'
                         '"<b>Hello! I\'m Mark.</b> Who are you?"<br>"Meow! <b>I\'m Pat.</b> I\'m a cat." 🐱</div>'
                         '<div style="font-size:11.5px;color:#8A958A;margin-top:6px">한국어 해석은 아래에 · Korean below</div></div>', "#F5EFFC"), t="오후 9:30", react="🥰 10") +
-              them("J", txt("오늘 하루 수고했어요 🌙<br>(선택) 한 줄 일기도 Joy쌤에게 보내 주세요<br><i>Hello! I'm Jenny. I'm a mum of two.</i>"), t="오후 9:31"), "9:31"))
+              them("J", txt("오늘 하루 수고했어요 🌙<br>(선택) 한 줄 일기도 숙제방에 보내 주세요<br><i>Hello! I'm Jenny. I'm a mum of two.</i>"), t="오후 9:31"), "9:31"))
 fri_a = phone(ROOM, ROOMSUB, day("2027년 1월 8일 금요일 · 발표회") +
               them("M", video("Friday Show · 자기소개", "0:34"), t="오전 7:00") +
               them("J", card('<div style="padding:12px 14px"><div style="font-family:Jua;font-size:17px;color:#3F78C9">🎤 1주 발표 대본</div>'
                              '<div style="font-size:13px;line-height:1.6;margin-top:4px">Hello! I\'m <u>Jenny</u>.<br>I\'m from <u>Busan</u>. I live in <u>Seoul</u>.<br>I like <u>coffee</u>. I don\'t like <u>Mondays</u>.<br>I have <u>two kids</u>.<br>Nice to meet you!</div>'
                              '<div style="font-size:11.5px;color:#8A958A;margin-top:5px">밑줄을 내 이야기로 바꾸기</div></div>', "#EAF1FD"), t="오전 7:01"), "7:01", 360, 760)
-fri_b = phone("Mark쌤 🇬🇧", "1:1 · 발표 피드백", day("2027년 1월 9일 토요일") +
+fri_b = phone("숙제방 · Jenny", "👥 3 · Joy쌤 · Mark쌤 · 나", day("2027년 1월 9일 토요일 · 음성 피드백") +
+              them("J", voice("0:40", "이번 주 숙제 🇰🇷"), t="오전 10:05") +
               them("M", voice("0:48", "Jenny, lovely!"),
-                   txt("Jenny, lovely! 👏<br>Your \"Nice to meet you\" was so natural.<br><br>Next week: try <b>I'm from</b> a little slower 🙂"), t="오전 10:12") +
-              me(mytxt("Thank you, Mark! 😭🙏<br>마크쌤이 제 이름 불러 주시니 너무 신기해요"), t="오전 10:15"), "10:15", 360, 760)
-S[6] = ("금 · Fri", BLU, "🎤 금요일 발표회", "Friday show", "아침에 마크쌤 시범 + 대본 틀 → 밤 9시까지 내 발표 → 토요일에 마크쌤 1:1 음성 피드백", "Model + script on Friday → send yours → Mark's personal voice feedback on Saturday",
+                   txt("Your \"Nice to meet you\" was so natural 👏<br>Next week: try <b>I'm from</b> a little slower 🙂"), t="오전 10:12") +
+              me(mytxt("Thank you, Mark & Joy! 😭🙏<br>제 이름 불러 주시니 너무 신기해요"), t="오전 10:15"), "10:15", 360, 760)
+S[6] = ("금 · Fri", BLU, "🎤 금요일 발표회", "Friday show", "아침에 마크쌤 시범 + 대본 틀 → 밤 9시까지 내 발표 → 토요일에 Joy쌤·Mark쌤 음성 피드백", "Model + script on Friday → send yours → voice feedback from Joy & Mark on Saturday",
         f'<div style="display:flex;gap:34px;align-items:flex-start;transform:scale(1.18);transform-origin:top center"><div>{fri_a}<div style="text-align:center;font-family:Jua;font-size:20px;margin-top:10px">① 금 07:00 공지방</div></div>'
-        f'<div>{fri_b}<div style="text-align:center;font-family:Jua;font-size:20px;margin-top:10px">② 토 오전 Mark쌤 1:1</div></div></div>')
+        f'<div>{fri_b}<div style="text-align:center;font-family:Jua;font-size:20px;margin-top:10px">② 토요일 숙제방 음성 피드백</div></div></div>')
 for k, (t, c, ko, en, d, de, ph) in S.items():
     scale = "" if k == 6 else "transform:scale(1.42);transform-origin:top center;"
     html = f"""<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>Kakao {k}</title>
