@@ -25,7 +25,7 @@ const SHADOW = '0 0 3px rgba(0,0,0,.95), 0 2px 6px rgba(0,0,0,.85), 0 4px 16px r
 const useFonts = () => {
   const [h] = useState(() => delayRender('fonts'));
   useEffect(() => {
-    Promise.all([new FontFace('Do Hyeon', `url(${staticFile('fonts/DoHyeon-Regular.ttf')})`).load(), new FontFace('Gaegu', `url(${staticFile('fonts/Gaegu-Bold.ttf')})`).load(), new FontFace('Jua', `url(${staticFile('fonts/Jua-Regular.ttf')})`).load(), new FontFace('Black Han Sans', `url(${staticFile('fonts/BlackHanSans-Regular.ttf')})`).load(),
+    Promise.all([new FontFace('Do Hyeon', `url(${staticFile('fonts/DoHyeon-Regular.ttf')})`).load(), new FontFace('Gaegu', `url(${staticFile('fonts/Gaegu-Bold.ttf')})`).load(), new FontFace('Jua', `url(${staticFile('fonts/Jua-Regular.ttf')})`).load(), new FontFace('Patrick Hand', `url(${staticFile('fonts/PatrickHand.ttf')})`).load(), new FontFace('Black Han Sans', `url(${staticFile('fonts/BlackHanSans-Regular.ttf')})`).load(),
       new FontFace('Noto Color Emoji', `url(${staticFile('fonts/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFab4.ttf')})`).load()])
       .then((fs) => { fs.forEach((x) => document.fonts.add(x)); continueRender(h); }).catch(() => continueRender(h));
   }, [h]);
@@ -141,8 +141,14 @@ export const AdultRecruit3: React.FC = () => {
             <span style={{display: 'inline-block', fontFamily: CAP, fontSize: 46, color: INK, background: PINKT, padding: '2px 18px', transform: `scale(${kc})`}}>2027 성인 영유 1기 모집</span>
             <div style={{fontFamily: JUA, fontSize: 104, lineHeight: 1.1, whiteSpace: 'nowrap', color: WHITE, ...STROKE(16), marginTop: 18, transform: `scale(${.8 + .2 * k})`, opacity: Math.min(1, k * 1.6)}}>
               Welcome to <span style={{color: YEL}}>영유!</span></div>
+            {/* Joy, 7 Dec: the two teachers under the title, in another font (name tags were too busy) */}
+            <div style={{display: 'flex', justifyContent: 'center', gap: 44, marginTop: 14}}>
+              {([['Mark T', '🇬🇧', .55], ['Joy T', '🇰🇷', .75]] as const).map(([n, f, d]) => { const kn = sp(d, 12, 220);
+                return <div key={n} style={{fontFamily: "'Patrick Hand', sans-serif", fontSize: 66, color: WHITE, ...STROKE(10), transform: `translateY(${(1 - kn) * 30}px)`, opacity: Math.min(1, kn * 1.5)}}>
+                  {n} <span style={{fontFamily: EMO, fontSize: 60, WebkitTextStroke: 0}}>{f}</span></div>; })}
+            </div>
           </div>
-          <Bus x={-220 + kb * 640} y={1330} t={t} size={110} /></>; })()}
+          <Bus x={-220 + kb * 640} y={1380} t={t} size={90} /></>; })()}
 
       {/* the 2027 goal sticky note on the pull-back */}
       {on(1) && (() => { const k = sp(C(1).s + .35, 11, 200), kc = sp((C(1).l2 ?? C(1).s + 1) + .1, 9, 260);
