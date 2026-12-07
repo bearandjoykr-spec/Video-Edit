@@ -27,19 +27,22 @@ chip = lambda t, c: f'<span style="display:inline-block;background:{c};color:#ff
 PAGES = {}
 LAB = {1: "입학 준비 1 / 4", 2: "입학 준비 2 / 4", 3: "입학 준비 3 / 4", 5: "입학 준비 4 / 4", 4: "첫 등원 준비 1 / 2", 6: "첫 등원 준비 2 / 2"}
 
-# 1 · welcome + timeline to day 1
-tl = [("지금", PINK, "영어 이름 정하기 · 카톡 준비", "준비물은 다음 장에"),
-      ("12/21 (월)", YEL, "보너스 예습 2주 시작", "2주 동안 저녁 8시, 예습 카드 22장"),
-      ("12/25 · 1/1", "#B9B0A0", "<span class='e'>🎄</span> Merry Christmas! <span class='e'>🎉</span> Happy New Year!", "이날은 카드 없이 쉬어 가요"),
-      ("1/3 (일)", GRN, "입학 숙제 마감", "영어 이름 + “지금 내 영어” 첫 녹음"),
-      ("1/4 (월) 7시", BLU, "첫 등원!", "“Good morning, Cub Class!”")]
-rows = "".join(f'<div style="display:flex;gap:22px;align-items:center;padding:14px 0;border-top:{"none" if i == 0 else "2px dashed #EEE8DC"}">'
-               f'<div style="width:190px;flex:none">{chip(d, c)}</div><div><div style="font-size:30px;font-weight:900">{a}</div><div style="font-size:22px;color:{SUB};margin-top:2px">{b}</div></div></div>'
-               for i, (d, c, a, b) in enumerate(tl))
+# 1 · welcome + a 3-week calendar to day 1 (Joy, 7 Dec: "캘린더처럼" — bars instead of a text list)
+import datetime as dt
+from bar_calendar import bar_cal
+D = dt.date
+BY, BG, BP, BB, BV, BGR = "#E0A21C", "#3FA05A", "#E0707C", "#4A86D8", "#9A72D6", "#8A938A"
+cal = bar_cal(D(2026, 12, 21), 3,
+              [(D(2026, 12, 21), D(2027, 1, 3), "보너스 예습 2주 · 저녁 8시 예습 카드", BY, 0), (D(2027, 1, 4), D(2027, 1, 8), "첫 주 수업", BG, 0)],
+              {D(2026, 12, 21): [("예습방 오픈", BY)], D(2026, 12, 25): [("🎄 쉬어 가요", BGR)], D(2027, 1, 1): [("🎉 쉬어 가요", BGR)],
+               D(2027, 1, 3): [("입학 숙제", BP), ("마감", BP)], D(2027, 1, 4): [("첫 등원!", BB), ("아침 7시", BB)], D(2027, 1, 8): [("발표회", BB)],
+               D(2027, 1, 9): [("🎧 첫 피드백", BV)]},
+              row_h=138, num=27, bar_h=32, bar_font=19, mark_font=17,
+              tint={D(2026, 12, 25): "#F3F1EC", D(2027, 1, 1): "#F3F1EC", D(2027, 1, 4): "#EAF2FC"})
 PAGES[1] = HEAD.format(t="Ready01") + title("Cub Class에 오신 걸<br>환영해요! <span class='e'>🐻</span>", "Welcome to Cub Class, 1st intake") + card(
-    f'<div style="font-size:26px;line-height:1.65">입학을 진심으로 축하해요 <span class="e">🎉</span><br>1월 4일 첫 등원까지, 이 네 장이면 충분해요.<br>'
+    f'<div style="font-size:26px;line-height:1.65">입학을 진심으로 축하해요 <span class="e">🎉</span><br>1월 4일 첫 등원까지, 한눈에 보여 드릴게요.<br>'
     f'우리 같이 <b style="color:{ACC}">Keep going!</b></div>'
-    f'<div style="font-family:Jua;font-size:26px;color:{ACC};margin-top:14px;text-align:right">— Joy T <span class="e">🇰🇷</span> &amp; Mark T <span class="e">🇬🇧</span></div>') + card(rows, pad="12px 30px") + card(
+    f'<div style="font-family:Jua;font-size:26px;color:{ACC};margin-top:14px;text-align:right">— Joy T <span class="e">🇰🇷</span> &amp; Mark T <span class="e">🇬🇧</span></div>') + cal + card(
     f'<div style="font-size:24px;line-height:1.6"><span class="e">🔗</span> 예습방 링크는 <b>12/21 전에</b> 이 대화방으로 보내 드려요.<br>'
     f'<span class="e">💬</span> 궁금한 건 언제든 여기에 편하게 물어보세요.</div>', bg="#FDEFC2") + FOOT.format(lab=LAB[1])
 
