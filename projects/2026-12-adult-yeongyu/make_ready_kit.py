@@ -41,14 +41,13 @@ PAGES[1] = HEAD.format(t="Ready01") + title("Cub Class에 오신 걸<br>환영�
     f'<div style="font-family:Jua;font-size:26px;color:{ACC};margin-top:14px;text-align:right">— Joy T <span class="e">🇰🇷</span> &amp; Mark T <span class="e">🇬🇧</span></div>') + card(rows, pad="12px 30px") + FOOT.format(n=1)
 
 # 2 · checklist
-ck = [("영어 이름 정하기", "1/3(일)까지 · 고르는 법은 5장에", True), ("카카오톡 업데이트 + 알림 켜기", "아침 7시 등원 음성을 놓치지 않게", True),
-      ("카톡 닉네임은 영어 이름으로", "예습방 들어올 때 · 실명, 전화번호는 안 보여요", True), ("이어폰 하나", "출근길에 수업 영상 8~10분", True),
-      ("하루 30분, 시간 정해 두기", "출근길 10분 + 밤 9시 전 숙제 5분 + 자기 전 5~10분", True), ("작은 공책 하나 (선택)", "한 줄 일기를 손글씨로 쓰고 싶다면", False),
-      ("틀려도 부끄러워하지 않을 마음", "이게 제일 중요해요 <span class='e'>😊</span>", True)]
-items = "".join(f'<div style="display:flex;gap:20px;align-items:flex-start;padding:15px 0;border-top:{"none" if i == 0 else "2px dashed #EEE8DC"}">'
-                f'<div style="width:40px;height:40px;flex:none;border-radius:10px;border:4px solid {ACC if must else "#C9C2B3"};margin-top:2px"></div>'
-                f'<div><div style="font-size:30px;font-weight:900">{a}</div><div style="font-size:22px;color:{SUB};margin-top:3px">{b}</div></div></div>' for i, (a, b, must) in enumerate(ck))
-PAGES[2] = HEAD.format(t="Ready02") + title("입학 전 준비물", "Before day 1: your checklist", "12월 21일 예습방 오픈 전에 챙겨 두면 좋아요.") + card(items, pad="12px 34px") + FOOT.format(n=2)
+ck = [("영어 이름 정하기", "1/3(일)까지 · 고르는 법은 5장에", True), ("카톡 닉네임은 영어 이름으로", "예습방 들어올 때", True),
+      ("하루 30분, 시간 정해 두기", "출근길 · 점심 · 자기 전, 언제든 좋아요", True),
+      ("틀려도 괜찮다는 마음", "이게 제일 중요해요 <span class='e'>😊</span>", True)]   # Joy: short — no 알림/이어폰/공책
+items = "".join(f'<div style="display:flex;gap:24px;align-items:flex-start;padding:40px 0;border-top:{"none" if i == 0 else "2px dashed #EEE8DC"}">'
+                f'<div style="width:48px;height:48px;flex:none;border-radius:12px;border:5px solid {ACC if must else "#C9C2B3"};margin-top:2px"></div>'
+                f'<div><div style="font-size:36px;font-weight:900">{a}</div><div style="font-size:25px;color:{SUB};margin-top:6px">{b}</div></div></div>' for i, (a, b, must) in enumerate(ck))
+PAGES[2] = HEAD.format(t="Ready02") + title("입학 전 준비물", "Before day 1: your checklist", "12/21 예습방 오픈 전에, 딱 네 가지만.") + card(items, pad="12px 34px") + FOOT.format(n=2)
 
 # 3 · the two KakaoTalk rooms
 def room(icon, name, who, gets, mine, bg):
@@ -101,7 +100,10 @@ PAGES[6] = HEAD.format(t="Ready06") + title("첫 주엔 이걸 배워요", "Week
     f'<div style="font-size:25px;line-height:1.5"><span class="e">🎧</span> 첫 주 숙제와 발표는 <b>1/9(토)</b>에 Joy쌤·Mark쌤이 음성으로 피드백해 드려요.</div>', bg="#FDEFC2") + FOOT.format(n=6)
 
 ZOOM = {1: 1.08, 2: 1.2, 3: 1.2, 4: 1.18, 5: 1.1, 6: 1.18}   # fill the card (Joy dislikes empty space at the bottom); footer stays put
+import sys
+ONLY = {int(x) for x in sys.argv[1:]}   # e.g. "2" renders page 2 only
 for n, html in PAGES.items():
+    if ONLY and n not in ONLY: continue
     k = html.index('<div style="position:absolute;right:-90px'); k = html.index("</div>", k) + 6; f = html.rindex('<div style="margin-top:auto;display:flex')
     html = html[:k] + f'<div style="zoom:{ZOOM[n]};display:flex;flex-direction:column;gap:26px">' + html[k:f] + "</div>" + html[f:]
     nm_ = f"Ready0{n}"; open(f"{HT}/{nm_}.html", "w").write(html)
