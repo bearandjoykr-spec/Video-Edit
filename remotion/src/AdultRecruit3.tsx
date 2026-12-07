@@ -39,16 +39,16 @@ type Sty = {aside?: string; chip?: [string, string]; cam?: 'in' | 'out'; card?: 
 const S: Sty[] = [
   {},
   {cam: 'out'},                                                              // 새해 목표 1번, 영어 — the one pull-back, goal note
-  {cam: 'in', react: ['혼자 말고 같이! 🤝', PINKT]},                           // 2027년엔 꼭 함께
+  {cam: 'in'},                           // 2027년엔 꼭 함께
   {chip: ['🚌 첫 등원', YEL]},                                                // 새해 첫 월요일 … 성인 영유 1기 — date + bus
   {aside: '(1월 4일 ~ 1월 29일)'},                                            // 4주 동안 … 어른이들 — blocks, wiggle
-  {chip: ['⏱️ 평일 30분', YEL], react: ['주말은 쉬어요 😌', SKYT], cam: 'in'},
+  {chip: ['⏱️ 평일 30분', YEL], cam: 'in'},
   {chip: ['☀️ 07:00 등원', YEL], card: [PH(1)], mark: true},
   {chip: ['🌙 저녁 숙제', SKYT], card: [PH(4)]},
-  {chip: ['🎤 금요일 발표회', YEL], react: ['얼굴 안 나와도 OK 🙆', PINKT], card: [K6L]},
+  {chip: ['🎤 금요일 발표회', YEL], card: [K6L]},
   {chip: ['🎧 토요일 · 주 1회', SKYT], aside: '(매일 X · 한 주 배운 걸 모아서!)', card: [K6R], cam: 'in'},
   {chip: ['💬 댓글', YEL], card: [PG('Guide01')], cam: 'in'},
-  {chip: ['🚌 1기 모집 중', PINKT], react: ['서둘러요! 🏃‍♀️', YEL], cam: 'in'},
+  {chip: ['🚌 1기 모집 중', PINKT], cam: 'in'},
   {chip: ['📤 공유', SKYT]},
   {},
 ];
