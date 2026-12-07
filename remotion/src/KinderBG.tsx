@@ -22,9 +22,9 @@ const Bunting: React.FC<{y: number; letters: string}> = ({y, letters}) => {
 };
 
 const Cubbies: React.FC<{x: number; y: number; cols: number; rows: number; cell?: number; names?: string[]}> = ({x, y, cols, rows, cell = 118, names = []}) =>
-  <div style={{position: 'absolute', left: x, top: y, width: cols * cell + 24, background: '#D9A870', borderRadius: 16, padding: 12, boxShadow: '0 10px 0 #B88650, 0 18px 30px rgba(0,0,0,.15)',
+  <div style={{position: 'absolute', left: x, top: y, width: cols * cell + 24, background: '#FFFFFF', borderRadius: 16, padding: 12, boxShadow: '0 10px 0 #E6DCCB, 0 18px 30px rgba(0,0,0,.12)',
     display: 'grid', gridTemplateColumns: `repeat(${cols}, 1fr)`, gap: 10}}>
-    {Array.from({length: cols * rows}, (_, i) => <div key={i} style={{height: cell * .9, background: '#F6E3C4', borderRadius: 10, position: 'relative', overflow: 'hidden'}}>
+    {Array.from({length: cols * rows}, (_, i) => <div key={i} style={{height: cell * .9, background: '#F3EEE6', borderRadius: 10, position: 'relative', overflow: 'hidden'}}>
       <div style={{position: 'absolute', left: 8, right: 8, bottom: 0, height: cell * .55, background: COL[(i * 7 + 2) % COL.length], borderRadius: '10px 10px 0 0'}} />
       {names[i] && <div style={{position: 'absolute', left: 10, right: 10, top: 6, background: '#fff', borderRadius: 6, fontFamily: JUA, fontSize: 19, color: INK, textAlign: 'center', padding: '2px 0'}}>{names[i]}</div>}
     </div>)}
