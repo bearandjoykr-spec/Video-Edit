@@ -17,7 +17,7 @@ import {AdultYeongyu} from './AdultYeongyu';
 import {AdultPromo, PR} from './AdultPromo';
 import {AdultRecruit2} from './AdultRecruit2';
 import adult2Plan from './adult2.json';
-import {CurriculumPage} from './CurriculumPage';
+import {CurriculumPage, HtmlShot} from './CurriculumPage';
 import adultPlan from './adult.json';
 import day41plan from './day41.json';
 import day40plan from './day40.json';
@@ -151,6 +151,8 @@ export const Root: React.FC = () => (
       defaultProps={{plan: day29 as unknown as Day29Plan}} />
     <Composition id="Day29JA" component={Day29Magic} durationInFrames={(day29ja as unknown as Day29Plan).frames} fps={30} width={1080} height={1920}
       defaultProps={{plan: day29ja as unknown as Day29Plan}} />
+      <Composition id="HtmlShot" component={HtmlShot} durationInFrames={1} fps={30} width={2000} height={1700} defaultProps={{name: 'Main', w: 2000, h: 1700}}
+        calculateMetadata={({props}) => ({width: props.w, height: props.h})} />
       <Composition id="CurriculumPage" component={CurriculumPage} durationInFrames={1} fps={30} width={1080} height={1350} defaultProps={{name: 'Main'}} />
       <Composition id="AdultYeongyu" component={AdultYeongyu} durationInFrames={adultPlan.frames} fps={30} width={1080} height={1920} />
       <Composition id="AdultRecruit2" component={AdultRecruit2} durationInFrames={adult2Plan.frames} fps={30} width={1080} height={1920} />

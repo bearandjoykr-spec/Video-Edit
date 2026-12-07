@@ -9,6 +9,8 @@ Full curriculum and admissions guide (online, public): https://claude.ai/artifac
 | `1_일정/` | Term calendar (list + month grid), daily timetable | "Schedule" section |
 | `2_카톡예시/` | 6 phone mock-ups: what students receive on KakaoTalk (morning, class video, snack time, homework room, goodnight story, Friday show + Saturday feedback) | "A day at 어른이 영유" section |
 | `3_신청/` | How to join in 4 steps, FAQ | "How to join" / FAQ section |
+| `curriculum-2-levels.html` | 4-week curriculum in two versions, 기본 (beginner) on top and 도전 (harder) below; paste it as one block (cards go 4 → 2 → 1 across on smaller screens) | "Curriculum" section |
+| `커리큘럼_2버전.png`, `커리큘럼_기본.png`, `커리큘럼_도전.png` | The same as images (2000 px wide) | if pasting HTML is not possible |
 | `4_릴스/` | The recruitment reel (47 s, 1080×1920), cover, Korean subtitles, Instagram caption | Hero video or embed |
 
 ## Key facts (KO / EN)
