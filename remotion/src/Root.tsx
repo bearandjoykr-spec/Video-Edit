@@ -17,6 +17,7 @@ import {AdultYeongyu} from './AdultYeongyu';
 import {AdultPromo, PR} from './AdultPromo';
 import {AdultRecruit2} from './AdultRecruit2';
 import {AdultRecruit3} from './AdultRecruit3';
+import {BusStop, Classroom} from './KinderBG';
 import adult3Plan from './adult3.json';
 import adult2Plan from './adult2.json';
 import {CurriculumPage, HtmlShot} from './CurriculumPage';
@@ -158,6 +159,8 @@ export const Root: React.FC = () => (
       <Composition id="CurriculumPage" component={CurriculumPage} durationInFrames={1} fps={30} width={1080} height={1350} defaultProps={{name: 'Main'}} />
       <Composition id="AdultYeongyu" component={AdultYeongyu} durationInFrames={adultPlan.frames} fps={30} width={1080} height={1920} />
       <Composition id="AdultRecruit2" component={AdultRecruit2} durationInFrames={adult2Plan.frames} fps={30} width={1080} height={1920} />
+      <Composition id="KinderClassroom" component={Classroom} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="KinderBus" component={BusStop} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="AdultRecruit3" component={AdultRecruit3} durationInFrames={adult3Plan.frames} fps={30} width={1080} height={1920} />
       <Composition id="AdultPromo" component={AdultPromo} durationInFrames={Math.round(PR.duration * 30)} fps={30} width={1080} height={1920} />
       <Composition id="Day42" component={Bookshelf} durationInFrames={Math.round(D42.duration * 30)} fps={30} width={1080} height={1920} />

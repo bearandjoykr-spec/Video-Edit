@@ -8,7 +8,8 @@
 // pastel yellow [..] and sky-blue {..} points, Gaegu handwriting for asides. New: Mark's own hook ("Welcome to 영유!"), a 2027 goal
 // sticky note on the pull-back, the 1/4 date with the yellow bus, 저요 bubbles on the CTA, a share icon on "친구에게 공유". Text in y 300–1450.
 import React, {useEffect, useState} from 'react';
-import {AbsoluteFill, Easing, Img, OffthreadVideo, continueRender, delayRender, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {BusStop, Classroom} from './KinderBG';
+import {AbsoluteFill, Audio, Easing, Img, OffthreadVideo, continueRender, delayRender, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import plan from './adult3.json';
 
 const CAP = "'Do Hyeon', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif";
@@ -74,12 +75,15 @@ const NameTag: React.FC<{flag: string; name: string; role: string; k: number}> =
     <div style={{background: NAVY, color: '#fff', fontFamily: JUA, fontSize: 44, padding: '10px 22px', display: 'flex', alignItems: 'center', gap: 10}}><span style={{fontFamily: EMO}}>{flag}</span>{name}</div>
     <div style={{background: '#fff', color: NAVY, fontFamily: JUA, fontSize: 34, padding: '10px 22px', display: 'flex', alignItems: 'center'}}>{role}</div></div>;
 // 예능 logo: the 어른이영유 blocks at the top-left
-const Logo: React.FC<{t: number; sp: (s: number, d?: number, st?: number) => number; bounce: number}> = ({t, sp, bounce}) =>
-  <div style={{position: 'absolute', left: 64, top: 300, display: 'flex', gap: 6}}>
+// Joy, 7 Dec: the bunting and the logo blurred together → the logo sits on a white TV-show badge (ink border, hard shadow)
+const LOGO_COL = ['#F06A7A', '#F5B21E', '#4FB565', '#3F86E0', '#9C6BE0'];
+const Logo: React.FC<{t: number; sp: (s: number, d?: number, st?: number) => number; bounce: number}> = ({t, sp, bounce}) => { const kp = sp(.05, 12, 220);
+  return <div style={{position: 'absolute', left: 54, top: 290, display: 'flex', gap: 6, alignItems: 'center', background: '#fff', border: `5px solid ${INK}`, borderRadius: 24,
+    padding: '10px 16px 10px 12px', boxShadow: `0 7px 0 ${INK}, 0 14px 24px rgba(0,0,0,.25)`, transform: `scale(${kp}) rotate(-2deg)`, transformOrigin: '0 50%'}}>
     {Array.from('어른이영유').map((ch, i) => { const k = sp(.15 + .07 * i, 9, 220); const b = Math.max(0, Math.sin((t - bounce) * 14 - i * .7)) * (t > bounce && t < bounce + 1.2 ? 26 : 0);
-      return <div key={i} style={{width: 72, height: 72, borderRadius: 14, background: PAL[i], display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: HEAD, fontSize: 48,
-        color: '#fff', textShadow: '0 2px 4px rgba(0,0,0,.25)', boxShadow: '0 6px 12px rgba(0,0,0,.25)', marginLeft: i === 3 ? 12 : 0,
-        transform: `translateY(${(1 - k) * -160 - b}px) rotate(${[-6, 4, -3, 5, -4][i] * k}deg)`}}>{ch}</div>; })}</div>;
+      return <div key={i} style={{width: 66, height: 66, borderRadius: 14, background: LOGO_COL[i], display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: HEAD, fontSize: 44,
+        color: '#fff', WebkitTextStroke: `2px ${INK}`, paintOrder: 'stroke fill', border: `3px solid ${INK}`, marginLeft: i === 3 ? 10 : 0,
+        transform: `translateY(${(1 - k) * -160 - b}px) rotate(${[-6, 4, -3, 5, -4][i] * k}deg)`}}>{ch}</div>; })}</div>; };
 const CardView: React.FC<{c: Card; k: number}> = ({c, k}) => {
   const W = 300; const style: React.CSSProperties = {position: 'absolute', right: 80, bottom: 800, width: W, borderRadius: 26, overflow: 'hidden', border: '5px solid #fff',
     boxShadow: '0 18px 36px rgba(0,0,0,.4)', background: '#fff', transform: `translateY(${(1 - k) * 140}px) rotate(${3 * k}deg) scale(${.85 + .15 * k})`, opacity: Math.min(1, k * 1.5),
@@ -92,6 +96,7 @@ const Bus: React.FC<{x: number; y: number; t: number; size?: number}> = ({x, y, 
   <div style={{position: 'absolute', top: y, left: x, fontFamily: EMO, fontSize: size, lineHeight: 1, transform: `scaleX(-1) translateY(${Math.abs(Math.sin(t * 10)) * -8}px)`,
     filter: 'drop-shadow(0 12px 18px rgba(0,0,0,.35))'}}>🚌</div>;
 
+const MATTE = true; // remotion/public/adult3/matte.webm (hyperframes remove-background --device coreml); audio stays in the mix
 export const AdultRecruit3: React.FC = () => {
   useFonts();
   const frame = useCurrentFrame(); const {fps} = useVideoConfig(); const t = frame / fps;
@@ -121,7 +126,12 @@ export const AdultRecruit3: React.FC = () => {
       <AbsoluteFill style={{backgroundImage: `url(${staticFile('paper/tex-mulberry.png')})`, backgroundSize: '700px', mixBlendMode: 'soft-light', opacity: .9}} />
       <AbsoluteFill style={{transform: `translateX(${shakeX}px) scale(${scaleOut * zoom}) rotate(${spinP * 360}deg)`, transformOrigin: '50% 42%', borderRadius: 34 * pull, overflow: 'hidden',
         boxShadow: pull > .01 ? `0 30px 60px rgba(0,0,0,${.3 * pull})` : undefined}}>
-        <OffthreadVideo src={staticFile('adult3/main.mp4')} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+        {/* Joy, 7 Dec: 진짜 유치원 느낌 — drawn classroom behind the cut-out, the yellow bus from '노란 버스' on (a soft blur keeps her in front) */}
+        <AbsoluteFill style={{filter: 'blur(2px)', transform: 'scale(1.03)'}}><Classroom /></AbsoluteFill>
+        <AbsoluteFill style={{filter: 'blur(2px)', transform: `scale(1.03) translateX(${interpolate(t, [C(11).s - .3, C(11).s + .15], [1100, 0], {...clamp, easing: Easing.out(Easing.cubic)})}px)`}}><BusStop t={t} /></AbsoluteFill>
+        {MATTE && <Audio src={staticFile('adult3/main.mp4')} />}
+        <AbsoluteFill>{MATTE ? <OffthreadVideo src={staticFile('adult3/matte_filled.webm')} transparent muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+          : <OffthreadVideo src={staticFile('adult3/main.mp4')} style={{width: '100%', height: '100%', objectFit: 'cover'}} />}</AbsoluteFill>
       </AbsoluteFill>
 
       {/* hook: Mark says "Welcome to 영유!" */}
