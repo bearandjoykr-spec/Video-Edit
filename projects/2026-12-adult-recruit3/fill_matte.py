@@ -21,7 +21,7 @@ alp_cmd = ["ffmpeg", "-v", "error", "-c:v", "libvpx-vp9", "-i", SRC, "-vf", "alp
 
 # 0. background plates (half resolution)
 rgb = subprocess.Popen(rgb_cmd, stdout=subprocess.PIPE); alp = subprocess.Popen(alp_cmd, stdout=subprocess.PIPE)
-samp = {0: [], 1: []}; allj = []; i = 0
+samp = {0: [], 1: []}; allj = []; allja = []; i = 0
 while True:
     a = alp.stdout.read(W * H); c = rgb.stdout.read(W * H * 3)
     if len(a) < W * H or len(c) < W * H * 3: break
@@ -32,7 +32,7 @@ while True:
         ff = np.pad(1 - bg, 1); cv2.floodFill(ff, np.zeros((h + 4, w + 4), np.uint8), (0, 0), 2)   # to the frame edge (the AI's
         bg = (ff[1:-1, 1:-1] == 2).astype(np.uint8)                        # mic hole is enclosed, so the mic never becomes "background")
         free = cv2.erode(bg, K(6)) > 0
-        if shot == 1: allj.append(c.copy())
+        if shot == 1: allj.append(c.copy()); allja.append(a.copy())
         f = c.astype(np.float32); f[~free] = np.nan; samp[shot].append(f.astype(np.float16))
     i += 1
 plates = {}
@@ -48,6 +48,12 @@ lab = cv2.cvtColor(sofa_plate.astype(np.uint8), cv2.COLOR_RGB2LAB).astype(np.flo
 ref = lab[h * 13 // 20:h * 19 // 20, :w // 30].reshape(-1, 3).mean(0)                 # bottom-left corner: pure sofa
 yy, xx = np.mgrid[0:h, 0:w]
 sofa_zone = (np.linalg.norm(lab - ref, axis=2) < 24) & (yy > h * .55) & ((xx < w * .3) | (xx > w * .72))
+# Joy's own outline (Joy, 7 Dec: people walking behind her hair on the right still showed): where she usually is, plus 45 px.
+# Her gesturing hand moves on the left and low, so those areas stay open; elsewhere nothing outside the outline is kept.
+env = (np.median(np.stack(allja), axis=0) > 128).astype(np.uint8); del allja
+env = cv2.dilate(env, K(22))
+env[int(h * .62):, :] = 1; env[:, :int(w * .45)] = 1
+ENV = cv2.GaussianBlur(cv2.resize(env, (W, H), interpolation=cv2.INTER_NEAREST).astype(np.float32), (0, 0), 3)
 print("sofa zone px:", int(sofa_zone.sum()))
 print("plates built:", {k: len(v) for k, v in samp.items()})
 
@@ -103,6 +109,7 @@ def clean(a, c, shot):
     stbg = np.isin(lb_, [j for j in range(1, nb_) if sb_[j, 4] > 400]) & (micfill == 0) & ((dark | fill) == 0)
     af[stbg] = 0
     af = np.maximum(cv2.erode(af, K(1)), ((dark | fill) * keep | micfill).astype(np.float32))   # no white rim round her hair
+    if shot == 1: af *= ENV
     af[af < .06] = 0
     # take the hallway colour out of soft (motion-blurred) pixels
     F = cf.copy(); soft = (af > 0) & (af < .98) & PK[shot]
