@@ -1,5 +1,5 @@
 """성인 영유 1기 · 입학 준비 키트 (Joy, 7 Dec 2026): everything about the 2 bonus prep weeks before day 1 (1/4), short (Joy: 글밥 많으면 안 읽어요).
-  입학준비_01 환영 + 링크·문의 · 02 준비물 4가지 · 03 카톡방 두 개 · 04 영어 이름 · 05 예습 2주는 이렇게 · 06 2주 동안 미리 만나요 + 1/3 입학 숙제
+  입학준비_01 환영 + 링크·문의 · 02 준비물 4가지 · 03 카톡방 두 개 · 04 영어 이름 · 05 이제 Cub Class예요 (보너스 키트 22장, 숙제 없음, 안심)
   (+ 첫등원_마음가짐.png from make_mindset_card.py for 1/3). Class homework and week-1 cards were dropped from the kit (Joy: 입학 전 2주 자료로).
 1080×1350 cards in the join-kit look (cream, Jua + Pretendard, 어른이영유 blocks), Cub Class 🐻.
 Follows Joy's rules: homework Mon–Thu in each student's 숙제방 (student + Joy + Mark), written check + stamp on weekdays, voice
@@ -25,7 +25,7 @@ def title(ko, en, sub=None):
 card = lambda inner, bg="#fff", pad="26px 30px": f'<div style="background:{bg};border-radius:28px;padding:{pad};position:relative">{inner}</div>'
 chip = lambda t, c: f'<span style="display:inline-block;background:{c};color:#fff;border-radius:12px;padding:4px 14px;font-family:Jua;font-size:24px">{t}</span>'
 PAGES = {}
-LAB = {1: "입학 준비 1 / 6", 2: "입학 준비 2 / 6", 3: "입학 준비 3 / 6", 5: "입학 준비 4 / 6", 4: "입학 준비 5 / 6", 6: "입학 준비 6 / 6"}
+LAB = {1: "입학 준비 1 / 5", 2: "입학 준비 2 / 5", 3: "입학 준비 3 / 5", 5: "입학 준비 4 / 5", 4: "입학 준비 5 / 5"}
 
 # 1 · welcome (calendar tried and dropped, Joy 7 Dec)
 PAGES[1] = HEAD.format(t="Ready01") + title("Cub Class에 오신 걸<br>환영해요! <span class='e'>🐻</span>", "Welcome to Cub Class, 1st intake") + card(
@@ -55,16 +55,16 @@ PAGES[3] = HEAD.format(t="Ready03") + title("카톡방은 딱 두 개", "Two Kak
     "🏠", "숙제방 · 나만의 방", "나 + Joy쌤 + Mark쌤, 딱 셋",
     ["<b>숙제 보내는 곳</b> (다른 사람은 안 들어요)", "평일엔 체크 <span class='e'>✅</span>, <b>토요일엔 음성 피드백</b> <span class='e'>🎧</span>"]) + FOOT.format(lab=LAB[3])
 
-# 4 · how the 2 prep weeks work (Joy, 7 Dec: the kit is about the 2 weeks before 1/4, not class homework)
-how = [("<span class='e'>🌙</span>", "저녁 8시", "공지방에 예습 카드 + 마크쌤 짧은 음성"), ("<span class='e'>🗣️</span>", "소리 내서 세 번", "눈으로만 읽지 말고 입으로!"),
-       ("<span class='e'>⏱️</span>", "하루 5분", "숙제도 피드백도 없어요. 편하게!"), ("<span class='e'>📂</span>", "놓쳐도 괜찮아요", "공지 “예습 키트 모아 보기”에서 다시 봐요")]
-hw = "".join(f'<div style="display:flex;gap:22px;align-items:center;padding:20px 0;border-top:{"none" if i == 0 else "2px dashed #EEE8DC"}">'
-             f'<div style="font-size:46px;width:60px;text-align:center;flex:none">{e}</div><div><div style="font-size:32px;font-weight:900">{a}</div>'
-             f'<div style="font-size:23px;color:{SUB};margin-top:4px">{b}</div></div></div>' for i, (e, a, b) in enumerate(how))
-PAGES[4] = HEAD.format(t="Prep2w01") + title("예습 2주는 이렇게 해요", "Two prep weeks: 12/21 – 1/3", "첫 등원 전에 입만 풀어 두면 돼요.") + card(hw, pad="8px 32px") + card(
-    f'<div style="font-size:24px;line-height:1.55"><b style="color:{ACC}">말하다 막히면?</b> 모르는 단어는 한국어로 OK!<br>'
-    f'<span style="font-family:Georgia,serif;font-size:27px">“I like <b style="font-family:P">산책</b>!”</span> <span style="color:{SUB}">→ 나중에 <span style="font-family:Georgia,serif">walking</span>으로 바꾸면 돼요</span></div>', bg="#DCF1DF") + card(
-    f'<div style="font-size:23px;line-height:1.5;color:{SUB}"><span class="e">🎄</span> 12/25 · <span class="e">🎉</span> 1/1 은 카드 없이 쉬어 가요</div>', bg="#F3F1EC") + FOOT.format(lab=LAB[4])
+# 4 · you're in (Joy, 7 Dec): the 22-card prep kit stays (people already know "22장"), but the message is "you're safe,
+#     you've already joined" — no schedule, no sentence lists, no extra info yet
+safe = [("<span class='e'>🎁</span>", "보너스 예습 키트 22장", "12/21부터, 보고 싶을 때 한 장씩"),
+        ("<span class='e'>🙆</span>", "숙제도 피드백도 없어요", "안 봐도 괜찮아요. 자리는 이미 맡아 뒀어요"),
+        ("<span class='e'>📮</span>", "필요한 건 그때그때", "첫 등원 안내는 1/3에 다시 보내 드려요")]
+sf = "".join(f'<div style="display:flex;gap:22px;align-items:center;padding:26px 0;border-top:{"none" if i == 0 else "2px dashed #EEE8DC"}">'
+             f'<div style="font-size:50px;width:64px;text-align:center;flex:none">{e}</div><div><div style="font-size:33px;font-weight:900">{a}</div>'
+             f'<div style="font-size:24px;color:{SUB};margin-top:5px">{b}</div></div></div>' for i, (e, a, b) in enumerate(safe))
+PAGES[4] = HEAD.format(t="Prep2w01") + title("이제 Cub Class예요 <span class='e'>🐻</span>", "You’re in!", "1월 4일까지는 마음 편히 기다리면 돼요.") + card(sf, pad="8px 32px") + card(
+    f'<div style="font-family:Jua;font-size:40px;line-height:1.35;color:#fff">You’re already one of us.<br><span style="color:#FFE7A3">1월 4일에 만나요!</span></div>', bg="#2F3B2E", pad="30px 36px") + FOOT.format(lab=LAB[4])
 
 # 5 · choosing an English name
 names = ["Jenny", "Amy", "Lucy", "Grace", "Hannah", "Chloe", "Ella", "Sophie", "Mia", "Lily", "Daisy", "Coco", "Sunny", "Kate", "Emma"]
@@ -80,19 +80,11 @@ PAGES[5] = HEAD.format(t="Ready05") + title("영어 이름 정하기", "Pick you
     f'<div style="font-size:24px;color:{SUB};margin-top:8px">좋아하는 것 세 가지만 알려 주세요.</div>', bg="#DCF1DF") + card(
     f'<div style="font-size:24px;line-height:1.5">정한 이름은 <b>1/3(일)까지</b> 이 대화방으로 알려 주세요. 카톡 닉네임도 같은 이름으로!</div>', bg="#FDEFC2") + FOOT.format(lab=LAB[5])
 
-# 6 · the sentences of the prep kit, and the entry homework (P22) due 1/3
-wk = [("1주", "12/21 – 12/24", ["I’m ___.", "I’m from ___.", "I like ___.", "I have ___."]),
-      ("2주", "12/28 – 1/2", ["I eat ___.", "Let’s ___!", "I need to ___.", "Do you ___?", "Can I have ___?", "I want to ___."])]
-pill = lambda t: f'<span style="display:inline-block;background:#fff;border-radius:999px;padding:6px 18px;margin:0 8px 10px 0;font-family:Georgia,serif;font-size:26px;box-shadow:0 3px 10px rgba(60,50,30,.06)">{t}</span>'
-wks = "".join(f'<div style="position:relative"><div style="font-size:24px;font-weight:900;color:{ACC};margin-bottom:10px">{a} <span style="color:{SUB};font-weight:700">{d}</span></div>{"".join(pill(x) for x in xs)}</div>' for a, d, xs in wk)
-PAGES[6] = HEAD.format(t="Prep2w02") + title("2주 동안 미리 만나요", "What the prep kit covers", "첫 주에 쓸 문장들을 입에 붙여 두는 시간이에요.") + wks + card(
-    f'<div style="font-size:26px;font-weight:900">1/3 (일) <span style="color:{ACC}">입학 숙제</span> 딱 두 가지</div>'
-    f'<div style="font-size:24px;line-height:1.6;margin-top:8px">① 영어 이름 정하기<br>② 예습 21장 자기소개로 <b>첫 녹음</b> → 이 대화방으로</div>'
-    f'<div style="font-size:21px;color:{SUB};margin-top:6px">졸업 날, 이 녹음과 나란히 들려 드려요.</div>', bg="#FDEFC2") + FOOT.format(lab=LAB[6])
+# 6 · (prep sentence list dropped, Joy 7 Dec: 벌써부터 너무 많은 정보는 X)
 
-ZOOM = {1: 1.55, 2: 1.2, 3: 1.45, 4: 1.06, 5: 1.25, 6: 1.36}
+ZOOM = {1: 1.55, 2: 1.2, 3: 1.45, 4: 1.25, 5: 1.25, 6: 1.36}
 FILE = {1: ("Ready01", "입학준비_01"), 2: ("Ready02", "입학준비_02"), 3: ("Ready03", "입학준비_03"), 5: ("Ready04", "입학준비_04"),
-        4: ("Prep2w01", "입학준비_05_예습2주"), 6: ("Prep2w02", "입학준비_06_미리만나요")}   # fill the card (Joy dislikes empty space at the bottom); footer stays put
+        4: ("Prep2w01", "입학준비_05_이제CubClass")}   # fill the card (Joy dislikes empty space at the bottom); footer stays put
 import sys
 ONLY = {int(x) for x in sys.argv[1:]}   # e.g. "2" renders page 2 only
 for n, html in PAGES.items():
