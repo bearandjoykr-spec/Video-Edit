@@ -28,7 +28,10 @@ while True:
     shot = 0 if i < HKF else 1
     if i % (2 if shot == 0 else 3) == 0:
         a = cv2.resize(np.frombuffer(a, np.uint8).reshape(H, W), (w, h)); c = cv2.resize(np.frombuffer(c, np.uint8).reshape(H, W, 3), (w, h))
-        free = cv2.erode((a < 30).astype(np.uint8), K(6)) > 0               # clearly background, away from her edge
+        bg = (a < 30).astype(np.uint8)                                     # clearly background, away from her edge, and connected
+        ff = np.pad(1 - bg, 1); cv2.floodFill(ff, np.zeros((h + 4, w + 4), np.uint8), (0, 0), 2)   # to the frame edge (the AI's
+        bg = (ff[1:-1, 1:-1] == 2).astype(np.uint8)                        # mic hole is enclosed, so the mic never becomes "background")
+        free = cv2.erode(bg, K(6)) > 0
         if shot == 1: allj.append(c.copy())
         f = c.astype(np.float32); f[~free] = np.nan; samp[shot].append(f.astype(np.float16))
     i += 1
@@ -48,30 +51,57 @@ sofa_zone = (np.linalg.norm(lab - ref, axis=2) < 24) & (yy > h * .55) & ((xx < w
 print("sofa zone px:", int(sofa_zone.sum()))
 print("plates built:", {k: len(v) for k, v in samp.items()})
 
+# full-resolution plates: B (colour behind her) and where it is known
+PB = {sh: cv2.resize(np.nan_to_num(pl), (W, H)) for sh, pl in plates.items()}
+PK = {sh: cv2.resize((~np.isnan(pl[..., 0])).astype(np.uint8), (W, H), interpolation=cv2.INTER_NEAREST) > 0 for sh, pl in plates.items()}
+if True:
+    SOFA_P = cv2.resize(sofa_plate, (W, H)); SOFA_Z = cv2.resize(sofa_zone.astype(np.uint8), (W, H), interpolation=cv2.INTER_NEAREST) > 0
+
+PREV = None
 def clean(a, c, shot):
-    solid = (a > 128).astype(np.uint8)
-    plate = plates[shot]; ch = cv2.resize(c, (w, h)).astype(np.float32)
-    d = np.sqrt(np.sum((ch - plate) ** 2, axis=2)); d[np.isnan(d)] = 999
-    ah = cv2.resize(a, (w, h))
-    thr = np.where(ah >= 235, 24, 42)                                      # confident pixels: only near-exact plate matches (the static sofa) drop
-    differs = cv2.resize((d > thr).astype(np.uint8), (W, H), interpolation=cv2.INTER_NEAREST)
-    differs = cv2.morphologyEx(differs, cv2.MORPH_OPEN, K(2))
-    m = solid & differs                                                    # 1. sofa / hallway / passers-by out
-    if shot == 1:                                                          # the static sofa (unless her hand is over it)
-        ds = np.linalg.norm(ch - sofa_plate, axis=2)
-        sofa = cv2.resize((sofa_zone & (ds < 30)).astype(np.uint8), (W, H), interpolation=cv2.INTER_NEAREST)
-        m = m & (1 - cv2.dilate(sofa, K(2)))
+    """Soft matte (Joy, 7 Dec: hands moving still showed the hallway; the mic flashed white). The AI's own soft alpha is kept so a
+    blurred moving hand stays a blurred hand, and the hallway colour mixed into those pixels is taken out with the plate:
+    F = (C - (1 - a) * B) / a. The sofa is removed, the dark mic and every dark hole are made solid, only the speaker is kept."""
+    af = a.astype(np.float32) / 255; cf = c.astype(np.float32)
+    global PREV
+    still = np.ones((H, W), bool) if PREV is None else np.abs(cf - PREV).sum(axis=2) < 24
+    PREV = cf
+    if shot == 1:                                                          # the static sofa she sits on (a moving hand is never still)
+        sofa = (SOFA_Z & still & (np.linalg.norm(cf - SOFA_P, axis=2) < 30)).astype(np.uint8)
+        sofa = cv2.morphologyEx(sofa, cv2.MORPH_OPEN, K(6))               # whole sofa areas only, no speckles on a blurred hand
+        af *= 1 - cv2.GaussianBlur(cv2.dilate(sofa, K(2)).astype(np.float32), (0, 0), 1.5)
+    solid = (af > .5).astype(np.uint8)
     v = cv2.cvtColor(c, cv2.COLOR_RGB2HSV)[:, :, 2]
-    dark = ((v < 70) & (cv2.dilate(m, K(18)) > 0) & (differs > 0)).astype(np.uint8)   # 2. the black mic
-    m = cv2.morphologyEx(m | dark, cv2.MORPH_CLOSE, K(5))
-    ff = np.pad(m, 1); cv2.floodFill(ff, np.zeros((H + 4, W + 4), np.uint8), (0, 0), 1)   # from every edge: background cut off by her arm
-    holes = (1 - ff[1:-1, 1:-1]).astype(np.uint8)                                         # at the frame edge is not a hole
-    nh, hl, hs, _ = cv2.connectedComponentsWithStats(holes)
-    small = np.isin(hl, [j for j in range(1, nh) if hs[j, 4] < 7000])                     # mic-sized holes only; a gap between
-    m = m | small.astype(np.uint8)                                                         # her hand and hair stays open
+    dark = ((v < 75) & (cv2.dilate(solid, K(18)) > 0)).astype(np.uint8)  # the black mic (and her dark hair/cardigan)
+    m = cv2.morphologyEx(solid | dark, cv2.MORPH_CLOSE, K(5))
+    ff = np.pad(m, 1); cv2.floodFill(ff, np.zeros((H + 4, W + 4), np.uint8), (0, 0), 1)
+    holes = (1 - ff[1:-1, 1:-1]).astype(np.uint8)
+    nh, hl, hs, _ = cv2.connectedComponentsWithStats(holes); fill = np.zeros_like(holes)
+    for j in range(1, nh):                                                 # holes that are not the empty background (the mic, its
+        if hs[j, 4] >= 30000: continue                                     # fluffy grey edge) are filled; a gap that shows the wall
+        r = hl == j                                                        # between hand and hair matches the plate and stays open
+        kn = PK[shot][r]
+        bgl = kn.mean() > .5 and np.linalg.norm(cf[r][kn[...]] - PB[shot][r][kn], axis=1).mean() < 35
+        if hs[j, 4] < 1500 or not bgl: fill[r] = 1
+    m = m | fill
     n, lab, st, _ = cv2.connectedComponentsWithStats(m)
-    if n > 2: m = (lab == 1 + int(np.argmax(st[1:, 4]))).astype(np.uint8)
-    return cv2.erode(m, K(1)), (dark & (1 - solid))
+    keep = (lab == 1 + int(np.argmax(st[1:, 4]))).astype(np.uint8) if n > 2 else m
+    micfill = ((dark & (1 - solid)) | fill) * cv2.erode(keep, K(15))       # the mic and its fluffy 1-2 px rim (deep inside her shape)
+    micfill = cv2.dilate(micfill, K(4)) * cv2.erode(keep, K(8))
+    af = np.maximum(af, ((dark | fill) * keep | micfill).astype(np.float32)) * (cv2.dilate(keep, K(12)) > 0)
+    # still pixels that look exactly like the empty background (the pillar between thumb and hair, the wall, the sofa) are
+    # see-through; whole areas only, so a blurred hand never turns into dots; the mic stays solid
+    stbg = (still & PK[shot] & (np.linalg.norm(cf - PB[shot], axis=2) < 20)).astype(np.uint8) * keep
+    stbg = cv2.morphologyEx(stbg, cv2.MORPH_OPEN, K(4))
+    nb_, lb_, sb_, _ = cv2.connectedComponentsWithStats(stbg)
+    stbg = np.isin(lb_, [j for j in range(1, nb_) if sb_[j, 4] > 400]) & (micfill == 0) & ((dark | fill) == 0)
+    af[stbg] = 0
+    af[af < .06] = 0
+    # take the hallway colour out of soft (motion-blurred) pixels
+    F = cf.copy(); soft = (af > 0) & (af < .98) & PK[shot]
+    ae = np.maximum(af[soft], .5)[:, None]
+    F[soft] = np.clip((cf[soft] - (1 - ae) * PB[shot][soft]) / ae, 0, 255)
+    return F.astype(np.uint8), af, (dark & (1 - solid))
 
 rgb = subprocess.Popen(rgb_cmd, stdout=subprocess.PIPE); alp = subprocess.Popen(alp_cmd, stdout=subprocess.PIPE)
 enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{W}x{H}", "-r", "30", "-i", "-",
@@ -82,17 +112,16 @@ def read():
     a = alp.stdout.read(W * H); c = rgb.stdout.read(W * H * 3)
     if len(a) < W * H or len(c) < W * H * 3: return None
     a = np.frombuffer(a, np.uint8).reshape(H, W); c = np.frombuffer(c, np.uint8).reshape(H, W, 3)
-    m, mic = clean(a, c, 0 if k < HKF else 1); k += 1; return c, m, mic
+    F, af, mic = clean(a, c, 0 if k < HKF else 1); k += 1; return F, af, mic
 
 buf = [read(), read()]; prev = None; n = 0
 while buf[0] is not None:
-    c, m, mic = buf[0]; nxt = buf[1]
-    f = m.astype(np.float32); zone = cv2.dilate(mic, K(25)) > 0               # 3. steady mic
+    F, af, mic = buf[0]; nxt = buf[1]
+    zone = cv2.dilate(mic, K(25)) > 0                                       # steady mic: solid if solid in a neighbouring frame too
     if zone.any():
-        nb = [x[1].astype(np.float32) for x in (prev, nxt) if x is not None]
-        if nb: f[zone] = np.maximum(f[zone], np.mean([f] + nb, axis=0)[zone] >= .34)
-    alpha = cv2.GaussianBlur((f * 255).astype(np.uint8), (0, 0), 1.0)
-    enc.stdin.write(np.dstack([c, alpha]).tobytes()); n += 1
+        nb = [(x[1] > .5).astype(np.float32) for x in (prev, nxt) if x is not None]
+        if nb: af[zone] = np.maximum(af[zone], (np.mean([(af > .5).astype(np.float32)] + nb, axis=0)[zone] >= .34).astype(np.float32))
+    enc.stdin.write(np.dstack([F, (af * 255).astype(np.uint8)]).tobytes()); n += 1
     prev = buf[0]; buf = [buf[1], read() if buf[1] is not None else None]
 enc.stdin.close(); enc.wait()
 print(n, "frames ->", f"{D}/matte_filled.webm")
