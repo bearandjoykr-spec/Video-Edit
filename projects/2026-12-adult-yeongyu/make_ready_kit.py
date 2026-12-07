@@ -28,8 +28,8 @@ PAGES = {}
 
 # 1 · welcome + timeline to day 1
 tl = [("지금", PINK, "영어 이름 정하기 · 카톡 준비", "준비물은 다음 장에"),
-      ("12/21 (월)", YEL, "예습방 오픈", "저녁 8시마다 예습 카드 한 장 (22장)"),
-      ("12/25 · 1/1", "#B9B0A0", "휴원", "크리스마스, 새해엔 쉬어요"),
+      ("12/21 (월)", YEL, "보너스 예습 2주 시작", "2주 동안 저녁 8시, 예습 카드 22장"),
+      ("12/25 · 1/1", "#B9B0A0", "<span class='e'>🎄</span> Merry Christmas! <span class='e'>🎉</span> Happy New Year!", "이날은 카드 없이 쉬어 가요"),
       ("1/3 (일)", GRN, "입학 숙제 마감", "영어 이름 + “지금 내 영어” 첫 녹음"),
       ("1/4 (월) 7시", BLU, "첫 등원!", "“Good morning, Cub Class!”")]
 rows = "".join(f'<div style="display:flex;gap:22px;align-items:center;padding:14px 0;border-top:{"none" if i == 0 else "2px dashed #EEE8DC"}">'

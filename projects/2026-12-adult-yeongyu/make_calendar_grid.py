@@ -5,8 +5,8 @@ import calendar, datetime as dt
 D = dt.date
 PINK, YEL, GRN, BLU, GREY = "#EF8A92", "#F2B935", "#6CC07A", "#5B97E8", "#A7ADA6"
 EV = {D(2026,12,5): ("접수 시작", "Enrolment opens", PINK), D(2026,12,18): ("얼리버드 마감", "Early-bird", PINK),
-      D(2026,12,21): ("예습방 오픈", "Prep room opens", YEL), D(2026,12,25): ("휴원", "No class", GREY),
-      D(2027,1,1): ("휴원", "No class", GREY), D(2027,1,3): ("최종 마감", "Final deadline", PINK),
+      D(2026,12,21): ("예습방 오픈", "Prep room opens", YEL), D(2026,12,25): ("🎄 쉬어 가요", "Merry Christmas!", GREY),
+      D(2027,1,1): ("🎉 쉬어 가요", "Happy New Year!", GREY), D(2027,1,3): ("최종 마감", "Final deadline", PINK),
       D(2027,1,4): ("개강 🎒", "First day", GRN), **{D(2027,1,d): ("발표회", "Friday show", BLU) for d in (8,15,22)},
       D(2027,1,29): ("졸업 스피치", "Grad speech", BLU), D(2027,1,30): ("졸업 꾸러미", "Grad pack", BLU),
       D(2027,1,31): ("종강", "Course ends", GREY)}
@@ -40,7 +40,7 @@ blocks = "".join(f'<div style="width:62px;height:62px;border-radius:16px;backgro
                  for t, c, r in zip("어른이영유", [PINK, YEL, GRN, BLU, "#B58CE8"], [-5, 4, -3, 5, -4]))
 leg = "".join(f'<div style="display:flex;align-items:center;gap:8px"><div style="width:24px;height:24px;border-radius:7px;background:{c}"></div>'
               f'<div style="font-size:18px;font-weight:700">{k} <span style="color:#7A857A;font-weight:500">{e}</span></div></div>'
-              for c, k, e in [("#FBE1E4", "입학 접수", "Enrolment"), ("#FDEFC2", "예습 기간", "Prep"), ("#DCF1DF", "수업 (월–금)", "Class days"), ("#ECEDEA", "휴원", "No class")])
+              for c, k, e in [("#FBE1E4", "입학 접수", "Enrolment"), ("#FDEFC2", "보너스 예습", "Bonus prep"), ("#DCF1DF", "수업 (월–금)", "Class days"), ("#ECEDEA", "쉬어 가요", "Rest day")])
 html = f"""<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>학사일정 달력</title>
 <style>body{{margin:0}}@font-face{{font-family:'Jua';src:url('../../fonts/Jua-Regular.ttf')}}@font-face{{font-family:'P';font-weight:500;src:url('../../fonts/Pretendard-Bold.woff2')}}@font-face{{font-family:'P';font-weight:700;src:url('../../fonts/Pretendard-ExtraBold.woff2')}}@font-face{{font-family:'P';font-weight:900;src:url('../../fonts/Pretendard-Black.woff2')}}</style></head><body>
 <div style="width:1080px;height:1350px;box-sizing:border-box;background:#FBF7EE;font-family:P,sans-serif;color:#2F3B2E;padding:40px 44px;display:flex;flex-direction:column;gap:4px;word-break:keep-all;position:relative;overflow:hidden">
