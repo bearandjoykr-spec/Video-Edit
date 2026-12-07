@@ -1,4 +1,6 @@
-// 성인 영유 모집 3 — "새해 목표 1번, 영어" (Joy, 7 Dec 2026). Joy asked for the editing of the first 성인 영유 reel (her best: ~40 comments)
+// 성인 영유 모집 3 — "새해 목표 1번, 영어" (Joy, 7 Dec 2026). v2 (Joy: "스타일이 비슷해서 아쉬워, 예능 프로그램처럼"): 어른이영유 blocks
+// as a variety-show logo at the top-left the whole time, outlined 예능 captions (Jua, thick navy stroke), name tags instead of flags,
+// tilted reaction stickers (효과 자막), punchy zoom-ins with a little shake. Original v1 notes: Joy asked for the editing of the first 성인 영유 reel (her best: ~40 comments)
 // in a version that beats it. Kept from reel 1 (projects/2026-12-adult-yeongyu, BRAND.md "★ Proven style"): caption-led Do Hyeon
 // captions with bigger keywords, line 2 appearing when she says it, (aside) lines, label chips, push-ins on emphasis, ONE pull-back onto
 // sky-blue paper, ONE spin (here the hand-over from Mark's hook to Joy), ONE wiggling keyword (어른이), the 어른이영유 toy blocks, her real
@@ -16,11 +18,13 @@ const PAL = ['#F7B7B2', '#F9D98A', '#A9DDF3', '#B3C4F5', '#D5BFF2'];
 const clamp = {extrapolateLeft: 'clamp' as const, extrapolateRight: 'clamp' as const};
 const EMO = "'Apple Color Emoji', 'Noto Color Emoji', sans-serif";
 const HAND = "'Gaegu', 'Apple Color Emoji', sans-serif";
+const JUA = "'Jua', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif";
+const STROKE = (w: number): React.CSSProperties => ({WebkitTextStroke: `${w}px ${INK}`, paintOrder: 'stroke fill', textShadow: `0 ${w * .6}px 0 rgba(20,30,50,.35)`});
 const SHADOW = '0 0 3px rgba(0,0,0,.95), 0 2px 6px rgba(0,0,0,.85), 0 4px 16px rgba(0,0,0,.45)';
 const useFonts = () => {
   const [h] = useState(() => delayRender('fonts'));
   useEffect(() => {
-    Promise.all([new FontFace('Do Hyeon', `url(${staticFile('fonts/DoHyeon-Regular.ttf')})`).load(), new FontFace('Gaegu', `url(${staticFile('fonts/Gaegu-Bold.ttf')})`).load(), new FontFace('Black Han Sans', `url(${staticFile('fonts/BlackHanSans-Regular.ttf')})`).load(),
+    Promise.all([new FontFace('Do Hyeon', `url(${staticFile('fonts/DoHyeon-Regular.ttf')})`).load(), new FontFace('Gaegu', `url(${staticFile('fonts/Gaegu-Bold.ttf')})`).load(), new FontFace('Jua', `url(${staticFile('fonts/Jua-Regular.ttf')})`).load(), new FontFace('Black Han Sans', `url(${staticFile('fonts/BlackHanSans-Regular.ttf')})`).load(),
       new FontFace('Noto Color Emoji', `url(${staticFile('fonts/Yq6P-KqIXTD0t4D9z1ESnKM3-HpFab4.ttf')})`).load()])
       .then((fs) => { fs.forEach((x) => document.fonts.add(x)); continueRender(h); }).catch(() => continueRender(h));
   }, [h]);
@@ -30,28 +34,28 @@ type Card = {src: string; crop?: [number, number, number, number]};
 const PH = (n: number): Card => ({src: `adult2/kakao${n}.png`, crop: [232, 182, 616, 1076]});
 const K6L: Card = {src: 'adult2/kakao6.png', crop: [62, 182, 456, 940]}, K6R: Card = {src: 'adult2/kakao6.png', crop: [552, 182, 456, 940]};
 const PG = (n: string): Card => ({src: `adult/pages/${n}.png`});
-type Sty = {aside?: string; chip?: [string, string]; cam?: 'in' | 'out'; card?: Card[]; mark?: boolean};
+type Sty = {aside?: string; chip?: [string, string]; cam?: 'in' | 'out'; card?: Card[]; mark?: boolean; react?: [string, string]};
 // one per caption in adult3.json (0 = Mark's hook)
 const S: Sty[] = [
   {},
   {cam: 'out'},                                                              // 새해 목표 1번, 영어 — the one pull-back, goal note
-  {cam: 'in'},                                                               // 2027년엔 꼭 함께
+  {cam: 'in', react: ['혼자 말고 같이! 🤝', PINKT]},                           // 2027년엔 꼭 함께
   {chip: ['🚌 첫 등원', YEL]},                                                // 새해 첫 월요일 … 성인 영유 1기 — date + bus
   {aside: '(1월 4일 ~ 1월 29일)'},                                            // 4주 동안 … 어른이들 — blocks, wiggle
-  {chip: ['⏱️ 평일 30분', YEL], aside: '(주말은 쉬어요!)', cam: 'in'},
+  {chip: ['⏱️ 평일 30분', YEL], react: ['주말은 쉬어요 😌', SKYT], cam: 'in'},
   {chip: ['☀️ 07:00 등원', YEL], card: [PH(1)], mark: true},
   {chip: ['🌙 저녁 숙제', SKYT], card: [PH(4)]},
-  {chip: ['🎤 금요일 발표회', YEL], aside: '(영상 or 녹음 · 얼굴 안 나와도 OK)', card: [K6L]},
-  {chip: ['🎧 토요일 · 주 1회', SKYT], aside: '(매일 X · 한 주 배운 걸 모아서!)', card: [K6R], mark: true, cam: 'in'},
+  {chip: ['🎤 금요일 발표회', YEL], react: ['얼굴 안 나와도 OK 🙆', PINKT], card: [K6L]},
+  {chip: ['🎧 토요일 · 주 1회', SKYT], aside: '(매일 X · 한 주 배운 걸 모아서!)', card: [K6R], cam: 'in'},
   {chip: ['💬 댓글', YEL], card: [PG('Guide01')], cam: 'in'},
-  {chip: ['🚌 1기 모집 중', PINKT]},
+  {chip: ['🚌 1기 모집 중', PINKT], react: ['서둘러요! 🏃‍♀️', YEL], cam: 'in'},
   {chip: ['📤 공유', SKYT]},
   {},
 ];
 
 const Line: React.FC<{text: string; size: number; t: number}> = ({text, size, t}) => {
   const parts = text.split(/(\[[^\]]+\]|\{[^}]+\}|<[^>]+>)/).filter(Boolean);
-  return <div style={{whiteSpace: 'nowrap'}}>{parts.map((p, i) => p.startsWith('<')   // wiggles like a worm (reel 1's 영어만)
+  return <div style={{whiteSpace: 'nowrap', ...STROKE(Math.max(8, size * .17))}}>{parts.map((p, i) => p.startsWith('<')   // wiggles like a worm (reel 1's 영어만)
     ? <span key={i} style={{color: YEL, fontSize: size * 1.3, display: 'inline-block'}}>{Array.from(p.slice(1, -1)).map((ch, j) =>
         <span key={j} style={{display: 'inline-block', transform: `translateY(${Math.sin(t * 9 - j * 1.1) * 10}px) rotate(${Math.cos(t * 9 - j * 1.1) * 8}deg)`}}>{ch}</span>)}</span>
     : p.startsWith('[') || p.startsWith('{')
@@ -64,6 +68,18 @@ const Flag: React.FC<{flag: string; name: string; x: number; y: number; k: numbe
     <div style={{fontFamily: EMO, fontSize: 110, lineHeight: 1}}>{flag}</div>
     <div style={{fontFamily: HEAD, fontStyle: 'italic', fontSize: 50, color: WHITE, textShadow: SHADOW, marginTop: 4}}>{name}</div></div>;
 
+const NameTag: React.FC<{flag: string; name: string; role: string; k: number}> = ({flag, name, role, k}) =>
+  <div style={{position: 'absolute', left: 70, top: 420, display: 'flex', alignItems: 'stretch', borderRadius: 18, overflow: 'hidden', boxShadow: '0 10px 22px rgba(0,0,0,.3)',
+    transform: `translateX(${(1 - k) * -520}px)`}}>
+    <div style={{background: NAVY, color: '#fff', fontFamily: JUA, fontSize: 44, padding: '10px 22px', display: 'flex', alignItems: 'center', gap: 10}}><span style={{fontFamily: EMO}}>{flag}</span>{name}</div>
+    <div style={{background: '#fff', color: NAVY, fontFamily: JUA, fontSize: 34, padding: '10px 22px', display: 'flex', alignItems: 'center'}}>{role}</div></div>;
+// 예능 logo: the 어른이영유 blocks at the top-left
+const Logo: React.FC<{t: number; sp: (s: number, d?: number, st?: number) => number; bounce: number}> = ({t, sp, bounce}) =>
+  <div style={{position: 'absolute', left: 64, top: 300, display: 'flex', gap: 6}}>
+    {Array.from('어른이영유').map((ch, i) => { const k = sp(.15 + .07 * i, 9, 220); const b = Math.max(0, Math.sin((t - bounce) * 14 - i * .7)) * (t > bounce && t < bounce + 1.2 ? 26 : 0);
+      return <div key={i} style={{width: 72, height: 72, borderRadius: 14, background: PAL[i], display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: HEAD, fontSize: 48,
+        color: '#fff', textShadow: '0 2px 4px rgba(0,0,0,.25)', boxShadow: '0 6px 12px rgba(0,0,0,.25)', marginLeft: i === 3 ? 12 : 0,
+        transform: `translateY(${(1 - k) * -160 - b}px) rotate(${[-6, 4, -3, 5, -4][i] * k}deg)`}}>{ch}</div>; })}</div>;
 const CardView: React.FC<{c: Card; k: number}> = ({c, k}) => {
   const W = 300; const style: React.CSSProperties = {position: 'absolute', right: 80, bottom: 800, width: W, borderRadius: 26, overflow: 'hidden', border: '5px solid #fff',
     boxShadow: '0 18px 36px rgba(0,0,0,.4)', background: '#fff', transform: `translateY(${(1 - k) * 140}px) rotate(${3 * k}deg) scale(${.85 + .15 * k})`, opacity: Math.min(1, k * 1.5),
@@ -84,10 +100,12 @@ export const AdultRecruit3: React.FC = () => {
   const ease = Easing.inOut(Easing.cubic); const HK = plan.hook;
   const C = (i: number) => caps[i];
   // camera: push-ins, the one pull-back (line 1), the one spin (Mark → Joy)
-  let zoom = 1, pull = 0;
+  let zoom = 1, pull = 0, shakeX = 0;
   caps.forEach((c, i) => { const cm = S[i]?.cam; if (!cm) return; const a = Math.min(.45, (c.e - c.s) / 3);
     const k = interpolate(t, [c.s, c.s + a, c.e - a, c.e], [0, 1, 1, 0], {...clamp, easing: ease});
-    if (cm === 'in') zoom = Math.max(zoom, 1 + .12 * k); else pull = Math.max(pull, k); });
+    if (cm === 'in') { const punch = interpolate(t, [c.s, c.s + .12], [0, 1], {...clamp, easing: Easing.out(Easing.back(2))});
+      const hold = interpolate(t, [c.e - .25, c.e], [1, 0], clamp); const shake = t > c.s && t < c.s + .35 ? Math.sin(t * 90) * 6 * (1 - (t - c.s) / .35) : 0;
+      zoom = Math.max(zoom, 1 + .14 * punch * hold); shakeX = shake || shakeX; } else pull = Math.max(pull, k); });
   const spinP = interpolate(t, [HK - .32, HK + .32], [0, 1], {...clamp, easing: ease}); const spinning = spinP > 0 && spinP < 1;
   pull = Math.max(pull, spinning ? Math.sin(spinP * Math.PI) * .9 : 0);
   const scaleOut = 1 - .2 * pull;
@@ -101,7 +119,7 @@ export const AdultRecruit3: React.FC = () => {
   return (
     <AbsoluteFill style={{background: SKY, overflow: 'hidden'}}>
       <AbsoluteFill style={{backgroundImage: `url(${staticFile('paper/tex-mulberry.png')})`, backgroundSize: '700px', mixBlendMode: 'soft-light', opacity: .9}} />
-      <AbsoluteFill style={{transform: `scale(${scaleOut * zoom}) rotate(${spinP * 360}deg)`, transformOrigin: '50% 42%', borderRadius: 34 * pull, overflow: 'hidden',
+      <AbsoluteFill style={{transform: `translateX(${shakeX}px) scale(${scaleOut * zoom}) rotate(${spinP * 360}deg)`, transformOrigin: '50% 42%', borderRadius: 34 * pull, overflow: 'hidden',
         boxShadow: pull > .01 ? `0 30px 60px rgba(0,0,0,${.3 * pull})` : undefined}}>
         <OffthreadVideo src={staticFile('adult3/main.mp4')} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
       </AbsoluteFill>
@@ -109,10 +127,10 @@ export const AdultRecruit3: React.FC = () => {
       {/* hook: Mark says "Welcome to 영유!" */}
       {t < HK && (() => { const k = sp(.1, 11, 200), kc = sp(.05, 10, 220), kb = interpolate(t, [.5, 1.7], [0, 1], {...clamp, easing: Easing.out(Easing.cubic)});
         return <>
-          <Flag flag="🇬🇧" name="Mark T" x={200} y={360} k={sp(.2, 10, 200)} t={t} ph={0} />
+          <NameTag flag="🇬🇧" name="Mark쌤" role="영국인 선생님" k={sp(.3, 14, 200)} />
           <div style={{position: 'absolute', left: 90, right: 90, top: 1060, textAlign: 'center'}}>
             <span style={{display: 'inline-block', fontFamily: CAP, fontSize: 46, color: INK, background: PINKT, padding: '2px 18px', transform: `scale(${kc})`}}>2027 성인 영유 1기 모집</span>
-            <div style={{fontFamily: HEAD, fontSize: 98, lineHeight: 1.1, whiteSpace: 'nowrap', color: WHITE, textShadow: SHADOW, marginTop: 18, transform: `scale(${.8 + .2 * k})`, opacity: Math.min(1, k * 1.6)}}>
+            <div style={{fontFamily: JUA, fontSize: 104, lineHeight: 1.1, whiteSpace: 'nowrap', color: WHITE, ...STROKE(16), marginTop: 18, transform: `scale(${.8 + .2 * k})`, opacity: Math.min(1, k * 1.6)}}>
               Welcome to <span style={{color: YEL}}>영유!</span></div>
           </div>
           <Bus x={-220 + kb * 640} y={1330} t={t} size={110} /></>; })()}
@@ -136,15 +154,18 @@ export const AdultRecruit3: React.FC = () => {
               2027. 1. 4 <span style={{color: '#7FB8E6'}}>(월)</span></span></div>
           <Bus x={-220 + kb * 680} y={1000} t={t} /></>; })()}
 
-      {/* 어른이영유 blocks on "어른이들을 찾고 있어요" */}
-      {on(4) && <div style={{position: 'absolute', top: 880, left: 0, right: 0, display: 'flex', justifyContent: 'center', gap: 14}}>
-        {Array.from('어른이영유').map((ch, i) => { const k = sp((C(4).l2 ?? C(4).s) + .05 + .08 * i, 9, 220);
-          return <div key={i} style={{width: 150, height: 150, borderRadius: 24, background: PAL[i], display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: HEAD, fontSize: 104,
-            color: '#fff', textShadow: '0 3px 6px rgba(0,0,0,.25)', boxShadow: '0 12px 24px rgba(0,0,0,.3)', marginLeft: i === 3 ? 26 : 0,
-            transform: `translateY(${(1 - k) * -220 + Math.sin(t * 2 + i) * 3}px) rotate(${[-6, 4, -3, 5, -4][i] * k}deg)`}}>{ch}</div>; })}</div>}
-
       {/* Mark where his voice / feedback is mentioned */}
-      {sty?.mark && cap && <Flag flag="🇬🇧" name="Mark T" x={190} y={420} k={sp(cap.s + .1, 10, 200)} t={t} ph={0} />}
+      {sty?.mark && cap && <NameTag flag="🇬🇧" name="Mark쌤" role="원어민 발음" k={sp(cap.s + .1, 14, 200)} />}
+      {t >= HK + .35 && t < C(2).e && <NameTag flag="🇰🇷" name="Joy쌤" role="영유 강사 출신 담임" k={sp(HK + .35, 14, 200) * interpolate(t, [C(2).e - .3, C(2).e], [1, 0], clamp)} />}
+
+      {/* 예능 reaction sticker (효과 자막) */}
+      {sty?.react && cap && (() => { const k = sp(cap.s + .45, 8, 240);
+        return <div style={{position: 'absolute', right: 70, top: 430, transform: `rotate(${6 * k}deg) scale(${k})`, transformOrigin: '100% 0'}}>
+          <span style={{display: 'inline-block', background: sty.react[1], borderRadius: 22, padding: '10px 24px', fontFamily: JUA, fontSize: 46, color: INK, border: `4px solid ${INK}`,
+            boxShadow: `0 6px 0 ${INK}`}}>{sty.react[0]}</span></div>; })()}
+
+      {/* the 예능 logo */}
+      {t > .1 && <Logo t={t} sp={sp} bounce={C(4).l2 ?? C(4).s} />}
 
       {/* 저요 bubbles on the comment CTA */}
       {on(10) && ['저요 🙋', '저요!! 🙌', '저요 ❤️', '저요🔥'].map((c, i) => { const at = C(10).s + .3 + i * .3; if (t < at) return null; const k = sp(at, 13, 220);
@@ -174,13 +195,13 @@ export const AdultRecruit3: React.FC = () => {
         const avail = 1080 - 180;
         const units = (l: string) => { let u = 0; l.split(/(\[[^\]]+\]|\{[^}]+\}|<[^>]+>)/).filter(Boolean).forEach((p) => { const w = Array.from(p.replace(/[[\]{}<>]/g, '')).reduce((n, ch) => n + (/[ㄱ-힝]/.test(ch) ? 1 : .55), 0); u += /^[[{<]/.test(p) ? w * 1.3 : w; }); return u; };
         const fit = avail / (Math.max(...lines.map(units)) * .86);
-        const size = Math.min(ci === 1 ? 74 : 62, fit); const k = sp(cap.s, 16, 260);
+        const size = Math.min(ci === 1 ? 76 : 64, fit * .95); const k = sp(cap.s, 16, 260);
         const h = lines.length * size * 1.5 + (sty.aside ? 52 : 0) + (sty.chip ? 74 : 0);
-        return <div key={cap.s} style={{position: 'absolute', left: 90, right: 90, top: Math.max(1110, 1450 - h), textAlign: 'center', fontFamily: CAP,
-          letterSpacing: -1.5, textShadow: SHADOW, opacity: Math.min(1, k * 1.6), transform: `translateY(${(1 - k) * 8}px)`}}>
-          {sty.chip && <div style={{marginBottom: 14}}><span style={{display: 'inline-block', fontFamily: CAP, fontSize: 44, color: INK, background: sty.chip[1], padding: '2px 16px',
+        return <div key={cap.s} style={{position: 'absolute', left: 90, right: 90, top: Math.max(1110, 1450 - h), textAlign: 'center', fontFamily: JUA,
+          letterSpacing: -1, opacity: Math.min(1, k * 1.6), transform: `translateY(${(1 - k) * 8}px)`}}>
+          {sty.chip && <div style={{marginBottom: 16}}><span style={{display: 'inline-block', fontFamily: JUA, fontSize: 42, color: INK, background: sty.chip[1], padding: '4px 20px', borderRadius: 999, border: `4px solid ${INK}`,
             textShadow: 'none', whiteSpace: 'nowrap', transform: `scale(${sp(cap.s, 10, 240)})`}}>{sty.chip[0]}</span></div>}
-          {sty.aside && <div style={{fontFamily: HAND, fontSize: Math.min(48, size * .9), letterSpacing: -3, color: SKYT, marginBottom: 4, whiteSpace: 'nowrap'}}>{sty.aside}</div>}
+          {sty.aside && <div style={{fontFamily: HAND, fontSize: Math.min(50, size * .9), letterSpacing: -3, color: SKYT, marginBottom: 4, whiteSpace: 'nowrap', ...STROKE(8)}}>{sty.aside}</div>}
           {lines.map((l, i) => { const show = i === 0 || !cap.l2 || t >= cap.l2; const lk = i > 0 && cap.l2 ? sp(cap.l2, 14, 260) : 1;
             return <div key={i} style={{fontSize: size, lineHeight: 1.22, visibility: show ? 'visible' : 'hidden', opacity: Math.min(1, lk * 1.6), transform: `translateY(${(1 - lk) * 10}px)`}}>
               <Line text={l} size={size} t={t} /></div>; })}
