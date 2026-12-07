@@ -127,8 +127,8 @@ export const AdultRecruit3: React.FC = () => {
       <AbsoluteFill style={{transform: `translateX(${shakeX}px) scale(${scaleOut * zoom}) rotate(${spinP * 360}deg)`, transformOrigin: '50% 42%', borderRadius: 34 * pull, overflow: 'hidden',
         boxShadow: pull > .01 ? `0 30px 60px rgba(0,0,0,${.3 * pull})` : undefined}}>
         {/* Joy, 7 Dec: 진짜 유치원 느낌 — drawn classroom behind the cut-out, the yellow bus from '노란 버스' on (a soft blur keeps her in front) */}
-        <AbsoluteFill style={{filter: 'blur(2px)', transform: 'scale(1.03)'}}><Classroom /></AbsoluteFill>
-        <AbsoluteFill style={{filter: 'blur(2px)', transform: `scale(1.03) translateX(${interpolate(t, [C(11).s - .3, C(11).s + .15], [1100, 0], {...clamp, easing: Easing.out(Easing.cubic)})}px)`}}><BusStop t={t} /></AbsoluteFill>
+        <AbsoluteFill style={{filter: 'blur(4px)', transform: 'scale(1.03)'}}><Classroom /></AbsoluteFill>
+        <AbsoluteFill style={{filter: 'blur(4px)', transform: `scale(1.03) translateX(${interpolate(t, [C(11).s - .3, C(11).s + .15], [1100, 0], {...clamp, easing: Easing.out(Easing.cubic)})}px)`}}><BusStop t={t} /></AbsoluteFill>
         {MATTE && <Audio src={staticFile('adult3/main.mp4')} />}
         <AbsoluteFill>{MATTE ? <OffthreadVideo src={staticFile('adult3/matte_filled.webm')} transparent muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
           : <OffthreadVideo src={staticFile('adult3/main.mp4')} style={{width: '100%', height: '100%', objectFit: 'cover'}} />}</AbsoluteFill>
@@ -137,7 +137,6 @@ export const AdultRecruit3: React.FC = () => {
       {/* hook: Mark says "Welcome to 영유!" */}
       {t < HK && (() => { const k = sp(.1, 11, 200), kc = sp(.05, 10, 220), kb = interpolate(t, [.5, 1.7], [0, 1], {...clamp, easing: Easing.out(Easing.cubic)});
         return <>
-          <NameTag flag="🇬🇧" name="Mark쌤" role="영국인 선생님" k={sp(.3, 14, 200)} />
           <div style={{position: 'absolute', left: 90, right: 90, top: 1060, textAlign: 'center'}}>
             <span style={{display: 'inline-block', fontFamily: CAP, fontSize: 46, color: INK, background: PINKT, padding: '2px 18px', transform: `scale(${kc})`}}>2027 성인 영유 1기 모집</span>
             <div style={{fontFamily: JUA, fontSize: 104, lineHeight: 1.1, whiteSpace: 'nowrap', color: WHITE, ...STROKE(16), marginTop: 18, transform: `scale(${.8 + .2 * k})`, opacity: Math.min(1, k * 1.6)}}>
@@ -156,17 +155,12 @@ export const AdultRecruit3: React.FC = () => {
             <span>1. 영어</span></div>
           <div style={{fontSize: 38, color: '#8A8F98', marginTop: 8}}>2. 운동… 3. 저축…</div></div>; })()}
 
-      {/* 1/4 date + the yellow bus on "새해 첫 월요일" */}
+      {/* (Joy, 7 Dec: logo badge, name tags and the 2027. 1. 4 date removed — '정신 사나워') the yellow bus on "새해 첫 월요일" */}
       {on(3) && (() => { const k = sp(C(3).s + .35, 11, 200), kb = interpolate(t, [C(3).s, C(3).s + 1.1], [0, 1], {...clamp, easing: Easing.out(Easing.cubic)});
         return <>
-          <div style={{position: 'absolute', left: 0, right: 0, top: 380, textAlign: 'center', transform: `scale(${k})`}}>
-            <span style={{display: 'inline-block', background: '#fff', borderRadius: 28, padding: '14px 40px', fontFamily: HEAD, fontSize: 76, color: NAVY, boxShadow: '0 14px 30px rgba(0,0,0,.3)'}}>
-              2027. 1. 4 <span style={{color: '#7FB8E6'}}>(월)</span></span></div>
           <Bus x={-220 + kb * 680} y={1000} t={t} /></>; })()}
 
       {/* Mark where his voice / feedback is mentioned */}
-      {sty?.mark && cap && <NameTag flag="🇬🇧" name="Mark쌤" role="원어민 발음" k={sp(cap.s + .1, 14, 200)} />}
-      {t >= HK + .35 && t < C(2).e && <NameTag flag="🇰🇷" name="Joy쌤" role="영유 강사 출신 담임" k={sp(HK + .35, 14, 200) * interpolate(t, [C(2).e - .3, C(2).e], [1, 0], clamp)} />}
 
       {/* 예능 reaction sticker (효과 자막) */}
       {sty?.react && cap && (() => { const k = sp(cap.s + .45, 8, 240);
@@ -175,7 +169,6 @@ export const AdultRecruit3: React.FC = () => {
             boxShadow: `0 6px 0 ${INK}`}}>{sty.react[0]}</span></div>; })()}
 
       {/* the 예능 logo */}
-      {t > .1 && <Logo t={t} sp={sp} bounce={C(4).l2 ?? C(4).s} />}
 
       {/* 저요 bubbles on the comment CTA */}
       {on(10) && ['저요 🙋', '저요!! 🙌', '저요 ❤️', '저요🔥'].map((c, i) => { const at = C(10).s + .3 + i * .3; if (t < at) return null; const k = sp(at, 13, 220);
