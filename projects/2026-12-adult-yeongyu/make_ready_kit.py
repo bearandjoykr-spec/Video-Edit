@@ -40,9 +40,9 @@ cal = bar_cal(D(2026, 12, 21), 3,
               tint={D(2026, 12, 25): "#F3F1EC", D(2027, 1, 1): "#F3F1EC", D(2027, 1, 4): "#EAF2FC"})
 cal += f'<div style="font-size:24px;font-weight:900;color:{BV};margin-top:-8px;padding-left:8px"><span class="e">🎧</span> 토요일엔 Joy쌤·Mark쌤 음성 피드백이 나가요</div>'
 PAGES[1] = HEAD.format(t="Ready01") + title("Cub Class에 오신 걸<br>환영해요! <span class='e'>🐻</span>", "Welcome to Cub Class, 1st intake") + card(
-    f'<div style="font-size:26px;line-height:1.65">입학을 진심으로 축하해요 <span class="e">🎉</span><br>1월 4일 첫 등원까지, 한눈에 보여 드릴게요.<br>'
+    f'<div style="font-size:26px;line-height:1.65">입학을 진심으로 축하해요 <span class="e">🎉</span><br>1월 4일 첫 등원까지 필요한 것만 담았어요.<br>'
     f'우리 같이 <b style="color:{ACC}">Keep going!</b></div>'
-    f'<div style="font-family:Jua;font-size:26px;color:{ACC};margin-top:14px;text-align:right">— Joy T <span class="e">🇰🇷</span> &amp; Mark T <span class="e">🇬🇧</span></div>') + cal + card(
+    f'<div style="font-family:Jua;font-size:26px;color:{ACC};margin-top:14px;text-align:right">— Joy T <span class="e">🇰🇷</span> &amp; Mark T <span class="e">🇬🇧</span></div>') + card(
     f'<div style="font-size:24px;line-height:1.6"><span class="e">🔗</span> 예습방 링크는 <b>12/21 전에</b> 이 대화방으로 보내 드려요.<br>'
     f'<span class="e">💬</span> 궁금한 건 언제든 여기에 편하게 물어보세요.</div>', bg="#FDEFC2") + FOOT.format(lab=LAB[1])
 
@@ -105,7 +105,7 @@ PAGES[6] = HEAD.format(t="Ready06") + title("첫 주엔 이걸 배워요", "Week
     f'“Hello! I’m Jenny. I’m from Seoul. I like coffee. I have two kids. Nice to meet you!”</div>', bg="#DCF1DF") + card(
     f'<div style="font-size:25px;line-height:1.5"><span class="e">🎧</span> 첫 주 숙제와 발표는 <b>1/9(토)</b>에 Joy쌤·Mark쌤이 음성으로 피드백해 드려요.</div>', bg="#FDEFC2") + FOOT.format(lab=LAB[6])
 
-ZOOM = {1: 1.0, 2: 1.2, 3: 1.45, 4: 1.18, 5: 1.25, 6: 1.18}
+ZOOM = {1: 1.55, 2: 1.2, 3: 1.45, 4: 1.18, 5: 1.25, 6: 1.18}
 FILE = {1: ("Ready01", "입학준비_01"), 2: ("Ready02", "입학준비_02"), 3: ("Ready03", "입학준비_03"), 5: ("Ready04", "입학준비_04"),
         4: ("First01", "첫등원_1_숙제보내는법"), 6: ("First02", "첫등원_2_첫주")}   # fill the card (Joy dislikes empty space at the bottom); footer stays put
 import sys
