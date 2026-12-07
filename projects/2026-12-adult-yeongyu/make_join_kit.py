@@ -57,18 +57,19 @@ qa = "".join(f'''<div style="display:flex;gap:16px;padding:21px 24px;border-radi
 html = HEAD.format(t="자주 묻는 질문", pad="50px 60px", gap=14) + title("자주 묻는 질문", "FAQ · Before you join") + qa + \
     '<div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto"><div style="font-size:19px;font-weight:700;color:#5A6659">더 궁금한 건 DM으로, 한국어로 편하게 물어보세요 💌</div><div style="font-family:Jua;font-size:24px;color:#2F7D47">Bear &amp; Joy</div></div>' + FOOT
 open(OUT + "FAQ.html", "w").write(html)
-# 3 · Welcome card
+# 3 · Welcome card (Joy, 7 Dec: the 1기 classroom is called "Cub Class" 🐻 — Cub → Bear when the intermediate opens)
 name, seat = (sys.argv[1], int(sys.argv[2])) if len(sys.argv) > 2 else ("Jenny", 7)
 html = HEAD.format(t="입학 확정", pad="60px 64px", gap=0) + f'''
 <div style="display:flex;justify-content:center;gap:8px;position:relative">{blocks(64)}</div>
 <div style="text-align:center;margin-top:56px;font-family:Jua;font-size:46px;color:#E0605F">🎉 입학 확정 🎉</div>
 <div style="text-align:center;font-size:24px;font-weight:700;color:#2F7D47">You're in! Welcome to the first intake</div>
 <div style="text-align:center;margin-top:30px;font-family:Jua;font-size:190px;line-height:1">{name}</div>
-<div style="text-align:center;margin-top:16px;font-size:34px;font-weight:900">1기 <span style="color:#E0605F">{seat}번</span> 자리 <span style="font-size:24px;color:#2F7D47">· Seat {seat}</span></div>
-<div style="margin-top:70px">{bus(seat)}</div>
-<div style="display:flex;justify-content:center;gap:16px;margin-top:84px">
+<div style="text-align:center;margin-top:22px"><span style="display:inline-block;background:#F6E3C6;border-radius:999px;padding:8px 26px;font-family:Jua;font-size:40px;color:#6B4A2B">🐻 Cub Class</span></div>
+<div style="text-align:center;margin-top:14px;font-size:34px;font-weight:900">1기 <span style="color:#E0605F">{seat}번</span> 자리 <span style="font-size:24px;color:#2F7D47">· Seat {seat}</span></div>
+<div style="margin-top:44px">{bus(seat)}</div>
+<div style="display:flex;justify-content:center;gap:16px;margin-top:64px">
 <div style="border-radius:20px;background:#FDEFC2;padding:14px 26px;text-align:center"><div style="font-family:Jua;font-size:32px">12.21 (월)</div><div style="font-size:19px;font-weight:700">예습방 오픈 · Prep room</div></div>
 <div style="border-radius:20px;background:#DCF1DF;padding:14px 26px;text-align:center"><div style="font-family:Jua;font-size:32px">1.4 (월)</div><div style="font-size:19px;font-weight:700">개강 · First day</div></div></div>
-<div style="text-align:center;margin-top:auto;font-family:Jua;font-size:28px;color:#2F7D47">See you on the bus! — Mark &amp; Joy</div>''' + FOOT
+<div style="text-align:center;margin-top:auto;font-family:Jua;font-size:28px;color:#2F7D47">See you on the bus, Cub Class! — Mark &amp; Joy</div>''' + FOOT
 open(OUT + f"Welcome_{seat}.html", "w").write(html)
 print("ok", name, seat)
