@@ -78,13 +78,15 @@ PAGES[4] = HEAD.format(t="Ready04") + title("숙제는 이렇게 보내요", "Ho
     f'<div><b style="color:{ACC}">막히면?</b><br>모르는 단어는 한국어로 OK. “I like 떡볶이!”</div></div>', bg="#DCF1DF") + FOOT.format(lab=LAB[4])
 
 # 5 · choosing an English name
-names = ["Jenny", "Amy", "Lucy", "Grace", "Hannah", "Chloe", "Ella", "Sophie", "Mia", "Lily", "Daisy", "Coco", "Sunny", "Kate", "Emma", "Olivia"]
+names = ["Jenny", "Amy", "Lucy", "Grace", "Hannah", "Chloe", "Ella", "Sophie", "Mia", "Lily", "Daisy", "Coco", "Sunny", "Kate", "Emma"]
 nm = "".join(f'<span style="display:inline-block;background:#fff;border-radius:999px;padding:8px 22px;margin:0 10px 12px 0;font-family:Georgia,serif;font-size:28px;box-shadow:0 3px 10px rgba(60,50,30,.06)">{n}</span>' for n in names)
 tips = [("부르기 쉽게", "한두 음절이면 마크쌤도 나도 편해요"), ("좋아하는 것에서", "Sunny, Coco, Daisy처럼 나다운 이름도 좋아요"),
         ("한글 이름 그대로도 OK", "Minji, Jiwoo… 내 이름이 제일 익숙하다면"), ("불렸을 때 기분 좋은 이름", "“Good morning, ___!” 하고 소리 내 보세요")]
 tp = "".join(f'<div style="padding:12px 0;border-top:{"none" if i == 0 else "2px dashed #EEE8DC"}"><div style="font-size:28px;font-weight:900">{a}</div><div style="font-size:22px;color:{SUB};margin-top:3px">{b}</div></div>' for i, (a, b) in enumerate(tips))
-PAGES[5] = HEAD.format(t="Ready05") + title("영어 이름 정하기", "Pick your English name", "영어 이름이 생기면, 영어가 조금 더 내 것 같아져요.") + card(tp, pad="10px 30px") + (
-    f'<div style="position:relative"><div style="font-size:22px;font-weight:900;color:{ACC};margin-bottom:12px">고민되면 여기서 골라도 돼요</div>{nm}</div>') + card(
+PAGES[5] = HEAD.format(t="Ready05") + title("영어 이름 정하기", "Pick your English name", "영어 이름이 생기면, 영어가 조금 더 내 것 같아져요.") + (   # Joy: tips list was 투머치
+    f'<div style="position:relative"><div style="font-size:24px;font-weight:900;color:{ACC};margin-bottom:14px">이런 이름은 어때요?</div>{nm}</div>') + card(
+    f'<div style="font-size:30px;font-weight:900;line-height:1.4">그래도 고민되면? <span style="color:{ACC}">Mark쌤이 지어 드려요</span> <span class="e">🇬🇧</span></div>'
+    f'<div style="font-size:24px;color:{SUB};margin-top:8px">좋아하는 것 세 가지만 알려 주세요.</div>', bg="#DCF1DF") + card(
     f'<div style="font-size:24px;line-height:1.5">정한 이름은 <b>1/3(일)까지</b> 이 대화방으로 알려 주세요. 카톡 닉네임도 같은 이름으로!</div>', bg="#FDEFC2") + FOOT.format(lab=LAB[5])
 
 # 6 · week 1 preview
@@ -98,7 +100,7 @@ PAGES[6] = HEAD.format(t="Ready06") + title("첫 주엔 이걸 배워요", "Week
     f'“Hello! I’m Jenny. I’m from Seoul. I like coffee. I have two kids. Nice to meet you!”</div>', bg="#DCF1DF") + card(
     f'<div style="font-size:25px;line-height:1.5"><span class="e">🎧</span> 첫 주 숙제와 발표는 <b>1/9(토)</b>에 Joy쌤·Mark쌤이 음성으로 피드백해 드려요.</div>', bg="#FDEFC2") + FOOT.format(lab=LAB[6])
 
-ZOOM = {1: 1.0, 2: 1.2, 3: 1.45, 4: 1.18, 5: 1.1, 6: 1.18}
+ZOOM = {1: 1.0, 2: 1.2, 3: 1.45, 4: 1.18, 5: 1.42, 6: 1.18}
 FILE = {1: ("Ready01", "입학준비_01"), 2: ("Ready02", "입학준비_02"), 3: ("Ready03", "입학준비_03"), 5: ("Ready04", "입학준비_04"),
         4: ("First01", "첫등원_1_숙제보내는법"), 6: ("First02", "첫등원_2_첫주")}   # fill the card (Joy dislikes empty space at the bottom); footer stays put
 import sys
