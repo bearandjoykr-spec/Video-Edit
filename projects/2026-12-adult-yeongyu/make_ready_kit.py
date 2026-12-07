@@ -33,12 +33,12 @@ from bar_calendar import bar_cal
 D = dt.date
 BY, BG, BP, BB, BV, BGR = "#E0A21C", "#3FA05A", "#E0707C", "#4A86D8", "#9A72D6", "#8A938A"
 cal = bar_cal(D(2026, 12, 21), 3,
-              [(D(2026, 12, 21), D(2027, 1, 3), "보너스 예습 2주 · 저녁 8시 예습 카드", BY, 0), (D(2027, 1, 4), D(2027, 1, 8), "첫 주 수업", BG, 0)],
+              [(D(2026, 12, 21), D(2027, 1, 1), "보너스 예습 2주 · 저녁 8시 예습 카드", BY, 0), (D(2027, 1, 4), D(2027, 1, 8), "첫 주 수업", BG, 0)],
               {D(2026, 12, 21): [("예습방 오픈", BY)], D(2026, 12, 25): [("🎄 쉬어 가요", BGR)], D(2027, 1, 1): [("🎉 쉬어 가요", BGR)],
-               D(2027, 1, 3): [("입학 숙제", BP), ("마감", BP)], D(2027, 1, 4): [("첫 등원!", BB), ("아침 7시", BB)], D(2027, 1, 8): [("발표회", BB)],
-               D(2027, 1, 9): [("🎧 첫 피드백", BV)]},
-              row_h=138, num=27, bar_h=32, bar_font=19, mark_font=17,
+               D(2027, 1, 4): [("첫 등원! 아침 7시", BB)], D(2027, 1, 8): [("발표회", BB)]},
+              row_h=124, num=30, bar_h=36, bar_font=21, mark_font=20, days=5, label_once=True,
               tint={D(2026, 12, 25): "#F3F1EC", D(2027, 1, 1): "#F3F1EC", D(2027, 1, 4): "#EAF2FC"})
+cal += f'<div style="font-size:24px;font-weight:900;color:{BV};margin-top:-8px;padding-left:8px"><span class="e">🎧</span> 토요일엔 Joy쌤·Mark쌤 음성 피드백이 나가요</div>'
 PAGES[1] = HEAD.format(t="Ready01") + title("Cub Class에 오신 걸<br>환영해요! <span class='e'>🐻</span>", "Welcome to Cub Class, 1st intake") + card(
     f'<div style="font-size:26px;line-height:1.65">입학을 진심으로 축하해요 <span class="e">🎉</span><br>1월 4일 첫 등원까지, 한눈에 보여 드릴게요.<br>'
     f'우리 같이 <b style="color:{ACC}">Keep going!</b></div>'
