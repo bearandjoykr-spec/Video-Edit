@@ -89,17 +89,22 @@ def clean(a, c, shot):
     micfill = ((dark & (1 - solid)) | fill) * cv2.erode(keep, K(15))       # the mic and its fluffy 1-2 px rim (deep inside her shape)
     micfill = cv2.dilate(micfill, K(4)) * cv2.erode(keep, K(8))
     af = np.maximum(af, ((dark | fill) * keep | micfill).astype(np.float32)) * (cv2.dilate(keep, K(12)) > 0)
-    # still pixels that look exactly like the empty background (the pillar between thumb and hair, the wall, the sofa) are
-    # see-through; whole areas only, so a blurred hand never turns into dots; the mic stays solid
-    stbg = (still & PK[shot] & (np.linalg.norm(cf - PB[shot], axis=2) < 20)).astype(np.uint8) * keep
-    stbg = cv2.morphologyEx(stbg, cv2.MORPH_OPEN, K(4))
-    nb_, lb_, sb_, _ = cv2.connectedComponentsWithStats(stbg)
-    stbg = np.isin(lb_, [j for j in range(1, nb_) if sb_[j, 4] > 400]) & (micfill == 0) & ((dark | fill) == 0)
-    af[stbg] = 0
+    # difference matte (Joy, 7 Dec, 3rd time: '손 움직일 때 배경 보여', '사람 지나가는 것도 보여'). The camera never moves, so wherever the
+    # empty hallway is known, a pixel is "her" only as much as it differs from it: a blurred hand stays, the hallway, pillar and
+    # wall mixed into it go. Only a 20 px band round the AI's shape is considered, so people further away never show; the mic stays.
+    known = PK[shot]
+    d = cv2.GaussianBlur(np.linalg.norm(cf - PB[shot], axis=2), (0, 0), 1.5)
+    da = cv2.medianBlur((np.clip((d - 28) / 35, 0, 1) * 255).astype(np.uint8), 5).astype(np.float32) / 255
+    zone = cv2.dilate(keep, K(20)) > 0
+    af = np.where(known, da * zone, af)
+    af = np.maximum(af, ((dark | fill) * keep | micfill).astype(np.float32))
+    n2, l2, s2, _ = cv2.connectedComponentsWithStats((af > .5).astype(np.uint8))
+    if n2 > 2: af *= cv2.dilate((l2 == 1 + int(np.argmax(s2[1:, 4]))).astype(np.uint8), K(6)) > 0   # stray blobs (a passer-by) out
+    af = np.maximum(cv2.erode(af, K(1)), ((dark | fill) * keep | micfill).astype(np.float32))   # no white rim round her hair
     af[af < .06] = 0
     # take the hallway colour out of soft (motion-blurred) pixels
     F = cf.copy(); soft = (af > 0) & (af < .98) & PK[shot]
-    ae = np.maximum(af[soft], .5)[:, None]
+    ae = np.maximum(af[soft], .4)[:, None]
     F[soft] = np.clip((cf[soft] - (1 - ae) * PB[shot][soft]) / ae, 0, 255)
     return F.astype(np.uint8), af, (dark & (1 - solid))
 
