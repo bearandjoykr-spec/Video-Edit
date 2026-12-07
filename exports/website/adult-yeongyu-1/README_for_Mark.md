@@ -11,6 +11,8 @@ Full curriculum and admissions guide (online, public): https://claude.ai/artifac
 | `3_신청/` | How to join in 4 steps, FAQ | "How to join" / FAQ section |
 | `curriculum-2-levels.html` | 4-week curriculum in two versions, 기본 (beginner) on top and 도전 (harder) below; paste it as one block (cards go 4 → 2 → 1 across on smaller screens) | "Curriculum" section |
 | `커리큘럼_2버전.png`, `커리큘럼_기본.png`, `커리큘럼_도전.png` | The same as images (2000 px wide) | if pasting HTML is not possible |
+| `curriculum-clear.html` | Replaces the vague "4주 동안 이게 다 들어 있어요" list: what you get with numbers (20 morning voice notes, 16 class videos, 16 homework checks, 4 Friday shows, 4 Saturday voice feedbacks…), the day hour by hour, and the 20-day table; paste as one block | "What's included" + "Curriculum" |
+| `4주_구성.png`, `하루_흐름.png`, `20일_커리큘럼.png` | The same three blocks as images | if pasting HTML is not possible |
 | `4_릴스/` | The recruitment reel (47 s, 1080×1920), cover, Korean subtitles, Instagram caption | Hero video or embed |
 
 ## Key facts (KO / EN)
@@ -28,6 +30,10 @@ Full curriculum and admissions guide (online, public): https://claude.ai/artifac
 - 정원 · Seats: 12 (한 명 한 명 챙기기 위해). Do not mention other classes or class counts.
 - 수강료 · Fee: the admissions guide shows 99,000원; in promo posts we only say "하루 커피 한 잔 값". Payment via 페이앱 (link in the guide, page 12).
 - 신청 · How to join: comment "저요" on the reel or DM @thebearandjoy → we send the admissions guide.
+
+## Please fix on the current site
+- "매일 아침 마크쌤 굿모닝 음성" / "매일 수업 영상" → Mark's voice notes are **Mon–Fri** and class videos **Mon–Thu** (not "매일").
+- "굿나잇 리스닝이랑 한 줄 일기" → the diary is **(선택)** optional.
 
 ## Still to decide (Joy and Mark) before publishing
 - Refund policy (the FAQ image has a draft: full refund before the start; within week 1, the remaining days).
