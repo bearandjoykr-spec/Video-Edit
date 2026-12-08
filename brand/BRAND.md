@@ -235,3 +235,11 @@ Joy: about 40 comments and the best views in a long while. **Remember this editi
 - Her real material (curriculum pages) pops up bottom-right on the lines it explains.
 - A clear comment CTA ("댓글에 '저요'") with a reward (입학 안내서), and the full goodbye wave at the end.
 - Light SFX (pops, whooshes, chimes), no music (Joy adds her own).
+
+## 2027 새해영어 🐑 read-along reel (Joy, 8 Dec 2026) — `projects/2027-01-newyear-english/`
+- Format: Joy opens, Mark reads a short script per level (초급 / 중급) on a white read-along card (English in Patrick Hand, small Korean in Gaegu under each line, the sentence he is saying highlighted); Joy closes with a comment CTA. Real footage, no background swap.
+- **Programme title as an app-style icon top-right** (Joy: not over our heads): cream rounded square, navy rounded type "2027 / 새해 / 영어", yellow sparkle and arc, small BEAR & JOY.
+- Captions in the ★ proven 성인 영유 reel-1 style (Do Hyeon, mint keywords, label chips, push-ins, one pull-back, one spin, one wiggle) — Joy asked for it again.
+- (aside) lines in a pastel colour of their own (pink #FFC9E4), not the keyword mint, in a 굴림-like rounded gothic (Gowun Dodum; Gulim itself is not on the Mac).
+- When something is promised ("대본 보내드릴게요"), show it: the scripts peek out of an envelope like letters (the locked level blurred), so viewers feel they get something.
+- Captions follow what is said on camera (comment keyword '고급', as spoken).

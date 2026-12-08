@@ -1,0 +1,111 @@
+{
+ "fps": 30,
+ "duration": 45.833,
+ "frames": 1375,
+ "mark": 9.18,
+ "joy2": 36.7,
+ "caps": [
+  {
+   "s": 0,
+   "text": "잠깐 잠깐! ✋",
+   "e": 1.33
+  },
+  {
+   "s": 1.35,
+   "text": "2027년 [영어 목표],",
+   "e": 3.1
+  },
+  {
+   "s": 3.12,
+   "text": "영국인 {마크}랑\n영어로 말해볼까요?",
+   "l2": 3.78,
+   "e": 5.48
+  },
+  {
+   "s": 5.5,
+   "text": "오늘은 [초급·중급] 버전으로\n준비했어요!",
+   "aside": "(듣고 따라 말하며 영어 말하기를 연습해요!)",
+   "l2": 7.8,
+   "e": 9.16
+  },
+  {
+   "s": 9.34,
+   "text": "Let's start with the {beginner}\nand {intermediate} versions.",
+   "en": true,
+   "who": "Mark T 🇬🇧",
+   "l2": 11.26,
+   "e": 12.98
+  },
+  {
+   "s": 36.9,
+   "text": "[고급 버전]도\n받아보고 싶다면",
+   "who": "Joy T 🇰🇷",
+   "l2": 37.65,
+   "e": 38.5
+  },
+  {
+   "s": 38.52,
+   "text": "댓글에 [‘고급’]이라고\n남겨주세요 💬",
+   "l2": 40.04,
+   "e": 41.7
+  },
+  {
+   "s": 41.72,
+   "text": "{대본} 보내드릴게요!",
+   "e": 42.86
+  },
+  {
+   "s": 42.88,
+   "text": "그럼 안녕! 👋",
+   "e": 45.833
+  }
+ ],
+ "levels": [
+  {
+   "s": 13.0,
+   "name": "Beginner",
+   "ko": "초급",
+   "sents": [
+    {
+     "s": 14.4,
+     "en": "In 2027, I want to speak English.",
+     "ko": "2027년에는 영어로 말하고 싶어요."
+    },
+    {
+     "s": 17.73,
+     "en": "I will practise every day.",
+     "ko": "매일 연습할 거예요."
+    },
+    {
+     "s": 20.13,
+     "en": "I will make mistakes, but I will keep going.",
+     "ko": "실수하더라도 계속할 거예요."
+    }
+   ],
+   "e": 23.71
+  },
+  {
+   "s": 23.73,
+   "name": "Intermediate",
+   "ko": "중급",
+   "sents": [
+    {
+     "s": 25.07,
+     "en": "One of my goals for 2027 is to speak English with more confidence.",
+     "ko": "2027년 목표 중 하나는 영어를 더 자신 있게 말하는 거예요."
+    },
+    {
+     "s": 30.33,
+     "en": "I'll practise a little every day, even when I'm busy.",
+     "ko": "바쁘더라도 매일 조금씩 연습할 거예요."
+    },
+    {
+     "s": 33.83,
+     "en": "I know mistakes are part of learning.",
+     "ko": "실수도 배움의 일부라는 걸 알아요."
+    }
+   ],
+   "e": 36.68
+  }
+ ]
+}
