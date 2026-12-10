@@ -13,7 +13,7 @@ items = [(c["s"], c["e"], clean(c["text"])) for c in p["intro"] + p["outro"]]
 for i, it in enumerate(p["items"]):
     items.append((it["s"], it["a"] - .02, f'{i + 1}. ' + it["q"].replace("\n", " ") + f'\n“{it["koOld"]}” 대신,'))
     items.append((it["a"], it["e"], f'{it["old"]} → {it["new"]}\n“{it["koNew"]}”'))
-x = p["extra"]; items.append((x["s"], x["e"], "Oh, and one more thing! " + clean(x["text2"]).replace("\n", " ") + "\n" + x["ko"].strip("()")))
+x = p["extra"]; items.append((x["s"], x["e"], "아, 그리고 하나 더!\n" + x["ko"].strip("()")))
 items.sort()
 open(sys.argv[1], "w").write("\n".join("%d\n%s --> %s\n%s\n" % (i + 1, ts(s), ts(e), x) for i, (s, e, x) in enumerate(items)))
 PY

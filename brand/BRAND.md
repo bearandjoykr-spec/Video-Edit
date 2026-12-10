@@ -249,3 +249,4 @@ Joy: about 40 comments and the best views in a long while. **Remember this editi
 - No "대신" caption: when Joy says 대신, a **red bar strikes through the old phrase** on the card.
 - Programme icon a little smaller (72%); it moves to the corner away from faces (top-left in the Q&A shot, where Mark's head is top-right).
 - The promised freebie (one-page sheet of the 10 phrases) peeks in on the 'Cheers!' CTA, most lines blurred.
+- Mark's longer English remarks (not the taught phrases): Korean caption only, with wide side margins (Joy, 10 Dec: English + Korean was too wide and would be cropped on Instagram).

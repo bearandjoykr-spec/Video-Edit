@@ -75,21 +75,21 @@ export const Phrases27: React.FC = () => {
 
       {/* Mark's answer on his chest; it stays a moment into the next question */}
       {items.map((it, i) => { const end = i + 1 < items.length ? it.e + 1.1 : it.e; if (t < it.a || t >= end) return null;
-        const k = sp(it.a, 11, 230); const out = interpolate(t, [end - .25, end], [1, 0], clamp); const size = fitSize([it.new], 580, 84);
-        return <div key={i} style={{position: 'absolute', left: 400, right: 90, top: 830, textAlign: 'center', fontFamily: CAP, letterSpacing: -1, textShadow: SHADOW, opacity: Math.min(1, k * 1.6) * out}}>
+        const k = sp(it.a, 11, 230); const out = interpolate(t, [end - .25, end], [1, 0], clamp); const size = fitSize([it.new], 540, 84);
+        return <div key={i} style={{position: 'absolute', left: 400, right: 120, top: 830, textAlign: 'center', fontFamily: CAP, letterSpacing: -1, textShadow: SHADOW, opacity: Math.min(1, k * 1.6) * out}}>
           <div style={{fontFamily: PAT, fontSize: 52, color: GREY, letterSpacing: 0}}><span style={{textDecoration: 'line-through', textDecorationThickness: 4, textDecorationColor: '#FF8FA3'}}>{it.old}</span> →</div>
           <div style={{fontSize: size, lineHeight: 1.1, color: MINT, transform: `scale(${.7 + .3 * k})`}}>{it.new}</div>
           <div style={{fontFamily: DODUM, fontSize: 40, color: ASIDE, WebkitTextStroke: `1px ${ASIDE}`, marginTop: 6}}>“{it.koNew}”</div>
         </div>; })}
 
-      {/* Mark's one more thing */}
-      {t >= ex.s && t < ex.e && (() => { const k = sp(ex.s, 14, 240), k2 = sp(ex.l2, 14, 240); const l2 = ex.text2.split('\n'); const size = fitSize(l2, 700, 52);
-        return <div style={{position: 'absolute', left: 290, right: 90, top: 820, textAlign: 'center', fontFamily: CAP, letterSpacing: -.5, textShadow: SHADOW}}>
-          <div style={{marginBottom: 8, opacity: Math.min(1, k * 1.6)}}><Chip text="Mark T 🇬🇧" col={MINT} k={k} size={40} /></div>
-          <div style={{fontSize: 60, color: WHITE, opacity: Math.min(1, k * 1.6)}}>Oh, and <span style={{color: MINT}}>one more thing!</span></div>
-          <div style={{opacity: Math.min(1, k2 * 1.6), visibility: t >= ex.l2 ? 'visible' : 'hidden'}}>
-            {l2.map((l, j) => <div key={j} style={{fontSize: size, lineHeight: 1.2}}><Line text={l} size={size} /></div>)}
-            <div style={{fontFamily: DODUM, fontSize: 34, color: ASIDE, WebkitTextStroke: `1px ${ASIDE}`, marginTop: 6, whiteSpace: 'nowrap'}}>{ex.ko}</div></div>
+      {/* Mark's one more thing — Korean only (Joy, 10 Dec: English lines out, more margin so Instagram never crops it) */}
+      {t >= ex.s && t < ex.e && (() => { const k = sp(ex.s, 14, 240), k2 = sp(ex.l2, 14, 240); const L1 = '아, 그리고 [하나 더!]', L2 = ['[중급 버스]가 새로 생겼어요,', '웹사이트에서 확인해 보세요!'];
+        const size = fitSize([L1, ...L2], 700, 58);
+        return <div style={{position: 'absolute', left: 190, right: 190, top: 820, textAlign: 'center', fontFamily: CAP, letterSpacing: -1.5, textShadow: SHADOW}}>
+          <div style={{marginBottom: 10, opacity: Math.min(1, k * 1.6)}}><Chip text="Mark T 🇬🇧" col={MINT} k={k} size={40} /></div>
+          <div style={{fontSize: size, lineHeight: 1.22, opacity: Math.min(1, k * 1.6)}}><Line text={L1} size={size} /></div>
+          <div style={{opacity: Math.min(1, k2 * 1.6), visibility: t >= ex.l2 ? 'visible' : 'hidden', transform: `translateY(${(1 - k2) * 10}px)`}}>
+            {L2.map((l, j) => <div key={j} style={{fontSize: size, lineHeight: 1.22}}><Line text={l} size={size} /></div>)}</div>
         </div>; })()}
 
       {/* the one-page sheet of today's 10 phrases peeks in on the CTA */}
