@@ -32,8 +32,7 @@ PAGES[1] = HEAD.format(t="Ready01") + title("Cub Class에 오신 걸<br>환영�
     f'<div style="font-size:26px;line-height:1.65">입학을 진심으로 축하해요 <span class="e">🎉</span><br>1월 4일 첫 등원까지 필요한 것만 담았어요.<br>'
     f'우리 같이 <b style="color:{ACC}">Keep going!</b></div>'
     f'<div style="font-family:Jua;font-size:26px;color:{ACC};margin-top:14px;text-align:right">— Joy T <span class="e">🇰🇷</span> &amp; Mark T <span class="e">🇬🇧</span></div>') + card(
-    f'<div style="font-size:24px;line-height:1.6"><span class="e">🔗</span> 예습방 링크는 <b>12/21 전에</b> 이 대화방으로 보내 드려요.<br>'
-    f'<span class="e">💬</span> 궁금한 건 언제든 여기에 편하게 물어보세요.</div>', bg="#FDEFC2") + FOOT.format(lab=LAB[1])
+    f'<div style="font-size:24px;line-height:1.6"><span class="e">💬</span> 궁금한 건 언제든 여기에 편하게 물어보세요.</div>', bg="#FDEFC2") + FOOT.format(lab=LAB[1])
 
 # 2 · checklist
 ck = [("영어 이름 정하기", "1/3(일)까지 · 고르는 법은 4장에", True), ("카톡 닉네임은 영어 이름으로", "이름을 정하면 바로 바꿔 주세요", True),
