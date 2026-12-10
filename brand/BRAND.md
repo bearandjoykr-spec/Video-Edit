@@ -243,3 +243,9 @@ Joy: about 40 comments and the best views in a long while. **Remember this editi
 - (aside) lines in a pastel colour of their own (pink #FFC9E4), not the keyword mint, in a 굴림-like rounded gothic (Gowun Dodum; Gulim itself is not on the Mac).
 - When something is promised ("대본 보내드릴게요"), show it: the scripts peek out of an envelope like letters (the locked level blurred), so viewers feel they get something.
 - Captions follow what is said on camera (comment keyword '고급', as spoken).
+
+## 새해릴스 2: phrase swaps Q&A (Joy, 10 Dec 2026) — `projects/2027-01-newyear-phrases/`
+- Over-the-shoulder Q&A: Joy asks (Mark looks down), Mark answers. While Joy asks, her question sits on a **white rounded card that covers Mark's whole face** (text alone over his face looked awkward). While Mark answers, his phrase sits on his chest: ~~old~~ → **new** in mint, Korean pronunciation in pastel pink below.
+- No "대신" caption: when Joy says 대신, a **red bar strikes through the old phrase** on the card.
+- Programme icon a little smaller (72%); it moves to the corner away from faces (top-left in the Q&A shot, where Mark's head is top-right).
+- The promised freebie (one-page sheet of the 10 phrases) peeks in on the 'Cheers!' CTA, most lines blurred.

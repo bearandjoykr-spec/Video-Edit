@@ -51,8 +51,8 @@ const Line: React.FC<{text: string; size: number; t: number}> = ({text, size, t}
 };
 
 // programme icon, after Joy's mock-up (8 Dec)
-const Icon: React.FC<{k: number; t: number}> = ({k, t}) => { const W = 240; const fat: React.CSSProperties = {WebkitTextStroke: `2.5px ${NAVY}`};
-  return <div style={{position: 'absolute', right: 90, top: 300, width: W, height: W, transform: `scale(${k}) rotate(${3 * Math.sin(t * 1.6)}deg)`, transformOrigin: '50% 50%'}}>
+export const Icon: React.FC<{k: number; t: number; sz?: number; left?: boolean}> = ({k, t, sz = 1, left = false}) => { const W = 240; const fat: React.CSSProperties = {WebkitTextStroke: `2.5px ${NAVY}`};
+  return <div style={{position: 'absolute', [left ? 'left' : 'right']: 90, top: 300, width: W, height: W, transform: `scale(${k * sz}) rotate(${3 * Math.sin(t * 1.6)}deg)`, transformOrigin: sz === 1 ? '50% 50%' : left ? '0 0' : '100% 0'}}>
     <div style={{position: 'absolute', inset: 0, background: CREAM, borderRadius: 58, boxShadow: '0 12px 26px rgba(0,0,0,.32), inset 0 -4px 0 rgba(0,0,0,.05)'}} />
     <svg width={W} height={W} viewBox="0 0 240 240" style={{position: 'absolute', inset: 0}}>
       {[[-40, 8], [0, 0], [40, 8]].map(([a], i) => { const r = (a - 90) * Math.PI / 180, tw = .75 + .25 * Math.sin(t * 6 + i);

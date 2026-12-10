@@ -1,0 +1,115 @@
+// 새해릴스 2 — "늘 쓰던 영어 표현, 이렇게 바꿔보세요!" (Joy, 10 Dec 2026) — projects/2027-01-newyear-phrases. Real footage.
+// Same look as 2027 새해영어 (NewYear27): the programme icon (Joy: a little smaller), reel-1 captions (Do Hyeon, mint keywords, chips),
+// pastel-pink Gowun Dodum for small lines. Joy's rule for this one: while Joy asks (Mark is looking down) her question covers Mark's
+// face; while Mark answers, his phrase sits on his chest. The icon is top-right in Joy's shots and top-left in the over-the-shoulder
+// shot, where Mark's head is top-right. On the 'Cheers!' CTA the one-page sheet of the 10 phrases peeks in (show the freebie).
+// All text in y 300–1450, 90 px side margins.
+import React, {useEffect, useState} from 'react';
+import {AbsoluteFill, Easing, OffthreadVideo, continueRender, delayRender, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import plan from './phrases27.json';
+import {Icon} from './NewYear27';
+
+const EMO = "'Apple Color Emoji', 'Noto Color Emoji', sans-serif";
+const CAP = `'Do Hyeon', ${EMO}`, DODUM = `'Gowun Dodum', ${EMO}`, PAT = `'Patrick Hand', 'Gaegu', ${EMO}`;
+const MINT = '#C8F5C4', PINK = '#F8C8E6', ASIDE = '#FFC9E4', WHITE = '#FFFFFF', NAVY = '#13234F', INK = '#1E2A3A', GREY = '#D5DCE4';
+const SHADOW = '0 0 3px rgba(0,0,0,.95), 0 2px 6px rgba(0,0,0,.85), 0 4px 16px rgba(0,0,0,.45)';
+const clamp = {extrapolateLeft: 'clamp' as const, extrapolateRight: 'clamp' as const};
+const useFonts = () => {
+  const [h] = useState(() => delayRender('fonts'));
+  useEffect(() => {
+    Promise.all([['Do Hyeon', 'DoHyeon-Regular.ttf'], ['Gowun Dodum', 'GowunDodum-Regular.ttf'], ['Jua', 'Jua-Regular.ttf'], ['Patrick Hand', 'PatrickHand.ttf'], ['Gaegu', 'Gaegu-Bold.ttf'],
+      ['Noto Color Emoji', 'Yq6P-KqIXTD0t4D9z1ESnKM3-HpFab4.ttf']].map(([n, f]) => new FontFace(n, `url(${staticFile('fonts/' + f)})`).load())
+      .concat(new FontFace('Pretendard', `url(${staticFile('fonts/Pretendard-ExtraBold.woff2')})`, {weight: '800'}).load()))
+      .then((fs) => { fs.forEach((x) => document.fonts.add(x)); continueRender(h); }).catch(() => continueRender(h));
+  }, [h]);
+};
+type Cap = {s: number; e: number; text: string};
+type Item = {s: number; l2: number; x: number; a: number; e: number; q: string; koOld: string; old: string; new: string; koNew: string};
+
+const units = (l: string) => { let u = 0; l.split(/(\[[^\]]+\])/).filter(Boolean).forEach((p) => {
+  const w = Array.from(p.replace(/[[\]]/g, '')).reduce((n, ch) => n + (/[ㄱ-힝]/.test(ch) ? 1 : .5), 0); u += p.startsWith('[') ? w * 1.3 : w; }); return u; };
+const fitSize = (lines: string[], width: number, max: number) => Math.min(max, width / (Math.max(...lines.map(units)) * .86));
+const Line: React.FC<{text: string; size: number}> = ({text, size}) =>
+  <div style={{whiteSpace: 'nowrap'}}>{text.split(/(\[[^\]]+\])/).filter(Boolean).map((p, i) => p.startsWith('[')
+    ? <span key={i} style={{color: MINT, fontSize: size * 1.3}}>{p.slice(1, -1)}</span> : <span key={i} style={{color: WHITE}}>{p}</span>)}</div>;
+const Chip: React.FC<{text: string; col: string; k: number; size?: number}> = ({text, col, k, size = 42}) =>
+  <span style={{display: 'inline-block', fontFamily: CAP, fontSize: size, color: '#1E2A22', background: col, padding: '2px 16px', textShadow: 'none', transform: `scale(${k})`}}>{text}</span>;
+
+const SHEET = [["It's okay.", 'No worries!'], ["I'll pay.", "It's on me!"], ["I'm very hungry.", "I'm starving!"], ['Yes.', 'Sounds good!'], ['No, thank you.', "I'm alright, thanks!"]];
+
+export const Phrases27: React.FC = () => {
+  useFonts();
+  const frame = useCurrentFrame(); const {fps} = useVideoConfig(); const t = frame / fps;
+  const sp = (s: number, d = 12, st = 200) => spring({frame: Math.round((t - s) * fps), fps, config: {damping: d, stiffness: st, mass: .6}});
+  const items = plan.items as Item[]; const ex = plan.extra; const shot2 = t >= plan.shot2 && t < plan.shot3;
+  const low = [...(plan.intro as Cap[]), ...(plan.outro as Cap[])].find((c) => t >= c.s && t < c.e);
+  // a gentle push-in on each of Mark's answers (reel-1 camera, restrained)
+  let zoom = 1;
+  items.forEach((it) => { zoom = Math.max(zoom, 1 + .06 * interpolate(t, [it.a, it.a + .3, it.e - .25, it.e], [0, 1, 1, 0], {...clamp, easing: Easing.inOut(Easing.cubic)})); });
+
+  return (
+    <AbsoluteFill style={{background: '#000', overflow: 'hidden'}}>
+      <AbsoluteFill style={{transform: `scale(${zoom})`, transformOrigin: '78% 30%'}}>
+        <OffthreadVideo src={staticFile('phrases27/main.mp4')} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+      </AbsoluteFill>
+
+      {/* programme icon, 72% of last reel's; it moves to the other corner with the shot (pops in again on the cut) */}
+      <Icon key={shot2 ? 'l' : 'r'} left={shot2} sz={.72} k={sp(shot2 ? plan.shot2 : t < plan.shot2 ? .15 : plan.shot3, 10, 180)} t={t} />
+
+      {/* Joy's question on a card that covers Mark's whole face (Joy, 10 Dec: text alone over his face looked awkward); his head stays in
+          x 630–905, y 290–640 for all five questions */}
+      {items.map((it, i) => { if (t < it.s - .05 || t >= it.a + .15) return null; const k = sp(it.s - .05, 13, 230); const lk = sp(it.l2, 14, 260);
+        const out = interpolate(t, [it.a - .05, it.a + .15], [1, 0], {...clamp, easing: Easing.in(Easing.cubic)});
+        const q = it.q.split('\n'); const size = fitSize(q, 440, 56), size2 = fitSize([`“${it.koOld}”`], 440, 60); const xk = interpolate(t, [it.x, it.x + .2], [0, 1], {...clamp, easing: Easing.out(Easing.cubic)});
+        return <div key={i} style={{position: 'absolute', left: 470, right: 90, top: 300, height: 390, background: '#FFFDF7', borderRadius: 30, boxShadow: '0 16px 34px rgba(0,0,0,.35)',
+          display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', textAlign: 'center', fontFamily: CAP, letterSpacing: -1.5, color: NAVY,
+          transform: `scale(${(.6 + .4 * k) * (.85 + .15 * out)}) rotate(${-1.5 * k}deg)`, opacity: Math.min(1, k * 1.6) * out}}>
+          <div style={{marginBottom: 14}}><Chip text={`${i + 1} / 5`} col={MINT} k={sp(it.s + .05, 10, 240)} /></div>
+          {q.map((l, j) => <div key={j} style={{fontSize: size, lineHeight: 1.18, whiteSpace: 'nowrap'}}>{l}</div>)}
+          <div style={{fontSize: size2, lineHeight: 1.3, marginTop: 8, whiteSpace: 'nowrap', visibility: t >= it.l2 ? 'visible' : 'hidden', opacity: Math.min(1, lk * 1.6),
+            transform: `translateY(${(1 - lk) * 10}px)`}}>
+            {/* Joy, 10 Dec: no '대신' line; when she says 대신 a red bar strikes the old phrase through the middle */}
+            <span style={{position: 'relative', display: 'inline-block'}}>“<span style={{color: '#D9568A'}}>{it.koOld}</span>”
+              <span style={{position: 'absolute', left: -6, top: '52%', height: 8, marginTop: -4, width: `calc(${xk * 100}% + 12px)`, background: '#E5383B', borderRadius: 4}} /></span></div>
+        </div>; })}
+
+      {/* Mark's answer on his chest; it stays a moment into the next question */}
+      {items.map((it, i) => { const end = i + 1 < items.length ? it.e + 1.1 : it.e; if (t < it.a || t >= end) return null;
+        const k = sp(it.a, 11, 230); const out = interpolate(t, [end - .25, end], [1, 0], clamp); const size = fitSize([it.new], 580, 84);
+        return <div key={i} style={{position: 'absolute', left: 400, right: 90, top: 830, textAlign: 'center', fontFamily: CAP, letterSpacing: -1, textShadow: SHADOW, opacity: Math.min(1, k * 1.6) * out}}>
+          <div style={{fontFamily: PAT, fontSize: 52, color: GREY, letterSpacing: 0}}><span style={{textDecoration: 'line-through', textDecorationThickness: 4, textDecorationColor: '#FF8FA3'}}>{it.old}</span> →</div>
+          <div style={{fontSize: size, lineHeight: 1.1, color: MINT, transform: `scale(${.7 + .3 * k})`}}>{it.new}</div>
+          <div style={{fontFamily: DODUM, fontSize: 40, color: ASIDE, WebkitTextStroke: `1px ${ASIDE}`, marginTop: 6}}>“{it.koNew}”</div>
+        </div>; })}
+
+      {/* Mark's one more thing */}
+      {t >= ex.s && t < ex.e && (() => { const k = sp(ex.s, 14, 240), k2 = sp(ex.l2, 14, 240); const l2 = ex.text2.split('\n'); const size = fitSize(l2, 700, 52);
+        return <div style={{position: 'absolute', left: 290, right: 90, top: 820, textAlign: 'center', fontFamily: CAP, letterSpacing: -.5, textShadow: SHADOW}}>
+          <div style={{marginBottom: 8, opacity: Math.min(1, k * 1.6)}}><Chip text="Mark T 🇬🇧" col={MINT} k={k} size={40} /></div>
+          <div style={{fontSize: 60, color: WHITE, opacity: Math.min(1, k * 1.6)}}>Oh, and <span style={{color: MINT}}>one more thing!</span></div>
+          <div style={{opacity: Math.min(1, k2 * 1.6), visibility: t >= ex.l2 ? 'visible' : 'hidden'}}>
+            {l2.map((l, j) => <div key={j} style={{fontSize: size, lineHeight: 1.2}}><Line text={l} size={size} /></div>)}
+            <div style={{fontFamily: DODUM, fontSize: 34, color: ASIDE, WebkitTextStroke: `1px ${ASIDE}`, marginTop: 6, whiteSpace: 'nowrap'}}>{ex.ko}</div></div>
+        </div>; })()}
+
+      {/* the one-page sheet of today's 10 phrases peeks in on the CTA */}
+      {t >= plan.shot3 && (() => { const k = sp(plan.shot3 + .2, 12, 170);
+        return <div style={{position: 'absolute', left: 640, top: 640, width: 350, background: '#FFFDF7', borderRadius: 18, padding: '18px 20px 20px', boxSizing: 'border-box',
+          boxShadow: '0 18px 36px rgba(0,0,0,.4)', transform: `translateX(${(1 - k) * 420}px) rotate(${5 * k}deg)`, transformOrigin: '50% 100%'}}>
+          <div style={{fontFamily: CAP, fontSize: 36, color: NAVY, lineHeight: 1.1}}>새해 영어 표현 <span style={{color: '#E07A9B'}}>10</span> ✨</div>
+          <div style={{height: 3, background: MINT, margin: '8px 0 10px'}} />
+          {SHEET.map(([o, n], j) => <div key={j} style={{fontFamily: PAT, fontSize: 24, lineHeight: 1.3, color: INK, filter: j >= 2 ? `blur(${j === 2 ? 2 : 3.5}px)` : undefined, marginBottom: 6}}>
+            <span style={{color: '#8A96A5'}}>{o}</span> → <b style={{fontWeight: 400, background: j < 2 ? MINT : 'transparent', padding: '0 4px'}}>{n}</b></div>)}
+          <div style={{fontFamily: CAP, fontSize: 26, color: '#8A96A5', marginTop: 4}}>💬 댓글에 ‘Cheers!’</div>
+        </div>; })()}
+
+      {/* Joy's own lines (intro, CTA): lower third */}
+      {low && (() => { const lines = low.text.split('\n'); const size = fitSize(lines, 900, 66); const k = sp(low.s, 16, 260);
+        return <div key={low.s} style={{position: 'absolute', left: 90, right: 90, bottom: 1920 - 1450, textAlign: 'center', fontFamily: CAP, letterSpacing: -1.5, textShadow: SHADOW,
+          opacity: Math.min(1, k * 1.6), transform: `translateY(${(1 - k) * 8}px)`}}>
+          {low === plan.intro[0] && <div style={{marginBottom: 12}}><Chip text="Joy T 🇰🇷" col={PINK} k={sp(0, 10, 240)} /></div>}
+          {lines.map((l, j) => <div key={j} style={{fontSize: size, lineHeight: 1.22}}><Line text={l} size={size} /></div>)}
+        </div>; })()}
+    </AbsoluteFill>
+  );
+};
