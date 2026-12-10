@@ -2,8 +2,8 @@
 Usage (repo root): .venv/bin/python projects/2027-01-newyear-phrases/mix.py PICTURE OUT"""
 import json, re, subprocess, sys
 pic, out = sys.argv[1:3]; p = json.load(open("remotion/src/phrases27.json")); it = p["items"]; dur = p["duration"]
-# title sparkle, a pop on each of Mark's answers, the sheet sliding in on the CTA, goodbye
-S = [(.1, "sparkle", -16), *[(x["a"] + .05, "pop", -16) for x in it], (p["extra"]["s"], "whoosh", -18), (p["shot3"] + .2, "whoosh", -17), (p["shot3"] + .6, "sparkle", -16), (p["outro"][-1]["s"], "pop", -18)]
+# title sparkle, a pop on each of Mark's answers, the 중급 bus driving in and out, the sheet sliding in on the CTA, goodbye
+S = [(.1, "sparkle", -16), *[(x["a"] + .05, "pop", -16) for x in it], (p["extra"]["s"], "whoosh", -18), (p["extra"]["l2"] - .3, "whoosh", -15), (p["extra"]["e"] - .75, "whoosh", -16), (p["shot3"] + .2, "whoosh", -17), (p["shot3"] + .6, "sparkle", -16), (p["outro"][-1]["s"], "pop", -18)]
 ins = ["-i", "remotion/public/phrases27/main.mp4"]; fc = [f"[0:a]aformat=sample_rates=48000:channel_layouts=stereo,apad=whole_dur={dur},atrim=0:{dur}[v]"]; lab = ["[v]"]
 for k, (t, snd, g) in enumerate(S):
     ms = int(max(0, t) * 1000); ins += ["-i", f"projects/2026-11-day34-bookguide/versions/main/audio/sfx_{snd}.wav"]

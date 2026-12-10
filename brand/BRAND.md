@@ -250,3 +250,4 @@ Joy: about 40 comments and the best views in a long while. **Remember this editi
 - Programme icon a little smaller (72%); it moves to the corner away from faces (top-left in the Q&A shot, where Mark's head is top-right).
 - The promised freebie (one-page sheet of the 10 phrases) peeks in on the 'Cheers!' CTA, most lines blurred.
 - Mark's longer English remarks (not the taught phrases): Korean caption only, with wide side margins (Joy, 10 Dec: English + Korean was too wide and would be cropped on Instagram).
+- On Mark's 중급 버스 line, Joy's 성인 영유 중급반 red double-decker (중급 sign, 성인 영유 🇬🇧🇰🇷 INTERMEDIATE · 1기 · one level up) drives in, stops, and drives off (`Bus` in remotion/src/Phrases27.tsx, rebuilt from her mock-up).
