@@ -9,6 +9,8 @@ import {AbsoluteFill, Easing, Sequence, Img, OffthreadVideo, continueRender, del
 // Joy, 11 Dec: example sentences inserted after the challenge (voice track gets EX_D s of music-only gap at EX_AT; mix.py does the same)
 export const EX_AT = 49.35, EX_D = 8.5;
 export const EYU_FRAMES = Math.round((61 + EX_D) * 30);
+// Mark's Monday video in the KakaoTalk demo: several sentences, so 영유 doesn't look too easy (Joy, 11 Dec)
+const MON = ['I’m starving.', 'I’m craving something sweet.', 'Let’s grab a bite.', 'I’m stuffed.', 'What are you in the mood for?'];
 const EXAMPLES: [string, string, string][] = [
   ['Can we get something to eat?', '나 너무 배고파. 뭐 좀 먹을 수 있을까?', '🍽️'], ['Let’s have a snack.', '나 너무 배고파. 간식 먹자.', '🍪'],
   ['What’s for dinner?', '나 너무 배고파. 저녁은 뭐야?', '🍲'], ['I could eat a horse!', '나 엄청 배고파! 말 한 마리도 먹을 수 있겠어!', '🐴']];
@@ -28,7 +30,7 @@ const useFonts = () => {
 
 // who speaks when (Mark's timings on the voice track)
 const LINES: [number, number, 'M' | 'J' | 'B'][] = [[1.7, 5.4, 'M'], [6.8, 9.5, 'M'], [9.9, 11.3, 'M'], [11.6, 15.3, 'M'], [16.5, 17.4, 'M'], [19.5, 22.9, 'J'], [23.4, 28.5, 'J'],
-  [29.1, 31.5, 'J'], [31.9, 34.3, 'J'], [35.1, 36.1, 'M'], [36.7, 40.0, 'J'], [40.8, 45.1, 'M'], [45.8, 46.7, 'M'], [49.5, 50.9, 'M'], [51.7, 54.8, 'J'], [55.3, 57.8, 'J'], [58.2, 61, 'B']];
+  [29.1, 31.5, 'J'], [31.9, 34.3, 'J'], [35.1, 36.1, 'J'], [36.7, 40.0, 'J'], [40.8, 45.1, 'M'], [45.8, 46.7, 'M'], [49.5, 50.9, 'M'], [51.7, 54.8, 'J'], [55.3, 57.8, 'J'], [58.2, 61, 'B']];
 // Joy's words as captions (Do Hyeon; [..] mint)
 const SUBS: [number, number, string][] = [
   [19.5, 23.3, '“배고파”보다\n[훨씬 배고픈] 느낌이에요'], [23.4, 28.7, '“아~”는 입을 크게 벌리고\n[길게]'],
@@ -68,8 +70,6 @@ const SCENES: Scene[] = [
       <div style={{opacity: k, transform: `scale(${.7 + .3 * k})`}}><Big size={96}>st<Say text="{ar}" />ving</Big><Sub size={46}>훨씬 더 배고파 😵</Sub></div></div>; }},
   {s: 23.4, e: 28.8, chip: ['Joy T 🇰🇷 꿀팁', PINK], render: (t) => <><Mean size={60}>입 크게, “아~” 길게 👄</Mean>
     <Big size={150}>St<Say text="{ar}" hl={interpolate(t, [24.2, 26.2], [0, 1], clamp)} />ving</Big></>},
-  {s: 28.8, e: 36.6, chip: ['한 번 더! 🔁', MINT], render: (t, sp) => { const n = Math.round(interpolate(t, [31.9, 34.0], [1, 4], clamp)); const pulse = 1 + .06 * Math.max(0, 1 - Math.abs(t - 35.35) / .35);
-    return <><Big size={140}><span style={{display: 'inline-block', transform: `scale(${pulse})`}}>St<span style={{color: MINTD}}>a{'~'.repeat(n)}r</span>ving!</span></Big><Sub>스<span style={{color: MINTD}}>타{'~'.repeat(n)}</span>빙!</Sub></>; }},
   {s: 36.6, e: 40.6, chip: ['도전 문장 🔥', PINK], render: () => <Mean size={92}>너무 쉬웠다면?<br /><span style={{color: PINKD}}>도전!</span> 🔥</Mean>},
   {s: 40.6, e: 49.4, chip: ['도전 문장 🔥', PINK], render: (t) => <><Big size={92}>I'm so hungry,<br />I could eat a horse! 🐴</Big><Sub size={46}>말 한 마리도 먹을 수 있을 만큼 배고파요!</Sub>
     {t >= 45.8 && <><Mean size={54}>🎤 따라 말해 보세요</Mean><Bar t={t} s={45.9} e={49.3} /></>}</>},
@@ -87,7 +87,7 @@ const Sticker: React.FC<{who: 'mark' | 'joy'; on: number; x: number; w: number; 
 // name tag on the speaker (Joy, 11 Dec): Mark T 🇬🇧 / Joy T 🇰🇷 plus what makes each of us special
 const NameTag: React.FC<{who: 'mark' | 'joy'; on: number; pos: React.CSSProperties; k: number}> = ({who, on, pos, k}) => on < .02 ? null :
   <div style={{position: 'absolute', top: 1318, ...pos, background: NAVY, borderRadius: 22, padding: '10px 26px 12px', boxShadow: '0 10px 24px rgba(10,20,50,.3)',
-    opacity: Math.min(1, on * 1.4), transform: `translateY(${(1 - on) * 60}px) scale(${.85 + .15 * k})`, transformOrigin: '50% 100%', whiteSpace: 'nowrap'}}>
+    opacity: on * on, transform: `translateY(${(1 - on) * 500}px) scale(${.85 + .15 * k})`, transformOrigin: '50% 100%', whiteSpace: 'nowrap'}}>
     <div style={{fontFamily: CAP, fontSize: 56, color: WHITE, lineHeight: 1.05}}>{who === 'mark' ? 'Mark T 🇬🇧' : 'Joy T 🇰🇷'}</div>
     <div style={{fontFamily: DODUM, fontSize: 29, color: who === 'mark' ? MINT : PINK, WebkitTextStroke: '.5px currentColor', marginTop: 4}}>{who === 'mark' ? '20년 교육 경력' : '한국어로 쉽고 정확하게'}</div></div>;
 
@@ -117,7 +117,7 @@ export const EyuStarve: React.FC = () => {
   const sp = (s: number, d = 12, st = 200) => spring({frame: Math.round((t - s) * fps), fps, config: {damping: d, stiffness: st, mass: .6}});
   const cur = LINES.find(([s, e]) => t >= s - .05 && t < e); const last = [...LINES].reverse().find(([s]) => t >= s - .05);
   const who = t < 1.7 ? 'M' : (last?.[2] ?? 'M');
-  const dip = Math.max(interpolate(t, [51.2, 51.6, 57.9, 58.3], [0, 1, 1, 0], clamp), interpolate(T, [EX_AT - .1, EX_AT + .3, EX_AT + EX_D - .4, EX_AT + EX_D], [0, 1, 1, 0], clamp));     // stickers step aside for the bus and the website
+  const dip = Math.max(interpolate(t, [51.2, 51.6, 57.9, 58.3], [0, 1, 1, 0], clamp), interpolate(T, [EX_AT - .1, EX_AT + .3, EX_AT + EX_D - .4, EX_AT + EX_D], [0, 1, 1, 0], clamp), interpolate(t, [28.6, 28.95, 36.4, 36.8], [0, 1, 1, 0], clamp));   // and for the KakaoTalk screens     // stickers step aside for the bus and the website
   const ease = (a: number, b: number) => interpolate(t, [a, b], [0, 1], {...clamp, easing: Easing.inOut(Easing.cubic)});
   const markOn = Math.max(0, (who === 'M' || who === 'B' ? 1 : 0) - dip); const joyOn = Math.max(0, (who === 'J' || who === 'B' ? 1 : 0) - dip);
   // smooth swaps: each sticker slides up/down over .35 s around a speaker change
@@ -148,6 +148,33 @@ export const EyuStarve: React.FC = () => {
           <div style={{fontSize: 112, lineHeight: 1.15, marginTop: 10}}><span style={{position: 'relative', fontFamily: PAT, color: WHITE}}>I'm hungry
             <span style={{position: 'absolute', left: -8, right: -8, top: '52%', height: 10, borderRadius: 5, background: '#E5383B', boxShadow: '0 2px 6px rgba(0,0,0,.4)'}} /></span> 말고</div>
           <div style={{fontSize: 180, lineHeight: 1.05, color: MINT, transform: `scale(${breathe})`}}>영어로는?</div></div>; })()}
+
+      {/* Joy, 11 Dec: early teaser so people stay for the example sentences at the end */}
+      {t >= 2.0 && t < 6.7 && (() => { const k = sp(2.0, 12, 200), out = interpolate(t, [6.4, 6.7], [1, 0], clamp);
+        return <div style={{position: 'absolute', left: 0, right: 0, top: 905, display: 'flex', justifyContent: 'center', opacity: Math.min(1, k * 1.6) * out, transform: `translateY(${(1 - k) * 40}px)`}}>
+          <div style={{position: 'relative', width: 820, height: 180, background: CARD, borderRadius: 28, boxShadow: '0 14px 30px rgba(20,40,70,.25)', overflow: 'hidden'}}>
+            <div style={{filter: 'blur(6px)', opacity: .8, padding: '18px 34px', fontFamily: PAT, fontSize: 46, lineHeight: 1.1, color: NAVY}}>
+              <div><span style={{color: MINTD}}>I’m starving.</span> Can we get…</div><div><span style={{color: MINTD}}>I’m starving.</span> Let’s have…</div><div><span style={{color: MINTD}}>I’m starving.</span> What’s for…</div></div>
+            <div style={{position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+              <span style={{fontFamily: CAP, fontSize: 44, color: WHITE, background: NAVY, borderRadius: 30, padding: '8px 30px 10px', whiteSpace: 'nowrap', transform: `scale(${.9 + .1 * sp(2.3, 9, 220)})`}}>🎁 끝까지 보면 <span style={{color: MINT}}>바로 쓰는 문장 4개!</span></span></div>
+          </div></div>; })()}
+
+      {/* Joy, 11 Dec: what 성인 영유 looks like — her three KakaoTalk 공지방 screens (examples), big and scrolling */}
+      {!ex && t >= 28.8 && t < 36.6 && (() => { const k = sp(28.8, 14, 200), out = interpolate(t, [36.3, 36.6], [1, 0], clamp);
+        const S = [28.8, 31.4, 34.0, 36.6], H = 900 * 1144 / 656 - 900;
+        return <>
+          <div style={{position: 'absolute', left: 0, right: 0, top: 312, textAlign: 'center', opacity: Math.min(1, k * 1.6) * out}}>
+            <span style={{display: 'inline-block', fontFamily: CAP, fontSize: 48, color: WHITE, background: NAVY, borderRadius: 30, padding: '6px 30px 8px', transform: `scale(${.85 + .15 * k})`}}>📱 성인 영유는 <span style={{color: MINT}}>카톡으로</span> 이렇게 와요</span></div>
+          <div style={{position: 'absolute', left: 90, top: 400, width: 900, height: 900, borderRadius: 44, overflow: 'hidden', background: '#B4C6D9', boxShadow: '0 22px 48px rgba(20,40,70,.3)', border: '8px solid #1B1E25',
+            opacity: Math.min(1, k * 1.6) * out, transform: `translateY(${(1 - k) * 80}px)`, boxSizing: 'border-box'}}>
+            {[0, 1, 2].map((i) => { const a = S[i], b = S[i + 1]; if (t < a - .35 || t >= b + .35) return null;
+              const x = interpolate(t, [a - .35, a, b - .05, b + .3], [884, 0, 0, -884], {...clamp, easing: Easing.inOut(Easing.cubic)});
+              const y = interpolate(t, [a + .5, b - .25], [0, -H], {...clamp, easing: Easing.inOut(Easing.quad)});
+              return <Img key={i} src={staticFile(`eyustarve/kakao${i + 1}.png`)} style={{position: 'absolute', left: 0, top: 0, width: 884, transform: `translate(${i === 0 && t < a + .01 ? 0 : x}px, ${y}px)`}} />; })}
+            <div style={{position: 'absolute', right: 18, bottom: 16, fontFamily: CAP, fontSize: 28, color: WHITE, background: 'rgba(20,30,50,.6)', borderRadius: 12, padding: '2px 14px'}}>예시 화면</div>
+            <div style={{position: 'absolute', left: 0, right: 0, bottom: 18, display: 'flex', justifyContent: 'center', gap: 12}}>{[0, 1, 2].map((i) =>
+              <div key={i} style={{width: 14, height: 14, borderRadius: 7, background: t >= S[i] && t < S[i + 1] ? NAVY : 'rgba(27,30,37,.3)'}} />)}</div>
+          </div></>; })()}
 
       {/* the learning card */}
       {scene && (() => { const first = SCENES.indexOf(scene) === 0 || SCENES[SCENES.indexOf(scene) - 1].e < scene.s - .01; const k = sp(scene.s, 13, 220);
@@ -186,8 +213,8 @@ export const EyuStarve: React.FC = () => {
             <Sequence from={siteFrom} layout="none"><OffthreadVideo src={staticFile('eyustarve/site.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 0%'}} /></Sequence></div></div>; })()}
 
       {/* Joy's captions */}
-      {sub && (() => { const lines = sub[2].split('\n'); const size = Math.min(70, 840 / (Math.max(...lines.map(units)) * 1.05)); const k = sp(sub[0], 16, 260);
-        const top = t >= 51.3 && t < 58.2 ? (t >= 55 ? 1190 : 1030) : t >= 58.2 ? 950 : 915;
+      {sub && (() => { const lines = sub[2].split('\n'); const size = Math.min(t >= 28.8 && t < 36.6 ? 54 : 70, 840 / (Math.max(...lines.map(units)) * 1.05)); const k = sp(sub[0], 16, 260);
+        const top = t >= 51.3 && t < 58.2 ? (t >= 55 ? 1190 : 1030) : t >= 58.2 ? 950 : t >= 28.8 && t < 36.6 ? 1318 : 915;
         return <div key={sub[0]} style={{position: 'absolute', left: 90, right: 150, top, textAlign: 'center', fontFamily: CAP, color: WHITE, textShadow: SHADOW, letterSpacing: -1.5,
           opacity: Math.min(1, k * 1.6), transform: `translateY(${(1 - k) * 8}px)`}}>
           {lines.map((l, i) => <div key={i} style={{fontSize: size, lineHeight: 1.22}}><Kw text={l} /></div>)}</div>; })()}
