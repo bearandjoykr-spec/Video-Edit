@@ -251,3 +251,12 @@ Joy: about 40 comments and the best views in a long while. **Remember this editi
 - The promised freebie (one-page sheet of the 10 phrases) peeks in on the 'Cheers!' CTA, most lines blurred.
 - Mark's longer English remarks (not the taught phrases): Korean caption only, with wide side margins (Joy, 10 Dec: English + Korean was too wide and would be cropped on Instagram).
 - On Mark's 중급 버스 line, Joy's 성인 영유 중급반 red double-decker (중급 sign, 성인 영유 🇬🇧🇰🇷 INTERMEDIATE · 1기 · one level up) drives in, stops, and drives off (`Bus` in remotion/src/Phrases27.tsx, rebuilt from her mock-up).
+
+## 성인 영유 1분 체험 "I'm starving!" (Joy, 11 Dec 2026)
+Remade from Mark's paper-collage version (Joy found its fonts 촌스러워). `remotion/src/EyuStarve.tsx`, `projects/2026-12-eyu-starving/` (mix.py, export.sh).
+- One white learning card (top 330) for the lesson: Patrick Hand English, the target sound ("ar") on a mint highlighter, Gowun Dodum pronunciation, Do Hyeon meaning. No "별" gloss for "star"; no spinning effects.
+- Mark/Joy sticker cut-outs big at the bottom while they speak, with navy name tags: "Mark T 🇬🇧 / 20년 교육 경력" (not "진짜 영국인") and "Joy T 🇰🇷 / 한국어로 쉽고 정확하게" — Joy's tag on the RIGHT, away from her face. No tags in the closing two-shot; Mark larger than Joy there.
+- Our strength goes on screen: 20년 교육 경력 원어민 Mark T × 한국어로 설명하는 Joy T.
+- Lively background: pastel gradient that changes colour per part of the lesson, drifting light blobs and dots, food doodles floating up (faint behind the thumbnail title).
+- Thumbnail = frame 0, complete from the first frame: navy pill "성인 영유 1분 체험 🇬🇧🇰🇷", big "아 배고파~ / ~~I'm hungry~~ 말고 / 영어로는?", Mark large with his tag; everything inside the 3:4 profile-grid crop (y 240–1680). Chips never inherit the caption shadow (it smeared the pink chip).
+- After the challenge, a "이렇게 써 보세요 ✍️" card with 4 example sentences (music-only gap, one pop each). Yellow bus → Joy's real website screen recording in a phone frame.

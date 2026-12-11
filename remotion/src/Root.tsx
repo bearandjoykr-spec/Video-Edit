@@ -21,6 +21,7 @@ import {NewYear27} from './NewYear27';
 import ny27Plan from './newyear27.json';
 import {Phrases27} from './Phrases27';
 import ph27Plan from './phrases27.json';
+import {EyuStarve, EYU_FRAMES} from './EyuStarve';
 import {BusStop, Classroom} from './KinderBG';
 import adult3Plan from './adult3.json';
 import adult2Plan from './adult2.json';
@@ -168,6 +169,7 @@ export const Root: React.FC = () => (
       <Composition id="AdultRecruit3" component={AdultRecruit3} durationInFrames={adult3Plan.frames} fps={30} width={1080} height={1920} />
       <Composition id="NewYear27" component={NewYear27} durationInFrames={ny27Plan.frames} fps={30} width={1080} height={1920} />
       <Composition id="Phrases27" component={Phrases27} durationInFrames={ph27Plan.frames} fps={30} width={1080} height={1920} />
+      <Composition id="EyuStarve" component={EyuStarve} durationInFrames={EYU_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="AdultPromo" component={AdultPromo} durationInFrames={Math.round(PR.duration * 30)} fps={30} width={1080} height={1920} />
       <Composition id="Day42" component={Bookshelf} durationInFrames={Math.round(D42.duration * 30)} fps={30} width={1080} height={1920} />
       <Composition id="Day41" component={HomeEnglish} durationInFrames={day41plan.frames} fps={30} width={1080} height={1920} />
