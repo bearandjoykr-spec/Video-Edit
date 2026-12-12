@@ -30,38 +30,38 @@ body{width:1080px;height:1350px;font-family:P,sans-serif;color:#26304A;word-brea
 .no{font-family:PH;font-size:40px;color:#26304A}
 .in{position:absolute;inset:150px 56px 150px;padding:56px 70px 0 140px}
 .kick{font-family:GG;font-size:38px;color:var(--ac)}
-h1{font-family:DH;font-weight:400;font-size:78px;line-height:1.08;margin:6px 0 10px;letter-spacing:-1px}
+h1{font-family:DH;font-weight:400;font-size:82px;line-height:1.08;margin:6px 0 10px;letter-spacing:-1px}
 h1 em{font-style:normal;color:var(--ac)}
-.sub{font-size:27px;color:#6B7385;font-weight:600;margin-bottom:22px}
-.row{padding:8px 0;border-bottom:2px dashed #E6E8EF}
+.sub{font-size:27px;color:#6B7385;font-weight:600;margin-bottom:30px}
+.row{padding:16px 0;border-bottom:2px dashed #E6E8EF}
 .row:last-child{border-bottom:none}
-.en{font-size:32px;font-weight:800;line-height:1.25}
+.en{font-size:34px;font-weight:800;line-height:1.25}
 .en b{font-weight:900;color:var(--ac);background:linear-gradient(transparent 58%,var(--hl) 58%);padding:0 4px}
-.ko{font-size:23px;color:#6B7385;font-weight:600;margin-top:3px}
-.pr{font-size:23px;font-weight:700;color:var(--ac);opacity:.8;margin-top:3px}
+.ko{font-size:24px;color:#6B7385;font-weight:600;margin-top:5px}
+.pr{font-size:24px;font-weight:700;color:var(--ac);opacity:.8;margin-top:5px}
 .pr:before{content:'🗣 ';font-size:19px}
 .tip{position:absolute;left:120px;right:90px;bottom:118px;font-family:GG;font-size:33px;color:#26304A;background:var(--hl);
   border-radius:24px;padding:16px 26px;transform:rotate(-1deg)}
 .foot{position:absolute;left:84px;right:84px;bottom:36px;display:flex;justify-content:space-between;font-size:24px;font-weight:700;color:#6B7385}
 .foot span:last-child{font-family:PH;font-size:30px}
-.lad{display:grid;grid-template-columns:1fr auto;align-items:center;padding:9px 0;border-bottom:2px dashed #E6E8EF}
+.lad{display:grid;grid-template-columns:1fr auto;align-items:center;padding:22px 0;border-bottom:2px dashed #E6E8EF}
 .lad .k{font-size:26px;font-weight:700;color:#4B5368}.lad .k small{display:block;font-size:21px;color:var(--ac);opacity:.85}
 .lad .e{font-family:PH;font-size:46px;text-align:right}
 .lad .e b{font-weight:400;padding:0 12px;border-radius:12px;margin:0 6px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.box{border-radius:30px;padding:18px 24px}
+.box{border-radius:30px;padding:26px 28px}
 .box h3{font-family:DH;font-weight:400;font-size:38px;margin-bottom:4px}
-.w{display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:2px dotted rgba(0,0,0,.1)}
+.w{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:2px dotted rgba(0,0,0,.1)}
 .w:last-child{border-bottom:none}
-.w .e{font-family:PH;font-size:34px;line-height:1.05}.w .e small{display:block;font-family:P;font-size:19px;font-weight:700;color:#8A90A0;margin-top:4px}
-.w .k{text-align:right;font-size:23px;font-weight:700;color:#4B5368}
-.qt{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:center;padding:2px 0;border-bottom:2px dashed #E6E8EF}
-.qt .q{font-family:PH;font-size:42px;color:var(--ac);line-height:1}
+.w .e{font-family:PH;font-size:40px;line-height:1.05}.w .e small{display:block;font-family:P;font-size:21px;font-weight:700;color:#8A90A0;margin-top:6px}
+.w .k{text-align:right;font-size:25px;font-weight:700;color:#4B5368}
+.qt{display:grid;grid-template-columns:170px 1fr;gap:20px;align-items:center;padding:5px 0;border-bottom:2px dashed #E6E8EF}
+.qt .q{font-family:PH;font-size:52px;color:var(--ac);line-height:1}
 .qt .q small{display:block;font-family:P;font-weight:700;font-size:20px;color:#6B7385;margin-top:4px}
-.qt .x{font-size:25px;line-height:1.25;font-weight:800}.qt .x u{display:block;text-decoration:none;font-size:20px;color:var(--ac);font-weight:700}.qt .x i{display:block;font-style:normal;font-size:21px;color:#6B7385;font-weight:600;margin-top:2px}
-.clock{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:center;padding:6px 0;border-bottom:2px dashed #E6E8EF}
-.clock .t{font-family:PH;font-size:54px;color:var(--ac)}
-.clock .s{font-size:32px;font-weight:800}.clock .s i{display:block;font-style:normal;font-size:23px;color:#6B7385;font-weight:600}.clock .s u{display:block;text-decoration:none;font-size:23px;color:var(--ac);font-weight:700}
+.qt .x{font-size:30px;line-height:1.3;font-weight:800}.qt .x u{display:block;text-decoration:none;font-size:24px;color:var(--ac);font-weight:700;margin-top:4px}.qt .x i{display:block;font-style:normal;font-size:24px;color:#6B7385;font-weight:600;margin-top:2px}
+.clock{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:center;padding:18px 0;border-bottom:2px dashed #E6E8EF}
+.clock .t{font-family:PH;font-size:62px;color:var(--ac)}
+.clock .s{font-size:35px;font-weight:800}.clock .s i{display:block;font-style:normal;font-size:23px;color:#6B7385;font-weight:600}.clock .s u{display:block;text-decoration:none;font-size:23px;color:var(--ac);font-weight:700}
 .cover h1{font-size:104px;margin-top:16px}
 .cover .big{font-family:PH;font-size:50px;color:#26304A;margin:16px 0 24px}
 .list{font-size:29px;font-weight:700;line-height:1.7}
@@ -83,24 +83,21 @@ P = []
 # 1 cover
 P.append((0, '<div class="cover"><div class="kick">시간 날 때 한 장씩 ✏️</div><h1>틈틈이<br><em>영어 노트</em></h1>'
              '<div class="big">save it, peek at it, say it.</div><div class="list">'
-             + "".join(f"<div><span>{i:02d}</span>{t}</div>" for i, t in [(2, "한 단어로 바뀌는 내 마음 (can, should, must…)"), (3, "질문을 여는 단어 8개"),
+             + "".join(f"<div><span>{i:02d}</span>{t}</div>" for i, t in [(2, "한 단어로 바뀌는 내 마음 (can, should, must…)"), (3, "질문을 여는 단어 6개"),
                  (4, "기분 단어 ① 좋을 때 · 지칠 때"), (5, "기분 단어 ② 화날 때 · 괜찮을 때"), (6, "시계 읽기, 영국식도 같이"),
                  (7, "I can’t stop ___ing"), (8, "I was going to ___, but ___"), (9, "How long does it take to ___?"), (10, "Did you ___? · Are you still ___ing?")])
              + "</div></div>", None))
 # 2 modal ladder
-LAD = [("나는 연습해.", "I", "", "practise."), ("나는 연습할 수 있어.", "I", "can", "practise."), ("나는 연습할지도 몰라.", "I", "might", "practise."),
-       ("나는 연습하는 게 좋겠어.", "I", "should", "practise."), ("나는 연습해야 해.", "I", "have to", "practise."), ("나는 연습해야 했어.", "I", "had to", "practise."),
-       ("나는 꼭 연습해야 해!", "I", "must", "practise."), ("나는 연습할 거야.", "I", "will", "practise.")]
-COL = ["", "#CFE2FA", "#E2D9FB", "#CDEFD9", "#FFE3A8", "#E3E6EE", "#FAD3DA", "#FFD7B8"]
+LAD = [("나는 연습해.", "I", "", "practise."), ("나는 연습할 수 있어.", "I", "can", "practise."),        ("나는 연습하는 게 좋겠어.", "I", "should", "practise."), ("나는 연습해야 해.", "I", "have to", "practise."), ("나는 꼭 연습해야 해!", "I", "must", "practise."), ("나는 연습할 거야.", "I", "will", "practise.")]
+COL = ["", "#CFE2FA", "#CDEFD9", "#FFE3A8", "#FAD3DA", "#FFD7B8"]
 lad = "".join(f'<div class="lad"><div class="k">{k}<small>🗣 {pr(a + " " + (m + " " if m else "") + v)}</small></div><div class="e">{a}' + (f'<b style="background:{COL[i]}">{m}</b>' if m else " ") + f'{v}</div></div>'
               for i, (k, a, m, v) in enumerate(LAD))
 P.append((1, f'<div class="kick">단어 하나로 마음이 달라져요</div><h1>I ___ <em>practise.</em></h1><div class="sub">동사 앞에 한 단어만 넣으면 끝!</div>{lad}',
           "practise = 영국식 철자 (미국은 practice) 🇬🇧"))
 # 3 question words
 Q = [("What", "무엇", "What do you do?", "무슨 일 하세요?"), ("Who", "누구", "Who’s that?", "저분 누구예요?"), ("When", "언제", "When do you finish?", "언제 끝나요?"),
-     ("Where", "어디", "Where are you now?", "지금 어디예요?"), ("Why", "왜", "Why are you smiling?", "왜 웃어요?"), ("How", "어떻게", "How was your day?", "오늘 어땠어요?"),
-     ("Which", "어느 것", "Which one is yours?", "어느 게 당신 거예요?"), ("Whose", "누구의", "Whose coffee is this?", "이거 누구 커피예요?")]
-P.append((2, '<div class="kick">대화는 질문으로 열려요</div><h1>질문을 여는 <em>8단어</em></h1><div class="sub">질문 끝은 살짝 올려요 ↗ 오늘 하나만 써 보기!</div>'
+     ("Where", "어디", "Where are you now?", "지금 어디예요?"), ("Why", "왜", "Why are you smiling?", "왜 웃어요?"), ("How", "어떻게", "How was your day?", "오늘 어땠어요?")]
+P.append((2, '<div class="kick">대화는 질문으로 열려요</div><h1>질문을 여는 <em>6단어</em></h1><div class="sub">질문 끝은 살짝 올려요 ↗ 오늘 하나만 써 보기!</div>'
           + "".join(f'<div class="qt"><div class="q">{q}<small>{pr(q)} · {k}</small></div><div class="x">{e}<u>🗣 {pr(e)}</u><i>{t}</i></div></div>' for q, k, e, t in Q),
           None))
 # 4,5 feelings
@@ -108,34 +105,33 @@ def feel(t1, c1, L1, t2, c2, L2):
     b = lambda t, c, L: f'<div class="box" style="background:{c}"><h3>{t}</h3>' + "".join(f'<div class="w"><span class="e">{e}<small>{pr(e)}</small></span><span class="k">{k}</span></div>' for e, k in L) + "</div>"
     return f'<div class="two">{b(t1, c1, L1)}{b(t2, c2, L2)}</div>'
 P.append((0, '<div class="kick">I feel ___ 에 넣어 말해요</div><h1>기분 단어 <em>①</em></h1><div class="sub">“good / bad” 말고 조금 더 정확하게</div>'
-          + feel("좋을 때 ☀️", "#FFF4E3", [("happy", "행복한"), ("excited", "신나는"), ("proud", "뿌듯한"), ("relieved", "안심한"), ("grateful", "고마운"), ("thrilled", "너무 신난"), ("content", "만족스러운")],
-                 "지칠 때 🌧️", "#EAF2FB", [("tired", "피곤한"), ("exhausted", "녹초가 된"), ("drained", "기운 빠진"), ("stressed", "스트레스 받는"), ("bored", "지루한"), ("lonely", "외로운"), ("down", "울적한")]),
+          + feel("좋을 때 ☀️", "#FFF4E3", [("happy", "행복한"), ("excited", "신나는"), ("proud", "뿌듯한"), ("relieved", "안심한"), ("grateful", "고마운")],
+                 "지칠 때 🌧️", "#EAF2FB", [("tired", "피곤한"), ("exhausted", "녹초가 된"), ("drained", "기운 빠진"), ("stressed", "스트레스 받는"), ("lonely", "외로운")]),
           "I feel so drained today. 오늘 너무 기운 빠져."))
 P.append((4, '<div class="kick">I’m a bit ___ 처럼 부드럽게</div><h1>기분 단어 <em>②</em></h1><div class="sub">a bit(조금)을 붙이면 훨씬 자연스러워요</div>'
-          + feel("화날 때 🔥", "#FDECEE", [("annoyed", "짜증 난"), ("upset", "속상한"), ("frustrated", "답답한"), ("angry", "화난"), ("nervous", "긴장한"), ("worried", "걱정되는"), ("confused", "헷갈리는")],
-                 "괜찮을 때 🍵", "#EAF6EF", [("calm", "차분한"), ("relaxed", "편안한"), ("fine", "괜찮은"), ("ready", "준비된"), ("confident", "자신 있는"), ("hopeful", "기대되는"), ("cosy", "아늑한")]),
+          + feel("화날 때 🔥", "#FDECEE", [("annoyed", "짜증 난"), ("upset", "속상한"), ("frustrated", "답답한"), ("nervous", "긴장한"), ("worried", "걱정되는")],
+                 "괜찮을 때 🍵", "#EAF6EF", [("calm", "차분한"), ("relaxed", "편안한"), ("ready", "준비된"), ("confident", "자신 있는"), ("hopeful", "기대되는")]),
           "I’m a bit nervous, but I’m ready! 조금 떨리지만 준비됐어!"))
 # 6 time
 CL = [("7:00", "seven o’clock", "일곱 시 정각"), ("7:15", "quarter past seven", "일곱 시 십오 분"), ("7:30", "half past seven", "일곱 시 반"),
-      ("7:45", "quarter to eight", "여덟 시 십오 분 전"), ("7:10", "ten past seven", "일곱 시 십 분"), ("7:50", "ten to eight", "여덟 시 십 분 전")]
+      ("7:45", "quarter to eight", "여덟 시 십오 분 전")]
 P.append((1, '<div class="kick">마크쌤은 이렇게 말해요 🇬🇧</div><h1>시계 <em>읽기</em></h1><div class="sub">숫자 그대로(seven thirty)도 OK, 영국식도 알아 두기</div>'
           + "".join(f'<div class="clock"><div class="t">{t}</div><div class="s">{s}<u>🗣 {pr(s)}</u><i>{k}</i></div></div>' for t, s, k in CL),
           "past = 지나서 · to = 전 · half = 30분 · quarter = 15분"))
 # 7-10 patterns
 P.append((3,) + pattern("멈출 수가 없어! 계속 하게 돼", "I can’t stop<br><em>___ing</em>", "좋아서, 또는 어쩔 수 없이 계속할 때", [
     ("I can’t stop <b>eating</b> these crisps.", "이 과자 먹는 걸 멈출 수가 없어."), ("I can’t stop <b>laughing</b>.", "웃음이 안 멈춰."),
-    ("I can’t stop <b>thinking</b> about it.", "그 생각이 계속 나."), ("I can’t stop <b>checking</b> my phone.", "자꾸 폰을 보게 돼."),
-    ("I can’t stop <b>listening</b> to this song.", "이 노래 계속 듣게 돼.")], "crisps = 감자칩 (영국) · chips (미국)"))
+    ("I can’t stop <b>thinking</b> about it.", "그 생각이 계속 나."), ("I can’t stop <b>checking</b> my phone.", "자꾸 폰을 보게 돼.")], "crisps = 감자칩 (영국) · chips (미국)"))
 P.append((4,) + pattern("하려고 했는데… 못 했을 때", "I was going to ___,<br><em>but</em> ___", "gonna로 줄이는 사람도 많지만, 마크쌤은 going to 그대로 말해요", [
     ("I was going to <b>call you</b>, but I fell asleep.", "전화하려고 했는데, 잠들어 버렸어."), ("I was going to <b>go to the gym</b>, but it rained.", "헬스장 가려고 했는데, 비가 왔어."),
-    ("I was going to <b>say</b> the same thing!", "나도 똑같은 말 하려고 했어!"), ("I forgot what I was going to <b>say</b>.", "무슨 말 하려고 했는지 까먹었어."),
+    ("I was going to <b>say</b> the same thing!", "나도 똑같은 말 하려고 했어!"),
     ("What were you going to <b>say</b>?", "무슨 말 하려고 했어요?")], "마크쌤 스타일: gonna 대신 또박또박 going to 🇬🇧"))
 P.append((1,) + pattern("얼마나 걸려요?", "How long does it<br>take to <em>___</em>?", "시간 물어볼 때 딱 이 틀 하나면 돼요", [
     ("How long does it take to <b>get there</b>?", "거기까지 얼마나 걸려요?"), ("How long does it take to <b>walk</b> to the station?", "역까지 걸어서 얼마나 걸려요?"),
-    ("How long does it take to <b>cook</b> this?", "이거 요리하는 데 얼마나 걸려요?"), ("How long does it take to <b>get ready</b>?", "준비하는 데 얼마나 걸려?"),
+    ("How long does it take to <b>get ready</b>?", "준비하는 데 얼마나 걸려?"),
     ("It takes about <b>ten minutes</b>.", "한 10분 정도 걸려요.")], "대답은 It takes about ___ 로!"))
 P.append((2, '<div class="kick">안부 물을 때 두 가지 틀</div><h1><em>Did</em> you ___?<br><em>Are</em> you still ___ing?</h1><div class="sub">했어? · 아직도 하고 있어?</div>' + rows([
-    ("<b>Did</b> you sleep well?", "잘 잤어요?"), ("<b>Did</b> you have lunch?", "점심 먹었어요?"), ("<b>Did</b> you get home safely?", "집에 잘 들어갔어요?"),
+    ("<b>Did</b> you sleep well?", "잘 잤어요?"), ("<b>Did</b> you have lunch?", "점심 먹었어요?"),
     ("<b>Are</b> you still working there?", "아직 거기서 일해요?"), ("<b>Are</b> you still learning English?", "아직 영어 공부하고 있어요?")]),
     "Yes, I am! 🐻 하고 오늘도 Keep going!"))
 
