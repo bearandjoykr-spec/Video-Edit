@@ -1,0 +1,47 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:P;font-weight:600;src:url('../../fonts/Pretendard-SemiBold.woff2')}@font-face{font-family:P;font-weight:700;src:url('../../fonts/Pretendard-Bold.woff2')}@font-face{font-family:P;font-weight:800;src:url('../../fonts/Pretendard-ExtraBold.woff2')}@font-face{font-family:P;font-weight:900;src:url('../../fonts/Pretendard-Black.woff2')}@font-face{font-family:DH;src:url('../../fonts/DoHyeon-Regular.ttf')}@font-face{font-family:PH;src:url('../../fonts/PatrickHand.ttf')}@font-face{font-family:GG;src:url('../../fonts/Gaegu-Bold.ttf')}
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1350px;font-family:P,sans-serif;color:#26304A;word-break:keep-all;overflow:hidden}
+.pg{position:relative;width:1080px;height:1350px;padding:84px 84px 0;background:var(--bg)}
+.paper{position:absolute;inset:150px 56px 150px;background:#fff;border-radius:44px;box-shadow:0 10px 40px rgba(40,40,60,.08);
+  background-image:repeating-linear-gradient(#fff 0 63px,#EEF0F5 63px 65px);background-position:0 30px}
+.paper:before{content:"";position:absolute;left:96px;top:0;bottom:0;width:3px;background:var(--line);opacity:.35}
+.top{position:relative;display:flex;justify-content:space-between;align-items:center;height:66px}
+.tag{font-family:DH;font-size:32px;color:#fff;background:#26304A;padding:8px 26px 6px;border-radius:999px}
+.no{font-family:PH;font-size:40px;color:#26304A}
+.in{position:absolute;inset:150px 56px 150px;padding:56px 70px 0 140px}
+.kick{font-family:GG;font-size:38px;color:var(--ac)}
+h1{font-family:DH;font-weight:400;font-size:88px;line-height:1.08;margin:6px 0 10px;letter-spacing:-1px}
+h1 em{font-style:normal;color:var(--ac)}
+.sub{font-size:27px;color:#6B7385;font-weight:600;margin-bottom:22px}
+.row{padding:13px 0;border-bottom:2px dashed #E6E8EF}
+.row:last-child{border-bottom:none}
+.en{font-size:36px;font-weight:800;line-height:1.25}
+.en b{font-weight:900;color:var(--ac);background:linear-gradient(transparent 58%,var(--hl) 58%);padding:0 4px}
+.ko{font-size:26px;color:#6B7385;font-weight:600;margin-top:6px}
+.tip{position:absolute;left:120px;right:90px;bottom:118px;font-family:GG;font-size:33px;color:#26304A;background:var(--hl);
+  border-radius:24px;padding:16px 26px;transform:rotate(-1deg)}
+.foot{position:absolute;left:84px;right:84px;bottom:36px;display:flex;justify-content:space-between;font-size:24px;font-weight:700;color:#6B7385}
+.foot span:last-child{font-family:PH;font-size:30px}
+.lad{display:grid;grid-template-columns:1fr auto;align-items:center;padding:9px 0;border-bottom:2px dashed #E6E8EF}
+.lad .k{font-size:29px;font-weight:700;color:#4B5368}
+.lad .e{font-family:PH;font-size:52px;text-align:right}
+.lad .e b{font-weight:400;padding:0 12px;border-radius:12px;margin:0 6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.box{border-radius:30px;padding:24px 26px}
+.box h3{font-family:DH;font-weight:400;font-size:42px;margin-bottom:10px}
+.w{display:flex;justify-content:space-between;align-items:baseline;padding:11px 0;border-bottom:2px dotted rgba(0,0,0,.1)}
+.w:last-child{border-bottom:none}
+.w .e{font-family:PH;font-size:40px}
+.w .k{font-size:25px;font-weight:700;color:#4B5368}
+.qt{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:center;padding:8px 0;border-bottom:2px dashed #E6E8EF}
+.qt .q{font-family:PH;font-size:50px;color:var(--ac);line-height:1}
+.qt .q small{display:block;font-family:GG;font-size:24px;color:#6B7385}
+.qt .x{font-size:31px;font-weight:800}.qt .x i{display:block;font-style:normal;font-size:23px;color:#6B7385;font-weight:600;margin-top:2px}
+.clock{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:center;padding:12px 0;border-bottom:2px dashed #E6E8EF}
+.clock .t{font-family:PH;font-size:62px;color:var(--ac)}
+.clock .s{font-size:36px;font-weight:800}.clock .s i{display:block;font-style:normal;font-size:25px;color:#6B7385;font-weight:600}
+.cover h1{font-size:112px;margin-top:24px}
+.cover .big{font-family:PH;font-size:50px;color:#26304A;margin:16px 0 24px}
+.list{font-size:29px;font-weight:700;line-height:1.7}
+.list span{font-family:PH;font-size:36px;color:var(--ac);display:inline-block;width:62px}
+</style></head><body><div class="pg" style="--bg:#FCEDEF;--ac:#D9415E;--hl:#FAD3DA;--line:#D9415E"><div class="top"><span class="tag">틈틈이 영어 노트</span><span class="no">05 / 10</span></div><div class="paper"></div><div class="in"><div class="kick">I’m a bit ___ 처럼 부드럽게</div><h1>기분 단어 <em>②</em></h1><div class="sub">a bit(조금)을 붙이면 훨씬 자연스러워요</div><div class="two"><div class="box" style="background:#FDECEE"><h3>화날 때 🔥</h3><div class="w"><span class="e">annoyed</span><span class="k">짜증 난</span></div><div class="w"><span class="e">upset</span><span class="k">속상한</span></div><div class="w"><span class="e">frustrated</span><span class="k">답답한</span></div><div class="w"><span class="e">angry</span><span class="k">화난</span></div><div class="w"><span class="e">nervous</span><span class="k">긴장한</span></div><div class="w"><span class="e">worried</span><span class="k">걱정되는</span></div><div class="w"><span class="e">confused</span><span class="k">헷갈리는</span></div></div><div class="box" style="background:#EAF6EF"><h3>괜찮을 때 🍵</h3><div class="w"><span class="e">calm</span><span class="k">차분한</span></div><div class="w"><span class="e">relaxed</span><span class="k">편안한</span></div><div class="w"><span class="e">fine</span><span class="k">괜찮은</span></div><div class="w"><span class="e">ready</span><span class="k">준비된</span></div><div class="w"><span class="e">confident</span><span class="k">자신 있는</span></div><div class="w"><span class="e">hopeful</span><span class="k">기대되는</span></div><div class="w"><span class="e">cosy</span><span class="k">아늑한</span></div></div></div></div><div class="tip">I’m a bit nervous, but I’m ready! 조금 떨리지만 준비됐어!</div><div class="foot"><span>🐻 Bear &amp; Joy · 어른이 영유</span><span>save &amp; peek ✿</span></div></div></body></html>
