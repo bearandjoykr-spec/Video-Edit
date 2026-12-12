@@ -43,3 +43,23 @@ open(f"{ns['HT']}/{name}.html", "w").write(ns["page"](f'<section class="bj-cur">
 subprocess.run(["npx", "remotion", "still", "src/index.ts", "HtmlShot", f"{ns['OUT']}/{name}.png", f'--props={{"name":"{name}","w":2000,"h":700}}', "--log=error"],
                cwd=f"{ns['R']}/remotion", check=True, stdin=subprocess.DEVNULL)
 print(name)
+
+# a day, in English (Joy, 12 Dec: '하루 흐름도')
+ns["DAY"] = [("07:00", "Arrival", "Mark’s voice note + today’s expression card in the notice room", "1 min"),
+             ("Commute", "Class video", "Today’s expression + a tip for sounding natural", "8–10 min"),
+             ("12:00", "Snack time", "Make one sentence of your own with today’s expression and say it", "1 min"),
+             ("Any time", "Self-talk", "Say what you’re doing and thinking, in English", "any time"),
+             ("By 21:00", "Homework", "1-minute speaking recording with today’s expression → your homework room (checked + stamped by next morning)", "5–10 min"),
+             ("Bedtime", "Goodnight story", "Listen and read along · (optional) a 3-line diary", "5–10 min")]
+ns["WEEK"] = [("Fri", "Friday show", "Mark’s model talk in the morning → send your talk by 9 pm, as a video or voice recording"),
+              ("Sat", "Voice feedback 🎧", "Joy and Mark listen to your week’s homework + talk and reply by voice (once a week)"),
+              ("Sun", "Day off", "Write 3 lines about your weekend → use them in Monday’s homework")]
+b = ns["blk_day"]().replace("하루는 이렇게 흘러가요", "A day at Bear Class").replace(
+    "월~목 · 수업은 공지방으로, 숙제는 나·조이쌤·마크쌤 셋만 있는 숙제방으로",
+    "Mon–Thu · lessons come to the notice room; homework goes to your own room with just you, Joy and Mark")
+b = b.replace(".bj-wd{", ".bj-wd{")
+name = "Intermediate_day_EN"
+open(f"{ns['HT']}/{name}.html", "w").write(ns["page"](f'<style>.bj-r{{grid-template-columns:150px 230px 1fr 120px}}.bj-wd{{width:72px}}</style><section class="bj-cur">{b}</section>'))
+subprocess.run(["npx", "remotion", "still", "src/index.ts", "HtmlShot", f"{ns['OUT']}/{name}.png", f'--props={{"name":"{name}","w":2000,"h":800}}', "--log=error"],
+               cwd=f"{ns['R']}/remotion", check=True, stdin=subprocess.DEVNULL)
+print(name)
