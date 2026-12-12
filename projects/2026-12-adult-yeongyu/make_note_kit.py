@@ -56,7 +56,7 @@ h1 em{font-style:normal;color:var(--ac)}
 .clock{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:center;padding:12px 0;border-bottom:2px dashed #E6E8EF}
 .clock .t{font-family:PH;font-size:62px;color:var(--ac)}
 .clock .s{font-size:36px;font-weight:800}.clock .s i{display:block;font-style:normal;font-size:25px;color:#6B7385;font-weight:600}
-.cover h1{font-size:112px;margin-top:24px}
+.cover h1{font-size:104px;margin-top:16px}
 .cover .big{font-family:PH;font-size:50px;color:#26304A;margin:16px 0 24px}
 .list{font-size:29px;font-weight:700;line-height:1.7}
 .list span{font-family:PH;font-size:36px;color:var(--ac);display:inline-block;width:62px}
@@ -75,11 +75,11 @@ def pattern(kick, title, sub, L, tip): return f'<div class="kick">{kick}</div><h
 
 P = []
 # 1 cover
-P.append((0, '<div class="cover"><div class="kick">출근길, 점심시간, 자기 전… 시간 날 때 한 장씩 ✏️</div><h1>틈틈이<br><em>영어 노트</em></h1>'
+P.append((0, '<div class="cover"><div class="kick">시간 날 때 한 장씩 ✏️</div><h1>틈틈이<br><em>영어 노트</em></h1>'
              '<div class="big">save it, peek at it, say it.</div><div class="list">'
              + "".join(f"<div><span>{i:02d}</span>{t}</div>" for i, t in [(2, "한 단어로 바뀌는 내 마음 (can, should, must…)"), (3, "질문을 여는 단어 8개"),
                  (4, "기분 단어 ① 좋을 때 · 지칠 때"), (5, "기분 단어 ② 화날 때 · 괜찮을 때"), (6, "시계 읽기, 영국식도 같이"),
-                 (7, "I can’t stop ___ing"), (8, "I was gonna ___, but ___"), (9, "How long does it take to ___?"), (10, "Did you ___? · Are you still ___ing?")])
+                 (7, "I can’t stop ___ing"), (8, "I was going to ___, but ___"), (9, "How long does it take to ___?"), (10, "Did you ___? · Are you still ___ing?")])
              + "</div></div>", None))
 # 2 modal ladder
 LAD = [("나는 연습해.", "I", "", "practise."), ("나는 연습할 수 있어.", "I", "can", "practise."), ("나는 연습할지도 몰라.", "I", "might", "practise."),
@@ -120,10 +120,10 @@ P.append((3,) + pattern("멈출 수가 없어! 계속 하게 돼", "I can’t st
     ("I can’t stop <b>eating</b> these crisps.", "이 과자 먹는 걸 멈출 수가 없어."), ("I can’t stop <b>laughing</b>.", "웃음이 안 멈춰."),
     ("I can’t stop <b>thinking</b> about it.", "그 생각이 계속 나."), ("I can’t stop <b>checking</b> my phone.", "자꾸 폰을 보게 돼."),
     ("I can’t stop <b>listening</b> to this song.", "이 노래 계속 듣게 돼.")], "crisps = 감자칩 (영국) · chips (미국)"))
-P.append((4,) + pattern("하려고 했는데… 못 했을 때", "I was gonna ___,<br><em>but</em> ___", "gonna = going to, 말할 땐 이게 더 자연스러워요", [
-    ("I was gonna <b>call you</b>, but I fell asleep.", "전화하려고 했는데, 잠들어 버렸어."), ("I was gonna <b>go to the gym</b>, but it rained.", "헬스장 가려고 했는데, 비가 왔어."),
-    ("I was gonna <b>say</b> the same thing!", "나도 똑같은 말 하려고 했어!"), ("I forgot what I was gonna <b>say</b>.", "무슨 말 하려고 했는지 까먹었어."),
-    ("What were you gonna <b>say</b>?", "무슨 말 하려고 했어요?")], "숙제 못 했을 때도 OK: I was gonna… 😅"))
+P.append((4,) + pattern("하려고 했는데… 못 했을 때", "I was going to ___,<br><em>but</em> ___", "gonna로 줄이는 사람도 많지만, 마크쌤은 going to 그대로 말해요", [
+    ("I was going to <b>call you</b>, but I fell asleep.", "전화하려고 했는데, 잠들어 버렸어."), ("I was going to <b>go to the gym</b>, but it rained.", "헬스장 가려고 했는데, 비가 왔어."),
+    ("I was going to <b>say</b> the same thing!", "나도 똑같은 말 하려고 했어!"), ("I forgot what I was going to <b>say</b>.", "무슨 말 하려고 했는지 까먹었어."),
+    ("What were you going to <b>say</b>?", "무슨 말 하려고 했어요?")], "마크쌤 스타일: gonna 대신 또박또박 going to 🇬🇧"))
 P.append((1,) + pattern("얼마나 걸려요?", "How long does it<br>take to <em>___</em>?", "시간 물어볼 때 딱 이 틀 하나면 돼요", [
     ("How long does it take to <b>get there</b>?", "거기까지 얼마나 걸려요?"), ("How long does it take to <b>walk</b> to the station?", "역까지 걸어서 얼마나 걸려요?"),
     ("How long does it take to <b>cook</b> this?", "이거 요리하는 데 얼마나 걸려요?"), ("How long does it take to <b>get ready</b>?", "준비하는 데 얼마나 걸려?"),
