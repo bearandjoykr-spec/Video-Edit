@@ -38,8 +38,10 @@ const capShadow = '0 3px 0 rgba(19,35,79,.9), 0 6px 18px rgba(10,16,30,.55)';
 const pill = (bg: string, fg: string, size = 44): React.CSSProperties => ({display: 'inline-block', padding: '10px 28px', borderRadius: 60, background: bg, color: fg, font: `400 ${size}px ${DOH}`, boxShadow: '0 8px 20px rgba(19,35,79,.35)', textShadow: 'none'});
 
 // Mark's footage is drawn at scale K, standing on the bottom edge
-const K = 1.0, MW = 1080 * K, MH = 1920 * K, MX = (1080 - MW) / 2, MY = 150;   // owner: no cut edges at his arms → clip wider than the frame
+const K = 1.02, MW = 1080 * K, MH = 1920 * K, MX = (1080 - MW) / 2, MY = 150;   // owner: no cut edges at his arms → clip a little wider than the frame (its edges and their white outline stay off-screen)
 const MOUTH_Y = MY + K * 880;   // his mouth sits ~880 px down the source frame
+// teaching (owner, 13 Dec: "when I start teaching, make me small in the corner"): a round bubble bottom-right
+const BUB = {cx: 850, cy: 1255, r: 195}, SB = 0.5, FACE = {x: 540, y: 560};
 const beatPulse = (beats: number[], t: number) => { let last = -9; for (const b of beats) { if (b <= t) last = b; else break; } return Math.exp(-(t - last) * 7); };
 
 // ── background (owner, 13 Dec: the sunburst was garish): soft pastel gradient per section, slow light blobs, a few faint doodles ──
@@ -77,17 +79,33 @@ const Background: React.FC<{plan: TalkPlan; t: number; fps: number}> = ({plan, t
   );
 };
 
-// ── Mark: matte footage on the plan's cuts, white sticker edge, tiny bounce on the beat ──
+// ── Mark: cleaned matte on the plan's cuts. Full size with a white sticker edge for the hook and the CTA; a round bubble in the
+// bottom-right corner while he teaches (from "One." to "comment below") ──
+const bubbleK = (plan: TalkPlan, t: number) => {
+  const a = plan.sections[0].s, b = plan.ev.cta.s;
+  return Math.min(interpolate(t, [a - 0.3, a + 0.15], [0, 1], {...clamp, easing: Easing.inOut(Easing.cubic)}), interpolate(t, [b - 0.4, b + 0.05], [1, 0], {...clamp, easing: Easing.inOut(Easing.cubic)}));
+};
 const Mark: React.FC<{plan: TalkPlan; t: number}> = ({plan, t}) => {
-  const {fps} = useVideoConfig(), pulse = beatPulse(plan.beats, t);
+  const {fps} = useVideoConfig();
   const hook = plan.ev.hook, shake = t >= hook.s && t < hook.s + 0.35 ? (1 - (t - hook.s) / 0.35) : 0;
-  const vid = (c: TalkPlan['cuts'][0]) => <OffthreadVideo src={src('mark-matte.webm')} transparent muted startFrom={Math.round(c.src * fps)} style={{position: 'absolute', left: MX, top: MY, width: MW, height: MH}} />;
+  const k = bubbleK(plan, t);
+  const tx = interpolate(k, [0, 1], [MX, BUB.cx - FACE.x * SB]), ty = interpolate(k, [0, 1], [MY, BUB.cy + 15 - FACE.y * SB]), sc = interpolate(k, [0, 1], [K, SB]);
+  const rad = interpolate(k, [0, 1], [2300, BUB.r]), ccx = interpolate(k, [0, 1], [540, BUB.cx]), ccy = interpolate(k, [0, 1], [960, BUB.cy]);
+  const vid = (c: TalkPlan['cuts'][0]) => <OffthreadVideo src={src('mark-matte-clean.webm')} transparent muted startFrom={Math.round(c.src * fps)} style={{position: 'absolute', left: 0, top: 0, width: 1080, height: 1920}} />;
+  const outline = k < 0.02 ? 'drop-shadow(6px 0 0 #fff) drop-shadow(-6px 0 0 #fff) drop-shadow(0 6px 0 #fff) drop-shadow(0 -6px 0 #fff) drop-shadow(0 14px 22px rgba(19,35,79,.35))' : 'none';
   return (
-    <AbsoluteFill style={{transform: `translate(${Math.sin(t * 90) * 14 * shake}px, ${Math.cos(t * 70) * 10 * shake}px) scale(${1 + pulse * 0.012})`, transformOrigin: '50% 100%',
-      filter: 'drop-shadow(6px 0 0 #fff) drop-shadow(-6px 0 0 #fff) drop-shadow(0 6px 0 #fff) drop-shadow(0 -6px 0 #fff) drop-shadow(0 14px 22px rgba(19,35,79,.35))'}}>
-      {plan.cuts.map((c, i) => (
-        <Sequence key={i} from={c.start} durationInFrames={c.frames}>{c.freeze ? <Freeze frame={0}>{vid(c)}</Freeze> : vid(c)}</Sequence>
-      ))}
+    <AbsoluteFill>
+      {k > 0 && <div style={{position: 'absolute', left: BUB.cx - BUB.r - 14, top: BUB.cy - BUB.r - 14, width: (BUB.r + 14) * 2, height: (BUB.r + 14) * 2, borderRadius: '50%', background: '#fff',
+        boxShadow: `0 0 0 5px ${NAVY}, 0 16px 34px rgba(19,35,79,.35)`, opacity: k, transform: `scale(${0.6 + 0.4 * k})`}} />}
+      <AbsoluteFill style={{clipPath: k > 0 ? `circle(${rad}px at ${ccx}px ${ccy}px)` : undefined, transform: `translate(${Math.sin(t * 90) * 14 * shake}px, ${Math.cos(t * 70) * 10 * shake}px)`}}>
+        {k > 0 && <div style={{position: 'absolute', left: ccx - rad, top: ccy - rad, width: rad * 2, height: rad * 2, borderRadius: '50%', background: `radial-gradient(circle at 50% 35%, #FFFFFF, ${SKY})`, opacity: k}} />}
+        <div style={{position: 'absolute', left: 0, top: 0, width: 1080, height: 1920, transformOrigin: '0 0', transform: `translate(${tx}px, ${ty}px) scale(${sc})`, filter: outline}}>
+          {plan.cuts.map((c, i) => (
+            <Sequence key={i} from={c.start} durationInFrames={c.frames}>{c.freeze ? <Freeze frame={0}>{vid(c)}</Freeze> : vid(c)}</Sequence>
+          ))}
+        </div>
+      </AbsoluteFill>
+      {k > 0.6 && <div style={{position: 'absolute', left: BUB.cx - 80, top: BUB.cy + BUB.r - 26, opacity: (k - 0.6) / 0.4}}><span style={{...pill(NAVY, '#fff', 30), padding: '6px 18px'}}>Mark T 🇬🇧</span></div>}
     </AbsoluteFill>
   );
 };
@@ -150,7 +168,7 @@ const Sticker: React.FC<{x: number; y: number; em: string; t: number; s: number;
 };
 const Swap: React.FC<{ev: any; t: number; fps: number}> = ({ev, t, fps}) => {
   const p = pop(t, ev.s, fps, 8), o = out(t, ev.e), bar = interpolate(t, [ev.strike, ev.strike + 0.25], [0, 1], clamp);
-  return <div style={{position: 'absolute', left: 0, right: 0, top: 655, textAlign: 'center', opacity: o, transform: `scale(${p}) rotate(2deg)`}}>
+  return <div style={{position: 'absolute', left: 0, right: 0, top: 765, textAlign: 'center', opacity: o, transform: `scale(${p}) rotate(2deg)`}}>
     <span style={{...pill('#fff', GREY, 60), position: 'relative', border: `5px solid ${NAVY}`, fontFamily: HAND}}>How are you?
       <span style={{position: 'absolute', left: 18, top: '52%', height: 10, width: `calc(${bar * 100}% - 36px)`, background: RED, borderRadius: 5}} /></span>
   </div>;
@@ -170,7 +188,7 @@ const Recap: React.FC<{plan: TalkPlan; t: number; fps: number}> = ({plan, t, fps
               <div style={{font: `400 ${s.en.length > 26 ? 50 : 58}px ${HAND}`, color: NAVY, lineHeight: 1.05}}>{s.en}</div></div>
           </div>; })}
       </div>
-      {t >= ev.done && <div style={{position: 'absolute', left: 0, right: 0, top: 640, textAlign: 'center', transform: `scale(${2.2 - 1.2 * done}) rotate(-7deg)`, opacity: Math.min(1, done * 2)}}>
+      {t >= ev.done && <div style={{position: 'absolute', left: 0, right: 0, top: 745, textAlign: 'center', transform: `scale(${2.2 - 1.2 * done}) rotate(-7deg)`, opacity: Math.min(1, done * 2)}}>
         <span style={{...pill(MINTD, '#fff', 96), border: '7px solid #fff'}}>스몰토크 끝! ✅</span></div>}
       {Array.from({length: 40}).map((_, i) => { const k = t - ev.done; if (k < 0 || k > 1.5) return null; const a = random('c' + i) * Math.PI * 2, v = 500 + random('cv' + i) * 800;
         return <div key={i} style={{position: 'absolute', left: 540 + Math.cos(a) * v * k, top: 1000 + Math.sin(a) * v * k + 900 * k * k, width: 18, height: 30, borderRadius: 4, background: [PINKD, NAVY, '#fff', MINTD, SKY][i % 5], transform: `rotate(${k * 700 + i * 40}deg)`, opacity: 1 - k / 1.5}} />; })}
@@ -183,7 +201,7 @@ const Clock: React.FC<{ev: any; t: number; fps: number}> = ({ev, t, fps}) => {
   const p = pop(t, ev.s, fps, 9), left = Math.max(0, 30 * (1 - (t - ev.s) / (ev.e - ev.s))), done = t >= ev.e, o = out(t, ev.e + 1.2, 0.3);
   const R = 52, C2 = 2 * Math.PI * R;
   return (
-    <div style={{position: 'absolute', left: 60, top: 1090, width: 150, height: 150, opacity: o, transform: `scale(${p})`}}>
+    <div style={{position: 'absolute', left: 80, top: 1180, width: 150, height: 150, opacity: o, transform: `scale(${p})`}}>
       <svg viewBox="0 0 150 150" width={150} height={150} style={{position: 'absolute', inset: 0, filter: 'drop-shadow(0 6px 10px rgba(19,35,79,.4))'}}>
         <circle cx={75} cy={75} r={70} fill={NAVY} stroke="#fff" strokeWidth={6} />
         <circle cx={75} cy={75} r={R} fill="none" stroke="rgba(255,255,255,.18)" strokeWidth={11} />
@@ -233,10 +251,10 @@ const Cta: React.FC<{plan: TalkPlan; t: number; fps: number}> = ({plan, t, fps})
   </div>;
 };
 
-const Caption: React.FC<{c: Cap; t: number; fps: number}> = ({c, t, fps}) => {
+const Caption: React.FC<{c: Cap; t: number; fps: number; top: number}> = ({c, t, fps, top}) => {
   const p = pop(t, c.s, fps, 11), o = out(t, c.e), i = c.hi ? c.ko.indexOf(c.hi) : -1;
   return (
-    <div style={{position: 'absolute', left: 90, right: 90, top: 1272, textAlign: 'center', opacity: Math.min(1, p * 1.5) * o, transform: `scale(${0.85 + 0.15 * p})`}}>
+    <div style={{position: 'absolute', left: 90, right: 90, top, textAlign: 'center', opacity: Math.min(1, p * 1.5) * o, transform: `scale(${0.85 + 0.15 * p})`}}>
       <div style={{font: `400 62px ${DOH}`, color: '#fff', textShadow: `${stroke(NAVY, 5)}, 0 10px 18px rgba(19,35,79,.4)`, lineHeight: 1.2, wordBreak: 'keep-all', textWrap: 'balance'} as React.CSSProperties}>
         {i < 0 ? c.ko : <>{c.ko.slice(0, i)}<span style={{color: MINT, fontSize: '1.18em'}}>{c.hi}</span>{c.ko.slice(i + c.hi.length)}</>}
       </div>
@@ -278,15 +296,15 @@ export const SmallTalk: React.FC<{plan: TalkPlan}> = ({plan}) => {
       {!ended && <Mark plan={plan} t={t} />}
       {t < ev.hook.e && <Hook plan={plan} t={t} fps={fps} />}
       {sec && <Section sec={sec} t={t} fps={fps} />}
-      {t >= ev.rain.s && t < ev.rain.e && <><Sticker x={150} y={1010} em="☔" t={t} s={ev.rain.s} e={ev.rain.e} fps={fps} /><Sticker x={930} y={1010} em="☀️" t={t} s={ev.rain.s + 0.45} e={ev.rain.e} fps={fps} /></>}
+      {t >= ev.rain.s && t < ev.rain.e && <><Sticker x={150} y={790} em="☔" t={t} s={ev.rain.s} e={ev.rain.e} fps={fps} /><Sticker x={930} y={790} em="☀️" t={t} s={ev.rain.s + 0.45} e={ev.rain.e} fps={fps} /></>}
       {t >= ev.swap.s && t < ev.swap.e && <Swap ev={ev.swap} t={t} fps={fps} />}
-      {t >= ev.smile.s && t < ev.smile.e && <><Sticker x={150} y={1010} em="😊" t={t} s={ev.smile.s} e={ev.smile.e} fps={fps} /><Sticker x={930} y={1010} em="💛" t={t} s={ev.smile.s + 1.2} e={ev.smile.e} fps={fps} /></>}
+      {t >= ev.smile.s && t < ev.smile.e && <><Sticker x={150} y={790} em="😊" t={t} s={ev.smile.s} e={ev.smile.e} fps={fps} /><Sticker x={930} y={790} em="💛" t={t} s={ev.smile.s + 1.2} e={ev.smile.e} fps={fps} /></>}
       {t >= ev.recap.s && t < ev.recap.e && <Recap plan={plan} t={t} fps={fps} />}
       {t >= ev.live.s && t < ev.live.e && <Live ev={ev.live} t={t} fps={fps} />}
       <Bus plan={plan} t={t} fps={fps} />
       {t >= ev.clock.s && t < ev.clock.e + 1.2 && <Clock ev={ev.clock} t={t} fps={fps} />}
       {t >= ev.cta.s && !ended && <Cta plan={plan} t={t} fps={fps} />}
-      {cap && !ended && t < ev.cta.s && <Caption key={cap.s} c={cap} t={t} fps={fps} />}
+      {cap && !ended && t < ev.cta.s && <Caption key={cap.s} c={cap} t={t} fps={fps} top={t >= plan.sections[0].s - 0.1 ? 900 : 1272} />}
       {ended && <End plan={plan} t={t} fps={fps} />}
       {ended && <Bus plan={plan} t={t} fps={fps} />}
     </AbsoluteFill>

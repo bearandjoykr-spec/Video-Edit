@@ -130,7 +130,7 @@ EV = dict(
     smile=dict(s=T['e3a']['s'], e=T['e3b']['e'] + 0.2),
     recap=dict(s=round(T['r1']['s'] - 0.1, 3), at=[T['r1']['s'], T['r2']['s'], T['r3']['s']], done=T['done']['s'], e=round(T['live']['s'] - 0.12, 3)),
     live=dict(s=T['live']['s'], e=round(T['one']['s'] - 0.05, 3)),
-    bus=dict(s=round(T['one']['s'] + 0.1, 3), beep=T['bus']['s'], seat=T['seat']['s'], gone=T['gone']['s'], leave=round(speech_end + 0.9, 3)),
+    bus=dict(s=round(T['one']['s'] + 0.1, 3), beep=T['bus']['s'], seat=T['seat']['s'], gone=T['gone']['s'], leave=round(T['comment']['s'] - 0.2, 3)),   # drives off (빵) as Mark comes back full size for the CTA
     cta=dict(s=T['comment']['s'], bio=T['bio']['s'], bye=T['bye']['s']),
 )
 plan = dict(fps=FPS, frames=round(total * FPS), speechEnd=round(speech_end, 3), day=DAY, m0=M0, beats=beats_out, cuts=cuts, voice=voice,
