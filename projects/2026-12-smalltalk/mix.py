@@ -59,7 +59,7 @@ put(fx, R['done'], sx('switch2.wav'), 0.9); put(fx, R['done'] + 0.05, ap, 0.8); 
 put(fx, EV['live']['s'], sx('pop3.ogg'), 0.8)
 B = EV['bus']; put(fx, B['s'] - 0.1, sx('swish-9.wav'), 0.9); put(fx, B['beep'], beep(), 0.75); put(fx, B['seat'], sx('pop1.ogg'), 0.9); put(fx, B['gone'], sx('bung.mp3'), 0.6)
 put(fx, EV['cta']['s'], sx('pop1.ogg'), 1.0); put(fx, EV['cta']['bio'], sx('pop3.ogg'), 0.9)
-se = P['speechEnd'] + 0.15
+se = P['speechEnd'] - 0.05
 put(fx, se - 0.1, sx('swish-5.wav'), 0.8); put(fx, se + 0.35, sx('pop1.ogg'), 0.8); put(fx, se + 1.9, sx('click1.wav'), 1.0); put(fx, B['leave'], beep()[:int(0.3 * SR)], 0.5)
 
 # music: the owner's track from M0 so its beat grid matches the plan; loud between lines, ducked under the voice

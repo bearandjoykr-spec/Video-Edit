@@ -222,7 +222,7 @@ const Bus: React.FC<{plan: TalkPlan; t: number; fps: number}> = ({plan, t, fps})
   const sx = x + 1035 * BS, sy = 330 + 312 * BS, flash = 0.5 + 0.5 * Math.sin(t * 14);
   return (
     <AbsoluteFill>
-      <div style={{position: 'absolute', left: 0, right: 0, top: 330 + BH - 30, height: 16, background: NAVY, opacity: 0.25, borderRadius: 8}} />
+      <div style={{position: 'absolute', left: 0, right: 0, top: 330 + BH - 30, height: 16, background: NAVY, opacity: 0.25 * inn * (1 - off), borderRadius: 8}} />
       {[0, 1, 2].map((i) => inn < 1 || off > 0 ? <div key={i} style={{position: 'absolute', left: x - 60 - i * 70, top: 330 + BH - 110 - i * 16, width: 60 + i * 24, height: 60 + i * 24, borderRadius: '50%', background: '#fff', opacity: 0.5 - i * 0.14}} /> : null)}
       <Img src={src('bus11.png')} style={{position: 'absolute', left: x, top: 330 + bob, width: BW}} />
       {inn > 0.9 && off === 0 && <>
@@ -268,7 +268,7 @@ const Caption: React.FC<{c: Cap; t: number; fps: number; top: number}> = ({c, t,
 
 // ── end card: last seat, comment "저요", link in bio; the bus drives off ──
 const End: React.FC<{plan: TalkPlan; t: number; fps: number}> = ({plan, t, fps}) => {
-  const s = plan.speechEnd + 0.15, a = pop(t, s, fps, 9), b = pop(t, s + 0.35, fps, 6), c = pop(t, s + 0.9, fps, 7), d = pop(t, s + 1.4, fps, 8), tap = s + 1.9;
+  const s = plan.speechEnd - 0.05, a = pop(t, s, fps, 9), b = pop(t, s + 0.35, fps, 6), c = pop(t, s + 0.9, fps, 7), d = pop(t, s + 1.4, fps, 8), tap = s + 1.9;
   const fin = interpolate(t, [s + 1.3, tap], [0, 1], clamp), pulse = beatPulse(plan.beats, t);
   return (
     <AbsoluteFill style={{opacity: interpolate(t, [s - 0.15, s + 0.1], [0, 1], clamp)}}>
@@ -290,7 +290,7 @@ export const SmallTalk: React.FC<{plan: TalkPlan}> = ({plan}) => {
   const f = useCurrentFrame(), {fps} = useVideoConfig(), t = f / fps, ev = plan.ev;
   const sec = plan.sections.find((s) => t >= s.s - 0.02 && t < s.e);
   const cap = plan.captions.find((c) => t >= c.s && t < c.e);
-  const ended = t >= plan.speechEnd + 0.15;
+  const ended = t >= plan.speechEnd - 0.05;
   return (
     <AbsoluteFill style={{background: NAVY}}>
       <Background plan={plan} t={t} fps={fps} />
