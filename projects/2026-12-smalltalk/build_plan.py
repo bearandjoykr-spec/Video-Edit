@@ -72,6 +72,9 @@ for n, i in enumerate(order):
     hi = C[order[n + 1]][0] - 0.02 if n + 1 < len(order) else 59.95   # latest usable source time
     src_a = C[i][0] - (place[i] - a); src_b = C[i][0] + (b - place[i])
     pre = max(0.0, lo - src_a); post = max(0.0, src_b - hi)
+    # a hold shorter than 0.3 s reads as a stutter: let the footage run on instead (a few frames of the neighbouring take)
+    if pre < 0.3: lo, pre = min(lo, src_a), 0.0
+    if post < 0.3 and n + 1 < len(order): hi, post = max(hi, src_b), 0.0
     if pre > 1 / FPS: cuts.append(dict(start=a, end=a + pre, src=lo, freeze=True))
     cuts.append(dict(start=a + pre, end=b - post, src=max(src_a, lo)))
     if post > 1 / FPS: cuts.append(dict(start=b - post, end=b, src=hi, freeze=True))

@@ -263,25 +263,13 @@
   },
   {
    "start": 1303,
-   "frames": 77,
+   "frames": 81,
    "src": 49.332
   },
   {
-   "start": 1380,
-   "frames": 4,
-   "src": 51.88,
-   "freeze": true
-  },
-  {
    "start": 1384,
-   "frames": 3,
-   "src": 51.64,
-   "freeze": true
-  },
-  {
-   "start": 1387,
-   "frames": 35,
-   "src": 51.64
+   "frames": 38,
+   "src": 51.517
   },
   {
    "start": 1422,

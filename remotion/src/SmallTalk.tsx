@@ -86,6 +86,12 @@ const bubbleK = (plan: TalkPlan, t: number) => {
   const a = plan.sections[0].s, b = plan.ev.cta.s;
   return Math.min(interpolate(t, [a - 0.3, a + 0.15], [0, 1], {...clamp, easing: Easing.inOut(Easing.cubic)}), interpolate(t, [b - 0.4, b + 0.05], [1, 0], {...clamp, easing: Easing.inOut(Easing.cubic)}));
 };
+const XF = 5;   // crossfade length (frames) at every cut, so jump cuts dissolve instead of snapping
+const XClip: React.FC<{n: number; xf: number; children: React.ReactNode}> = ({n, xf, children}) => {
+  const f = useCurrentFrame();
+  const o = xf ? interpolate(f, [n - 1, n + xf], [1, 0], {...clamp, easing: Easing.inOut(Easing.sin)}) : 1;
+  return <AbsoluteFill style={{opacity: o}}>{children}</AbsoluteFill>;
+};
 const Mark: React.FC<{plan: TalkPlan; t: number}> = ({plan, t}) => {
   const {fps} = useVideoConfig();
   const hook = plan.ev.hook, shake = t >= hook.s && t < hook.s + 0.35 ? (1 - (t - hook.s) / 0.35) : 0;
@@ -101,9 +107,10 @@ const Mark: React.FC<{plan: TalkPlan; t: number}> = ({plan, t}) => {
     <AbsoluteFill style={{transform: `translate(${Math.sin(t * 90) * 14 * shake}px, ${Math.cos(t * 70) * 10 * shake}px)`}}>
       <div style={{position: 'absolute', left: 0, top: 0, width: 1080, height: 1920, transformOrigin: '0 0', transform: `translate(${tx}px, ${ty}px) scale(${sc})`, filter: outline}}>
         <div style={{position: 'absolute', inset: 0, WebkitMaskImage: mask, maskImage: mask}}>
-          {plan.cuts.map((c, i) => (
-            <Sequence key={i} from={c.start} durationInFrames={c.frames}>{c.freeze ? <Freeze frame={0}>{vid(c)}</Freeze> : vid(c)}</Sequence>
-          ))}
+          {plan.cuts.map((c, i) => ({c, i})).reverse().map(({c, i}) => {
+            const nx = plan.cuts[i + 1], xf = nx && !nx.freeze ? XF : 0;   // a freeze continues the same picture: nothing to fade
+            return <Sequence key={i} from={c.start} durationInFrames={c.frames + xf}><XClip n={c.frames} xf={xf}>{c.freeze ? <Freeze frame={0}>{vid(c)}</Freeze> : vid(c)}</XClip></Sequence>;
+          })}
         </div>
       </div>
       {k > 0.6 && <div style={{position: 'absolute', left: 300, top: 1000, opacity: (k - 0.6) / 0.4, transform: 'rotate(-4deg)'}}><span style={{...pill(NAVY, '#fff', 30), padding: '6px 18px'}}>Mark T 🇬🇧</span></div>}
@@ -259,8 +266,10 @@ const Caption: React.FC<{c: Cap; t: number; fps: number; top: number}> = ({c, t,
       <div style={{font: `400 62px ${DOH}`, color: '#fff', textShadow: `${stroke(NAVY, 5)}, 0 10px 18px rgba(19,35,79,.4)`, lineHeight: 1.2, wordBreak: 'keep-all', textWrap: 'balance'} as React.CSSProperties}>
         {i < 0 ? c.ko : <>{c.ko.slice(0, i)}<span style={{color: MINT, fontSize: '1.18em'}}>{c.hi}</span>{c.ko.slice(i + c.hi.length)}</>}
       </div>
-      <div style={{font: `700 34px ${PRE}`, color: '#fff', textShadow: capShadow, marginTop: 8, lineHeight: 1.25, textWrap: 'balance'} as React.CSSProperties}>
-        {c.words.map((w, k) => <span key={k} style={{color: t >= w.t ? BUS : '#fff'}}>{w.w} </span>)}
+      <div style={{marginTop: 12, lineHeight: 1.5, textWrap: 'balance'} as React.CSSProperties}>
+        <span style={{font: `700 40px ${PRE}`, color: '#fff', background: 'rgba(19,35,79,.88)', borderRadius: 16, padding: '4px 18px', boxDecorationBreak: 'clone', WebkitBoxDecorationBreak: 'clone', boxShadow: '0 6px 14px rgba(19,35,79,.25)'} as React.CSSProperties}>
+          {c.words.map((w, k) => <span key={k} style={{color: t >= w.t ? BUS : '#fff'}}>{w.w}{k < c.words.length - 1 ? ' ' : ''}</span>)}
+        </span>
       </div>
     </div>
   );
