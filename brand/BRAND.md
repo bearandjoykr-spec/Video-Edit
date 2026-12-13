@@ -261,3 +261,19 @@ Remade from Mark's paper-collage version (Joy found its fonts 촌스러워). `re
 - Thumbnail = frame 0, complete from the first frame: navy pill "성인 영유 1분 체험 🇬🇧🇰🇷", big "아 배고파~ / ~~I'm hungry~~ 말고 / 영어로는?", Mark large with his tag; everything inside the 3:4 profile-grid crop (y 240–1680). Chips never inherit the caption shadow (it smeared the pink chip).
 - After the challenge, a "이렇게 써 보세요 ✍️" card with 4 example sentences (music-only gap, one pop each). Yellow bus → Joy's real website screen recording in a phone frame.
 - Update (Joy, 11 Dec): no music in the mix (Joy adds her own). Early teaser at 2–6.7 s: a blurred example card with "🎁 끝까지 보면 바로 쓰는 문장 4개!" so people watch to the end. "What 성인 영유 looks like": Joy's own three KakaoTalk 공지방 screens (Day 1 class video, 간식 시간 + Mark's reply, Mark's Goodnight Story voice note), shown big and scrolling under "📱 성인 영유는 카톡으로 이렇게 와요", marked 예시 화면; stickers step away there and nobody pops up between scenes.
+
+## Small talk "3 lines, 30 seconds" + 성인 영유 1기 last-seat CTA (Mark, 13 Dec 2026)
+`remotion/src/SmallTalk.tsx`, `projects/2026-12-smalltalk/` (build_plan.py, mix.py, export.sh). Approved as v4; package in `exports/instagram/smalltalk/`.
+- Hook: "스몰토크" bursts out of Mark's mouth as a comic pop. The owner's music (loud between lines, effects on its beat); the comment word '저요' shows in the CTA even though it isn't said; no DAY badge.
+- Background: calm pastel gradient per section, never a sunburst ("a little garish").
+- Never show where the clip is cut at Mark's arms: full width (slightly over-scaled) when he is big.
+- While teaching, Mark is a small cut-out in the bottom-left corner with a white outline and a faded inner edge. No circle bubble.
+- Smoothness (Mark: "very glitchy", "smooth it out"):
+  - Render Remotion with one tab per process (`--concurrency=1`). For speed, run 4 such processes on frame ranges, never 4 tabs in one render.
+  - Clean the matte (hole fill, 3-frame median).
+  - No bounce on Mark.
+  - Every jump cut crossfades over 5 frames.
+  - No freeze-holds shorter than 0.3 s.
+  - Never freeze on a motion-blurred frame.
+- English subtitles: 40 px white on a navy pill, words lighting up yellow (thin outlined text on pastel was hard to read).
+- Yellow bus with 11 students and one flashing empty seat, "빵빵" horn (CC0), "딱 1자리 남음!".
