@@ -41,7 +41,7 @@ const pill = (bg: string, fg: string, size = 44): React.CSSProperties => ({displ
 const K = 1.02, MW = 1080 * K, MH = 1920 * K, MX = (1080 - MW) / 2, MY = 150;   // owner: no cut edges at his arms → clip a little wider than the frame (its edges and their white outline stay off-screen)
 const MOUTH_Y = MY + K * 880;   // his mouth sits ~880 px down the source frame
 // teaching (owner, 13 Dec: "when I start teaching, make me small in the corner"): a round bubble bottom-right
-const BUB = {cx: 850, cy: 1255, r: 195}, SB = 0.5, FACE = {x: 540, y: 560};
+const BUB = {cx: 815, cy: 1235, r: 222}, SB = 0.52, FACE = {x: 540, y: 600};
 const beatPulse = (beats: number[], t: number) => { let last = -9; for (const b of beats) { if (b <= t) last = b; else break; } return Math.exp(-(t - last) * 7); };
 
 // ── background (owner, 13 Dec: the sunburst was garish): soft pastel gradient per section, slow light blobs, a few faint doodles ──
@@ -201,7 +201,7 @@ const Clock: React.FC<{ev: any; t: number; fps: number}> = ({ev, t, fps}) => {
   const p = pop(t, ev.s, fps, 9), left = Math.max(0, 30 * (1 - (t - ev.s) / (ev.e - ev.s))), done = t >= ev.e, o = out(t, ev.e + 1.2, 0.3);
   const R = 52, C2 = 2 * Math.PI * R;
   return (
-    <div style={{position: 'absolute', left: 80, top: 1180, width: 150, height: 150, opacity: o, transform: `scale(${p})`}}>
+    <div style={{position: 'absolute', left: 90, top: 1150, width: 150, height: 150, opacity: o, transform: `scale(${p})`}}>
       <svg viewBox="0 0 150 150" width={150} height={150} style={{position: 'absolute', inset: 0, filter: 'drop-shadow(0 6px 10px rgba(19,35,79,.4))'}}>
         <circle cx={75} cy={75} r={70} fill={NAVY} stroke="#fff" strokeWidth={6} />
         <circle cx={75} cy={75} r={R} fill="none" stroke="rgba(255,255,255,.18)" strokeWidth={11} />
@@ -304,7 +304,7 @@ export const SmallTalk: React.FC<{plan: TalkPlan}> = ({plan}) => {
       <Bus plan={plan} t={t} fps={fps} />
       {t >= ev.clock.s && t < ev.clock.e + 1.2 && <Clock ev={ev.clock} t={t} fps={fps} />}
       {t >= ev.cta.s && !ended && <Cta plan={plan} t={t} fps={fps} />}
-      {cap && !ended && t < ev.cta.s && <Caption key={cap.s} c={cap} t={t} fps={fps} top={t >= plan.sections[0].s - 0.1 ? 900 : 1272} />}
+      {cap && !ended && t < ev.cta.s && <Caption key={cap.s} c={cap} t={t} fps={fps} top={t >= plan.sections[0].s - 0.1 ? 860 : 1272} />}
       {ended && <End plan={plan} t={t} fps={fps} />}
       {ended && <Bus plan={plan} t={t} fps={fps} />}
     </AbsoluteFill>
