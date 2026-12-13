@@ -93,9 +93,11 @@ const Mark: React.FC<{plan: TalkPlan; t: number}> = ({plan, t}) => {
 };
 
 // ── hook: "스몰토크" bursts out of his mouth ──
-const Burst: React.FC<{cx: number; cy: number; r: number; n: number; fill: string; rot: number}> = ({cx, cy, r, n, fill, rot}) => {
+const BBW = 1000, BBH = 520;   // burst box (local coords, centre at BBW/2, BBH/2)
+const Burst: React.FC<{r: number; n: number; fill: string; rot: number}> = ({r, n, fill, rot}) => {
+  const cx = BBW / 2, cy = BBH / 2;
   const pts = Array.from({length: n * 2}).map((_, i) => { const a = (i / (n * 2)) * Math.PI * 2, rr = i % 2 ? r * 0.72 : r; return `${cx + Math.cos(a) * rr * 1.35},${cy + Math.sin(a) * rr * 0.62}`; }).join(' ');
-  return <svg width={1080} height={1920} style={{position: 'absolute', inset: 0, overflow: 'visible'}}><polygon points={pts} fill={fill} stroke={NAVY} strokeWidth={8} strokeLinejoin="round" transform={`rotate(${rot} ${cx} ${cy})`} /></svg>;
+  return <svg width={BBW} height={BBH} style={{position: 'absolute', left: 0, top: 0, overflow: 'visible'}}><polygon points={pts} fill={fill} stroke={NAVY} strokeWidth={8} strokeLinejoin="round" transform={`rotate(${rot} ${cx} ${cy})`} /></svg>;
 };
 const Hook: React.FC<{plan: TalkPlan; t: number; fps: number}> = ({plan, t, fps}) => {
   const ev = plan.ev.hook, p = pop(t, ev.s, fps, 6), o = out(t, ev.e, 0.25), sub = pop(t, ev.sub, fps, 8), go = pop(t, ev.go, fps, 6);
@@ -104,11 +106,11 @@ const Hook: React.FC<{plan: TalkPlan; t: number; fps: number}> = ({plan, t, fps}
   return (
     <AbsoluteFill style={{opacity: t < ev.s ? 0 : o}}>
       {k > 0 && k < 0.7 && [0, 1, 2].map((i) => { const q = Math.max(0, k - i * 0.08) / 0.5; return <div key={i} style={{position: 'absolute', left: 540 - 700 * q, top: 470 - 700 * q, width: 1400 * q, height: 1400 * q, borderRadius: '50%', border: `${14 * (1 - q)}px solid #fff`, opacity: Math.max(0, 1 - q)}} />; })}
-      <div style={{position: 'absolute', inset: 0, transform: `scale(${Math.max(0.02, p)})`, transformOrigin: `${cx}px ${cy}px`}}>
-        <Burst cx={cx} cy={cy} r={330} n={14} fill={PINKD} rot={-6 + Math.sin(t * 5) * 1.5} />
-        <Burst cx={cx} cy={cy} r={296} n={14} fill="#fff" rot={-6 + Math.sin(t * 5) * 1.5} />
-        <div style={{position: 'absolute', left: 0, right: 0, top: cy - 150, textAlign: 'center', font: `400 236px ${DOH}`, color: NAVY, letterSpacing: -6, transform: `rotate(-6deg)`, lineHeight: 1.25}}>스몰토크</div>
-        <div style={{position: 'absolute', left: 0, right: 0, top: cy - 210, textAlign: 'center', transform: 'rotate(-6deg)'}}><span style={pill(NAVY, '#fff', 40)}>🇬🇧 SMALL TALK</span></div>
+      <div style={{position: 'absolute', left: cx - BBW / 2, top: cy - BBH / 2, width: BBW, height: BBH, transform: `scale(${Math.min(1.12, Math.max(0.02, p))})`, transformOrigin: '50% 50%'}}>
+        <Burst r={330} n={14} fill={PINKD} rot={-6 + Math.sin(t * 5) * 1.5} />
+        <Burst r={296} n={14} fill="#fff" rot={-6 + Math.sin(t * 5) * 1.5} />
+        <div style={{position: 'absolute', left: 0, right: 0, top: BBH / 2 - 150, textAlign: 'center', font: `400 236px ${DOH}`, color: NAVY, letterSpacing: -6, transform: `rotate(-6deg)`, lineHeight: 1.25}}>스몰토크</div>
+        <div style={{position: 'absolute', left: 0, right: 0, top: BBH / 2 - 210, textAlign: 'center', transform: 'rotate(-6deg)'}}><span style={pill(NAVY, '#fff', 40)}>🇬🇧 SMALL TALK</span></div>
       </div>
       {Array.from({length: 26}).map((_, i) => { if (k < 0 || k > 1.1) return null; const a = random('h' + i) * Math.PI * 2, v = 500 + random('hv' + i) * 800;
         return <div key={i} style={{position: 'absolute', left: 540 + Math.cos(a) * v * k, top: 470 + Math.sin(a) * v * k + 700 * k * k, width: 20, height: 34, borderRadius: 5, background: [PINKD, NAVY, '#fff', MINTD, BUS][i % 5], transform: `rotate(${k * 600 + i * 30}deg)`, opacity: 1 - k / 1.1}} />; })}
