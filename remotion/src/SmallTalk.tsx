@@ -206,7 +206,7 @@ const Bus: React.FC<{plan: TalkPlan; t: number; fps: number}> = ({plan, t, fps})
         <div style={{position: 'absolute', left: 90, top: 300, transform: 'rotate(-4deg)'}}><span style={pill(NAVY, '#fff', 40)}>성인 영유 1기 · <span style={{color: BUS}}>11명 탑승 완료</span></span></div>
       </>}
       {beep > 0 && beep < 1.1 && <div style={{position: 'absolute', left: x + BW - 150, top: 230, font: `400 96px ${DOH}`, color: RED, textShadow: stroke('#fff', 6), transform: `scale(${pop(t, ev.beep, fps, 5)}) rotate(${10 + Math.sin(t * 40) * 6}deg)`, opacity: out(t, ev.beep + 1.1)}}>빵빵!</div>}
-      {t >= ev.gone && off === 0 && <div style={{position: 'absolute', left: 0, right: 0, top: 1085, textAlign: 'center', transform: `scale(${2 - gone}) rotate(5deg)`, opacity: Math.min(1, gone * 2) * out(t, plan.ev.cta.s + 0.1)}}>
+      {t >= ev.gone && off === 0 && <div style={{position: 'absolute', right: 70, top: 560, transform: `scale(${2 - gone}) rotate(8deg)`, opacity: Math.min(1, gone * 2) * out(t, plan.ev.cta.s + 0.1)}}>
         <span style={{...pill('#fff', RED, 80), border: `7px solid ${RED}`}}>🚨 마감 임박</span></div>}
     </AbsoluteFill>
   );
@@ -221,9 +221,9 @@ const Live: React.FC<{ev: any; t: number; fps: number}> = ({ev, t, fps}) => {
 // ── CTA on the chest while he says it ──
 const Cta: React.FC<{plan: TalkPlan; t: number; fps: number}> = ({plan, t, fps}) => {
   const ev = plan.ev.cta, a = pop(t, ev.s, fps, 6), b = pop(t, ev.bio, fps, 6), o = out(t, plan.speechEnd + 0.25), w = Math.sin(t * 10) * 3;
-  return <div style={{position: 'absolute', left: 60, right: 60, top: 1100, textAlign: 'center', opacity: o}}>
-    <div style={{transform: `scale(${a}) rotate(${-3 + w * 0.4}deg)`}}><span style={{...pill(BUS, NAVY, 84), border: `7px solid ${NAVY}`, boxShadow: `8px 10px 0 ${NAVY}`}}>💬 댓글에 <span style={{color: RED}}>“저요”</span> ✋</span></div>
-    <div style={{marginTop: 26, transform: `scale(${b}) rotate(2deg)`}}><span style={{...pill('#fff', NAVY, 64), border: `6px solid ${NAVY}`}}>🔗 프로필 링크 클릭 ☝️</span></div>
+  return <div style={{position: 'absolute', left: 60, right: 60, top: 1235, textAlign: 'center', opacity: o}}>
+    <div style={{transform: `scale(${a}) rotate(${-3 + w * 0.4}deg)`}}><span style={{...pill(BUS, NAVY, 80), border: `7px solid ${NAVY}`, boxShadow: `8px 10px 0 ${NAVY}`}}>💬 댓글에 <span style={{color: RED}}>“저요”</span> ✋</span></div>
+    <div style={{marginTop: 18, transform: `scale(${b}) rotate(2deg)`}}><span style={{...pill('#fff', NAVY, 52), border: `5px solid ${NAVY}`}}>🔗 프로필 링크 클릭 ☝️</span></div>
   </div>;
 };
 
@@ -280,7 +280,7 @@ export const SmallTalk: React.FC<{plan: TalkPlan}> = ({plan}) => {
       <Bus plan={plan} t={t} fps={fps} />
       {t >= ev.clock.s && t < ev.clock.e + 1.2 && <Clock ev={ev.clock} t={t} fps={fps} />}
       {t >= ev.cta.s && !ended && <Cta plan={plan} t={t} fps={fps} />}
-      {cap && !ended && <Caption key={cap.s} c={cap} t={t} fps={fps} />}
+      {cap && !ended && t < ev.cta.s && <Caption key={cap.s} c={cap} t={t} fps={fps} />}
       {ended && <End plan={plan} t={t} fps={fps} />}
       {ended && <Bus plan={plan} t={t} fps={fps} />}
     </AbsoluteFill>
