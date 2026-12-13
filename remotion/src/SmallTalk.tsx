@@ -38,36 +38,40 @@ const capShadow = '0 3px 0 rgba(19,35,79,.9), 0 6px 18px rgba(10,16,30,.55)';
 const pill = (bg: string, fg: string, size = 44): React.CSSProperties => ({display: 'inline-block', padding: '10px 28px', borderRadius: 60, background: bg, color: fg, font: `400 ${size}px ${DOH}`, boxShadow: '0 8px 20px rgba(19,35,79,.35)', textShadow: 'none'});
 
 // Mark's footage is drawn at scale K, standing on the bottom edge
-const K = 0.66, MW = 1080 * K, MH = 1920 * K, MX = (1080 - MW) / 2, MY = 1920 - MH;
+const K = 1.0, MW = 1080 * K, MH = 1920 * K, MX = (1080 - MW) / 2, MY = 150;   // owner: no cut edges at his arms → clip wider than the frame
+const MOUTH_Y = MY + K * 880;   // his mouth sits ~880 px down the source frame
 const beatPulse = (beats: number[], t: number) => { let last = -9; for (const b of beats) { if (b <= t) last = b; else break; } return Math.exp(-(t - last) * 7); };
 
-// ── background: sunburst rays in the section's two tones, pulsing on the beat, with drifting dots and doodles ──
-const THEMES: {at: (p: TalkPlan) => number; a: string; b: string; doodle: string[]}[] = [
-  {at: () => 0, a: '#FFD95A', b: '#FFE98F', doodle: ['💬', '🇬🇧', '✨']},
-  {at: (p) => p.sections[0].s, a: '#AECCE6', b: '#D6E9FA', doodle: ['☀️', '☔', '🌤️']},
-  {at: (p) => p.sections[1].s, a: '#C8F5C4', b: '#E6FBE3', doodle: ['💬', '☕', '🙂']},
-  {at: (p) => p.sections[2].s, a: '#F8C8E6', b: '#FFE3F1', doodle: ['👋', '😊', '💛']},
-  {at: (p) => p.ev.recap.s, a: '#FFD95A', b: '#FFE98F', doodle: ['📌', '✅', '✨']},
-  {at: (p) => p.ev.live.s, a: '#AECCE6', b: '#D6E9FA', doodle: ['🚌', '🇬🇧', '🇰🇷']},
+// ── background (owner, 13 Dec: the sunburst was garish): soft pastel gradient per section, slow light blobs, a few faint doodles ──
+const THEMES: {at: (p: TalkPlan) => number; top: string; bot: string; blob: string; doodle: string[]}[] = [
+  {at: () => 0, top: '#FFF6D8', bot: '#FFE7A8', blob: '#FFFFFF', doodle: ['💬', '🇬🇧', '✨']},
+  {at: (p) => p.sections[0].s, top: '#EEF6FD', bot: '#CFE3F6', blob: '#FFFFFF', doodle: ['☀️', '☔', '🌤️']},
+  {at: (p) => p.sections[1].s, top: '#F0FAEE', bot: '#D3F0D2', blob: '#FFFFFF', doodle: ['💬', '☕', '🙂']},
+  {at: (p) => p.sections[2].s, top: '#FDF0F6', bot: '#F6D7E7', blob: '#FFFFFF', doodle: ['👋', '😊', '💛']},
+  {at: (p) => p.ev.recap.s, top: '#FFF6D8', bot: '#FFE7A8', blob: '#FFFFFF', doodle: ['📌', '✅', '✨']},
+  {at: (p) => p.ev.live.s, top: '#EEF6FD', bot: '#CFE3F6', blob: '#FFFFFF', doodle: ['🚌', '🇬🇧', '🇰🇷']},
 ];
-const Rays: React.FC<{a: string; b: string; t: number; pulse: number}> = ({a, b, t, pulse}) => (
-  <AbsoluteFill style={{background: b, overflow: 'hidden'}}>
-    <div style={{position: 'absolute', left: -1000, top: -400, width: 3080, height: 3080, borderRadius: '50%', transform: `rotate(${t * 6}deg) scale(${1 + pulse * 0.035})`,
-      background: `repeating-conic-gradient(from 0deg at 50% 50%, ${a} 0deg 10deg, ${b} 10deg 20deg)`}} />
-    <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 52%, rgba(255,255,255,.55) 0%, rgba(255,255,255,.08) 45%, rgba(19,35,79,.16) 100%)'}} />
+const Soft: React.FC<{th: typeof THEMES[0]; t: number; pulse: number}> = ({th, t, pulse}) => (
+  <AbsoluteFill style={{background: `linear-gradient(180deg, ${th.top} 0%, ${th.bot} 100%)`, overflow: 'hidden'}}>
+    {[[220, 420, 520], [880, 760, 460], [300, 1500, 600], [900, 1650, 420]].map(([x, y, r], i) => (
+      <div key={i} style={{position: 'absolute', left: x - r + Math.sin(t * 0.35 + i * 2) * 60, top: y - r + Math.cos(t * 0.3 + i) * 50, width: r * 2, height: r * 2, borderRadius: '50%',
+        background: `radial-gradient(circle, ${th.blob} 0%, rgba(255,255,255,0) 68%)`, opacity: 0.55, transform: `scale(${1 + pulse * 0.015})`}} />
+    ))}
+    {Array.from({length: 26}).map((_, i) => <div key={'d' + i} style={{position: 'absolute', left: random('px' + i) * 1080, top: (random('py' + i) * 1920 - t * (8 + random('ps' + i) * 10) + 1920 * 3) % 1920,
+      width: 8 + random('pr' + i) * 8, height: 8 + random('pr' + i) * 8, borderRadius: '50%', background: '#fff', opacity: 0.55}} />)}
   </AbsoluteFill>
 );
 const Background: React.FC<{plan: TalkPlan; t: number; fps: number}> = ({plan, t, fps}) => {
   let i = 0; THEMES.forEach((th, k) => { if (t >= th.at(plan)) i = k; });
-  const cur = THEMES[i], prev = THEMES[Math.max(0, i - 1)], k = interpolate(t, [cur.at(plan), cur.at(plan) + 0.4], [0, 1], {...clamp, easing: Easing.out(Easing.cubic)});
+  const cur = THEMES[i], prev = THEMES[Math.max(0, i - 1)], k = interpolate(t, [cur.at(plan), cur.at(plan) + 0.6], [0, 1], {...clamp, easing: Easing.inOut(Easing.cubic)});
   const pulse = beatPulse(plan.beats, t);
   return (
     <AbsoluteFill>
-      <Rays a={prev.a} b={prev.b} t={t} pulse={pulse} />
-      {i > 0 && <AbsoluteFill style={{clipPath: `circle(${k * 1300}px at 540px 1000px)`}}><Rays a={cur.a} b={cur.b} t={t} pulse={pulse} /></AbsoluteFill>}
-      {Array.from({length: 9}).map((_, n) => {
-        const x = 90 + random('dx' + n) * 900, sp = 26 + random('ds' + n) * 30, y = 1500 - ((t * sp + random('dy' + n) * 1300) % 1300), em = cur.doodle[n % 3];
-        return <div key={n} style={{position: 'absolute', left: x, top: y, font: `${70 + (n % 3) * 26}px ${PRE}`, opacity: 0.5 * Math.min(1, (1500 - y) / 200) * Math.min(1, (y - 200) / 200), transform: `rotate(${Math.sin(t + n) * 14}deg)`}}>{em}</div>;
+      <Soft th={prev} t={t} pulse={pulse} />
+      {i > 0 && <AbsoluteFill style={{opacity: k}}><Soft th={cur} t={t} pulse={pulse} /></AbsoluteFill>}
+      {Array.from({length: 6}).map((_, n) => {
+        const x = 70 + random('dx' + n) * 940, sp = 18 + random('ds' + n) * 18, y = 1500 - ((t * sp + random('dy' + n) * 1300) % 1300), em = cur.doodle[n % 3];
+        return <div key={n} style={{position: 'absolute', left: x, top: y, font: `${60 + (n % 3) * 18}px ${PRE}`, opacity: 0.28 * Math.min(1, (1500 - y) / 200) * Math.min(1, (y - 200) / 200), transform: `rotate(${Math.sin(t * 0.6 + n) * 10}deg)`}}>{em}</div>;
       })}
     </AbsoluteFill>
   );
@@ -95,7 +99,7 @@ const Burst: React.FC<{cx: number; cy: number; r: number; n: number; fill: strin
 };
 const Hook: React.FC<{plan: TalkPlan; t: number; fps: number}> = ({plan, t, fps}) => {
   const ev = plan.ev.hook, p = pop(t, ev.s, fps, 6), o = out(t, ev.e, 0.25), sub = pop(t, ev.sub, fps, 8), go = pop(t, ev.go, fps, 6);
-  const fly = interpolate(p, [0, 1], [0, 1]), cx = 540, cy = interpolate(fly, [0, 1], [MY + MH * 0.42, 470]);
+  const fly = interpolate(p, [0, 1], [0, 1]), cx = 540, cy = interpolate(fly, [0, 1], [MOUTH_Y, 470]);
   const k = t - ev.s;
   return (
     <AbsoluteFill style={{opacity: t < ev.s ? 0 : o}}>
@@ -108,8 +112,8 @@ const Hook: React.FC<{plan: TalkPlan; t: number; fps: number}> = ({plan, t, fps}
       </div>
       {Array.from({length: 26}).map((_, i) => { if (k < 0 || k > 1.1) return null; const a = random('h' + i) * Math.PI * 2, v = 500 + random('hv' + i) * 800;
         return <div key={i} style={{position: 'absolute', left: 540 + Math.cos(a) * v * k, top: 470 + Math.sin(a) * v * k + 700 * k * k, width: 20, height: 34, borderRadius: 5, background: [PINKD, NAVY, '#fff', MINTD, BUS][i % 5], transform: `rotate(${k * 600 + i * 30}deg)`, opacity: 1 - k / 1.1}} />; })}
-      <div style={{position: 'absolute', left: 90, right: 90, top: 705, textAlign: 'center', transform: `scale(${sub})`}}><span style={pill('#fff', NAVY, 54)}>영국 원어민의 <span style={{color: PINKD}}>딱 3문장</span> · 30초</span></div>
-      {t >= ev.go && <div style={{position: 'absolute', left: 0, right: 0, top: 1090, textAlign: 'center', transform: `scale(${2 - go}) rotate(-8deg)`, opacity: Math.min(1, go * 2)}}><span style={{...pill(RED, '#fff', 84), border: '6px solid #fff'}}>LET’S GO! 🚀</span></div>}
+      <div style={{position: 'absolute', left: 90, right: 90, top: 640, textAlign: 'center', transform: `scale(${sub})`, opacity: t >= ev.go ? out(t, ev.go + 0.15, 0.15) : 1}}><span style={pill('#fff', NAVY, 54)}>영국 원어민의 <span style={{color: PINKD}}>딱 3문장</span> · 30초</span></div>
+      {t >= ev.go && <div style={{position: 'absolute', left: 0, right: 0, top: 625, textAlign: 'center', transform: `scale(${2 - go}) rotate(-8deg)`, opacity: Math.min(1, go * 2)}}><span style={{...pill(RED, '#fff', 84), border: '6px solid #fff'}}>LET’S GO! 🚀</span></div>}
     </AbsoluteFill>
   );
 };
@@ -144,7 +148,7 @@ const Sticker: React.FC<{x: number; y: number; em: string; t: number; s: number;
 };
 const Swap: React.FC<{ev: any; t: number; fps: number}> = ({ev, t, fps}) => {
   const p = pop(t, ev.s, fps, 8), o = out(t, ev.e), bar = interpolate(t, [ev.strike, ev.strike + 0.25], [0, 1], clamp);
-  return <div style={{position: 'absolute', left: 0, right: 0, top: 712, textAlign: 'center', opacity: o, transform: `scale(${p}) rotate(2deg)`}}>
+  return <div style={{position: 'absolute', left: 0, right: 0, top: 655, textAlign: 'center', opacity: o, transform: `scale(${p}) rotate(2deg)`}}>
     <span style={{...pill('#fff', GREY, 60), position: 'relative', border: `5px solid ${NAVY}`, fontFamily: HAND}}>How are you?
       <span style={{position: 'absolute', left: 18, top: '52%', height: 10, width: `calc(${bar * 100}% - 36px)`, background: RED, borderRadius: 5}} /></span>
   </div>;
@@ -164,7 +168,7 @@ const Recap: React.FC<{plan: TalkPlan; t: number; fps: number}> = ({plan, t, fps
               <div style={{font: `400 ${s.en.length > 26 ? 50 : 58}px ${HAND}`, color: NAVY, lineHeight: 1.05}}>{s.en}</div></div>
           </div>; })}
       </div>
-      {t >= ev.done && <div style={{position: 'absolute', left: 0, right: 0, top: 700, textAlign: 'center', transform: `scale(${2.2 - 1.2 * done}) rotate(-7deg)`, opacity: Math.min(1, done * 2)}}>
+      {t >= ev.done && <div style={{position: 'absolute', left: 0, right: 0, top: 640, textAlign: 'center', transform: `scale(${2.2 - 1.2 * done}) rotate(-7deg)`, opacity: Math.min(1, done * 2)}}>
         <span style={{...pill(MINTD, '#fff', 96), border: '7px solid #fff'}}>스몰토크 끝! ✅</span></div>}
       {Array.from({length: 40}).map((_, i) => { const k = t - ev.done; if (k < 0 || k > 1.5) return null; const a = random('c' + i) * Math.PI * 2, v = 500 + random('cv' + i) * 800;
         return <div key={i} style={{position: 'absolute', left: 540 + Math.cos(a) * v * k, top: 1000 + Math.sin(a) * v * k + 900 * k * k, width: 18, height: 30, borderRadius: 4, background: [PINKD, NAVY, '#fff', MINTD, SKY][i % 5], transform: `rotate(${k * 700 + i * 40}deg)`, opacity: 1 - k / 1.5}} />; })}
@@ -202,7 +206,7 @@ const Bus: React.FC<{plan: TalkPlan; t: number; fps: number}> = ({plan, t, fps})
       <Img src={src('bus11.png')} style={{position: 'absolute', left: x, top: 330 + bob, width: BW}} />
       {inn > 0.9 && off === 0 && <>
         <div style={{position: 'absolute', left: sx - 62, top: sy - 62 + bob, width: 124, height: 124, borderRadius: 24, border: `9px solid ${RED}`, opacity: 0.4 + 0.6 * flash, boxShadow: `0 0 ${20 + flash * 30}px ${RED}`}} />
-        <div style={{position: 'absolute', left: sx - 250, top: 330 + BH + 6, transform: `scale(${t >= ev.seat ? 1 + 0.12 * seat : 1}) rotate(-3deg)`}}><span style={{...pill(RED, '#fff', 58), border: '5px solid #fff'}}>☝️ 딱 1자리 남음!</span></div>
+        <div style={{position: 'absolute', left: 90, top: 330 + BH - 70, transform: `scale(${t >= ev.seat ? 1 + 0.12 * seat : 1}) rotate(-3deg)`}}><span style={{...pill(RED, '#fff', 58), border: '5px solid #fff'}}>☝️ 딱 1자리 남음!</span></div>
         <div style={{position: 'absolute', left: 90, top: 300, transform: 'rotate(-4deg)'}}><span style={pill(NAVY, '#fff', 40)}>성인 영유 1기 · <span style={{color: BUS}}>11명 탑승 완료</span></span></div>
       </>}
       {beep > 0 && beep < 1.1 && <div style={{position: 'absolute', left: x + BW - 150, top: 230, font: `400 96px ${DOH}`, color: RED, textShadow: stroke('#fff', 6), transform: `scale(${pop(t, ev.beep, fps, 5)}) rotate(${10 + Math.sin(t * 40) * 6}deg)`, opacity: out(t, ev.beep + 1.1)}}>빵빵!</div>}
@@ -230,8 +234,8 @@ const Cta: React.FC<{plan: TalkPlan; t: number; fps: number}> = ({plan, t, fps})
 const Caption: React.FC<{c: Cap; t: number; fps: number}> = ({c, t, fps}) => {
   const p = pop(t, c.s, fps, 11), o = out(t, c.e), i = c.hi ? c.ko.indexOf(c.hi) : -1;
   return (
-    <div style={{position: 'absolute', left: 90, right: 90, top: 1262, textAlign: 'center', opacity: Math.min(1, p * 1.5) * o, transform: `scale(${0.85 + 0.15 * p})`}}>
-      <div style={{font: `400 68px ${DOH}`, color: '#fff', textShadow: `${stroke(NAVY, 5)}, 0 10px 18px rgba(19,35,79,.4)`, lineHeight: 1.2, wordBreak: 'keep-all', textWrap: 'balance'} as React.CSSProperties}>
+    <div style={{position: 'absolute', left: 90, right: 90, top: 1272, textAlign: 'center', opacity: Math.min(1, p * 1.5) * o, transform: `scale(${0.85 + 0.15 * p})`}}>
+      <div style={{font: `400 62px ${DOH}`, color: '#fff', textShadow: `${stroke(NAVY, 5)}, 0 10px 18px rgba(19,35,79,.4)`, lineHeight: 1.2, wordBreak: 'keep-all', textWrap: 'balance'} as React.CSSProperties}>
         {i < 0 ? c.ko : <>{c.ko.slice(0, i)}<span style={{color: MINT, fontSize: '1.18em'}}>{c.hi}</span>{c.ko.slice(i + c.hi.length)}</>}
       </div>
       <div style={{font: `700 34px ${PRE}`, color: '#fff', textShadow: capShadow, marginTop: 8, lineHeight: 1.25, textWrap: 'balance'} as React.CSSProperties}>
@@ -247,7 +251,7 @@ const End: React.FC<{plan: TalkPlan; t: number; fps: number}> = ({plan, t, fps})
   const fin = interpolate(t, [s + 1.3, tap], [0, 1], clamp), pulse = beatPulse(plan.beats, t);
   return (
     <AbsoluteFill style={{opacity: interpolate(t, [s - 0.15, s + 0.1], [0, 1], clamp)}}>
-      <Rays a="#1B3168" b={NAVY} t={t} pulse={pulse} />
+      <AbsoluteFill style={{background: `radial-gradient(circle at 50% 42%, #2A447E 0%, ${NAVY} 62%, #0C1838 100%)`}} />
       <div style={{position: 'absolute', left: 0, right: 0, top: 300, textAlign: 'center', opacity: a}}><Img src={src('wordmark-cream.png')} style={{width: 360}} /></div>
       <div style={{position: 'absolute', left: 60, right: 60, top: 820, textAlign: 'center'}}>
         <div style={{font: `400 150px ${DOH}`, color: BUS, lineHeight: 1.05, textShadow: `8px 9px 0 rgba(0,0,0,.35)`, transform: `scale(${b * (1 + pulse * 0.04)}) rotate(-3deg)`}}>마지막 1자리!</div>
