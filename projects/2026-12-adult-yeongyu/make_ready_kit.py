@@ -3,7 +3,7 @@
   (+ 첫등원_마음가짐.png from make_mindset_card.py for 1/3). Class homework and week-1 cards were dropped from the kit (Joy: 입학 전 2주 자료로).
 1080×1350 cards in the join-kit look (cream, Jua + Pretendard, 어른이영유 blocks), Cub Class 🐻.
 Follows Joy's rules: homework Mon–Thu in each student's 숙제방 (student + Joy + Mark), written check + stamp on weekdays, voice
-feedback Saturday only, Friday show by video or recording, missed homework by the next day, diary optional, Mark Mon–Fri.
+feedback Saturday only (Mark, on the Friday show; Joy, 14 Dec), Friday show by video or recording, missed homework by the next day, diary optional, Mark Mon–Fri.
 Writes remotion/public/adult/html/<key>.html and the PNGs in projects/2026-12-adult-yeongyu/ready-kit/.
 Run (repo root): .venv/bin/python projects/2026-12-adult-yeongyu/make_ready_kit.py"""
 import os, subprocess
@@ -49,10 +49,10 @@ def room(icon, name, who, lines):
                 f'<div style="font-size:23px;color:{SUB};font-weight:700">{who}</div></div></div>'
                 + "".join(f'<div style="font-size:28px;line-height:1.5;margin-top:12px">{x}</div>' for x in lines), pad="30px 34px")
 PAGES[3] = HEAD.format(t="Ready03") + title("카톡방은 딱 두 개", "Two KakaoTalk rooms") + room(
-    "📢", "공지방 · Cub Class", "다 같이 · 선생님만 글쓰기",
-    ["12/21부터 <b>예습 카드</b>가 올라와요", "1/4부터 <b>아침 7시 등원 음성</b>과 수업 영상", "<b>듣고 따라 하면 끝!</b> <span class='e'>👏</span>"]) + room(
+    "🙌", "응원방 · Cub Class", "같은 반 다 같이 · 서로 으쌰으쌰",
+    ["12/21부터 <b>예습 카드</b>가 올라와요", "1/4부터 <b>아침 7시 등원 음성</b>과 수업 영상", "보고 나면 <b>이모티콘 꾹!</b> ‘오늘도 했어요’ <span class='e'>👍</span>"]) + room(
     "🏠", "숙제방 · 나만의 방", "나 + Joy쌤 + Mark쌤, 딱 셋",
-    ["<b>숙제 보내는 곳</b> (다른 사람은 안 들어요)", "평일엔 체크 <span class='e'>✅</span>, <b>토요일엔 음성 피드백</b> <span class='e'>🎧</span>"]) + FOOT.format(lab=LAB[3])
+    ["<b>숙제 보내는 곳</b> (다른 사람은 안 들어요)", "평일엔 조이쌤 체크 <span class='e'>✅</span> + 도장", "금요일 발표는 <b>마크쌤 음성 피드백</b> <span class='e'>🎧</span>"]) + FOOT.format(lab=LAB[3])
 
 # 4 · you're in (Joy, 7 Dec): the 22-card prep kit stays (people already know "22장"), but the message is "you're safe,
 #     you've already joined" — no schedule, no sentence lists, no extra info yet

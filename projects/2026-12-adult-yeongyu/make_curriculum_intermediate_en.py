@@ -9,9 +9,9 @@ ns["GET"] = [("☀️", "Morning voice notes", "20", "Mon–Fri, 7 am: Mark’s 
              ("🎬", "Class videos", "16", "Mon–Thu, 8–10 min: one expression + one tip for sounding natural"),
              ("🎤", "Friday demo videos", "4", "Friday morning: Mark’s model talk + a script frame you fill in"),
              ("🌙", "Goodnight stories", "20", "Mon–Fri night: Mark reads you a 2-minute story"),
-             ("✅", "Homework checks", "16", "Mon–Thu: written check + attendance stamp from Joy and Mark in your homework room"),
+             ("✅", "Homework checks", "16", "Mon–Thu: check + attendance stamp from Joy in your homework room"),
              ("📣", "Friday shows", "4", "1 → 2 minutes: your own story with the week’s expressions, by video or voice"),
-             ("🎧", "Voice feedback", "4", "Saturdays only, once a week: on your week’s homework and talk, by name"),
+             ("🎧", "Voice feedback", "4", "Saturdays only, once a week: Mark listens to your Friday talk, pronunciation included"),
              ("🎓", "Graduation pack", "3", "Certificate, a letter from Mark, and your first-day vs last-day recordings")]
 ns["LEARN"] = [("Expressions", "16"), ("Sound-natural tips", "16"), ("Speaking homework", "16"), ("Talks", "4")]
 b = ns["blk_get"]().replace("4주 동안 받는 것", "What you get in 4 weeks").replace(
@@ -45,18 +45,18 @@ subprocess.run(["npx", "remotion", "still", "src/index.ts", "HtmlShot", f"{ns['O
 print(name)
 
 # a day, in English (Joy, 12 Dec: '하루 흐름도')
-ns["DAY"] = [("07:00", "Arrival", "Mark’s voice note + today’s expression card in the notice room", "1 min"),
+ns["DAY"] = [("07:00", "Arrival", "Mark’s voice note + today’s expression card in the class cheer room", "1 min"),
              ("Commute", "Class video", "Today’s expression + a tip for sounding natural", "8–10 min"),
              ("12:00", "Snack time", "Make one sentence of your own with today’s expression and say it", "1 min"),
              ("Any time", "Self-talk", "Say what you’re doing and thinking, in English", "any time"),
              ("By 21:00", "Homework", "1-minute speaking recording with today’s expression → your homework room (checked + stamped by next morning)", "5–10 min"),
              ("Bedtime", "Goodnight story", "Listen and read along · (optional) a 3-line diary", "5–10 min")]
-ns["WEEK"] = [("Fri", "Friday show", "Mark’s model talk in the morning → send your talk by 9 pm, as a video or voice recording"),
-              ("Sat", "Voice feedback 🎧", "Joy and Mark listen to your week’s homework + talk and reply by voice (once a week)"),
+ns["WEEK"] = [("Fri", "Friday show", "Mark’s model talk in the morning → send your talk by midnight, as a video or voice recording"),
+              ("Sat", "Voice feedback 🎧", "Mark listens to your Friday talk and replies by voice, pronunciation included (once a week)"),
               ("Sun", "Day off", "Write 3 lines about your weekend → use them in Monday’s homework")]
 b = ns["blk_day"]().replace("하루는 이렇게 흘러가요", "A day at Bear Class").replace(
-    "월~목 · 수업은 공지방으로, 숙제는 나·조이쌤·마크쌤 셋만 있는 숙제방으로",
-    "Mon–Thu · lessons come to the notice room; homework goes to your own room with just you, Joy and Mark")
+    "월~목 · 수업은 응원방으로, 숙제는 나·조이쌤·마크쌤 셋만 있는 숙제방으로",
+    "Mon–Thu · lessons come to the class cheer room; homework goes to your own room with just you, Joy and Mark")
 b = b.replace(".bj-wd{", ".bj-wd{")
 name = "Intermediate_day_EN"
 open(f"{ns['HT']}/{name}.html", "w").write(ns["page"](f'<style>.bj-r{{grid-template-columns:150px 230px 1fr 120px}}.bj-wd{{width:72px}}</style><section class="bj-cur">{b}</section>'))
