@@ -265,3 +265,4 @@ Remade from Mark's paper-collage version (Joy found its fonts 촌스러워). `re
 ## Brand-intro reel, pinned (Joy, 14–15 Dec 2026)
 - Joy: the brand films lacked people, a hook and a CTA. The pinned 32 s intro reel is cut only from lines Mark and Joy really said (`projects/2026-12-brand-intro/`), in the ★ proven caption style.
 - Hook (Joy: "초반 훅을 잘 잡아줘", then "이 부분이 매력적이지 않아" about a generic "영국 원어민 × 영유 선생님 / 뭐가 다를까?"): open on the greeting only (~3 s), and put the headline on screen from frame 0 as bold Black Han Sans on a navy band plus a cream band. Joy picked the USP line: "**원어민 발음**은 영국 선생님이 / **한국어 설명**은 영유 선생님이". A hook should state what only we offer, not describe us or ask a vague question.
+- Update (Joy, 15 Dec): back to the draft headline (white Do Hyeon, mint keywords): "영국 원어민 × 영유 선생님 / 둘이 같이 가르치면 뭐가 다를까? 🤔". No picture-book content in this reel (Mark's "Look, it's a bear", Book One, "아이는 → 그림책" all removed); it is about 성인 영유 only.

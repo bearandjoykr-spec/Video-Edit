@@ -40,7 +40,7 @@ export const BrandIntro: React.FC<{hook?: string[]}> = ({hook = (plan as any).ho
 
   // camera: push-ins on "영국인 마크쌤" and on "함께 사용하는 거예요"
   const ease = Easing.inOut(Easing.cubic); let zoom = 1;
-  [2, 8].forEach((i) => { const c = caps[i]; const a = .5; zoom = Math.max(zoom, 1 + .1 * interpolate(t, [c.s, c.s + a, c.e - a, c.e], [0, 1, 1, 0], {...clamp, easing: ease})); });
+  [2, 6].forEach((i) => { const c = caps[i]; const a = .5; zoom = Math.max(zoom, 1 + .1 * interpolate(t, [c.s, c.s + a, c.e - a, c.e], [0, 1, 1, 0], {...clamp, easing: ease})); });
 
   // pop (real material) bottom-right
   const pk = pop ? sp(pop.s, 13, 200) * interpolate(t, [pop.e - .18, pop.e], [1, 0], clamp) : 0;
@@ -88,7 +88,11 @@ export const BrandIntro: React.FC<{hook?: string[]}> = ({hook = (plan as any).ho
       </AbsoluteFill>
       {inSplit && <div style={{position: 'absolute', left: 0, right: 0, top: 957, height: 6, background: CREAM, boxShadow: '0 0 12px rgba(0,0,0,.25)'}} />}
 
-      {hookOn && <div style={{position: 'absolute', left: 0, right: 0, top: 960, transform: 'translateY(-50%)', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10}}>
+      {hookOn && (plan as any).hookStyle === 'plain' && <div style={{position: 'absolute', left: 40, right: 40, top: 960 - 118, textAlign: 'center', fontFamily: CAP, letterSpacing: -1.5, textShadow: SHADOW}}>
+        <div style={{fontSize: 84, lineHeight: 1.15, transform: `scale(${1.15 - .15 * hk})`}}><Line text={hook[0]} size={62} /></div>
+        <div style={{fontSize: 72, color: WHITE, lineHeight: 1.2, opacity: Math.min(1, hk2 * 1.6), transform: `translateY(${(1 - hk2) * 16}px)`}}>{hook[1]}</div>
+      </div>}
+      {hookOn && (plan as any).hookStyle !== 'plain' && <div style={{position: 'absolute', left: 0, right: 0, top: 960, transform: 'translateY(-50%)', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10}}>
         {hook.map((l, i) => { const k = i === 0 ? hk : hk2; return <div key={i} style={{fontFamily: HEAD, fontSize: i === 0 ? 86 : 70, lineHeight: 1.12, letterSpacing: -2, whiteSpace: 'nowrap',
           background: i === 0 ? NAVY : CREAM, color: i === 0 ? WHITE : NAVY, padding: '10px 30px 14px', borderRadius: 20, boxShadow: '0 12px 28px rgba(0,0,0,.35)',
           transform: `scale(${i === 0 ? 1.12 - .12 * k : .9 + .1 * k}) rotate(${i === 0 ? -1.5 : 1}deg)`, opacity: i === 0 ? 1 : Math.min(1, k * 1.6)}}>
@@ -130,7 +134,7 @@ export const BrandIntro: React.FC<{hook?: string[]}> = ({hook = (plan as any).ho
               transform: `translate(${interpolate(tc, [.3, 1.1, 1.3, 2], [120, 0, 0, 60], clamp)}px, ${interpolate(tc, [.3, 1.1, 1.2, 1.3, 2], [140, 0, 14, 0, 80], clamp)}px)`,
               opacity: interpolate(tc, [.3, .6, 1.8, 2.1], [0, 1, 1, 0], clamp)}}>👆</span></div>
           <div style={{marginTop: 46, background: BUTTER, borderRadius: 22, padding: '16px 30px', fontFamily: DODUM, fontSize: 40, color: NAVY, WebkitTextStroke: '.6px currentColor',
-            boxShadow: '0 10px 22px rgba(20,40,70,.2)', transform: `scale(${sp(plan.cta + 1.9, 11, 220)})`}}>🔗 성인 영유 · 그림책 · 무료 체험은 프로필 링크에서</div>
+            boxShadow: '0 10px 22px rgba(20,40,70,.2)', transform: `scale(${sp(plan.cta + 1.9, 11, 220)})`}}>🔗 성인 영유 · 무료 체험은 프로필 링크에서</div>
         </div>
       </AbsoluteFill>}
     </AbsoluteFill>
