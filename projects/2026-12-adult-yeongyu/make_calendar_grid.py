@@ -31,7 +31,7 @@ html = f"""<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>학
 <div style="position:relative">{cal}</div>
 {leg}
 <div style="display:flex;justify-content:space-between;align-items:center;font-size:19px;font-weight:700;color:#7A857A">
-<span style="font-size:23px;font-weight:900;color:#9A72D6">🎧 토요일엔 음성 피드백이 나가요 <span style="font-weight:700;color:#7A857A;font-size:19px">Saturday voice feedback</span></span><span style="font-family:Jua;font-size:24px;color:#2F7D47">Bear &amp; Joy</span></div>
+<span style="font-size:23px;font-weight:900;color:#9A72D6">🎧 토요일엔 마크쌤 발표 피드백이 나가요 <span style="font-weight:700;color:#7A857A;font-size:19px">Saturday: Mark’s feedback on your show</span></span><span style="font-family:Jua;font-size:24px;color:#2F7D47">Bear &amp; Joy</span></div>
 </div></body></html>"""
 open(f"{R}/remotion/public/adult/html/CalendarGrid.html", "w").write(html)
 out = f"{R}/projects/2026-12-adult-yeongyu/학사일정_1기_달력.png"

@@ -29,7 +29,7 @@ OUT = "remotion/public/adult/html/"
 steps = [("1", PINK, "💬", "댓글에 \"저요\"", "Comment \"저요\"", "입학 안내서를 DM으로 보내 드려요", "We DM you the guide"),
          ("2", YEL, "📝", "신청서 + 입금, 링크 하나로", "One link: form + payment", "입금자명은 신청서 이름과 똑같이!", "Use the same name as on the form"),
          ("3", GRN, "🎟️", "입학 확정 카드 도착", "Your welcome card", "내 영어 이름 + 노란 버스 내 자리 번호", "Your English name + your seat number"),
-         ("4", BLU, "🎒", "12.21 예습방 → 1.4 개강", "Prep room → first day", "카톡 공지방에 초대해 드려요", "We invite you to the KakaoTalk room")]
+         ("4", BLU, "🎒", "12.21 예습방 → 1.4 개강", "Prep room → first day", "카톡 응원방에 초대해 드려요", "We invite you to the class KakaoTalk room")]
 rows = "".join(f'''<div style="display:flex;align-items:center;gap:22px;padding:32px 28px;border-radius:24px;background:#fff">
 <div style="width:62px;height:62px;flex:none;border-radius:50%;background:{c};color:#fff;font-family:Jua;font-size:36px;display:flex;align-items:center;justify-content:center">{n}</div>
 <div style="font-size:44px;flex:none">{ic}</div>
@@ -45,10 +45,10 @@ open(OUT + "Join4Steps.html", "w").write(html)
 # 2 · FAQ
 Q = [("😳", "완전 왕초보인데 괜찮을까요?", "I'm a total beginner. Is that OK?", "그래서 만들었어요. 첫날은 <b>\"Hello! I'm ___.\"</b> 한 문장만 해요.", "Yes! Day 1 is just one sentence."),
      ("⏰", "회사 다니느라 바빠요", "I'm busy with work", "평일 하루 <b>약 30분</b>. 출근길 영상 + 밤에 3분 녹음이면 끝.", "About 30 min a day: a video on the way, a 3-min recording at night."),
-     ("🙈", "얼굴이나 목소리가 공개되나요?", "Will others see or hear me?", "아니요. 숙제는 <b>Joy쌤·Mark쌤만</b> 들어요. 공지방은 선생님만 글을 써요. 닉네임은 영어 이름.", "No. Only Joy & Mark hear your homework; the group room is teachers-only."),
+     ("🙈", "얼굴이나 목소리가 공개되나요?", "Will others see or hear me?", "아니요. 숙제는 <b>Joy쌤·Mark쌤만</b> 들어요. 응원방에는 이모티콘과 응원만 올라가요. 닉네임은 영어 이름.", "No. Only Joy & Mark hear your homework; the class room is just for emoji and cheering."),
      ("📱", "앱을 깔아야 하나요?", "Do I need an app?", "<b>카카오톡만</b> 있으면 돼요.", "Just KakaoTalk."),
      ("😅", "숙제를 놓치면요?", "What if I miss my homework?", "<b>다음 날까지는</b> 꼭 보내 주세요! 영어는 복습이 쌓여야 입에 붙어요. 숙제가 곧 복습이에요.", "Send it by the next day. Homework is your review, and review is what makes it stick."),
-     ("🇬🇧", "마크쌤한테 직접 배우나요?", "Do I learn from Mark himself?", "<b>월~금</b> 마크쌤 음성·영상. 숙제는 Joy쌤·Mark쌤이 평일에 체크하고, <b>음성 피드백은 토요일에 한 주 배운 것을 모아서</b> 보내 드려요.", "Mark Mon–Fri. Joy & Mark check homework on weekdays; voice feedback on the whole week comes on Saturday."),
+     ("🇬🇧", "마크쌤한테 직접 배우나요?", "Do I learn from Mark himself?", "<b>월~금</b> 마크쌤 음성·영상. 숙제는 Joy쌤이 평일에 체크하고, <b>금요일 발표는 마크쌤이 토요일에 음성으로</b> 발음까지 봐 드려요.", "Mark Mon–Fri. Joy checks homework on weekdays; on Saturday Mark sends voice feedback on your Friday show."),
      ("💸", "환불은요?", "Refunds?", "개강 전에는 <b>전액 환불</b>, 개강 후 첫 주 안에는 남은 기간만큼.", "Full refund before 4 Jan; pro-rata in week 1.")]
 qa = "".join(f'''<div style="display:flex;gap:16px;padding:21px 24px;border-radius:22px;background:#fff">
 <div style="font-size:36px;flex:none;width:46px;text-align:center">{e}</div>
