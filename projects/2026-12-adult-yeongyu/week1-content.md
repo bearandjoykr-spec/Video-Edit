@@ -1,4 +1,6 @@
-# 성인 영유 1기 왕초보반 · 1주차 콘텐츠 (초안, 5 Dec 2026)
+# 성인 영유 1기 왕초보반 · 1주차 콘텐츠 (초안 5 Dec, 14 Dec 규칙 반영)
+
+마크쌤용 영어 정리: `curriculum/Week1_CubClass_for_Mark_EN.md`
 
 1주 주제: **입학 · 나를 소개해요.** 커리큘럼(Guide05, Weeks)과 숙제 운영안(homework-plan.md)을 그대로 따른다.
 Mark는 영국 영어로 말한다 (flat, Mum, lovely, cheers). Joy는 한국어로 풀어 준다.
@@ -42,7 +44,7 @@ Mark는 영국 영어로 말한다 (flat, Mum, lovely, cheers). Joy는 한국어
   - Hello! I'm **Jenny**. (영어 이름)
   - Hello! I'm **Minji**. (내 이름 그대로도 OK)
   - Hello! I'm **a teacher**. (직업)
-  - Hello! I'm **a mum**. (영국은 mum, 미국은 mom)
+  - Hello! I'm **an office worker**. (직장인)
   - Hello! I'm **new here**. (처음 왔어요)
 - Joy: "이번 4주 동안 쓸 **영어 이름**을 하나 정해 오세요. 영어 이름을 부르는 순간, 나는 영국인! 🇬🇧"
 
@@ -57,11 +59,11 @@ Joy: "Nice to meet you는 오늘 보너스! 금요일 발표 마지막 문장이
 ### ③ 점심 간식 시간 카드
 > 🍪 간식 시간! 소리 내 세 번: **Hello! I'm ___.** (내 이름 넣어서)
 
-### ④ 숙제 (밤 9시 전, Joy 개인톡 · "Day 1 · 내 영어 이름")
+### ④ 숙제 (밤 9시 전, 개인 숙제방 · "Day 1 · 내 영어 이름")
 1. 소리: **apple, cat, bag.**
 2. 따라 말하기: **Hello! I'm Mark.** ×2
-3. 내 문장: **Hello! I'm ___.** 영어 이름으로 한 번, 내 직업이나 나를 넣어 한 번.
-> 예) "apple, cat, bag. Hello! I'm Mark. Hello! I'm Mark. Hello! I'm Jenny. I'm a mum!"
+3. 내 문장: **I'm ___, and I'm ___.** 내 이름 + 나에 대한 것 하나.
+> 예) "apple, cat, bag. Hello! I'm Mark. Hello! I'm Mark. I'm Jenny, and I'm a coffee lover!"
 
 **Day 1은 입학 녹음.** 이 녹음은 졸업 날 졸업 스피치와 나란히 들려준다. 꼭 보관.
 
@@ -79,7 +81,7 @@ Joy: "Nice to meet you는 오늘 보너스! 금요일 발표 마지막 문장이
 한국어: 일어날 시간이야, 마크! 월요일이에요. 가방을 집었어요. 가방 안에 사과, 지도… 그리고 고양이? "안녕! 난 마크야. 넌 누구니?" "야옹! 난 팻이야. 고양이야." 가방에 고양이라니! (…) 잘 자요, 여러분.
 
 ### ⑥ 한 줄 일기 예시 (선택)
-> Hello! I'm Jenny. I'm a mum of two.
+> Hello! I'm Jenny. I'm a coffee lover.
 
 ---
 
@@ -230,7 +232,7 @@ Joy: "Me too! = 나도! 오늘부터 대화에 그냥 던져 보세요."
 3. 내 문장: **I have ___.** 가족이나 반려동물로 2문장
 > 예) "cup, bus, sun. … I have two kids. I have a dog!"
 
-**내일 금요일 발표회 예고:** 이번 주 문장 4개를 모아 30초 자기소개. 대본 틀은 내일 아침 공지방에!
+**내일 금요일 발표회 예고:** 이번 주 문장 4개를 모아 30초 자기소개. 대본 틀은 내일 아침 응원방에!
 
 ### ⑤ 굿나잇 스토리 · "A Cup in the Sun"
 > Time to wake up, Mark! It's Thursday. The **sun** is up.
@@ -252,9 +254,9 @@ Joy: "Me too! = 나도! 오늘부터 대화에 그냥 던져 보세요."
 **새 문장 없음.** 이번 주 문장 4개를 이어 붙인다.
 
 ### ① 등원 음성 (Mark)
-> Good morning, class! It's Friday. It's show day! Today, you talk about **you**. Thirty seconds. Listen to me first. *(아래 시범)* Your turn! Send it to Joy before nine. I can't wait to hear you. Have fun!
+> Good morning, class! It's Friday. It's show day! Today, you talk about **you**. Thirty seconds. Listen to me first. *(아래 시범)* Your turn! Send it before midnight. I can't wait to hear you. Have fun!
 
-### ② 시범 영상 (Mark, 30초) + 대본 틀 (공지방)
+### ② 시범 영상 (Mark, 30초) + 대본 틀 (응원방)
 > Hello! I'm Mark. I'm from England. I live in Seoul. I live in a small flat. I like tea. I don't like coffee! I have a cat, Pat… in my stories. Nice to meet you!
 
 **빈칸 대본 틀**
@@ -269,9 +271,9 @@ Joy 안내: "녹음이나 영상, 얼굴 없이도 OK. 종이 보고 읽어도 �
 ### ③ 점심 간식 시간 카드
 > 🍪 오늘 발표 한 번만 소리 내서 연습! 30초면 끝나요.
 
-### ④ 발표 제출 (밤 9시 전, Joy 개인톡 · "Day 5 발표 · 영어 이름")
+### ④ 발표 제출 (자정 전, 개인 숙제방 · "Day 5 발표 · 영어 이름")
 → **Mark 1:1 음성 피드백, 토요일 오전까지.** 이름을 불러 주고 잘한 것 1개 + 다음 주 목표 1개.
-> 피드백 예) "Lovely, Jenny! Your 'Hello' sounded so natural, and I love that you have two kids! Next week, try to say your sentences a little slower. Well done!"
+> 피드백 예) "Lovely, Jenny! Your 'Hello' sounded so natural, and I love that you have a dog! Next week, try to say your sentences a little slower. Well done!"
 
 ### ⑤ 굿나잇 스토리 · "Pat's Big Show"
 > It's Friday. Show day! Pat sits on my **bed**. Pat looks at me.
@@ -294,5 +296,5 @@ Joy 안내: "녹음이나 영상, 얼굴 없이도 OK. 종이 보고 읽어도 �
 ## 제작 메모
 - 굿나잇 스토리는 Day 1~5가 이어지는 연재 (Mark와 고양이 Pat). 매일 그날 문장과 소리 단어가 들어가고, 앞에서 배운 문장이 다시 나온다. 끝 인사는 "Good night, class."로 고정.
 - 스토리는 Mark 음성 1분 + 대본 이미지 1장 (영어 + 한국어 해석). 천천히, 문장마다 1초 쉬기.
-- 등원 음성은 녹음 1분, 공지방에 오늘의 문장 카드 (문장 + 소리 + 일과 영어)와 함께.
+- 등원 음성은 녹음 1분, 응원방에 오늘의 문장 카드 (문장 + 소리 + 일과 영어)와 함께.
 - 1주차 단어는 모두 Prep 키트(예습 키트 04~08, 19)와 겹치게 골랐다.
