@@ -80,7 +80,7 @@ pops = [   # real materials, bottom-right (proven style); the Kakao screen is an
     dict(img="book1-cover.png", s=at("kids1", 30.6), e=at("why", 278.45), kind="book", label="Book One"),
     dict(img="logo-full.png", s=at("why", 278.75), e=at("why", 280.97), kind="logo"),
 ]
-plan = dict(fps=FPS, duration=round(total, 3), frames=int(round(total * FPS)), caps=caps, pops=pops,
+plan = dict(hook=["[원어민 발음]은 영국 선생님이", "[한국어 설명]은 영유 선생님이"], fps=FPS, duration=round(total, 3), frames=int(round(total * FPS)), caps=caps, pops=pops,
             seams=dict(hook=[0, at("who", 39.62)], bye=[at("bye", 341.0) + XF, round(total, 3)]), cta=at("bye", 342.75),
             segs=[dict(k=s["k"], start=round(starts[i], 3), dur=round(parts[i][1], 3)) for i, s in enumerate(SEGS)])
 json.dump(plan, open(f"{R}/remotion/src/brandintro.json", "w"), ensure_ascii=False, indent=1)

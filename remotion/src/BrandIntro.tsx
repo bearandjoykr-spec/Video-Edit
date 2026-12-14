@@ -7,14 +7,14 @@ import {AbsoluteFill, Easing, Img, OffthreadVideo, continueRender, delayRender, 
 import plan from './brandintro.json';
 
 const EMO = "'Noto Color Emoji'";
-const CAP = `'Do Hyeon', ${EMO}, sans-serif`, DODUM = `'Gowun Dodum', ${EMO}, sans-serif`;
+const CAP = `'Do Hyeon', ${EMO}, sans-serif`, HEAD = `'Black Han Sans', 'Do Hyeon', ${EMO}, sans-serif`, DODUM = `'Gowun Dodum', ${EMO}, sans-serif`;
 const MINT = '#C8F5C4', PINK = '#F8C8E6', WHITE = '#FFFFFF', NAVY = '#1F2E4D', SKY = '#AECCE6', CREAM = '#FBF6EC', BUTTER = '#FFE7A3';
 const SHADOW = '0 0 3px rgba(0,0,0,.95), 0 2px 6px rgba(0,0,0,.85), 0 4px 16px rgba(0,0,0,.45)';
 const clamp = {extrapolateLeft: 'clamp' as const, extrapolateRight: 'clamp' as const};
 const useFonts = () => {
   const [h] = useState(() => delayRender('fonts'));
   useEffect(() => {
-    Promise.all([['Do Hyeon', 'DoHyeon-Regular.ttf'], ['Gowun Dodum', 'GowunDodum-Regular.ttf'], ['Noto Color Emoji', 'Yq6P-KqIXTD0t4D9z1ESnKM3-HpFab4.ttf']]
+    Promise.all([['Do Hyeon', 'DoHyeon-Regular.ttf'], ['Black Han Sans', 'BlackHanSans-Regular.ttf'], ['Gowun Dodum', 'GowunDodum-Regular.ttf'], ['Noto Color Emoji', 'Yq6P-KqIXTD0t4D9z1ESnKM3-HpFab4.ttf']]
       .map(([n, f]) => new FontFace(n, `url(${staticFile('fonts/' + f)})`).load()))
       .then((fs) => { fs.forEach((x) => document.fonts.add(x)); continueRender(h); }).catch(() => continueRender(h));
   }, [h]);
@@ -29,7 +29,7 @@ const Line: React.FC<{text: string; size: number}> = ({text, size}) => <div styl
   {text.split(/(\[[^\]]+\])/).filter(Boolean).map((p, i) => p.startsWith('[')
     ? <span key={i} style={{color: MINT, fontSize: size * 1.38}}>{p.slice(1, -1)}</span> : <span key={i} style={{color: WHITE}}>{p}</span>)}</div>;
 
-export const BrandIntro: React.FC = () => {
+export const BrandIntro: React.FC<{hook?: string[]}> = ({hook = (plan as any).hook as string[]}) => {
   useFonts();
   const frame = useCurrentFrame(); const {fps} = useVideoConfig(); const t = frame / fps;
   const sp = (s: number, d = 12, st = 200) => spring({frame: Math.round((t - s) * fps), fps, config: {damping: d, stiffness: st, mass: .6}});
@@ -88,9 +88,12 @@ export const BrandIntro: React.FC = () => {
       </AbsoluteFill>
       {inSplit && <div style={{position: 'absolute', left: 0, right: 0, top: 957, height: 6, background: CREAM, boxShadow: '0 0 12px rgba(0,0,0,.25)'}} />}
 
-      {hookOn && <div style={{position: 'absolute', left: 40, right: 40, top: 960 - 118, textAlign: 'center', fontFamily: CAP, letterSpacing: -1.5, textShadow: SHADOW}}>
-        <div style={{fontSize: 84, lineHeight: 1.15, transform: `scale(${1.15 - .15 * hk})`}}><Line text="[영국 원어민] × [영유 선생님]" size={62} /></div>
-        <div style={{fontSize: 72, color: WHITE, lineHeight: 1.2, opacity: Math.min(1, hk2 * 1.6), transform: `translateY(${(1 - hk2) * 16}px)`}}>둘이 같이 가르치면 뭐가 다를까? 🤔</div>
+      {hookOn && <div style={{position: 'absolute', left: 0, right: 0, top: 960, transform: 'translateY(-50%)', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10}}>
+        {hook.map((l, i) => { const k = i === 0 ? hk : hk2; return <div key={i} style={{fontFamily: HEAD, fontSize: i === 0 ? 86 : 70, lineHeight: 1.12, letterSpacing: -2, whiteSpace: 'nowrap',
+          background: i === 0 ? NAVY : CREAM, color: i === 0 ? WHITE : NAVY, padding: '10px 30px 14px', borderRadius: 20, boxShadow: '0 12px 28px rgba(0,0,0,.35)',
+          transform: `scale(${i === 0 ? 1.12 - .12 * k : .9 + .1 * k}) rotate(${i === 0 ? -1.5 : 1}deg)`, opacity: i === 0 ? 1 : Math.min(1, k * 1.6)}}>
+          {l.split(/(\[[^\]]+\])/).filter(Boolean).map((p, j) => p.startsWith('[')
+            ? <span key={j} style={{color: i === 0 ? BUTTER : '#2F6FB0'}}>{p.slice(1, -1)}</span> : <span key={j}>{p}</span>)}</div>; })}
       </div>}
 
       {pop && !cta && (() => {
