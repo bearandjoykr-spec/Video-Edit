@@ -31,7 +31,7 @@ CSS = f"""<style>body{{margin:0}}
 .brand{{position:absolute;left:64px;bottom:40px;font-weight:800;font-size:22px;color:#9097A6}}
 .pr{{display:block;font-weight:800;font-size:24px;color:#4F7FB8;margin-top:6px}}
 </style>"""
-STEPS = ["① 소리", "② 문장", "③ 바꿔 말하기", "④ 대화", "⑤ 숙제"]
+STEPS = ["① 소리", "② 문장", "③ 🇬🇧 한 끗", "④ 바꿔 말하기", "⑤ 대화", "⑥ 숙제"]
 def frame(step, tab, tabc, card, en, ko):
     st = "".join(f'<span class="{"on" if i == step else ""}">{s}</span>' for i, s in enumerate(STEPS))
     return (f'<!doctype html><html><head><meta charset="utf-8">{CSS}</head><body><div class="f"><div class="shot"></div>'
@@ -59,20 +59,20 @@ F[2] = frame(1, "비교", PINK,
     f'<div style="font-weight:900;font-size:58px;margin-top:6px">Hello! I’m Jenny.</div><span class="pr" style="color:#2F7D47">🗣 헬로우! 아임 제니</span></div>',
     "Most people just say, “Hello! I’m Jenny.”", "보통은 그냥 “Hello! I’m Jenny.”라고 해요.")
 # 3 · swap the blank
-L = [("Jenny", "제니", "영어 이름"), ("a teacher", "어 티-처", "직업"), ("an office worker", "언 오피스 워-커", "직장인"), ("new here", "뉴- 히어", "처음 왔어요")]
-rows = "".join(f'<div style="display:flex;align-items:center;justify-content:space-between;padding:18px 22px;border-radius:20px;{"background:" + SKY + ";" if i == 2 else ""}">'
+L = [("Jenny", "제니", "영어 이름"), ("a teacher", "어 티-처", "직업"), ("a student", "어 스튜-던트", "직업"), ("a coffee lover", "어 커피 러버", "좋아하는 것"), ("new here", "뉴- 히어", "처음 왔어요")]
+rows = "".join(f'<div style="display:flex;align-items:center;justify-content:space-between;padding:18px 22px;border-radius:20px;{"background:" + SKY + ";" if i == 3 else ""}">'
                f'<div><div style="font-weight:900;font-size:40px">Hello! I’m <span style="border-bottom:5px solid #F2B935">{e}</span>.</div><span class="pr" style="margin-top:2px">🗣 헬로우! 아임 {k}</span></div>'
                f'<div style="font-weight:800;font-size:24px;color:#5A6273">{t}</div></div>' for i, (e, k, t) in enumerate(L))
-F[3] = frame(2, "바꿔 말하기", SKY,
+F[3] = frame(3, "바꿔 말하기", SKY,
     f'<div style="font-weight:800;font-size:28px;color:#5A6273;margin-bottom:18px">빈칸만 바꾸면 내 문장이 돼요 ✏️</div>{rows}',
-    "Hello! I’m an office worker.", "안녕하세요! 저는 직장인이에요.")
+    "Hello! I’m a coffee lover.", "안녕하세요! 저는 커피를 정말 좋아해요.")
 # 4 · dialogue
-D = [("Mark", SKY, "Hello! I’m Mark.", "헬로우! 아임 마크"), ("Joy", PINK, "Hello! I’m Joy. Nice to meet you!", "헬로우! 아임 조이. 나이스 투 미-츄!"), ("Mark", SKY, "Nice to meet you, too!", "나이스 투 미-츄, 투-!")]
+D = [("Mark", SKY, "Hello! I’m Mark.", "헬로우! 아임 마크"), ("Joy", PINK, "Hello! I’m Joy. I’m a coffee lover!", "헬로우! 아임 조이. 아임 어 커피 러버!"), ("Mark", SKY, "Ha! Lovely to meet you, Joy.", "하! 러블리 투 미-츄, 조이"), ("Joy", PINK, "Lovely to meet you, too!", "러블리 투 미-츄, 투-!")]
 dl = "".join(f'<div style="display:flex;gap:18px;align-items:flex-start;margin-top:{0 if i == 0 else 26}px"><span style="flex:none;font-family:J;font-size:28px;background:{c};border-radius:14px;padding:6px 16px">{n}</span>'
              f'<div><div style="font-weight:900;font-size:38px;line-height:1.25">{e}</div><span class="pr">🗣 {k}</span></div></div>' for i, (n, c, e, k) in enumerate(D))
-F[4] = frame(3, "대화 · 카페에서", GRN,
-    dl + f'<div style="margin-top:34px;background:{BUT};border-radius:20px;padding:18px 24px;font-weight:800;font-size:26px">⭐ Nice to meet you! → 금요일 발표 마지막 문장이 돼요</div>',
-    "Nice to meet you, too!", "저도 만나서 반가워요!")
+F[4] = frame(4, "대화 · 카페에서", GRN,
+    dl + f'<div style="margin-top:34px;background:{BUT};border-radius:20px;padding:18px 24px;font-weight:800;font-size:26px">⭐ 🇬🇧 Lovely to meet you! → 금요일 발표 마지막 문장</div>',
+    "Lovely to meet you, too!", "저도 만나서 반가워요!")
 
 for n, html in F.items():
     name = f"LessonStyle{n}"; open(f"{HT}/{name}.html", "w", encoding="utf8").write(html)

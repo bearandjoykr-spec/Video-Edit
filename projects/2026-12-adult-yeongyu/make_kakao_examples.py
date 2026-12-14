@@ -87,11 +87,11 @@ S[5] = ("21:30~", PUR, "🌙 굿나잇 스토리", "Goodnight story", "자기 �
 fri_a = phone(ROOM, ROOMSUB, day("2027년 1월 8일 금요일 · 발표회") +
               them("M", video("Friday Show · 자기소개", "0:34"), t="오전 7:00") +
               them("J", card('<div style="padding:12px 14px"><div style="font-family:Jua;font-size:17px;color:#3F78C9">🎤 1주 발표 대본</div>'
-                             '<div style="font-size:13px;line-height:1.6;margin-top:4px">Hello! I\'m <u>Jenny</u>.<br>I\'m from <u>Busan</u>. I live in <u>Seoul</u>.<br>I like <u>coffee</u>. I don\'t like <u>Mondays</u>.<br>I have <u>two kids</u>.<br>Nice to meet you!</div>'
+                             '<div style="font-size:13px;line-height:1.6;margin-top:4px">Hello! I\'m <u>Jenny</u>, and I\'m <u>a coffee lover</u>.<br>I\'m from <u>Busan</u>. I live in <u>a flat in Seoul</u>.<br>I love <u>K-dramas</u>. I don\'t like <u>Mondays</u>!<br>I\'ve got <u>a dog</u>.<br>Lovely to meet you!</div>'
                              '<div style="font-size:11.5px;color:#8A958A;margin-top:5px">밑줄을 내 이야기로 바꾸기</div></div>', "#EAF1FD"), txt("자정 전, <b>🎥 영상 또는 🎙️ 녹음</b>으로<br>숙제방에 보내 주세요! (얼굴은 선택 😊)"), t="오전 7:01"), "7:01", 360, 760)
 fri_b = phone("숙제방 · Jenny", "👥 3 · Joy쌤 · Mark쌤 · 나", day("2027년 1월 9일 토요일 · 1주차 발표 피드백") +
               them("M", voice("0:48", "Jenny, lovely!"),
-                   txt("Your \"Nice to meet you\" was so natural 👏<br>Next week: try <b>I'm from</b> a little slower 🙂"), t="오전 10:12") +
+                   txt("Your \"Lovely to meet you\" was so natural 👏<br>Next week: try <b>I'm from</b> a little slower 🙂"), t="오전 10:12") +
               me(mytxt("Thank you, Mark! 😭🙏<br>제 이름 불러 주시니 너무 신기해요"), t="오전 10:15"), "10:15", 360, 760)
 S[6] = ("금 · Fri", BLU, "🎤 금요일 발표회", "Friday show", "발표는 🎥 영상 또는 🎙️ 녹음으로 자정 전까지! → 토요일에 마크쌤 음성 피드백 (발음까지)", "Send your show as a video or voice note by midnight; Mark’s voice feedback on Saturday",
         f'<div style="display:flex;gap:34px;align-items:flex-start;transform:scale(1.18);transform-origin:top center"><div>{fri_a}<div style="text-align:center;font-family:Jua;font-size:20px;margin-top:10px">① 금 07:00 응원방</div></div>'
