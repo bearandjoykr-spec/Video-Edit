@@ -47,7 +47,7 @@
 **Mark** Hello, everyone! I'm Mark. Welcome to Cub Class!
 **Joy** 안녕하세요, 여러분! 조이쌤이에요. 드디어 첫날이에요 🎉 오늘은 영어로 **나를 소개하는 첫 문장**. 영국 사람이 진짜 쓰는 말로 배워요.
 `[EN] Today: your first self-intro line, the way British people really say it.`
-> 🖥 카드: ① /æ/ ② Hello! I'm ___. ③ 🇬🇧 Lovely to meet you! ④ 바꿔 말하기 ⑤ 카페 대화 ⑥ 이어 말하기 + 숙제
+> 🖥 카드: ① /æ/ ② Hello! I'm ___. ③ 🇬🇧 Lovely to meet you! ④ 바꿔 말하기 ⑤ 모임 대화 ⑥ 이어 말하기 + 숙제
 
 ### ① 소리 /æ/
 **Mark** Today's sound is /æ/. Listen. Apple. ⏸ Cat. ⏸ Bag. ⏸
@@ -84,11 +84,14 @@
 **Mark** I'm new here. ⏸
 > 🖥 카드 (바꿔 말하기): 5줄, 지금 말하는 줄에 하늘색 표시
 
-### ⑤ 대화 · 카페에서 처음 만났을 때
+### ⑤ 대화 · 영어 모임에서 처음 만났을 때
+**Joy** 영어 모임에 처음 간 날이에요. 마크쌤이 먼저 인사해요.
 **Mark** Hello! I'm Mark.
-**Joy** Hello! I'm Joy. I'm a coffee lover!
-**Mark** Ha! Lovely to meet you, Joy.
+**Joy** Hello! I'm Joy. I'm new here.
+**Mark** Oh, lovely to meet you, Joy!
 **Joy** Lovely to meet you, too!
+**Joy** 아까 바꿔 말하기에서 배운 **I'm new here**, 이럴 때 써요. "저 처음 왔어요".
+`[EN] "I'm new here" from the swap step, used in a real first meeting.`
 **Mark** One more time, slowly. You are Joy. ⏸ … Lovely to meet you, too! ⏸
 > 🖥 카드 (대화): 4줄 + ⭐ "Lovely to meet you! → 금요일 발표 마지막 문장"
 

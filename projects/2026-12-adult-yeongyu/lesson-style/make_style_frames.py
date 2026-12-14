@@ -67,10 +67,10 @@ F[3] = frame(3, "바꿔 말하기", SKY,
     f'<div style="font-weight:800;font-size:28px;color:#5A6273;margin-bottom:18px">빈칸만 바꾸면 내 문장이 돼요 ✏️</div>{rows}',
     "Hello! I’m a coffee lover.", "안녕하세요! 저는 커피를 정말 좋아해요.")
 # 4 · dialogue
-D = [("Mark", SKY, "Hello! I’m Mark.", "헬로우! 아임 마크"), ("Joy", PINK, "Hello! I’m Joy. I’m a coffee lover!", "헬로우! 아임 조이. 아임 어 커피 러버!"), ("Mark", SKY, "Ha! Lovely to meet you, Joy.", "하! 러블리 투 미-츄, 조이"), ("Joy", PINK, "Lovely to meet you, too!", "러블리 투 미-츄, 투-!")]
+D = [("Mark", SKY, "Hello! I’m Mark.", "헬로우! 아임 마크"), ("Joy", PINK, "Hello! I’m Joy. I’m new here.", "헬로우! 아임 조이. 아임 뉴- 히어"), ("Mark", SKY, "Oh, lovely to meet you, Joy!", "오, 러블리 투 미-츄, 조이!"), ("Joy", PINK, "Lovely to meet you, too!", "러블리 투 미-츄, 투-!")]
 dl = "".join(f'<div style="display:flex;gap:18px;align-items:flex-start;margin-top:{0 if i == 0 else 26}px"><span style="flex:none;font-family:J;font-size:28px;background:{c};border-radius:14px;padding:6px 16px">{n}</span>'
              f'<div><div style="font-weight:900;font-size:38px;line-height:1.25">{e}</div><span class="pr">🗣 {k}</span></div></div>' for i, (n, c, e, k) in enumerate(D))
-F[4] = frame(4, "대화 · 카페에서", GRN,
+F[4] = frame(4, "대화 · 영어 모임에서", GRN,
     dl + f'<div style="margin-top:34px;background:{BUT};border-radius:20px;padding:18px 24px;font-weight:800;font-size:26px">⭐ 🇬🇧 Lovely to meet you! → 금요일 발표 마지막 문장</div>',
     "Lovely to meet you, too!", "저도 만나서 반가워요!")
 
