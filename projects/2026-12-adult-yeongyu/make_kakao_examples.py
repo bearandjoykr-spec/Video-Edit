@@ -64,14 +64,14 @@ S[3] = ("12:00", GRN, "🍪 간식 시간", "Snack time", "점심에 1분! 오�
         phone(ROOM, ROOMSUB, day("2027년 1월 4일 월요일") +
               them("J", card('<div style="padding:16px 14px;text-align:center"><div style="font-size:40px">🍪</div>'
                              '<div style="font-family:Jua;font-size:22px">간식 시간!</div><div style="font-size:12.5px;color:#5A6659">소리 내서 세 번 · Say it 3 times</div>'
-                             '<div style="margin-top:10px;background:#DCF1DF;border-radius:10px;padding:10px;font-family:Jua;font-size:19px;line-height:1.4;white-space:nowrap">I\'m <u>Jenny</u>,<br>and I\'m <u>a mum of two</u>.</div>'
+                             '<div style="margin-top:10px;background:#DCF1DF;border-radius:10px;padding:10px;font-family:Jua;font-size:19px;line-height:1.4;white-space:nowrap">I\'m <u>Jenny</u>,<br>and I\'m <u>a coffee lover</u>.</div>'
                              '<div style="font-size:11.5px;color:#8A958A;margin-top:6px">밑줄 대신 내 이름 · 내 이야기 넣기 ✏️</div></div>'),
                    txt("🔈 작게라도 꼭 소리 내서!<br>세 번 하셨으면 💚 눌러 주세요"), t="오후 12:00", react="💚 11") +
               them("M", txt("Lovely! Say it with a smile 😄"), t="오후 12:04"), "12:04"))
 S[4] = ("~21:00", PINK, "🎙️ 숙제", "Homework", "평일엔 Joy쌤이 체크 ✅ + 도장! 음성 피드백은 금요일 발표를 마크쌤이 토요일에", "Weekdays: Joy checks and stamps. Voice feedback: Mark, on your Friday show, every Saturday",
         phone("숙제방 · Jenny", "👥 3 · Joy쌤 · Mark쌤 · 나", day("2027년 1월 4일 월요일") +
               me(mytxt("Day 1 · Jenny"), voice("0:21", "", "#FEE500"), t="오후 8:41") +
-              them("J", txt("⭐ <b>Jenny님, Day 1 도장 쾅!</b><br><br>👍 좋았던 것: \"I'm a mum!\"까지 붙인 거 최고예요. 진짜 내 문장!<br><br>🔧 딱 하나만: apple의 /æ/, 입을 양옆으로 더 크게!"), t="오후 9:20") +
+              them("J", txt("⭐ <b>Jenny님, Day 1 도장 쾅!</b><br><br>👍 좋았던 것: \"I'm a coffee lover!\"까지 붙인 거 최고예요. 진짜 내 문장!<br><br>🔧 딱 하나만: apple의 /æ/, 입을 양옆으로 더 크게!"), t="오후 9:20") +
               them("J", txt("🎧 음성 피드백은 매일이 아니라<br><b>토요일에 한 번</b>, 금요일 발표를 마크쌤이 듣고 보내 드려요!"), t="오후 9:25") +
               me(mytxt("감사합니다!! 내일도 할게요 💪"), t="오후 9:28") +
               '<div style="margin:6px 0 0 46px;font-size:11px;color:#445">🔒 Joy쌤·Mark쌤만 들어요 · Only Joy &amp; Mark hear it</div>', "9:28"))
@@ -83,7 +83,7 @@ S[5] = ("21:30~", PUR, "🌙 굿나잇 스토리", "Goodnight story", "자기 �
                         '<div style="font-size:12.5px;line-height:1.55">I grab my <b>bag</b>. In my bag: an <b>apple</b>, a map… and a <b>cat</b>?<br>'
                         '"<b>Hello! I\'m Mark.</b> Who are you?"<br>"Meow! <b>I\'m Pat.</b> I\'m a cat." 🐱</div>'
                         '<div style="font-size:11.5px;color:#8A958A;margin-top:6px">한국어 해석은 아래에 · Korean below</div></div>', "#F5EFFC"), t="오후 9:30", react="🥰 10") +
-              them("J", txt("오늘 하루 수고했어요 🌙<br>(선택) 한 줄 일기도 숙제방에 보내 주세요<br><i>Hello! I'm Jenny. I'm a mum of two.</i>"), t="오후 9:31"), "9:31"))
+              them("J", txt("오늘 하루 수고했어요 🌙<br>(선택) 한 줄 일기도 숙제방에 보내 주세요<br><i>Hello! I'm Jenny. I'm a coffee lover.</i>"), t="오후 9:31"), "9:31"))
 fri_a = phone(ROOM, ROOMSUB, day("2027년 1월 8일 금요일 · 발표회") +
               them("M", video("Friday Show · 자기소개", "0:34"), t="오전 7:00") +
               them("J", card('<div style="padding:12px 14px"><div style="font-family:Jua;font-size:17px;color:#3F78C9">🎤 1주 발표 대본</div>'
