@@ -1,4 +1,6 @@
 import React from 'react';
+import {SmallTalk, TalkPlan} from './SmallTalk';
+import talkPlan from './smalltalk.json';
 import {AbsoluteFill, Composition, interpolate, useCurrentFrame} from 'remotion';
 import {BearJoyReel, Plan} from './BearJoyReel';
 import {PaperThink} from './PaperThink';
@@ -179,5 +181,6 @@ export const Root: React.FC = () => (
       <Composition id="HPBritish" component={HPBritish} durationInFrames={(hpPlan as unknown as HPPlan).frames} fps={30} width={1080} height={1920} defaultProps={{plan: hpPlan as unknown as HPPlan}} />
       <Composition id="PreplyIntro" component={PreplyIntro} durationInFrames={(preplyPlan as unknown as PreplyPlan).frames} fps={30} width={1920} height={1080} defaultProps={{plan: preplyPlan as unknown as PreplyPlan, subtitles: true}} />
       <Composition id="PaperThink" component={PaperThink} durationInFrames={ptPlan.frames} fps={30} width={1080} height={1920} />
+      <Composition id="SmallTalk" component={SmallTalk} durationInFrames={(talkPlan as unknown as TalkPlan).frames} fps={30} width={1080} height={1920} defaultProps={{plan: talkPlan as unknown as TalkPlan}} />
     </>
 );
