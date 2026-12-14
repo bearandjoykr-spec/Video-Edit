@@ -64,8 +64,8 @@ S[3] = ("12:00", GRN, "🍪 간식 시간", "Snack time", "점심에 1분! 오�
         phone(ROOM, ROOMSUB, day("2027년 1월 4일 월요일") +
               them("J", card('<div style="padding:16px 14px;text-align:center"><div style="font-size:40px">🍪</div>'
                              '<div style="font-family:Jua;font-size:22px">간식 시간!</div><div style="font-size:12.5px;color:#5A6659">소리 내서 세 번 · Say it 3 times</div>'
-                             '<div style="margin-top:10px;background:#DCF1DF;border-radius:10px;padding:10px;font-family:Jua;font-size:22px">Hello! I\'m Jenny.</div>'
-                             '<div style="font-size:11.5px;color:#8A958A;margin-top:6px">Jenny 자리에 내 이름 넣기 ✏️</div></div>'),
+                             '<div style="margin-top:10px;background:#DCF1DF;border-radius:10px;padding:10px;font-family:Jua;font-size:19px;line-height:1.4;white-space:nowrap">I\'m <u>Jenny</u>,<br>and I\'m <u>a mum of two</u>.</div>'
+                             '<div style="font-size:11.5px;color:#8A958A;margin-top:6px">밑줄 대신 내 이름 · 내 이야기 넣기 ✏️</div></div>'),
                    txt("🔈 작게라도 꼭 소리 내서!<br>세 번 하셨으면 💚 눌러 주세요"), t="오후 12:00", react="💚 11") +
               them("M", txt("Lovely! Say it with a smile 😄"), t="오후 12:04"), "12:04"))
 S[4] = ("~21:00", PINK, "🎙️ 숙제", "Homework", "평일엔 Joy쌤이 체크 ✅ + 도장! 음성 피드백은 금요일 발표를 마크쌤이 토요일에", "Weekdays: Joy checks and stamps. Voice feedback: Mark, on your Friday show, every Saturday",
