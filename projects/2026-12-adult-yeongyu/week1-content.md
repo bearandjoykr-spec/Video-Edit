@@ -1,5 +1,7 @@
 # 성인 영유 1기 왕초보반 · 1주차 콘텐츠 (초안 5 Dec, 14 Dec 규칙 반영)
 
+> **수업영상 대본·숙제·금요일 대본 틀은 `curriculum/Week1_lesson_scripts.md` (v3, 14 Dec)가 최신이에요.** 하루 한 끗(Lovely to meet you · flat · I LOVE · I've got)과 이어 말하기가 들어갔어요. 이 문서는 아침 음성, 간식 카드, 굿나잇 스토리의 원본으로 써요.
+
 마크쌤용 영어 정리: `curriculum/Week1_CubClass_for_Mark_EN.md`
 
 1주 주제: **입학 · 나를 소개해요.** 커리큘럼(Guide05, Weeks)과 숙제 운영안(homework-plan.md)을 그대로 따른다.
@@ -257,14 +259,14 @@ Joy: "Me too! = 나도! 오늘부터 대화에 그냥 던져 보세요."
 > Good morning, class! It's Friday. It's show day! Today, you talk about **you**. Thirty seconds. Listen to me first. *(아래 시범)* Your turn! Send it before midnight. I can't wait to hear you. Have fun!
 
 ### ② 시범 영상 (Mark, 30초) + 대본 틀 (응원방)
-> Hello! I'm Mark. I'm from England. I live in Seoul. I live in a small flat. I like tea. I don't like coffee! I have a cat, Pat… in my stories. Nice to meet you!
+> Hello! I'm Mark, and I'm a teacher. I'm from England. I live in a flat in Seoul. I love tea. I don't like coffee! I've got a cat… in my stories. Lovely to meet you!
 
 **빈칸 대본 틀**
-> Hello! I'm ______.
+> Hello! I'm ______, and I'm ______.
 > I'm from ______. I live in ______.
-> I like ______. I don't like ______.
-> I have ______.
-> Nice to meet you!
+> I love ______. I don't like ______.
+> I've got ______.
+> Lovely to meet you!
 
 Joy 안내: "녹음이나 영상, 얼굴 없이도 OK. 종이 보고 읽어도 괜찮아요. 막히면 한국어 섞어도 돼요. 오늘은 **끝까지 말하기**만 하면 성공!"
 
