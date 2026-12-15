@@ -17,7 +17,7 @@ ins = ["-i", f"{P}/audio/voice.wav"]; fc = [f"[0:a]aformat=sample_rates=48000:ch
 # music (Joy, 15 Dec: "Good Night" lo-fi by FASSounds, Pixabay licence). 80.7 bpm; its drop after the breakdown (70.57 s in the track) lands on the
 # comment CTA (68.86 s), so the track starts 1.71 s in. Under her voice it sits ~16 LU below; from the CTA it comes up (~7 LU below), and louder after "안녕".
 MUS = "raw-footage/2026-12-mom-english/music.mp3"; MOFF = 70.57 - 68.86
-vol = "if(lt(t,68.6),0.013,if(lt(t,69.0),0.013+(t-68.6)/0.4*0.024,if(lt(t,77.9),0.037,0.06)))"
+vol = "if(lt(t,68.6),0.021,if(lt(t,69.0),0.021+(t-68.6)/0.4*0.038,if(lt(t,77.9),0.059,0.09)))"   # Joy: a little louder (+4 dB)
 ins += ["-i", MUS]; fc.append(f"[1:a]atrim={MOFF}:{MOFF + DUR},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=stereo,volume='{vol}':eval=frame,afade=t=out:st={DUR - .8}:d=0.8[m]"); lab.append("[m]")
 OFFS = 1
 for k, (t, f, g) in enumerate(EV):
