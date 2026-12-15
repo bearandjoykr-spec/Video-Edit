@@ -14,9 +14,15 @@ EV += [(23.15, f"{K}/sfx_pop.wav", -16), (31.5, f"{K}/sfx_whoosh.wav", -18), (38
        (57.15, f"{K}/sfx_pop.wav", -15), (68.86, f"{K}/sfx_whoosh.wav", -16), (72.52, f"{K}/sfx_pop.wav", -15), (77.62, f"{K}/sfx_sparkle.wav", -17)]
 EV += [(t, f"{P}/audio/sfx_kakao.wav", -10) for t in (60.2, 61.12, 62.58)]                       # Kakao bubbles
 ins = ["-i", f"{P}/audio/voice.wav"]; fc = [f"[0:a]aformat=sample_rates=48000:channel_layouts=stereo,apad=whole_dur={DUR},atrim=0:{DUR}[v]"]; lab = ["[v]"]
+# music (Joy, 15 Dec: "Good Night" lo-fi by FASSounds, Pixabay licence). 80.7 bpm; its drop after the breakdown (70.57 s in the track) lands on the
+# comment CTA (68.86 s), so the track starts 1.71 s in. Under her voice it sits ~16 LU below; from the CTA it comes up (~7 LU below), and louder after "안녕".
+MUS = "raw-footage/2026-12-mom-english/music.mp3"; MOFF = 70.57 - 68.86
+vol = "if(lt(t,68.6),0.013,if(lt(t,69.0),0.013+(t-68.6)/0.4*0.024,if(lt(t,77.9),0.037,0.06)))"
+ins += ["-i", MUS]; fc.append(f"[1:a]atrim={MOFF}:{MOFF + DUR},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=stereo,volume='{vol}':eval=frame,afade=t=out:st={DUR - .8}:d=0.8[m]"); lab.append("[m]")
+OFFS = 1
 for k, (t, f, g) in enumerate(EV):
     ins += ["-i", f]; ms = int(t * 1000)
-    fc.append(f"[{k + 1}:a]aformat=sample_rates=48000:channel_layouts=stereo,volume={g}dB,adelay={ms}|{ms}[s{k}]"); lab.append(f"[s{k}]")
+    fc.append(f"[{k + 1 + OFFS}:a]aformat=sample_rates=48000:channel_layouts=stereo,volume={g}dB,adelay={ms}|{ms}[s{k}]"); lab.append(f"[s{k}]")
 fc.append("".join(lab) + f"amix=inputs={len(lab)}:normalize=0:duration=first,atrim=0:{DUR}[mix]"); g = ";".join(fc)
 m = subprocess.run(["ffmpeg", "-hide_banner", *ins, "-filter_complex", g + ";[mix]loudnorm=I=-14:TP=-2:LRA=11:print_format=json[o]", "-map", "[o]", "-f", "null", "-"], capture_output=True, text=True)
 if "input_i" not in m.stderr: sys.exit(m.stderr[-1500:])
