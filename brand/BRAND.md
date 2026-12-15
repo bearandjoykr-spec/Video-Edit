@@ -266,3 +266,10 @@ Remade from Mark's paper-collage version (Joy found its fonts 촌스러워). `re
 - Joy: the brand films lacked people, a hook and a CTA. The pinned 32 s intro reel is cut only from lines Mark and Joy really said (`projects/2026-12-brand-intro/`), in the ★ proven caption style.
 - Hook (Joy: "초반 훅을 잘 잡아줘", then "이 부분이 매력적이지 않아" about a generic "영국 원어민 × 영유 선생님 / 뭐가 다를까?"): open on the greeting only (~3 s), and put the headline on screen from frame 0 as bold Black Han Sans on a navy band plus a cream band. Joy picked the USP line: "**원어민 발음**은 영국 선생님이 / **한국어 설명**은 영유 선생님이". A hook should state what only we offer, not describe us or ask a vague question.
 - Update (Joy, 15 Dec): back to the draft headline (white Do Hyeon, mint keywords): "영국 원어민 × 영유 선생님 / 둘이 같이 가르치면 뭐가 다를까? 🤔". No picture-book content in this reel (Mark's "Look, it's a bear", Book One, "아이는 → 그림책" all removed); it is about 성인 영유 only.
+
+### 내 하루 영어 reel (15 Dec 2026, Joy approved)
+- Same caption editing as the 1기 reel, new colours (pastel yellow keywords, lilac / pink / mint boxes). `remotion/src/MomEnglish.tsx`, `projects/2026-12-mom-english/`.
+- Cover: big three-line title over the chest plus a "🇬🇧 무료 자료 제공 🎁" box (Joy: readable at a glance from the profile grid; show the UK flag and the free material).
+- When Mark is named, show his photo with the "Mark T 🇬🇧 / 20년 교육 경력" tag. Mom is labelled "영어 왕초보 엄마 🔰" (not "우리 엄마 💗").
+- Kids' English in handwriting, left and right of the head; Kakao quotes as real yellow/white bubbles with a "카톡" ding.
+- Real free stock video (Mixkit) behind a cut-out is OK when Joy asks for it (혼잣말 reel, 12 Dec): fill the matte's holes and hold thin fingers steady (`projects/2026-12-honjatmal/fix_matte.py`), white sticker outline.

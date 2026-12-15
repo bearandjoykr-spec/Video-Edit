@@ -14,6 +14,7 @@ import {AfterSchool} from './AfterSchool';
 import {HomeEnglish} from './HomeEnglish';
 import {Bookshelf, D42} from './Bookshelf';
 import {AdultYeongyu} from './AdultYeongyu';
+import {MomEnglish, ME_FRAMES} from './MomEnglish';
 import {AdultPromo, PR} from './AdultPromo';
 import {AdultRecruit2} from './AdultRecruit2';
 import {AdultRecruit3} from './AdultRecruit3';
@@ -22,6 +23,7 @@ import ny27Plan from './newyear27.json';
 import {Phrases27} from './Phrases27';
 import ph27Plan from './phrases27.json';
 import {EyuStarve, EYU_FRAMES} from './EyuStarve';
+import {Honjat, HJ_FRAMES} from './Honjat';
 import {BusStop, Classroom} from './KinderBG';
 import adult3Plan from './adult3.json';
 import adult2Plan from './adult2.json';
@@ -162,6 +164,7 @@ export const Root: React.FC = () => (
       <Composition id="HtmlShot" component={HtmlShot} durationInFrames={1} fps={30} width={2000} height={1700} defaultProps={{name: 'Main', w: 2000, h: 1700}}
         calculateMetadata={({props}) => ({width: props.w, height: props.h})} />
       <Composition id="CurriculumPage" component={CurriculumPage} durationInFrames={1} fps={30} width={1080} height={1350} defaultProps={{name: 'Main'}} />
+      <Composition id="MomEnglish" component={MomEnglish} durationInFrames={ME_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="AdultYeongyu" component={AdultYeongyu} durationInFrames={adultPlan.frames} fps={30} width={1080} height={1920} />
       <Composition id="AdultRecruit2" component={AdultRecruit2} durationInFrames={adult2Plan.frames} fps={30} width={1080} height={1920} />
       <Composition id="KinderClassroom" component={Classroom} durationInFrames={1} fps={30} width={1080} height={1920} />
@@ -170,6 +173,7 @@ export const Root: React.FC = () => (
       <Composition id="NewYear27" component={NewYear27} durationInFrames={ny27Plan.frames} fps={30} width={1080} height={1920} />
       <Composition id="Phrases27" component={Phrases27} durationInFrames={ph27Plan.frames} fps={30} width={1080} height={1920} />
       <Composition id="EyuStarve" component={EyuStarve} durationInFrames={EYU_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="Honjat" component={Honjat} durationInFrames={HJ_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="AdultPromo" component={AdultPromo} durationInFrames={Math.round(PR.duration * 30)} fps={30} width={1080} height={1920} />
       <Composition id="Day42" component={Bookshelf} durationInFrames={Math.round(D42.duration * 30)} fps={30} width={1080} height={1920} />
       <Composition id="Day41" component={HomeEnglish} durationInFrames={day41plan.frames} fps={30} width={1080} height={1920} />
