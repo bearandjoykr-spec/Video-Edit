@@ -42,78 +42,81 @@ Mon–Thu, 4 videos, **about 8 min each** · v4, 17 December 2026 · Joy and Mar
 [Mon-01] **Mark** Hello, everyone! I'm Mark. Welcome to Cub Class!
 [Mon-02] **Joy** *Hello, everyone! I'm Joy. It's finally day one. Today we learn your first self-intro line, the way British people really say it.*
 > 🖥 Today's plan: ① /æ/ ② Hello! I'm ___. ③ 🇬🇧 Lovely to meet you! ④ Swap ⑤ Answer me ⑥ Meetup dialogue ⑦ British story ⑧ Build-up + homework
+[Mon-03] **Joy** *Before we start: the first days may feel easy. In English kindergartens, children redo phonics even if they know the alphabet, even when parents ask for something harder. Without strong basics, it gets hard later and people give up.*
+[Mon-04] **Joy** *But you'll speak a little more every day: one sentence today, a 30-second self-intro on Friday. Let's start by saying easy sentences with confidence, and build strong basics together.*
+[Mon-05] **Mark** Easy first, then step by step. You can do this!
 
 ### ① Sound /æ/
-[Mon-03] **Mark** Today's sound is /æ/. Listen. Apple. ⏸ Cat. ⏸ Bag. ⏸
-[Mon-04] **Joy** *Open wider than Korean '애' and drop your jaw. Small, it sounds like 'egg'.*
-[Mon-05] **Mark** Watch my mouth. Aaa-pple. ⏸ Caaat. ⏸ Baaag. ⏸ Faster: bag, cat, apple. ⏸ Lovely!
+[Mon-06] **Mark** Today's sound is /æ/. Listen. Apple. ⏸ Cat. ⏸ Bag. ⏸
+[Mon-07] **Joy** *Open wider than Korean '애' and drop your jaw. Small, it sounds like 'egg'.*
+[Mon-08] **Mark** Watch my mouth. Aaa-pple. ⏸ Caaat. ⏸ Baaag. ⏸ Faster: bag, cat, apple. ⏸ Lovely!
 > 🖥 /æ/ · apple · cat · bag · 👄 mouth wide
-[Mon-06] **Joy** *Sound quiz! Mark says one word of each pair. Is it 1 or 2?*
-[Mon-07] **Mark** Number one or two? … Bag. ⏳ It's bag! … Pen. ⏳ It's pen! … Cat. ⏳ Cat! Lovely.
+[Mon-09] **Joy** *Sound quiz! Mark says one word of each pair. Is it 1 or 2?*
+[Mon-10] **Mark** Number one or two? … Bag. ⏳ It's bag! … Pen. ⏳ It's pen! … Cat. ⏳ Cat! Lovely.
 > 🖥 Quiz: ① bag ② beg / ① pan ② pen / ① cat ② cut
 
 ### ② Sentence · Hello! I'm ___.
-[Mon-08] **Joy** *At school you learnt 'My name is ___'. Not wrong, but with someone new it sounds like a job interview.*
-[Mon-09] **Mark** In real life, I just say: Hello! I'm Mark. ⏸
-[Mon-10] **Joy** *'I'm' is 'I am' joined. Say it as one: 'I'm'.*
-[Mon-11] **Mark** I'm. ⏸ I'm Mark. ⏸ Hello! I'm Mark. ⏸
+[Mon-11] **Joy** *At school you learnt 'My name is ___'. Not wrong, but with someone new it sounds like a job interview.*
+[Mon-12] **Mark** In real life, I just say: Hello! I'm Mark. ⏸
+[Mon-13] **Joy** *'I'm' is 'I am' joined. Say it as one: 'I'm'.*
+[Mon-14] **Mark** I'm. ⏸ I'm Mark. ⏸ Hello! I'm Mark. ⏸
 > 🖥 😐 ~~My name is Jenny.~~ → 😊 **Hello! I'm Jenny.**
-[Mon-12] **Joy** *Now shadowing: follow right behind Mark like a shadow. Slow, normal, then Mark's speed.*
-[Mon-13] **Mark** Slowly. Hello! … I'm … Mark. ⏸ Normal. Hello! I'm Mark. ⏸ My speed. Hello! I'm Mark! ⏸
-[Mon-14] **Mark** Now you. Hello! I'm … ⏸ Your name! Lovely.
+[Mon-15] **Joy** *Now shadowing: follow right behind Mark like a shadow. Slow, normal, then Mark's speed.*
+[Mon-16] **Mark** Slowly. Hello! … I'm … Mark. ⏸ Normal. Hello! I'm Mark. ⏸ My speed. Hello! I'm Mark! ⏸
+[Mon-17] **Mark** Now you. Hello! I'm … ⏸ Your name! Lovely.
 
 ### ③ 🇬🇧 Twist · Lovely to meet you!
-[Mon-15] **Joy** *Today's British twist! We know 'Nice to meet you'. Mark says this.*
-[Mon-16] **Mark** Lovely to meet you! ⏸
-[Mon-17] **Joy** *Brits use 'lovely' for nice, kind, great, everything. When Mark says 'Lovely!', you did well.*
-[Mon-18] **Mark** Lovely to meet you. ⏸ Lovely to meet you! ⏸
+[Mon-18] **Joy** *Today's British twist! We know 'Nice to meet you'. Mark says this.*
+[Mon-19] **Mark** Lovely to meet you! ⏸
+[Mon-20] **Joy** *Brits use 'lovely' for nice, kind, great, everything. When Mark says 'Lovely!', you did well.*
+[Mon-21] **Mark** Lovely to meet you. ⏸ Lovely to meet you! ⏸
 > 🖥 📘 Nice to meet you. → 🇬🇧 **Lovely to meet you!**
 
 ### ④ Swap (two rounds)
-[Mon-19] **Joy** *Just change the blank. You can say things about yourself too. Round one: repeat after Mark!*
-[Mon-20] **Mark** I'm Jenny. ⏸ I'm a teacher. ⏸ I'm a student. ⏸
-[Mon-21] **Joy** *Put 'a' before a job: a teacher, a student.*
-[Mon-22] **Mark** I'm a coffee lover. ⏸
-[Mon-23] **Joy** *'Coffee lover' = someone who loves coffee. Anything + 'lover' describes you: a dog lover, a book lover!*
-[Mon-24] **Mark** I'm new here. ⏸
-[Mon-25] **Joy** *Round two! Look at the Korean on screen and say it first. Then Mark says the answer.*
-[Mon-26] **Mark** Ready? ⏳ I'm a teacher. ⏳ I'm a student. ⏳ I'm a coffee lover. ⏳ I'm new here. Brilliant!
+[Mon-22] **Joy** *Just change the blank. You can say things about yourself too. Round one: repeat after Mark!*
+[Mon-23] **Mark** I'm Jenny. ⏸ I'm a teacher. ⏸ I'm a student. ⏸
+[Mon-24] **Joy** *Put 'a' before a job: a teacher, a student.*
+[Mon-25] **Mark** I'm a coffee lover. ⏸
+[Mon-26] **Joy** *'Coffee lover' = someone who loves coffee. Anything + 'lover' describes you: a dog lover, a book lover!*
+[Mon-27] **Mark** I'm new here. ⏸
+[Mon-28] **Joy** *Round two! Look at the Korean on screen and say it first. Then Mark says the answer.*
+[Mon-29] **Mark** Ready? ⏳ I'm a teacher. ⏳ I'm a student. ⏳ I'm a coffee lover. ⏳ I'm new here. Brilliant!
 > 🖥 Round 1: 5 lines (current line in sky blue) / Round 2: Korean first → English answer after 5 s
 
 ### ⑤ Answer me
-[Mon-27] **Joy** *Now Mark asks you. 'What's your name?' means 이름이 뭐예요. Answer with today's sentence. You've got 5 seconds!*
-[Mon-28] **Mark** What's your name? ⏳ … Hello! I'm Mark. Lovely to meet you!
-[Mon-29] **Mark** Are you new here? ⏳ … Yes! I'm new here.
+[Mon-30] **Joy** *Now Mark asks you. 'What's your name?' means 이름이 뭐예요. Answer with today's sentence. You've got 5 seconds!*
+[Mon-31] **Mark** What's your name? ⏳ … Hello! I'm Mark. Lovely to meet you!
+[Mon-32] **Mark** Are you new here? ⏳ … Yes! I'm new here.
 
 ### ⑥ Dialogue · Meeting at an English meetup
-[Mon-30] **Joy** *It's your first day at an English meetup. Mark says hello first.*
-[Mon-31] **Mark** Hello! I'm Mark.
-[Mon-32] **Joy** *Hello! I'm Joy. I'm new here. (in English)*
-[Mon-33] **Mark** Oh, lovely to meet you, Joy!
-[Mon-34] **Joy** *Lovely to meet you, too! (in English)*
-[Mon-35] **Joy** *'I'm new here' from the swap: this is when you use it. Now role-play! You're Joy; Joy's lines are blank.*
-[Mon-36] **Mark** Hello! I'm Mark. ⏳ Oh, lovely to meet you! ⏳ Well done!
+[Mon-33] **Joy** *It's your first day at an English meetup. Mark says hello first.*
+[Mon-34] **Mark** Hello! I'm Mark.
+[Mon-35] **Joy** *Hello! I'm Joy. I'm new here. (in English)*
+[Mon-36] **Mark** Oh, lovely to meet you, Joy!
+[Mon-37] **Joy** *Lovely to meet you, too! (in English)*
+[Mon-38] **Joy** *'I'm new here' from the swap: this is when you use it. Now role-play! You're Joy; Joy's lines are blank.*
+[Mon-39] **Mark** Hello! I'm Mark. ⏳ Oh, lovely to meet you! ⏳ Well done!
 > 🖥 4 dialogue lines + ⭐ 'Lovely to meet you!' = last line of Friday's show / role-play: Joy's lines blank
 
 ### ⑦ Mark's British story · Lovely!
-[Mon-37] **Joy** *Mark's one-minute British story! You don't need every word. Relax and read the subtitles.*
-[Mon-38] **Mark** In England, we say 'lovely' all the time. A cup of tea? Lovely. A sunny day? Lovely. A rainy day? Hmm… still lovely! At the shop, I say: 'Lovely, thank you!' On the bus, the driver says: 'Thanks, love!' It's a warm, friendly word. So when you meet someone new, smile and say: 'Lovely to meet you!'
-[Mon-39] **Joy** *Even bus drivers say 'Thanks, love!' Britain is the land of 'lovely'.*
+[Mon-40] **Joy** *Mark's one-minute British story! You don't need every word. Relax and read the subtitles.*
+[Mon-41] **Mark** In England, we say 'lovely' all the time. A cup of tea? Lovely. A sunny day? Lovely. A rainy day? Hmm… still lovely! At the shop, I say: 'Lovely, thank you!' On the bus, the driver says: 'Thanks, love!' It's a warm, friendly word. So when you meet someone new, smile and say: 'Lovely to meet you!'
+[Mon-42] **Joy** *Even bus drivers say 'Thanks, love!' Britain is the land of 'lovely'.*
 > 🖥 English + Korean subtitles, one sentence at a time
 
 ### ⑧ Build-up + homework
-[Mon-40] **Joy** *Today's build-up: join two sentences with 'and'. Line by line, then all at once!*
-[Mon-41] **Mark** Hello! I'm Mark, ⏸ and I'm a teacher. ⏸ All together: Hello! I'm Mark, and I'm a teacher. ⏸
-[Mon-42] **Mark** Your turn: Hello! I'm ___, and I'm ___. ⏳
-[Mon-43] **Joy** *Homework in your homework room by 9 pm!*
-[Mon-44] **Joy** *(reads the homework)*
+[Mon-43] **Joy** *Today's build-up: join two sentences with 'and'. Line by line, then all at once!*
+[Mon-44] **Mark** Hello! I'm Mark, ⏸ and I'm a teacher. ⏸ All together: Hello! I'm Mark, and I'm a teacher. ⏸
+[Mon-45] **Mark** Your turn: Hello! I'm ___, and I'm ___. ⏳
+[Mon-46] **Joy** *Homework in your homework room by 9 pm!*
+[Mon-47] **Joy** *(reads the homework)*
 1. Sound: apple, cat, bag
 2. Repeat: Hello! I'm Mark. Lovely to meet you! (twice)
 3. Build-up: **Hello! I'm ___, and I'm ___.** (e.g. Hello! I'm Jenny, and I'm a coffee lover.)
-[Mon-45] **Joy** *Today's recording is your first-day recording; we'll play it back at graduation. Tap an emoji in the cheer room!*
-[Mon-46] **Joy** *Last: today's twist once more, loud!*
-[Mon-47] **Mark** Hello! I'm ___. ⏸ Lovely to meet you! ⏸ One more time: Lovely to meet you! ⏸
-[Mon-48] **Mark** Well done, everyone. See you tomorrow!
+[Mon-48] **Joy** *Today's recording is your first-day recording; we'll play it back at graduation. Tap an emoji in the cheer room!*
+[Mon-49] **Joy** *Last: today's twist once more, loud!*
+[Mon-50] **Mark** Hello! I'm ___. ⏸ Lovely to meet you! ⏸ One more time: Lovely to meet you! ⏸
+[Mon-51] **Mark** Well done, everyone. See you tomorrow!
 
 ---
 

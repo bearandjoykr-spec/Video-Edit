@@ -401,3 +401,17 @@ for i, day in enumerate(DAYS):
     pos = max(k for k, it in enumerate(last) if it[0] == "M")
     last.insert(pos, ("J", f"마지막으로 오늘의 한 끗 한 번 더! 마크쌤 따라 크게.", "Last: today's twist once more, loud!"))
     last.insert(pos + 1, ("M", f"{a} ⏸ {b} ⏸ One more time: {b} ⏸"))
+
+# ---------------------------------------------------------------- Day 1: Joy explains why we start easy (Joy, 17 Dec)
+DAYS[0]["sections"][0][1].extend([
+ ("J", "시작 전에 하나만 말씀드릴게요. 처음 며칠은 \"이 정도는 아는데?\" 싶으실 수 있어요. "
+       "영유에서도 아이가 알파벳을 이미 알아도 파닉스부터 다시 해요. 부모님들이 \"우리 아이는 다 아는데 더 어려운 걸로 해 주세요\" 하셔도요. "
+       "기초가 탄탄하지 않으면 나중에 어려워져서 결국 포기하게 되거든요.",
+       "Before we start: the first days may feel easy. In English kindergartens, children redo phonics even if they know the alphabet, "
+       "even when parents ask for something harder. Without strong basics, it gets hard later and people give up."),
+ ("J", "대신 하루하루 말하는 양이 조금씩 늘어나요. 오늘은 한 문장, 금요일엔 30초 자기소개! "
+       "쉬운 문장을 자신 있게 말하는 것부터, 같이 탄탄하게 시작해요 💪",
+       "But you'll speak a little more every day: one sentence today, a 30-second self-intro on Friday. "
+       "Let's start by saying easy sentences with confidence, and build strong basics together."),
+ ("M", "Easy first, then step by step. You can do this!"),
+])
