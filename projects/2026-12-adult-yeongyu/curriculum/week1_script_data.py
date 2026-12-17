@@ -415,3 +415,42 @@ DAYS[0]["sections"][0][1].extend([
        "Let's start by saying easy sentences with confidence, and build strong basics together."),
  ("M", "Easy first, then step by step. You can do this!"),
 ])
+
+# ---------------------------------------------------------------- v4.1 (Joy, 17 Dec): drop repeated "how to" cues
+# Day 1 keeps one spoken explanation of each activity; Days 2–4 show it as an on-screen label instead.
+_LABEL = {
+ "shadow": ("C", "🔁 쉐도잉: ① 천천히 ② 보통 ③ 마크쌤 속도", "🔁 Shadowing: ① slow ② normal ③ Mark's speed"),
+ "round2": ("C", "2바퀴 🔄 한국어 보고 내가 먼저!", "Round 2 🔄 Korean first, you speak first!"),
+ "quiz":   None,  # the quiz card is already there
+ "review": ("C", "🔙 어제 복습", "🔙 Review of yesterday"),
+ "recap":  ("C", "⭐ 오늘의 한 끗 한 번 더!", "⭐ Today's twist once more!"),
+}
+_TRIM = {  # Joy lines that keep their first part, without the round-two instruction
+ "in이 두 번! \"서울에 있는 플랫에 살아요.\" 두 번째 바퀴는 한국어 보고 먼저 말해요!":
+   ("in이 두 번! \"서울에 있는 플랫에 살아요.\"", "'In' twice! 'A flat in Seoul.'"),
+ "월요일 싫은 건 전 세계 공통이죠 😂 두 번째 바퀴, 한국어 보고 먼저!":
+   ("월요일 싫은 건 전 세계 공통이죠 😂", "Nobody likes Mondays!"),
+ "I've got a question! \"질문 있어요!\" 수업에서도, 회사에서도 바로 써요. 두 번째 바퀴, 한국어 보고 먼저!":
+   ("I've got a question! \"질문 있어요!\" 수업에서도, 회사에서도 바로 써요.", "'I've got a question!' Use it in class or at work."),
+}
+def _kind(ko):
+    if ko.startswith("쉐도잉 세 번") : return "shadow"
+    if ko.startswith("소리 퀴즈"): return "quiz"
+    if ko.startswith("시작 전에 어제 복습") or ko.startswith("어제 복습"): return "review"
+    if ko.startswith("마지막으로 오늘의 한 끗"): return "recap"
+    return None
+for _i, _day in enumerate(DAYS):
+    for _sec in _day["sections"]:
+        _new = []
+        for _it in _sec[1]:
+            if _it[0] == "J":
+                k = _kind(_it[1])
+                if k == "recap" or (k and _i > 0):
+                    if _LABEL[k]:
+                        _new.append(_LABEL[k])
+                    continue
+                if _it[1] in _TRIM:
+                    ko, en = _TRIM[_it[1]]
+                    _new.append(("J", ko, en)); _new.append(_LABEL["round2"]); continue
+            _new.append(_it)
+        _sec[1][:] = _new
