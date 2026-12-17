@@ -1,7 +1,7 @@
 # Cub Class (beginners) · Week 1 plan, for Mark
 
-**Mon 4 Jan – Fri 8 Jan 2027 · Theme: "This is me" (introducing yourself)** · v3, 14 Dec 2026
-Full word-for-word lesson scripts (your lines in English, Joy's in Korean with an English summary): `Week1_lesson_scripts.md`.
+**Mon 4 Jan – Fri 8 Jan 2027 · Theme: "This is me" (introducing yourself)** · v4, 17 Dec 2026
+Full lesson scripts: `Week1_Lesson_Scripts_English` (everything, Joy's lines translated). **Your shot list: `Week1_Shot_list_Mark`** (only your cuts, numbered). Joy and you film separately; the editor joins the cuts by number.
 
 ## The idea behind the week
 The learners are true beginners, and many cannot read English yet. The base sentences are easy on purpose.
@@ -27,7 +27,7 @@ The learners are true beginners, and many cannot read English yet. The base sent
 ## What you record for Week 1 (your checklist)
 | What | How many | Length | Goes to |
 |---|---|---|---|
-| Lesson video (with Joy) | 4 (Mon–Thu) | 8–9 min | class cheer room |
+| Lesson video cuts (your part; Joy films hers separately) | about 18–20 cuts a day, 4 days | about 8 min per finished video | class cheer room |
 | Morning voice note ("Good morning, class!") + routine English ("Time to wake up / eat / go / bed!") | 5 (Mon–Fri) | about 1 min | class cheer room, 7 am |
 | Friday model talk | 1 | 30 sec | class cheer room, Fri morning |
 | Goodnight story (voice) | 5 (Mon–Fri) | about 1 min | class cheer room, at night |
@@ -35,16 +35,18 @@ The learners are true beginners, and many cannot read English yet. The base sent
 
 Please record all of Week 1 **before 4 Jan**.
 
-## Every lesson video runs the same way (8–9 min)
+## Every lesson runs the same way (about 8 min)
 | Step | Time | What |
 |---|---|---|
-| 0 Hello | 0:00–0:30 | Hello + today's plan card |
-| ① Sound | 0:30–2:00 | One sound, 3 words, pairs. Mouth close-up |
-| ② Sentence | 2:00–3:40 | Today's sentence, what it means, one tricky point |
-| ③ 🇬🇧 Twist | 3:40–4:50 | Textbook English → what you really say. Just one |
-| ④ Swap | 4:50–6:10 | 5 versions with a different word in the blank; students repeat |
-| ⑤ Dialogue | 6:10–7:20 | Mark & Joy, only today's words |
-| ⑥ Build-up + homework | 7:20–8:40 | You say all sentences so far, then today's homework |
+| 0 Hello | 0:00–0:30 | Hello + today's plan + review of yesterday (Tue–Thu) |
+| ① Sound | 0:30–1:50 | One sound, 3 words, pairs + sound quiz. Mouth close-up |
+| ② Sentence | 1:50–3:10 | Today's sentence + 3-speed shadowing |
+| ③ 🇬🇧 Twist | 3:10–4:00 | Textbook English → what you really say. Just one |
+| ④ Swap | 4:00–5:10 | Two rounds: repeat → students say it first |
+| ⑤ Answer me | 5:10–5:50 | You ask; students answer with today's sentence (5 s) |
+| ⑥ Dialogue | 5:50–7:00 | Mark & Joy → role-play (students take Joy's part) |
+| ⑦ British story | 7:00–7:50 | Your 1-minute story about Britain (subtitled) |
+| ⑧ Build-up + homework | 7:50–8:40 | Line by line → all at once, homework, today's twist once more |
 
 **Homework (Mon–Thu, same 3 steps).** Students post a voice or video recording in their homework room by 9 pm (the next day is OK). Joy checks it and stamps it.
 1. Sound: the 3 sound words.
@@ -69,7 +71,4 @@ One voice note per student, 20–40 seconds: their name → one thing they did w
 > e.g. "Lovely, Jenny! Your 'Hello' sounded so natural, and I love that you've got a dog! Next week, try 'I live in' a little slower. Well done!"
 
 ## Filming notes
-- Film in landscape (16:9) against a plain wall, and leave the left 40% of the frame empty for the cards.
-- Film the sound part once more with a mouth close-up.
-- Really pause for 2 seconds at each ⏸.
-- Film one step at a time. Mistakes and laughs are fine.
+See the rules at the top of your shot list: landscape, plain wall, you on the right, left 40% empty, eye level, chest up, look into the lens, one clip per cut named with its number. No need to wait out the pauses; they are added in editing.
