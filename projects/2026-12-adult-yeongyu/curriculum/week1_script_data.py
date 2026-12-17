@@ -454,3 +454,33 @@ for _i, _day in enumerate(DAYS):
                     _new.append(("J", ko, en)); _new.append(_LABEL["round2"]); continue
             _new.append(_it)
         _sec[1][:] = _new
+
+# ---------------------------------------------------------------- v4.2 (Joy, 17 Dec): shorter Day 1 opening
+_open = DAYS[0]["sections"][0][1]
+_k = [i for i, it in enumerate(_open) if it[0] == "J" and (it[1].startswith("시작 전에 하나만") or it[1].startswith("대신 하루하루"))]
+assert len(_k) == 2
+_open[_k[0]] = ("J", "처음 며칠은 \"아는 건데?\" 싶으실 수 있어요. 영유에서도 알파벳을 알아도 파닉스부터 해요. "
+                     "기초가 탄탄해야 나중에 포기하지 않거든요. 대신 매일 말하는 양이 늘어서, 금요일엔 30초 자기소개! 💪",
+                "The first days may feel easy. In English kindergartens, kids start with phonics even if they know the alphabet: "
+                "strong basics stop you giving up later. You'll speak more every day; by Friday, a 30-second self-intro!")
+del _open[_k[1]]
+
+# ---------------------------------------------------------------- reaction cuts (Mark films in the UK, Joy in Korea; the editor mixes them in)
+REACT_J = [("R-01", "소리 내어 웃기 (3초)", "Laugh out loud (3 s)"),
+           ("R-02", "고개 끄덕이며 미소 (3초)", "Nod and smile (3 s)"),
+           ("R-03", "듣는 표정: 마크쌤 말을 듣는 것처럼 살짝 끄덕끄덕 (5초)", "Listening face, small nods, as if Mark is talking (5 s)"),
+           ("R-04", "놀람: \"와~!\" / \"오!\"", "Surprised: \"Wow!\" / \"Oh!\""),
+           ("R-05", "박수 👏 + \"잘했어요!\"", "Clap + \"Well done!\" (in Korean)"),
+           ("R-06", "엄지 척 👍 + \"Lovely!\"", "Thumbs up + \"Lovely!\""),
+           ("R-07", "\"맞아요, 맞아요!\" 맞장구", "\"That's right!\" (in Korean)"),
+           ("R-08", "손 흔들며 \"안녕~\" (시작용, 끝용 각각)", "Wave + \"Hi!\" and \"Bye!\" (one each)"),
+           ("R-09", "커피잔 들고 웃기 ☕ (수요일 대화용)", "Hold up a coffee cup and smile (for Wednesday's dialogue)")]
+REACT_M = [("R-01", "Laugh out loud (3 s)"),
+           ("R-02", "Nod and smile (3 s)"),
+           ("R-03", "Listening face, small nods, as if Joy is talking (5 s)"),
+           ("R-04", "Surprised: \"Oh!\" / \"Really?\""),
+           ("R-05", "Clap + \"Well done!\""),
+           ("R-06", "Thumbs up + \"Lovely!\" / \"Brilliant!\""),
+           ("R-07", "\"Aww!\" (warm, for pets and stories)"),
+           ("R-08", "Wave + \"Hello!\" and \"Bye!\" (one each)"),
+           ("R-09", "Hold up a mug of tea and smile 🫖 (for Wednesday)")]

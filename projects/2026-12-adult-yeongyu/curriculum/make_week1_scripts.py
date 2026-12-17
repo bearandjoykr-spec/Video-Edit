@@ -153,6 +153,23 @@ def shots(who):
             else:
                 prev = ("J", "reads the homework" if en else "숙제")
         o += ["", (f"*{count} cuts*" if en else f"*컷 {count}개*"), ""]
+    o += ["---", ""]
+    if en:
+        o += ["## 🎭 Reaction cuts (film once, used all week)",
+              "Joy is in Korea and you are in the UK, so these short clips make the dialogues feel like you're together. "
+              "Film each one on its own, same set-up as the lessons, file named with its number (e.g. Mark_R-03). "
+              "Look into the lens, as if Joy has just spoken.", ""]
+        o += [f"**[Mark_{r}]** {t}" for r, t in REACT_M]
+    else:
+        o += ["## 🎭 리액션 컷 (한 번만 찍으면 일주일 내내 써요)",
+              "마크쌤은 영국, 조이쌤은 한국이라 같이 찍을 수 없어서, 이 짧은 컷들로 대화가 같이 있는 것처럼 보이게 이어 붙여요. "
+              "수업과 같은 자리·같은 화면에서 하나씩 따로 찍고, 파일 이름에 번호(예: Joy_R-03)를 붙여 주세요. "
+              "마크쌤이 방금 말했다고 생각하고 렌즈를 보면 돼요.", ""]
+        o += [f"**[Joy_{r}]** {t}" for r, t, _ in REACT_J]
+    o += ["", ("**Matching the two cameras:** face a window (daylight), plain light wall behind, phone at eye level, "
+               "chest up. The editor matches colour and size." if en else
+               "**두 화면 맞추기:** 창문을 마주 보고(자연광), 뒤는 밝은 민무늬 벽, 휴대폰은 눈높이, 가슴 위까지. "
+               "색감과 크기는 편집에서 맞춰요.")]
     return "\n".join(o)
 
 
@@ -188,6 +205,11 @@ def both():
             elif k == "HW":
                 o.append(f"{tag}**Joy** 숙제 읽어 주기 *(reads the homework)*")
                 o += [f"{i}. {a}" + ("" if a == b else f" *({b})*") for i, (a, b) in enumerate(zip(it[1], it[2]), 1)]
+    o += ["", "---", "", "## 🎭 리액션 컷 · Reaction cuts",
+          "따로 찍은 두 분을 같이 있는 것처럼 이어 주는 짧은 컷이에요. 한 번 찍으면 일주일 내내 써요. "
+          "*(Short clips that make the separately filmed dialogues feel shared. Film once, use all week.)*", "",
+          "| Joy | Mark |", "|---|---|"]
+    o += [f"| {j[0]} {j[1]} *({j[2]})* | {m[0]} {m[1]} |" for j, m in zip(REACT_J, REACT_M)]
     o += ["", "---", "", FILM_KO, FILM_EN]
     return "\n".join(o)
 

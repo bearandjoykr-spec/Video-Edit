@@ -121,6 +121,13 @@ def build():
             o.append(row(day, it, n))
         o.append("</div></div>")
     film = lambda t: "".join(f"<li>{fmt(l[2:])}</li>" for l in t.strip().split("\n") if l.startswith("- "))
+    RJ, RM = ns["REACT_J"], ns["REACT_M"]
+    o.append("<div class='film'><h1 style='font-size:18pt'>🎭 리액션 컷 · Reaction cuts</h1>"
+             "<p>마크쌤은 영국, 조이쌤은 한국에서 따로 찍어요. 이 짧은 컷들을 대화 사이사이에 넣어 같이 있는 것처럼 이어 붙여요. 한 번 찍으면 일주일 내내 써요."
+             "<div class='en'>Mark films in the UK, Joy in Korea. These short clips go between dialogue lines so you look together. Film once, use all week.</div></p>"
+             "<table class='steps'><tr><td>Joy</td><td></td><td>Mark</td></tr>"
+             + "".join(f"<tr><td>{j[0]}</td><td>{fmt(j[1])}<div class='en'>{fmt(j[2])}</div></td><td>{m[0]} {fmt(m[1])}</td></tr>" for j, m in zip(RJ, RM))
+             + "</table></div>")
     o.append(f"<div class='film'><h1 style='font-size:18pt'>🎬 따로 찍을 때 규칙 · Filming separately</h1>"
              f"<ul>{film(ns['FILM_KO'])}</ul><ul class='en'>{film(ns['FILM_EN'])}</ul></div>")
     o.append("</body></html>")
