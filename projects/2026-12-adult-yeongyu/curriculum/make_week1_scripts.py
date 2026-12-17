@@ -155,7 +155,43 @@ def shots(who):
         o += ["", (f"*{count} cuts*" if en else f"*컷 {count}개*"), ""]
     return "\n".join(o)
 
-files = {"Week1_수업영상대본_KO.md": full(False), "Week1_lesson_scripts_EN.md": full(True),
+
+def both():
+    o = ["# 🐻 Cub Class · 1주차 수업영상 대본 (마크쌤 + 조이쌤 합본)",
+         "# Week 1 lesson video scripts (Mark + Joy, combined)", "",
+         "월~목 4편, 각 약 8분 · v4, 2026년 12월 17일 · Mon–Thu, about 8 min each", "",
+         "## 읽는 법 · How to read",
+         "- **Mark** 영어로 말해요. Speaks English.",
+         "- **Joy** 한국어로 말해요. 괄호 안 영어는 마크쌤을 위한 뜻이에요(화면에는 안 나와요). "
+         "Joy speaks Korean; the English in brackets is what she means, for Mark (not shown on screen).",
+         "- 🖥 화면 카드 · on-screen card (editor) · `⏸` 2초 따라 말하기 · 2 s to repeat · `⏳` 5초 대답하기 · 5 s to answer",
+         "- **[월-05 / Mon-05]** 촬영 컷 번호 · cut number (same in each shot list)", "",
+         "## 매번 같은 순서 · Every lesson (about 8 min)", "| 단계 · Step | 시간 · Time | 내용 · What |", "|---|---|---|"]
+    o += [f"| {a[0]} · {b[0].split(' ',1)[1] if ' ' in b[0] else b[0]} | {a[1]} | {a[2]} · {b[2]} |" for a, b in zip(STEPS_KO, STEPS_EN)]
+    for day in DAYS:
+        o += ["", "---", "", f"## {day['ko']}", f"*{day['en']}*"]
+        last = None
+        for (sk, se), it, n in cuts(day):
+            if sk != last:
+                o += ["", f"### {sk} · " + (se[2:] if se[0] in "①②③④⑤⑥⑦⑧" else se.split(' · ', 1)[-1])]; last = sk
+            tag = f"[{cid(day, n)} / {cid(day, n, True)}] " if n else ""
+            k = it[0]
+            if k == "M":
+                o.append(f"{tag}**Mark** {it[1]}")
+            elif k == "J":
+                same = it[2].endswith("(in English)")
+                o.append(f"{tag}**Joy** {it[1]}" + ("" if same else f" *({it[2]})*"))
+            elif k == "C":
+                o.append(f"> 🖥 {it[1]}" + ("" if it[1] == it[2] else f" *({it[2]})*"))
+            elif k == "Q":
+                o.append(f"> {it[1]}")
+            elif k == "HW":
+                o.append(f"{tag}**Joy** 숙제 읽어 주기 *(reads the homework)*")
+                o += [f"{i}. {a}" + ("" if a == b else f" *({b})*") for i, (a, b) in enumerate(zip(it[1], it[2]), 1)]
+    o += ["", "---", "", FILM_KO, FILM_EN]
+    return "\n".join(o)
+
+files = {"Week1_대본_합본_KO-EN.md": both(), "Week1_수업영상대본_KO.md": full(False), "Week1_lesson_scripts_EN.md": full(True),
          "Week1_촬영대본_조이.md": shots("J"), "Week1_Shot_list_Mark.md": shots("M")}
 for name, text in files.items():
     open(os.path.join(HERE, name), "w", encoding="utf8").write(text + "\n")
