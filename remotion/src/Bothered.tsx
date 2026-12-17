@@ -215,3 +215,45 @@ export const Bothered: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
+// ---- The free list sent to commenters (Joy, 17 Dec: one image to send) — same look as the list card in the reel. 1080×1350.
+const LIST_LV: [string, string, string, string, string, string][] = [
+  ['LEVEL 1', '👫 친구한테', "I don't feel like it.", '아이 돈 필 라이킷', '별로 안 내켜', MINT],
+  ['LEVEL 2', '👫 친구한테 · 찐 영국식 ⭐', "I can't be bothered.", '아이 칸트 비 바더드', '아~ 귀찮아 (귀찮아서 못 하겠어)', KEY],
+  ['LEVEL 3', '🙇 아주 공손하게', "Sorry, not right now, if that's okay.", '쏘리, 낫 라잇 나우, 이프 댓츠 오케이', '죄송한데 지금은 좀… 괜찮을까요?', PINK],
+];
+const LIST_USE: [string, string, string, string, string][] = [
+  ['🎒 학생', "I can't be bothered to do my homework.", '아이 칸트 비 바더드 투 두 마이 홈웍', '숙제하기 너무 귀찮아', MINT],
+  ['💼 직장인', "I don't feel like going out after work.", '아이 돈 필 라이크 고잉 아웃 아프터 웍', '퇴근하고 나가기 귀찮아', '#CFE3F5'],
+  ['👶 부모', "I can't be bothered to cook tonight.", '아이 칸트 비 바더드 투 쿡 투나잇', '오늘 저녁은 요리하기 귀찮다~', PINK],
+];
+export const BotheredList: React.FC = () => {
+  useFonts();
+  const pr = (s: string) => <div style={{fontFamily: GAEGU, fontWeight: 700, fontSize: 30, letterSpacing: -3, color: '#4a7bb5', display: 'inline-block', background: 'rgba(255,227,138,.75)', padding: '0 8px', borderRadius: 6}}>[{s}]</div>;
+  return <AbsoluteFill style={{background: '#F3EBDD', padding: 40, boxSizing: 'border-box', fontFamily: CAP, color: INK}}>
+    <div style={{background: '#FFFDF6', borderRadius: 36, height: '100%', padding: '36px 50px', boxSizing: 'border-box', boxShadow: '0 16px 40px rgba(60,40,20,.15)', position: 'relative'}}>
+      <div style={{display: 'flex', gap: 12, alignItems: 'center'}}>
+        <span style={{fontSize: 32, background: LILAC, padding: '2px 16px', borderRadius: 8}}>🇬🇧 영국 원어민 Mark T × 전 영유 선생님 Joy</span></div>
+      <div style={{fontSize: 74, lineHeight: 1.1, marginTop: 16, letterSpacing: -2}}>"<span style={{background: 'linear-gradient(transparent 55%, #FFE38A 55%)'}}>귀찮아</span>" 영어로 말하기</div>
+      <div style={{fontSize: 34, color: '#5a5470', marginTop: 8}}><span style={{fontFamily: SERIF, fontStyle: 'italic', fontWeight: 600}}>I'm lazy</span> = 원래 게으른 사람 🦥 &nbsp;·&nbsp; 귀찮아 = 지금 하기 싫은 기분 ⏰</div>
+
+      <div style={{fontSize: 38, marginTop: 18, marginBottom: 2}}>① 상황별 3단계</div>
+      {LIST_LV.map(([b, who, en, p, ko, c]) => <div key={b} style={{borderTop: '2px dashed #d8d2c4', padding: '8px 0 6px'}}>
+        <div style={{display: 'flex', gap: 10, alignItems: 'center', marginBottom: 2}}>
+          <span style={{fontSize: 26, color: WHITE, background: INK, padding: '1px 12px', borderRadius: 7}}>{b}</span>
+          <span style={{fontSize: 26, background: c, padding: '1px 12px', borderRadius: 7}}>{who}</span></div>
+        <div style={{fontFamily: PAT, fontSize: 46, lineHeight: 1.1}}>{en}</div>
+        <div style={{display: 'flex', gap: 14, alignItems: 'center', flexWrap: 'wrap'}}>{pr(p)}<span style={{fontSize: 32}}>{ko}</span></div></div>)}
+
+      <div style={{fontSize: 38, marginTop: 12, marginBottom: 2}}>② 내 상황에 넣어 말해 보기</div>
+      {LIST_USE.map(([tag, en, p, ko, c]) => <div key={tag} style={{borderTop: '2px dashed #d8d2c4', padding: '7px 0 5px', display: 'flex', gap: 16, alignItems: 'flex-start'}}>
+        <span style={{fontSize: 28, background: c, padding: '2px 12px', borderRadius: 8, whiteSpace: 'nowrap', marginTop: 6}}>{tag}</span>
+        <div><div style={{fontFamily: PAT, fontSize: 40, lineHeight: 1.1}}>{en}</div>
+          <div style={{display: 'flex', gap: 12, alignItems: 'center', flexWrap: 'wrap'}}>{pr(p)}<span style={{fontSize: 30}}>{ko}</span></div></div></div>)}
+
+      <div style={{position: 'absolute', left: 50, right: 50, bottom: 30, display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderTop: '2px solid #ece4d4', paddingTop: 16}}>
+        <div style={{fontSize: 30, color: '#5a5470'}}>매일 쓰는 <span style={{color: INK}}>내 말</span>부터 영어로 💬 &nbsp;@thebearandjoy</div>
+        <Img src={staticFile('bothered/logo-full.png')} style={{height: 70}} /></div>
+    </div>
+  </AbsoluteFill>;
+};
