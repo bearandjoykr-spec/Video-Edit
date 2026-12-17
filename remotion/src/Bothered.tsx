@@ -163,19 +163,15 @@ export const Bothered: React.FC = () => {
                 position: 'relative', boxShadow: '0 8px 18px rgba(0,0,0,.35)'}}>{n}<div style={{fontSize: 28, color: MINT}}>{d}</div></div></div>)}
         </div>; })()}
 
-      {/* the free list (what they get) */}
-      {t >= 52.84 && t < 60.3 && (() => { const k = sp(52.9, 12, 200) * interpolate(t, [60.0, 60.3], [1, 0], clamp); const hi = t >= 57.6;
-        const rows: [string, string][] = [["I don't feel like it.", '아이 돈 필 라이킷'], ["I can't be bothered.", '아이 칸트 비 바더드'], ["Not right now, if that's okay.", '낫 라잇 나우, 이프 댓츠 오케이']];
-        return <div style={{position: 'absolute', left: 150, right: 150, top: 330, background: '#FFFDF6', borderRadius: 24, padding: '20px 30px', boxShadow: '0 22px 44px rgba(0,0,0,.45)',
-          opacity: Math.min(1, k * 1.5), transform: `translateY(${(1 - k) * 120}px) rotate(${-2 * k}deg)`}}>
-          <div style={{display: 'flex', gap: 10, marginBottom: 10}}>{['🎒 학생', '💼 직장인', '👶 부모'].map((x, i) => <span key={x} style={{fontFamily: CAP, fontSize: 30, color: INK,
-            background: [MINT, SKY, PINK][i], padding: '2px 12px', borderRadius: 8}}>{x}</span>)}</div>
-          <div style={{fontFamily: CAP, fontSize: 46, color: INK, marginBottom: 6}}>매일 쓰는 영어 표현 리스트 🇬🇧</div>
-          {rows.map(([en, pr], i) => <div key={i} style={{borderTop: '2px dashed #d8d2c4', padding: '5px 0', opacity: Math.min(1, sp(53.3 + i * .35, 12, 220) * 1.5)}}>
-            <div style={{fontFamily: PAT, fontSize: 40, color: INK, lineHeight: 1.05}}>{en}</div>
-            <div style={{fontFamily: GAEGU, fontWeight: 700, fontSize: 30, color: '#4a7bb5', display: 'inline-block', padding: '0 6px', borderRadius: 6,
-              background: hi ? `rgba(255,227,138,${Math.min(1, sp(57.6 + i * .2, 14, 220))})` : 'transparent'}}>[{pr}]</div></div>)}
-        </div>; })()}
+      {/* the free list: the real image commenters get (Joy, 17 Dec: put that image in small) */}
+      {t >= 52.84 && t < 60.3 && (() => { const k = sp(52.9, 12, 190) * interpolate(t, [60.0, 60.3], [1, 0], clamp);
+        const pulse = 1 + .04 * Math.max(0, Math.sin(Math.min(1, Math.max(0, (t - 57.6) / .5)) * Math.PI));
+        return <div style={{position: 'absolute', left: 0, right: 0, top: 320, display: 'flex', justifyContent: 'center', opacity: Math.min(1, k * 1.5)}}>
+          <div style={{position: 'relative', transform: `translateY(${(1 - k) * 140}px) rotate(${-3 * k}deg) scale(${(.8 + .2 * k) * pulse})`}}>
+            <Img src={staticFile('bothered/list.jpg')} style={{width: 420, borderRadius: 22, border: '6px solid #fff', boxShadow: '0 22px 44px rgba(0,0,0,.5)', display: 'block'}} />
+            <span style={{position: 'absolute', right: -34, top: -26, fontFamily: CAP, fontSize: 40, color: INK, background: KEY, padding: '4px 16px', borderRadius: 10,
+              transform: `rotate(8deg) scale(${sp(53.6, 9, 260)})`, boxShadow: '0 8px 18px rgba(0,0,0,.35)'}}>🎁 무료</span>
+          </div></div>; })()}
 
       {/* comment CTA: follow + type 귀찮아 */}
       {t >= 60.24 && t < 64.45 && (() => { const k = sp(60.3, 12, 220) * interpolate(t, [64.15, 64.45], [1, 0], clamp);
