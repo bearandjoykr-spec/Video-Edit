@@ -193,7 +193,7 @@ DAYS.append(dict(
          "Sometimes it's above a shop, or in an old house. Many old flats have no lift, so you walk up the stairs. "
          "And British people love to say 'my flat'. 'Come to my flat for tea!' "
          "In Korea, I live in a flat too. But here it's on the fifteenth floor, with a lift. Lovely!"),
-   ("J", "영국 플랫은 엘리베이터 없는 곳이 많대요 😮", "Many British flats have no lift!"),
+   ("J", "영국 플랫은 엘리베이터 없는 곳이 많대요 😮 마크쌤이 말한 lift가 바로 영국식 '엘리베이터'예요. 미국에선 elevator, 영국에선 lift!", "Many British flats have no lift! 'Lift' is the British word; Americans say 'elevator'."),
    ("C", "영어 + 한국어 자막 (한 문장씩)", "English + Korean subtitles"),
   ]),
   (("⑧ 이어 말하기 + 숙제", "⑧ Build-up + homework"), [

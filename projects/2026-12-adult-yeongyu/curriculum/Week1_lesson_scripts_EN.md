@@ -174,7 +174,7 @@ Mon–Thu, 4 videos, **about 8 min each** · v4, 17 December 2026 · Joy and Mar
 ### ⑦ Mark's British story · flat
 [Tue-28] **Joy** *Mark's British story: what homes do British people live in?*
 [Tue-29] **Mark** In Britain, many young people live in a flat. A flat is often small. Sometimes it's above a shop, or in an old house. Many old flats have no lift, so you walk up the stairs. And British people love to say 'my flat'. 'Come to my flat for tea!' In Korea, I live in a flat too. But here it's on the fifteenth floor, with a lift. Lovely!
-[Tue-30] **Joy** *Many British flats have no lift!*
+[Tue-30] **Joy** *Many British flats have no lift! 'Lift' is the British word; Americans say 'elevator'.*
 > 🖥 English + Korean subtitles
 
 ### ⑧ Build-up + homework
