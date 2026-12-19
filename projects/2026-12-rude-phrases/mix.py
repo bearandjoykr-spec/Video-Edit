@@ -10,8 +10,8 @@ def save(name, x):
     with wave.open(f"{P}/{name}", "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((x * 32767).astype("<i2").tobytes())
 tt = lambda d: np.arange(int(sr * d)) / sr
 # "not quite" buzzer: two short buzzy blasts
-b = tt(.16); bz = np.tanh(4 * np.sign(np.sin(2 * np.pi * 140 * b)) * .6 + np.sin(2 * np.pi * 280 * b)) * np.minimum(1, (0.16 - b) * 40)
-save("sfx_buzz.wav", np.concatenate([bz, np.zeros(int(sr * .05)), bz]))
+b = tt(.22); bz = (np.sin(2 * np.pi * 330 * b) + .3 * np.sin(2 * np.pi * 660 * b)) * np.exp(-b * 9) * np.minimum(1, b * 200)
+save("sfx_buzz.wav", np.concatenate([bz, np.sin(2 * np.pi * 262 * tt(.26)) * np.exp(-tt(.26) * 8)]))   # soft "uh-oh" boop
 # level-up: quick rising arpeggio
 n = lambda f, d=.075: np.sin(2 * np.pi * f * tt(d)) * np.exp(-tt(d) * 18) + .3 * np.sin(4 * np.pi * f * tt(d)) * np.exp(-tt(d) * 25)
 save("sfx_levelup.wav", np.concatenate([n(784), n(988), n(1175), n(1568, .25)]))
@@ -27,13 +27,13 @@ e = tt(9.0); eng = np.sin(2 * np.pi * 42 * e) + .6 * np.sin(2 * np.pi * 84 * e +
 save("sfx_engine.wav", eng * np.minimum(1, e / .6) * np.minimum(1, (9.0 - e) / .8))
 S = lambda x: f"{P}/{x}"
 seg = json.load(open(f"{P}/segments.json")); B = seg["beat"]; SY = seg["say"]
-EV = [(0.0, S("sfx_chalk.wav"), -16), (1.88, S("sfx_chalk.wav"), -16), (2.62, S("sfx_chalk.wav"), -16), (3.0, f"{K}/sfx_impact.wav", -16),
+EV = [(0.0, f"{K}/sfx_pop.wav", -19), (1.88, f"{K}/sfx_pop.wav", -19), (2.62, f"{K}/sfx_pop.wav", -19), (3.05, S("sfx_deflate.wav"), -24),
       (4.03, f"{K}/sfx_pop.wav", -18), (16.45, f"{K}/sfx_sparkle.wav", -17), (seg["outro"]["0"], f"{K}/sfx_pop.wav", -18)]
 for i in range(10):
-    EV += [(B[str(i)], S("sfx_buzz.wav"), -24), (B[str(i)] + .02, S("sfx_chalk.wav"), -18), (SY[str(i)] + .02, f"{K}/sfx_chime.wav", -20)]
+    EV += [(B[str(i)], S("sfx_buzz.wav"), -25), (B[str(i)] + .02, S("sfx_chalk.wav"), -26), (SY[str(i)] + .02, f"{K}/sfx_chime.wav", -20)]
 EV += [(56.7, S("sfx_engine.wav"), -17), (57.55, "projects/2026-12-honjatmal/audio/sfx_horn.wav", -11), (57.3, f"{K}/sfx_pop.wav", -16),
        (60.66, f"{K}/sfx_pop.wav", -17), (65.5, "projects/2026-12-honjatmal/audio/sfx_horn.wav", -12), (65.6, f"{K}/sfx_whoosh.wav", -15)]
-ins = ["-i", f"{P}/audio_voice.wav"]; fc = [f"[0:a]aformat=sample_rates=48000:channel_layouts=stereo,apad=whole_dur={DUR},atrim=0:{DUR}[v]"]; lab = ["[v]"]
+ins = ["-i", f"{P}/audio_voice_clean.wav"]; fc = [f"[0:a]aformat=sample_rates=48000:channel_layouts=stereo,apad=whole_dur={DUR},atrim=0:{DUR}[v]"]; lab = ["[v]"]
 # music bed: low under Mark, up on the CTA, up again after "Bye"
 MUS = "raw-footage/2026-12-rude-phrases/music.mp3"
 vol = "if(lt(t,56.4),0.075,if(lt(t,56.8),0.075+(t-56.4)/0.4*0.035,if(lt(t,65.5),0.11,0.17)))"   # ~7 dB louder than the last reels

@@ -68,7 +68,7 @@ export const Rude: React.FC = () => {
   const bob = Math.sin(t * 2.2) * 3;
   const punch = Math.max(0, ...PH.map((_, i) => { const s0 = S[String(i)]; return interpolate(t, [s0, s0 + .25, s0 + 1.4, s0 + 1.8], [0, 1, 1, 0], clamp); }));
   const hit = Math.max(0, ...HOOK.map(([a]) => interpolate(t, [a, a + .25], [1, 0], clamp)));
-  const shake = hit * Math.sin(t * 95) * 9;
+  const shake = hit * Math.sin(t * 40) * 3;   // gentle bump, not a scary shake (Joy)
   // board change between phrases: an eraser sweep
   const sw = [...PH.map((_, i) => B[String(i)]), OUT, BUS[0]].map((b) => interpolate(t, [b - .2, b + .2], [0, 1], clamp)).find((v) => v > 0 && v < 1) ?? 0;
 
