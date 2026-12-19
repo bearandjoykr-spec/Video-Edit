@@ -1,20 +1,24 @@
-// Rude English — 따라 말하기 Part 1 (phrases 1-5). Joy, 19 Dec: let viewers repeat after Mark.
-// Per phrase: rude line on the board -> Mark says the polite line -> "한 번 더" replay -> "Your turn 🎤" with Korean pronunciation and a
-// shrinking timer while Mark listens (a quiet moment from the raw take, ping-ponged). Timeline: rude_rep.json (projects/.../build_rep.py).
+// Rude English — 따라 말하기 Part 1 (phrases 1-5) and Part 2 (6-10). Joy, 19 Dec: let viewers repeat after Mark.
+// Per phrase: rude line on the board -> Mark says the polite line -> "한 번 더" replay with Korean pronunciation -> next.
+// Timelines: rude_rep.json / rude_rep2.json (projects/2026-12-rude-phrases/build_rep.py).
 // Same chalkboard look as Rude.tsx. Text in y 300–1450, x 90–990.
 import React from 'react';
 import {AbsoluteFill, Audio, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
-import REP from './rude_rep.json';
+import REP1 from './rude_rep.json';
+import REP2 from './rude_rep2.json';
 import {Board, CAP, CHALK, En, GAEGU, INK, LILAC, MINT, PAT, PH, PINK, RED, SIT, SKY, YEL, chalk, clamp, fit, useFonts} from './Rude';
 
-export const RR_FRAMES = Math.round(REP.end * 30);
+export const RR_FRAMES = Math.round(REP1.end * 30), RR2_FRAMES = Math.round(REP2.end * 30);
 type It = {kind: string; start: number; dur: number; k?: number; clip?: number[]};
-const IT = REP.items as It[];
 // Korean pronunciation (British, Mark's delivery)
-const PRON = ['쿠다이 해버 커피, 플리즈?', '쿠쥬 세이 댓 어겐, 플리즈?', '익스큐즈 미, 쿠다이 겟 파-스트?', '쿠쥬 파-스 댓 투 미, 플리즈?', '아이 씨 잇 어 리틀 디퍼런틀리'];
+const PRON = ['쿠다이 해버 커피, 플리즈?', '쿠쥬 세이 댓 어겐, 플리즈?', '익스큐즈 미, 쿠다이 겟 파-스트?', '쿠쥬 파-스 댓 투 미, 플리즈?', '아이 씨 잇 어 리틀 디퍼런틀리',
+  '아이 캔 씨 유어 업셋. 우쥬 라익 투 톡?', '아임 어프레이드 아이 칸트 헬프 위드 댓', '위 니드 투 리브 순. 쿠쥬 겟 레디, 플리즈?', '아이더 이즈 파인 위드 미', '잇츠 낫 리얼리 마이 띵'];
+// Part 2 hook: three of its blunt lines stamped on the board (Mark never says these, so no photo yet)
+const HOOK2: [number, string, string][] = [[1.1, 'Calm down.', '진정해.'], [1.85, 'Hurry up.', '빨리 해.'], [2.6, "I don't care.", '상관없어.']]   // after the cover;
 
-export const RudeRepeat: React.FC = () => {
+export const RudeRepeat: React.FC<{part?: number}> = ({part = 1}) => {
   useFonts();
+  const IT = (part === 2 ? REP2 : REP1).items as It[]; const base = 5 * (part - 1);
   const frame = useCurrentFrame(); const {fps} = useVideoConfig(); const t = frame / fps;
   const sp = (s: number, d = 12, st = 200) => spring({frame: Math.round((t - s) * fps), fps, config: {damping: d, stiffness: st, mass: .6}});
   const cur = IT.find((x) => t >= x.start && t < x.start + x.dur) ?? IT[IT.length - 1];
@@ -24,7 +28,9 @@ export const RudeRepeat: React.FC = () => {
   // Joy: no ping-pong idle clip (his face went back and forth). The title card has no photo; on each rude line the photo plays the real
   // second just before his polite line (muted), so it runs straight into him speaking.
   const tit = IT.find((x) => x.kind === 'title')!;
-  const photo = interpolate(t, [tit.start, tit.start + .25, tit.start + tit.dur - .25, tit.start + tit.dur], [1, 0, 0, 1], clamp);
+  const photo = part === 2 ? interpolate(t, [tit.start + tit.dur - .25, tit.start + tit.dur], [0, 1], clamp)
+    : interpolate(t, [tit.start, tit.start + .25, tit.start + tit.dur - .25, tit.start + tit.dur], [1, 0, 0, 1], clamp);
+  const fin = IT.find((x) => x.kind === 'end')!; const photoF = photo * interpolate(t, [fin.start, fin.start + .3], [1, 0], clamp);
   const lead = IT.filter((x) => x.kind === 'rude').map((x) => ({...x, clip: [IT.find((y) => y.k === x.k && y.kind === 'say')!.clip![0] - x.dur]}));
 
   return (
@@ -34,7 +40,7 @@ export const RudeRepeat: React.FC = () => {
       {IT.filter((x) => x.clip).map((x, i) => <Sequence key={i} from={Math.round(x.start * fps)} durationInFrames={Math.round(x.dur * fps)}>
         <Audio src={staticFile('rude/voice_clean.wav')} startFrom={Math.round(x.clip![0] * fps)} />
       </Sequence>)}
-      <div style={{position: 'absolute', left: 215, width: 650, top: 1010, height: 720, opacity: photo, transform: `rotate(-1.2deg) translateY(${Math.sin(t * 2.2) * 3 + (1 - photo) * 60}px)`,
+      <div style={{position: 'absolute', left: 215, width: 650, top: 1010, height: 720, opacity: photoF, transform: `rotate(-1.2deg) translateY(${Math.sin(t * 2.2) * 3 + (1 - photoF) * 60}px)`,
         borderRadius: 30, border: `10px solid ${phase === 'turn' ? YEL : '#FFFDF6'}`, boxShadow: '0 22px 44px rgba(0,0,0,.5)', overflow: 'hidden', background: '#e9dcc4'}}>
         {IT.filter((x) => x.clip).map((x, i) => <Sequence key={i} from={Math.round(x.start * fps)} durationInFrames={Math.round(x.dur * fps)}>
           <OffthreadVideo src={staticFile('rude/main.mp4')} muted startFrom={Math.round(x.clip![0] * fps)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 48%',
@@ -43,23 +49,23 @@ export const RudeRepeat: React.FC = () => {
           <OffthreadVideo src={staticFile('rude/main.mp4')} muted startFrom={Math.round(x.clip[0] * fps)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 48%'}} /></Sequence>)}
         {phase === 'again' && <div style={{position: 'absolute', left: 20, top: 20, fontFamily: CAP, fontSize: 40, color: INK, background: SKY, padding: '2px 16px', borderRadius: 8}}>👂 한 번 더</div>}
               </div>
-      {[[195, 990, -28], [785, 985, 24]].map(([x, y, r], i) => <div key={i} style={{position: 'absolute', left: x, top: y, opacity: photo, width: 120, height: 44, background: i ? 'rgba(255,201,228,.85)' : 'rgba(255,227,138,.85)',
+      {[[195, 990, -28], [785, 985, 24]].map(([x, y, r], i) => <div key={i} style={{position: 'absolute', left: x, top: y, opacity: photoF, width: 120, height: 44, background: i ? 'rgba(255,201,228,.85)' : 'rgba(255,227,138,.85)',
         transform: `rotate(${r}deg)`, boxShadow: '0 3px 6px rgba(0,0,0,.2)'}} />)}
 
       {/* hook: the three blunt lines Mark says, one at a time */}
-      {phase === 'hook' && (() => { const H: [number, string, string][] = [[0, 'I want coffee.', '커피 원해.'], [1.88, 'What?', '뭐?'], [2.62, 'Give me that.', '그거 줘.']];
+      {phase === 'hook' && !(part === 2 && t < 1.1) && (() => { const H: [number, string, string][] = part === 2 ? HOOK2 : [[0, 'I want coffee.', '커피 원해.'], [1.88, 'What?', '뭐?'], [2.62, 'Give me that.', '그거 줘.']];
         const i = t >= H[2][0] ? 2 : t >= H[1][0] ? 1 : 0; const [a, en, ko] = H[i]; const kk = sp(a, 9, 320);
-        return <div style={{position: 'absolute', left: 90, right: 90, top: 380, textAlign: 'center'}}>
+        return <div style={{position: 'absolute', left: 90, right: 90, top: part === 2 ? 600 : 380, textAlign: 'center'}}>
           <div style={{fontFamily: CAP, fontSize: 44, color: INK, background: PINK, display: 'inline-block', padding: '2px 18px', borderRadius: 8}}>😬 이렇게 말하면 무례해요</div>
           <div key={i} style={{transform: `scale(${1.5 - .5 * kk}) rotate(${[-3, 2, -2][i]}deg)`, opacity: Math.min(1, kk * 2), marginTop: 26}}>
             <div style={{fontFamily: PAT, fontSize: en.length > 8 ? 150 : 190, color: CHALK, textShadow: chalk, lineHeight: .95}}>"{en}"</div>
             <div style={{fontFamily: GAEGU, fontWeight: 700, fontSize: 70, color: PINK, textShadow: chalk, marginTop: 6}}>{ko}</div></div></div>; })()}
       {/* cover over the first second */}
       {t < 1.1 && <div style={{position: 'absolute', left: 90, right: 90, top: 330, textAlign: 'center', background: '#2E4A3C', paddingBottom: 30, opacity: interpolate(t, [.9, 1.1], [1, 0], clamp)}}>
-        <span style={{display: 'inline-block', fontFamily: CAP, fontSize: 52, color: INK, background: LILAC, padding: '2px 22px', borderRadius: 8}}>🇬🇧 공손한 영어 · Part 1</span>
+        <span style={{display: 'inline-block', fontFamily: CAP, fontSize: 52, color: INK, background: LILAC, padding: '2px 22px', borderRadius: 8}}>🇬🇧 공손한 영어 · Part {part}</span>
         <div style={{fontFamily: PAT, fontSize: 150, lineHeight: 1, color: YEL, textShadow: chalk, marginTop: 14}}>Rude English</div>
         <div style={{fontFamily: GAEGU, fontWeight: 700, fontSize: 92, lineHeight: 1.05, color: CHALK, textShadow: chalk}}>따라 말해 보세요 🎤</div>
-        <div style={{fontFamily: CAP, fontSize: 52, color: INK, background: YEL, display: 'inline-block', padding: '2px 20px', borderRadius: 8, marginTop: 16}}>공손한 표현 1~5 ✨</div></div>}
+        <div style={{fontFamily: CAP, fontSize: 52, color: INK, background: YEL, display: 'inline-block', padding: '2px 20px', borderRadius: 8, marginTop: 16}}>공손한 표현 {base + 1}~{base + 5} ✨</div></div>}
       {/* title: how it works */}
       {phase === 'title' && (() => { const kk = sp(cur.start, 12, 220);
         return <div style={{position: 'absolute', left: 90, right: 90, top: 640, textAlign: 'center', transform: `scale(${.8 + .2 * kk})`, opacity: Math.min(1, kk * 2)}}>
@@ -69,7 +75,7 @@ export const RudeRepeat: React.FC = () => {
 
       {/* progress for the five */}
       {k >= 0 && <div style={{position: 'absolute', left: 230, right: 230, top: 310, display: 'flex', gap: 14}}>{[0, 1, 2, 3, 4].map((i) =>
-        <div key={i} style={{flex: 1, height: 12, borderRadius: 6, background: i < k ? MINT : i === k ? YEL : 'rgba(244,241,232,.22)'}} />)}</div>}
+        <div key={i} style={{flex: 1, height: 12, borderRadius: 6, background: i < k - base ? MINT : i === k - base ? YEL : 'rgba(244,241,232,.22)'}} />)}</div>}
 
       {/* the phrase board */}
       {ph && (() => { const [rude, rko, pol, pko] = ph; const r0 = first('rude').start, s0 = first('say').start, a0 = first('again').start;
@@ -103,7 +109,7 @@ export const RudeRepeat: React.FC = () => {
           <div style={{fontFamily: GAEGU, fontWeight: 700, fontSize: fit('따라 해 봤다면 댓글에 🎤', 88), color: CHALK, textShadow: chalk, whiteSpace: 'nowrap'}}>따라 해 봤다면 댓글에 🎤</div>
           <div style={{fontFamily: GAEGU, fontWeight: 700, fontSize: fit('궁금한 영어 표현도 남겨 주세요', 70), color: SKY, textShadow: chalk, whiteSpace: 'nowrap', marginTop: 6}}>궁금한 영어 표현도 남겨 주세요</div>
           {t >= o.start + 2.2 && <div style={{display: 'inline-block', marginTop: 30, fontFamily: CAP, fontSize: 56, color: INK, background: YEL, padding: '6px 26px', borderRadius: 14,
-            transform: `rotate(-2deg) scale(${sp(o.start + 2.2, 9, 260)})`, boxShadow: '0 10px 24px rgba(0,0,0,.35)'}}>👉 Part 2: 나머지 5문장! 팔로우 ✨</div>}
+            transform: `rotate(-2deg) scale(${sp(o.start + 2.2, 9, 260)})`, boxShadow: '0 10px 24px rgba(0,0,0,.35)'}}>{part === 2 ? '📌 Part 1도 저장해 두세요! 팔로우 ✨' : '👉 Part 2: 나머지 5문장! 팔로우 ✨'}</div>}
         </div>; })()}
     </AbsoluteFill>
   );
