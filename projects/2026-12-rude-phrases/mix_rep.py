@@ -4,7 +4,7 @@ import json, re, subprocess, sys
 pic, out = sys.argv[1:3]; part = int(sys.argv[3]) if len(sys.argv) > 3 else 1; P = "projects/2026-12-rude-phrases"; K = "projects/2026-11-day34-bookguide/versions/main/audio"
 rep = json.load(open(f"remotion/src/rude_rep{'' if part == 1 else part}.json")); DUR = rep["end"]; S = lambda x: f"{P}/{x}"
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", pic, "-vn", "-ac", "2", "-ar", "48000", S(f"rep{part}_voice.wav")], check=True)
-EV = [(h, f"{K}/sfx_pop.wav", -19) for h in ((0.0, 1.88, 2.62) if part == 1 else (1.1, 1.85, 2.6))]   # hook stamps
+EV = [(h, f"{K}/sfx_pop.wav", -19) for h in ((1.1, 1.85, 2.6) if part == 2 else (0.0, 1.88, 2.62))]   # hook stamps
 for x in rep["items"]:
     t = x["start"]
     if x["kind"] == "title": EV.append((t, f"{K}/sfx_sparkle.wav", -18))

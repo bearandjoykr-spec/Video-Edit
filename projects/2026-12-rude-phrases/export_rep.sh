@@ -1,9 +1,9 @@
 #!/bin/bash
 # 따라 말하기 Part 1 Instagram package: MP4 (libx264 9M, bt709 tv range), cover (frame 15), Korean srt (from rude_rep.json), caption.
-# Usage (repo root): bash projects/2026-12-rude-phrases/export_rep.sh [PART]  (1 or 2): renders, mixes and packages that part.
+# Usage (repo root): bash projects/2026-12-rude-phrases/export_rep.sh [PART]  (1, 2, or 3 = all ten): renders, mixes and packages that part.
 set -e; export PATH=/opt/homebrew/bin:$PATH
-N=${1:-1}; C=RudeRepeat; J=rude_rep.json; [ "$N" = 2 ] && C=RudeRepeat2 && J=rude_rep2.json
-P=projects/2026-12-rude-phrases; D=exports/instagram/rude-phrases-repeat; [ "$N" = 2 ] && D=exports/instagram/rude-phrases-repeat-2; B=BearJoy_RudeEnglish_Repeat_Part$N; mkdir -p $D
+N=${1:-1}; C=RudeRepeat; J=rude_rep.json; [ "$N" = 2 ] && C=RudeRepeat2 && J=rude_rep2.json; [ "$N" = 3 ] && C=RudeRepeatFull && J=rude_rep3.json
+P=projects/2026-12-rude-phrases; D=exports/instagram/rude-phrases-repeat; [ "$N" = 2 ] && D=exports/instagram/rude-phrases-repeat-2; B=BearJoy_RudeEnglish_Repeat_Part$N; [ "$N" = 3 ] && D=exports/instagram/rude-phrases-repeat-full && B=BearJoy_RudeEnglish_Repeat_Full; mkdir -p $D
 (cd remotion && npx remotion render src/index.ts $C ../renders/rr${N}_pic.mp4 --concurrency=8 --log=error </dev/null)
 .venv/bin/python $P/mix_rep.py renders/rr${N}_pic.mp4 $P/rr${N}_preview.mp4 $N
 ffmpeg -nostdin -v error -y -i $P/rr${N}_preview.mp4 -c:v libx264 -preset slow -profile:v high -level 4.1 -b:v 9M -maxrate 12M -bufsize 18M -pix_fmt yuv420p \
@@ -33,8 +33,8 @@ for x in rep["items"]:
     if x["kind"] == "say": items.append((a, b, f"⭕ {PH[k][1]}\n{PH[k][2]}"))
     if x["kind"] == "again": items.append((a, b, f"👂 한 번 더: {PH[k][1]}\n{PH[k][3]}"))
     if x["kind"] == "turn": items.append((a, b, f"🎤 따라 말해 보세요: {PH[k][1]}"))
-    if x["kind"] == "outro": items.append((a, rep["end"], "따라 해 봤다면 댓글에 🎤\n" + ("Part 1도 저장해 두세요!" if two else "Part 2: 나머지 5문장!")))
+    if x["kind"] == "outro": items.append((a, rep["end"], "따라 해 봤다면 댓글에 🎤\n" + ("Part 1도 저장해 두세요!" if two else "저장해 두고 매일 따라 말해요!" if rep.get("part") == 3 else "Part 2: 나머지 5문장!")))
 open(sys.argv[1], "w").write("\n".join("%d\n%s --> %s\n%s\n" % (i + 1, ts(s), ts(e), t) for i, (s, e, t) in enumerate(items)))
 print(len(items), "srt entries")
 PY
-cp $P/caption_rep$([ "$N" = 2 ] && echo 2).txt "$D/caption.txt"; ls -la $D
+cp $P/caption_rep$([ "$N" != 1 ] && echo $N).txt "$D/caption.txt"; ls -la $D

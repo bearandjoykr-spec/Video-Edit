@@ -10,15 +10,16 @@ seg = json.load(open('segments.json')); OUT = seg['outro']['0']
 # polite lines on the cut (whisper + RMS checked): Part 1 = phrases 1-5, Part 2 = phrases 6-10
 CLIPS = {1: [(21.62, 24.86), (25.33, 27.70), (28.45, 30.66), (31.32, 33.38), (34.02, 36.42)],
          2: [(37.05, 40.30), (40.30, 42.74), (42.75, 45.57), (45.90, 47.56), (47.72, 49.66)]}
+CLIPS[3] = CLIPS[1] + CLIPS[2]   # the whole ten in one video (Joy)
 for part, CLIP in CLIPS.items():
     T = []; t = 0.0
     def add(kind, dur, **kw):
         global t; T.append(dict(kind=kind, start=round(t, 3), dur=round(dur, 3), **kw)); t += dur
-    if part == 1: add('hook', 3.85, clip=[0.0, 3.85])   # Mark: "I want coffee." "What?" "Give me that."
+    if part != 2: add('hook', 3.85, clip=[0.0, 3.85])   # Mark: "I want coffee." "What?" "Give me that."
     else: add('hook', 3.4)                               # Part 2: three blunt lines stamped on the board after the cover
     add('title', 1.7)
     for i, (a, b) in enumerate(CLIP):
-        k = i + 5 * (part - 1)
+        k = i + (5 if part == 2 else 0)
         add('rude', 1.0, k=k)
         add('say', b - a, k=k, clip=[a, b])
         add('again', b - a, k=k, clip=[a, b])
