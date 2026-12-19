@@ -30,6 +30,7 @@ import {Bothered, BotheredList, BO_FRAMES} from './Bothered';
 import {ParentList} from './ParentList';
 import {ParentReel, PA_FRAMES} from './ParentReel';
 import {Rude, RU_FRAMES} from './Rude';
+import {RudeRepeat, RR_FRAMES} from './RudeRepeat';
 import {BusStop, Classroom} from './KinderBG';
 import adult3Plan from './adult3.json';
 import adult2Plan from './adult2.json';
@@ -185,6 +186,7 @@ export const Root: React.FC = () => (
       <Composition id="ParentList" component={ParentList} durationInFrames={1} fps={30} width={1080} height={1350} />
       <Composition id="ParentReel" component={ParentReel} durationInFrames={PA_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="Rude" component={Rude} durationInFrames={RU_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="RudeRepeat" component={RudeRepeat} durationInFrames={RR_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="AdultPromo" component={AdultPromo} durationInFrames={Math.round(PR.duration * 30)} fps={30} width={1080} height={1920} />
       <Composition id="Day42" component={Bookshelf} durationInFrames={Math.round(D42.duration * 30)} fps={30} width={1080} height={1920} />
       <Composition id="Day41" component={HomeEnglish} durationInFrames={day41plan.frames} fps={30} width={1080} height={1920} />

@@ -7,13 +7,13 @@ import {AbsoluteFill, Img, OffthreadVideo, continueRender, delayRender, interpol
 import SEG from './rude_segments.json';   // copy of projects/2026-12-rude-phrases/segments.json (cut.py)
 
 export const RU_FRAMES = Math.round(SEG.end * 30);
-const CAP = "'Do Hyeon', 'Noto Color Emoji', sans-serif";
-const PAT = "'Patrick Hand', 'Noto Color Emoji', sans-serif";
-const GAEGU = "'Gaegu', 'Noto Color Emoji', sans-serif";
-const CHALK = '#F4F1E8', YEL = '#FFE38A', PINK = '#FFB3C7', SKY = '#A8D8FF', RED = '#FF6B6B', INK = '#232036', MINT = '#C8F5C4', LILAC = '#DCCBFF';
-const chalk = '0 3px 0 rgba(0,0,0,.55), 0 0 3px rgba(0,0,0,.6), 0 0 14px rgba(0,0,0,.35)';   // dark edge so chalk text reads on the phone (Joy)
-const clamp = {extrapolateLeft: 'clamp' as const, extrapolateRight: 'clamp' as const};
-const useFonts = () => {
+export const CAP = "'Do Hyeon', 'Noto Color Emoji', sans-serif";
+export const PAT = "'Patrick Hand', 'Noto Color Emoji', sans-serif";
+export const GAEGU = "'Gaegu', 'Noto Color Emoji', sans-serif";
+export const CHALK = '#F4F1E8', YEL = '#FFE38A', PINK = '#FFB3C7', SKY = '#A8D8FF', RED = '#FF6B6B', INK = '#232036', MINT = '#C8F5C4', LILAC = '#DCCBFF';
+export const chalk = '0 3px 0 rgba(0,0,0,.55), 0 0 3px rgba(0,0,0,.6), 0 0 14px rgba(0,0,0,.35)';   // dark edge so chalk text reads on the phone (Joy)
+export const clamp = {extrapolateLeft: 'clamp' as const, extrapolateRight: 'clamp' as const};
+export const useFonts = () => {
   const [h] = useState(() => delayRender('fonts'));
   useEffect(() => {
     const f = (n: string, file: string, d?: FontFaceDescriptors) => new FontFace(n, `url(${staticFile('fonts/' + file)})`, d).load();
@@ -27,7 +27,7 @@ const B = SEG.beat as Record<string, number>, OUT = (SEG.outro as Record<string,
 const S = Object.fromEntries(Object.entries(SEG.say as Record<string, number>).map(([k, v]) => [k, Math.max(v, B[k] + .7)]));
 const O = OUT - 51.57;   // outro times below were set on the first cut; shift with it
 // [rude, its Korean feel, polite, Korean]
-const PH: [string, string, string, string][] = [
+export const PH: [string, string, string, string][] = [
   ['I want coffee.', '커피 원해.', 'Could I have a coffee, please?', '커피 한 잔 주시겠어요?'],
   ['What?', '뭐?', 'Could you say that again, please?', '다시 한번 말씀해 주시겠어요?'],
   ['Move.', '비켜.', 'Excuse me, could I get past?', '실례합니다, 좀 지나가도 될까요?'],
@@ -40,7 +40,7 @@ const PH: [string, string, string, string][] = [
   ["That's boring.", '지루해.', "It's not really my thing.", '제 취향은 아니에요'],
 ];
 // when you'd say it (shown with the number)
-const SIT = ['☕ 카페에서 주문할 때', '👂 잘 못 알아들었을 때', '🚶 사람 많은 곳을 지나갈 때', '🤲 물건을 받고 싶을 때', '💬 의견이 다를 때',
+export const SIT = ['☕ 카페에서 주문할 때', '👂 잘 못 알아들었을 때', '🚶 사람 많은 곳을 지나갈 때', '🤲 물건을 받고 싶을 때', '💬 의견이 다를 때',
   '🫂 상대가 화났을 때', '🙏 도와줄 수 없을 때', '⏰ 서둘러야 할 때', '🤷 뭘 고를지 물을 때', '🎬 별로 안 끌릴 때'];
 // talk lines on the board: [from, to, English, Korean ([..] = yellow)]
 const TALK: [number, number, string, string][] = [
@@ -56,14 +56,30 @@ const BUS: [number, number] = [O + 56.7, SEG.end];   // seats are selling fast �
 
 // estimated Gaegu width (em) of a line: Hangul ~.92, Latin/digits ~.5, spaces and punctuation ~.3
 const emW = (l: string) => [...l.replace(/\[|\]/g, '')].reduce((a, c) => a + (/[가-힣]/.test(c) ? .92 : /[\s.,!?~()…]/.test(c) ? .3 : /\p{Extended_Pictographic}/u.test(c) ? 1.1 : .5), 0);
-const fit = (l: string, size: number, w = 880) => Math.min(size, Math.floor(w / Math.max(1, emW(l))));
+export const fit = (l: string, size: number, w = 880) => Math.min(size, Math.floor(w / Math.max(1, emW(l))));
 const Ko: React.FC<{text: string; size: number}> = ({text, size}) => <>{text.split('\n').map((l, i) => <div key={i} style={{whiteSpace: 'nowrap', fontSize: fit(l, size)}}>{l.split(/(\[[^\]]+\])/).filter(Boolean).map((p, j) =>
   p.startsWith('[') ? <span key={j} style={{color: YEL}}>{p.slice(1, -1)}</span> : <span key={j}>{p}</span>)}</div>)}</>;
 // English that lights up word by word over [s, e]
-const En: React.FC<{s: number; e: number; text: string; t: number; size: number; base?: string; on?: string}> = ({s, e, text, t, size, base = CHALK, on = YEL}) => {
+export const En: React.FC<{s: number; e: number; text: string; t: number; size: number; base?: string; on?: string}> = ({s, e, text, t, size, base = CHALK, on = YEL}) => {
   const w = text.split(' '); const d = Math.max(.4, e - s);
   return <div style={{fontFamily: PAT, fontSize: size, lineHeight: 1.08, textShadow: chalk, textWrap: 'balance', wordBreak: 'keep-all'} as React.CSSProperties}>{w.map((x, i) => <span key={i} style={{color: t >= s + d * i / w.length ? on : base}}>{x}{i < w.length - 1 ? ' ' : ''}</span>)}</div>;
 };
+
+export const Board: React.FC<{t: number}> = ({t}) => <>
+      {/* chalkboard: green slate with chalk dust, wooden frame */}
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse at 30% 25%, rgba(255,255,255,.08), transparent 55%), radial-gradient(ellipse at 75% 60%, rgba(255,255,255,.06), transparent 50%), radial-gradient(ellipse at 50% 100%, rgba(0,0,0,.35), transparent 60%), #2E4A3C'}} />
+      <AbsoluteFill style={{border: '34px solid #8B5E3C', boxShadow: 'inset 0 0 0 6px #6E4528, inset 0 0 60px rgba(0,0,0,.45)'}} />
+      <svg style={{position: 'absolute', inset: 0, width: '100%', height: '100%', opacity: .16, mixBlendMode: 'screen'}}>
+        <filter id="chalknoise"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3" /><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 -.18" /></filter>
+        <rect width="100%" height="100%" filter="url(#chalknoise)" /></svg>
+      <svg style={{position: 'absolute', inset: 0, width: '100%', height: '100%', opacity: .1}}>
+        <filter id="smudge"><feTurbulence type="fractalNoise" baseFrequency=".004 .012" numOctaves="3" seed="8" /><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1.4 -.55" /></filter>
+        <rect width="100%" height="100%" filter="url(#smudge)" /></svg>
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(0,0,0,.35))'}} />
+      {/* chalk dust drifting */}
+      {Array.from({length: 26}).map((_, i) => { const x = (i * 397) % 1000 + 40, y = ((i * 211) % 1500) + 200 - ((t * (8 + i % 5) * 6) % 1600);
+        return <div key={i} style={{position: 'absolute', left: x, top: (y + 1700) % 1700 + 100, width: 3 + i % 3, height: 3 + i % 3, borderRadius: '50%', background: 'rgba(255,255,255,.16)'}} />; })}
+</>;
 
 export const Rude: React.FC = () => {
   useFonts();
@@ -80,19 +96,7 @@ export const Rude: React.FC = () => {
 
   return (
     <AbsoluteFill style={{overflow: 'hidden', background: '#2E4A3C'}}>
-      {/* chalkboard: green slate with chalk dust, wooden frame */}
-      <AbsoluteFill style={{background: 'radial-gradient(ellipse at 30% 25%, rgba(255,255,255,.08), transparent 55%), radial-gradient(ellipse at 75% 60%, rgba(255,255,255,.06), transparent 50%), radial-gradient(ellipse at 50% 100%, rgba(0,0,0,.35), transparent 60%), #2E4A3C'}} />
-      <AbsoluteFill style={{border: '34px solid #8B5E3C', boxShadow: 'inset 0 0 0 6px #6E4528, inset 0 0 60px rgba(0,0,0,.45)'}} />
-      <svg style={{position: 'absolute', inset: 0, width: '100%', height: '100%', opacity: .16, mixBlendMode: 'screen'}}>
-        <filter id="chalknoise"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3" /><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 -.18" /></filter>
-        <rect width="100%" height="100%" filter="url(#chalknoise)" /></svg>
-      <svg style={{position: 'absolute', inset: 0, width: '100%', height: '100%', opacity: .1}}>
-        <filter id="smudge"><feTurbulence type="fractalNoise" baseFrequency=".004 .012" numOctaves="3" seed="8" /><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1.4 -.55" /></filter>
-        <rect width="100%" height="100%" filter="url(#smudge)" /></svg>
-      <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(0,0,0,.35))'}} />
-      {/* chalk dust drifting */}
-      {Array.from({length: 26}).map((_, i) => { const x = (i * 397) % 1000 + 40, y = ((i * 211) % 1500) + 200 - ((t * (8 + i % 5) * 6) % 1600);
-        return <div key={i} style={{position: 'absolute', left: x, top: (y + 1700) % 1700 + 100, width: 3 + i % 3, height: 3 + i % 3, borderRadius: '50%', background: 'rgba(255,255,255,.16)'}} />; })}
+      <Board t={t} />
       {/* 1-10 progress, chalk dashes along the top */}
       {k >= 0 && <div style={{position: 'absolute', left: 150, right: 150, top: 310, display: 'flex', gap: 12}}>{PH.map((_, i) =>
         <div key={i} style={{flex: 1, height: 10, borderRadius: 5, background: i < k ? MINT : i === k ? YEL : 'rgba(244,241,232,.22)', transform: `scaleY(${i === k ? 1.3 : 1})`}} />)}</div>}
