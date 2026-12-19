@@ -37,8 +37,7 @@ export const RudeRepeat: React.FC = () => {
             transform: x.kind === 'again' ? 'scale(1.08)' : 'none', transformOrigin: '50% 45%'}} /></Sequence>)}
         {listening && <Loop durationInFrames={49}><OffthreadVideo src={staticFile('rude/idle.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 48%'}} /></Loop>}
         {phase === 'again' && <div style={{position: 'absolute', left: 20, top: 20, fontFamily: CAP, fontSize: 40, color: INK, background: SKY, padding: '2px 16px', borderRadius: 8}}>👂 한 번 더</div>}
-        {phase === 'turn' && <div style={{position: 'absolute', left: 20, top: 20, fontFamily: CAP, fontSize: 40, color: INK, background: YEL, padding: '2px 16px', borderRadius: 8}}>🎧 듣고 있어요</div>}
-      </div>
+              </div>
       {[[195, 990, -28], [785, 985, 24]].map(([x, y, r], i) => <div key={i} style={{position: 'absolute', left: x, top: y, width: 120, height: 44, background: i ? 'rgba(255,201,228,.85)' : 'rgba(255,227,138,.85)',
         transform: `rotate(${r}deg)`, boxShadow: '0 3px 6px rgba(0,0,0,.2)'}} />)}
 
@@ -61,16 +60,16 @@ export const RudeRepeat: React.FC = () => {
         return <div style={{position: 'absolute', left: 90, right: 90, top: 420, textAlign: 'center', transform: `scale(${.8 + .2 * kk})`, opacity: Math.min(1, kk * 2)}}>
           <div style={{fontFamily: GAEGU, fontWeight: 700, fontSize: fit('이렇게 말하지 말고', 96), color: CHALK, textShadow: chalk, whiteSpace: 'nowrap'}}>이렇게 말하지 말고</div>
           <div style={{fontFamily: GAEGU, fontWeight: 700, fontSize: fit('따라 말해 보세요 🎤', 96), color: YEL, textShadow: chalk, whiteSpace: 'nowrap'}}>따라 말해 보세요 🎤</div>
-          <div style={{fontFamily: CAP, fontSize: 46, color: INK, background: MINT, display: 'inline-block', padding: '4px 20px', borderRadius: 10, marginTop: 20}}>듣고 👂 → 한 번 더 👂 → 따라 하기 🎤</div></div>; })()}
+          <div style={{fontFamily: CAP, fontSize: 46, color: INK, background: MINT, display: 'inline-block', padding: '4px 20px', borderRadius: 10, marginTop: 20}}>두 번 듣고 👂👂 따라 말해 보세요 🎤</div></div>; })()}
 
       {/* progress for the five */}
       {k >= 0 && <div style={{position: 'absolute', left: 230, right: 230, top: 310, display: 'flex', gap: 14}}>{[0, 1, 2, 3, 4].map((i) =>
         <div key={i} style={{flex: 1, height: 12, borderRadius: 6, background: i < k ? MINT : i === k ? YEL : 'rgba(244,241,232,.22)'}} />)}</div>}
 
       {/* the phrase board */}
-      {ph && (() => { const [rude, rko, pol, pko] = ph; const r0 = first('rude').start, s0 = first('say').start, a0 = first('again').start, y0 = first('turn');
-        const end = y0.start + y0.dur; const kr = sp(r0, 11, 260); const strike = interpolate(t, [s0 - .1, s0 + .2], [0, 1], clamp); const kp = sp(s0, 13, 220);
-        const out = interpolate(t, [end - .15, end], [1, 0], clamp); const turn = phase === 'turn'; const kt = sp(y0.start, 10, 240);
+      {ph && (() => { const [rude, rko, pol, pko] = ph; const r0 = first('rude').start, s0 = first('say').start, a0 = first('again').start;
+        const end = a0 + first('again').dur; const kr = sp(r0, 11, 260); const strike = interpolate(t, [s0 - .1, s0 + .2], [0, 1], clamp); const kp = sp(s0, 13, 220);
+        const out = interpolate(t, [end - .15, end], [1, 0], clamp); const turn = false; const kt = 0;
         const sayDur = first('say').dur;
         return <div key={k} style={{position: 'absolute', left: 90, right: 90, top: 352, textAlign: 'center', opacity: out}}>
           <div style={{display: 'flex', justifyContent: 'center'}}>
@@ -85,14 +84,12 @@ export const RudeRepeat: React.FC = () => {
           </div>
           {/* polite line: lights up as he says it, again on the replay; stays for your turn */}
           {t >= s0 && <div style={{opacity: Math.min(1, kp * 1.6), transform: `translateY(${(1 - kp) * 20}px) scale(${turn ? 1 + .06 * kt : 1})`}}>
-            <span style={{fontFamily: CAP, fontSize: 42, color: INK, background: turn ? YEL : MINT, padding: '2px 16px', borderRadius: 8}}>{turn ? '🎤 Your turn! 따라 말해 보세요' : '⭕ 이렇게 말해요'}</span>
+            <span style={{fontFamily: CAP, fontSize: 42, color: INK, background: phase === 'again' ? YEL : MINT, padding: '2px 16px', borderRadius: 8}}>{phase === 'again' ? '🎤 같이 따라 말해 보세요' : '⭕ 이렇게 말해요'}</span>
             <div style={{marginTop: 10}}><En s={phase === 'say' ? s0 : a0} e={(phase === 'say' ? s0 : a0) + sayDur - .4} text={pol} t={turn ? 999 : t} size={pol.length > 40 ? 66 : pol.length > 22 ? 74 : 90} base={CHALK} on={YEL} /></div>
             <div style={{fontFamily: GAEGU, fontWeight: 700, fontSize: fit(pko, 62), whiteSpace: 'nowrap', color: SKY, textShadow: chalk, marginTop: 2}}>{pko}</div>
             {t >= a0 && <div style={{display: 'inline-block', marginTop: 14, fontFamily: GAEGU, fontWeight: 700, fontSize: fit('🗣 ' + PRON[k], 58, 840), whiteSpace: 'nowrap', color: INK,
               background: 'rgba(255,253,246,.94)', padding: '4px 22px', borderRadius: 14, transform: `scale(${sp(a0, 11, 240)})`}}>🗣 {PRON[k]}</div>}
-            {turn && <div style={{margin: '18px auto 0', width: 520, height: 14, borderRadius: 7, background: 'rgba(244,241,232,.25)', overflow: 'hidden'}}>
-              <div style={{height: '100%', width: `${100 * interpolate(t, [y0.start, end - .2], [1, 0], clamp)}%`, background: YEL, borderRadius: 7}} /></div>}
-          </div>}
+                      </div>}
         </div>; })()}
 
       {/* outro: Mark's real "Comment below", then Part 2 tease */}

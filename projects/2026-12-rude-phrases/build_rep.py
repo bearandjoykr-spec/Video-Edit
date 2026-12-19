@@ -1,5 +1,6 @@
 """Rude English — 따라 말하기 Part 1 (phrases 1-5), Joy 19 Dec: let viewers repeat after Mark.
-Per phrase: rude line on the board (1.0 s) -> Mark says the polite line -> "한 번 더" replay -> "Your turn 🎤" pause with Korean pronunciation.
+Per phrase: rude line on the board (1.0 s) -> Mark says the polite line -> "한 번 더" replay with Korean pronunciation -> next
+(Joy: no 'listening' pause; viewers say it along with the two plays).
 Opens with Mark's real hook ("I want coffee." "What?" "Give me that."), ends with his real "Comment below" outro.
 Clip times are on the cut (remotion/public/rude/main.mp4). Writes remotion/src/rude_rep.json (used by RudeRepeat.tsx and mix_rep.py).
 Run from this folder: python3 build_rep.py
@@ -16,7 +17,6 @@ for k, (a, b) in enumerate(CLIP):
     add('rude', 1.0, k=k)
     add('say', b - a, k=k, clip=[a, b])
     add('again', b - a, k=k, clip=[a, b])
-    add('turn', max(2.6, (b - a) + .6), k=k)
 add('outro', OUT + 5.03 - OUT, clip=[OUT, OUT + 5.03])   # "Is there an English expression…? Comment below."
 add('end', 1.4)
 json.dump({'end': round(t, 3), 'items': T}, open('../../remotion/src/rude_rep.json', 'w'), indent=1)

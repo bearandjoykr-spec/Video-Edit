@@ -1,5 +1,5 @@
 {
- "end": 56.82,
+ "end": 41.54,
  "items": [
   {
    "kind": "hook",
@@ -42,20 +42,14 @@
    ]
   },
   {
-   "kind": "turn",
+   "kind": "rude",
    "start": 13.03,
-   "dur": 3.84,
-   "k": 0
-  },
-  {
-   "kind": "rude",
-   "start": 16.87,
    "dur": 1.0,
    "k": 1
   },
   {
    "kind": "say",
-   "start": 17.87,
+   "start": 14.03,
    "dur": 2.37,
    "k": 1,
    "clip": [
@@ -65,7 +59,7 @@
   },
   {
    "kind": "again",
-   "start": 20.24,
+   "start": 16.4,
    "dur": 2.37,
    "k": 1,
    "clip": [
@@ -74,20 +68,14 @@
    ]
   },
   {
-   "kind": "turn",
-   "start": 22.61,
-   "dur": 2.97,
-   "k": 1
-  },
-  {
    "kind": "rude",
-   "start": 25.58,
+   "start": 18.77,
    "dur": 1.0,
    "k": 2
   },
   {
    "kind": "say",
-   "start": 26.58,
+   "start": 19.77,
    "dur": 2.21,
    "k": 2,
    "clip": [
@@ -97,7 +85,7 @@
   },
   {
    "kind": "again",
-   "start": 28.79,
+   "start": 21.98,
    "dur": 2.21,
    "k": 2,
    "clip": [
@@ -106,20 +94,14 @@
    ]
   },
   {
-   "kind": "turn",
-   "start": 31.0,
-   "dur": 2.81,
-   "k": 2
-  },
-  {
    "kind": "rude",
-   "start": 33.81,
+   "start": 24.19,
    "dur": 1.0,
    "k": 3
   },
   {
    "kind": "say",
-   "start": 34.81,
+   "start": 25.19,
    "dur": 2.06,
    "k": 3,
    "clip": [
@@ -129,7 +111,7 @@
   },
   {
    "kind": "again",
-   "start": 36.87,
+   "start": 27.25,
    "dur": 2.06,
    "k": 3,
    "clip": [
@@ -138,20 +120,14 @@
    ]
   },
   {
-   "kind": "turn",
-   "start": 38.93,
-   "dur": 2.66,
-   "k": 3
-  },
-  {
    "kind": "rude",
-   "start": 41.59,
+   "start": 29.31,
    "dur": 1.0,
    "k": 4
   },
   {
    "kind": "say",
-   "start": 42.59,
+   "start": 30.31,
    "dur": 2.4,
    "k": 4,
    "clip": [
@@ -161,23 +137,17 @@
   },
   {
    "kind": "again",
-   "start": 44.99,
+   "start": 32.71,
    "dur": 2.4,
    "k": 4,
    "clip": [
     34.02,
     36.42
    ]
-  },
-  {
-   "kind": "turn",
-   "start": 47.39,
-   "dur": 3.0,
-   "k": 4
   },
   {
    "kind": "outro",
-   "start": 50.39,
+   "start": 35.11,
    "dur": 5.03,
    "clip": [
     49.5,
@@ -186,7 +156,7 @@
   },
   {
    "kind": "end",
-   "start": 55.42,
+   "start": 40.14,
    "dur": 1.4
   }
  ]

@@ -17,7 +17,7 @@ o = next(x for x in rep["items"] if x["kind"] == "outro")["start"]
 ins = ["-i", S("rep_voice.wav")]; fc = [f"[0:a]aformat=sample_rates=48000:channel_layouts=stereo,apad=whole_dur={DUR},atrim=0:{DUR}[v]"]; lab = ["[v]"]
 # music: same level as the main reel under Mark (Joy wanted it louder), a touch up while viewers speak, up at the end
 turns = "+".join(f"between(t,{x['start'] + .2:.2f},{x['start'] + x['dur'] - .2:.2f})" for x in rep["items"] if x["kind"] == "turn")
-vol = f"if(gte(t,{o + 5.0:.2f}),0.17,if(gte(t,{o:.2f}),0.1,if({turns},0.095,0.075)))"
+vol = f"if(gte(t,{o + 5.0:.2f}),0.17,if(gte(t,{o:.2f}),0.1,0.075))"   # no Your-turn pauses any more (Joy)
 ins += ["-i", "raw-footage/2026-12-rude-phrases/music.mp3"]
 fc.append(f"[1:a]atrim=0:{DUR},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=stereo,volume='{vol}':eval=frame,afade=t=out:st={DUR - .6}:d=0.6[m]"); lab.append("[m]")
 for i, (t, f, g) in enumerate(EV):
