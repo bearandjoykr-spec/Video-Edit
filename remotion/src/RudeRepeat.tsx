@@ -12,7 +12,7 @@ import {Board, CAP, CHALK, En, GAEGU, INK, LILAC, MINT, PAT, PH, PINK, RED, SIT,
 export const RR_FRAMES = Math.round(REP1.end * 30), RR2_FRAMES = Math.round(REP2.end * 30), RR3_FRAMES = Math.round(REP3.end * 30);   // part 3 = all ten
 type It = {kind: string; start: number; dur: number; k?: number; clip?: number[]};
 // Korean pronunciation (British, Mark's delivery)
-const PRON = ['쿠다이 해버 커피, 플리즈?', '쿠쥬 세이 댓 어겐, 플리즈?', '익스큐즈 미, 쿠다이 겟 파-스트?', '쿠쥬 파-스 댓 투 미, 플리즈?', '아이 씨 잇 어 리틀 디퍼런틀리',
+export const PRON = ['쿠다이 해버 커피, 플리즈?', '쿠쥬 세이 댓 어겐, 플리즈?', '익스큐즈 미, 쿠다이 겟 파-스트?', '쿠쥬 파-스 댓 투 미, 플리즈?', '아이 씨 잇 어 리틀 디퍼런틀리',
   '아이 캔 씨 유어 업셋. 우쥬 라익 투 톡?', '아임 어프레이드 아이 칸트 헬프 위드 댓', '위 니드 투 리브 순. 쿠쥬 겟 레디, 플리즈?', '아이더 이즈 파인 위드 미', '잇츠 낫 리얼리 마이 띵'];
 // Part 2 hook: three of its blunt lines stamped on the board (Mark never says these, so no photo yet)
 const HOOK2: [number, string, string][] = [[1.1, 'Calm down.', '진정해.'], [1.85, 'Hurry up.', '빨리 해.'], [2.6, "I don't care.", '상관없어.']]   // after the cover;
