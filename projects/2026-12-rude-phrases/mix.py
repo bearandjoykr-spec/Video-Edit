@@ -30,13 +30,14 @@ seg = json.load(open(f"{P}/segments.json")); B = seg["beat"]; SY = seg["say"]
 EV = [(0.0, f"{K}/sfx_pop.wav", -19), (1.88, f"{K}/sfx_pop.wav", -19), (2.62, f"{K}/sfx_pop.wav", -19), (3.05, S("sfx_deflate.wav"), -24),
       (4.03, f"{K}/sfx_pop.wav", -18), (16.45, f"{K}/sfx_sparkle.wav", -17), (seg["outro"]["0"], f"{K}/sfx_pop.wav", -18)]
 for i in range(10):
-    EV += [(B[str(i)], S("sfx_buzz.wav"), -25), (B[str(i)] + .02, S("sfx_chalk.wav"), -26), (SY[str(i)] + .02, f"{K}/sfx_chime.wav", -20)]
-EV += [(56.7, S("sfx_engine.wav"), -17), (57.55, "projects/2026-12-honjatmal/audio/sfx_horn.wav", -11), (57.3, f"{K}/sfx_pop.wav", -16),
-       (60.66, f"{K}/sfx_pop.wav", -17), (65.5, "projects/2026-12-honjatmal/audio/sfx_horn.wav", -12), (65.6, f"{K}/sfx_whoosh.wav", -15)]
+    EV += [(B[str(i)], S("sfx_buzz.wav"), -25), (B[str(i)] + .02, S("sfx_chalk.wav"), -26), (max(SY[str(i)], B[str(i)] + .7) + .02, f"{K}/sfx_chime.wav", -20)]
+O = seg['outro']['0'] - 51.57   # outro times were set on the first cut
+EV += [(O + 56.7, S("sfx_engine.wav"), -17), (O + 57.55, "projects/2026-12-honjatmal/audio/sfx_horn.wav", -11), (O + 57.3, f"{K}/sfx_pop.wav", -16),
+       (O + 60.66, f"{K}/sfx_pop.wav", -17), (O + 65.5, "projects/2026-12-honjatmal/audio/sfx_horn.wav", -12), (O + 65.6, f"{K}/sfx_whoosh.wav", -15)]
 ins = ["-i", f"{P}/audio_voice_clean.wav"]; fc = [f"[0:a]aformat=sample_rates=48000:channel_layouts=stereo,apad=whole_dur={DUR},atrim=0:{DUR}[v]"]; lab = ["[v]"]
 # music bed: low under Mark, up on the CTA, up again after "Bye"
 MUS = "raw-footage/2026-12-rude-phrases/music.mp3"
-vol = "if(lt(t,56.4),0.075,if(lt(t,56.8),0.075+(t-56.4)/0.4*0.035,if(lt(t,65.5),0.11,0.17)))"   # ~7 dB louder than the last reels
+q = O + 56.4; vol = f"if(lt(t,{q:.2f}),0.075,if(lt(t,{q + .4:.2f}),0.075+(t-{q:.2f})/0.4*0.035,if(lt(t,{q + 9.1:.2f}),0.11,0.17)))"   # ~7 dB louder than the last reels
 ins += ["-i", MUS]; fc.append(f"[1:a]atrim=0:{DUR},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=stereo,volume='{vol}':eval=frame,afade=t=out:st={DUR - .6}:d=0.6[m]"); lab.append("[m]")
 for i, (t, f, g) in enumerate(EV):
     ins += ["-i", f]; ms = int(t * 1000)

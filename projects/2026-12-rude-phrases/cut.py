@@ -1,7 +1,7 @@
 """Rude English Phrases reel (Mark, 19 Dec): cut + beats.
 - drops the repeat "they might come across a bit rude without you realising"
 - squeezes pauses in the talk to <= 0.3 s
-- before each of the 10 polite lines leaves a 0.6-0.8 s beat (his real pause; a short hold of the next frame where he ran lines together)
+- before each of the 10 polite lines leaves a 0.6-0.8 s beat (his real pause; where he ran lines together, no freeze: the board reveals the polite line ~0.7 s after the rude one)
   so the board can show the rude phrase first. Writes segments.json with the out-times the Remotion comp uses.
 Run from this folder: ../../tools/fx-venv/bin/python -I cut.py"""
 import json, subprocess
@@ -30,7 +30,7 @@ for k, (g, p) in enumerate(PHR):
     if gap >= .6:
         a = p - min(gap, .8); parts.append(('beat', k, None)); parts.append(('v', a, p))
     else:
-        parts.append(('beat', k, None)); parts.append(('hold', p, .65 - gap)); parts.append(('v', g, p))
+        parts.append(('beat', k, None)); parts.append(('v', g, p))   # no frozen frame (Joy: it looked jerky); Rude.tsx delays the reveal
     end = PHR[k + 1][0] if k + 1 < len(PHR) else 54.72
     parts.append(('say', k, None)); parts += talk(p, end)
 parts.append(('outro', 0, None)); parts += talk(54.72, 69.45)

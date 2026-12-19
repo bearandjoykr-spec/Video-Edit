@@ -22,7 +22,10 @@ const useFonts = () => {
       .then((fs) => { fs.forEach((x) => document.fonts.add(x)); continueRender(h); }).catch(() => continueRender(h));
   }, [h]);
 };
-const B = SEG.beat as Record<string, number>, S = SEG.say as Record<string, number>, OUT = (SEG.outro as Record<string, number>)['0'];
+const B = SEG.beat as Record<string, number>, OUT = (SEG.outro as Record<string, number>)['0'];
+// polite line reveal: when he says it, but never less than 0.7 s after the rude line (where he ran lines together)
+const S = Object.fromEntries(Object.entries(SEG.say as Record<string, number>).map(([k, v]) => [k, Math.max(v, B[k] + .7)]));
+const O = OUT - 51.57;   // outro times below were set on the first cut; shift with it
 // [rude, its Korean feel, polite, Korean]
 const PH: [string, string, string, string][] = [
   ['I want coffee.', '커피 원해.', 'Could I have a coffee, please?', '커피 한 잔 주시겠어요?'],
@@ -45,11 +48,11 @@ const TALK: [number, number, string, string][] = [
   [10.95, 14.0, "They're not always rude, but depending on the situation,", '항상 무례한 건 아니지만\n[상황에 따라]'],
   [14.0, 16.35, 'it can sound a little bit blunt.', '[퉁명스럽게] 들릴 수 있어요'],
   [16.45, B['0'] - .02, 'Here are 10 ways to sound more polite.', '더 [공손하게] 말하는 법\n10가지! 🇬🇧'],
-  [OUT, 55.2, "Is there an English expression you'd like me to help you with?", '궁금한 영어 표현 있나요?'],
-  [55.2, 56.6, 'Comment below.', '[댓글]로 남겨 주세요! 💬'],
+  [OUT, O + 55.2, "Is there an English expression you'd like me to help you with?", '궁금한 영어 표현 있나요?'],
+  [O + 55.2, O + 56.6, 'Comment below.', '[댓글]로 남겨 주세요! 💬'],
 ];
 const HOOK: [number, string, string][] = [[0.0, 'I want coffee.', '커피 원해.'], [1.88, 'What?', '뭐?'], [2.62, 'Give me that.', '그거 줘.']];
-const BUS: [number, number] = [56.7, SEG.end];   // seats are selling fast … bye-bye
+const BUS: [number, number] = [O + 56.7, SEG.end];   // seats are selling fast … bye-bye
 
 const Ko: React.FC<{text: string; size: number}> = ({text, size}) => <>{text.split('\n').map((l, i) => <div key={i}>{l.split(/(\[[^\]]+\])/).filter(Boolean).map((p, j) =>
   p.startsWith('[') ? <span key={j} style={{color: YEL}}>{p.slice(1, -1)}</span> : <span key={j}>{p}</span>)}</div>)}</>;
@@ -161,15 +164,15 @@ export const Rude: React.FC = () => {
 
       {/* the 성인 영유 bus: drives in on "seats are selling fast", leaves on "bye-bye" */}
       {t >= BUS[0] && (() => { const inK = interpolate(t, [BUS[0], BUS[0] + 1.1], [0, 1], {...clamp, easing: (x) => 1 - Math.pow(1 - x, 3)});
-        const off = interpolate(t, [65.55, 66.2], [0, 1], {...clamp, easing: (x) => x * x}); const x = 1100 * (1 - inK) - 1300 * off;
+        const off = interpolate(t, [SEG.end - .65, SEG.end], [0, 1], {...clamp, easing: (x) => x * x}); const x = 1100 * (1 - inK) - 1300 * off;
         const shake = inK < 1 ? Math.sin(t * 60) * 3 : Math.sin(t * 30) * 1.2;
         return <>
           <Img src={staticFile('honjat/bus-sticker.png')} style={{position: 'absolute', left: 130 + x, top: 520 + shake, width: 820, filter: 'drop-shadow(0 18px 24px rgba(0,0,0,.45))'}} />
-          <div style={{position: 'absolute', left: 90, right: 90, top: 330, textAlign: 'center', opacity: Math.min(1, sp(57.3, 10, 240) * 1.5) * (1 - off)}}>
-            <span style={{display: 'inline-block', fontFamily: CAP, fontSize: 62, color: INK, background: YEL, padding: '4px 24px', borderRadius: 12, transform: `rotate(-3deg) scale(${sp(57.3, 9, 260)})`}}>🔥 성인 영유, 자리 빠르게 마감 중!</span></div>
-          {t >= 60.6 && <div style={{position: 'absolute', left: 90, right: 90, top: 440, textAlign: 'center', opacity: 1 - off}}>
+          <div style={{position: 'absolute', left: 90, right: 90, top: 330, textAlign: 'center', opacity: Math.min(1, sp(O + 57.3, 10, 240) * 1.5) * (1 - off)}}>
+            <span style={{display: 'inline-block', fontFamily: CAP, fontSize: 62, color: INK, background: YEL, padding: '4px 24px', borderRadius: 12, transform: `rotate(-3deg) scale(${sp(O + 57.3, 9, 260)})`}}>🔥 성인 영유, 자리 빠르게 마감 중!</span></div>
+          {t >= O + 60.6 && <div style={{position: 'absolute', left: 90, right: 90, top: 440, textAlign: 'center', opacity: 1 - off}}>
             <span style={{display: 'inline-block', fontFamily: CAP, fontSize: 52, color: INK, background: '#fff', padding: '6px 24px', borderRadius: 40, boxShadow: '0 10px 24px rgba(0,0,0,.4)',
-              transform: `scale(${sp(60.66, 9, 260)})`}}>💬 댓글 또는 👆 프로필 링크 확인</span></div>}
+              transform: `scale(${sp(O + 60.66, 9, 260)})`}}>💬 댓글 또는 👆 프로필 링크 확인</span></div>}
         </>; })()}
     </AbsoluteFill>
   );

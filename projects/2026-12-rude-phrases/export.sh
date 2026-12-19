@@ -19,9 +19,10 @@ items = [(0, 3.9, "I want coffee. / What? / Give me that.\n이렇게 말하면 �
          (14.0, 16.35, "퉁명스럽게 들릴 수 있어요"), (16.45, B["0"], "더 공손하게 말하는 법 10가지!")]
 for i, (r, rk, p, pk) in enumerate(ph):
     e = B[str(i + 1)] if i < 9 else OUT
-    items += [(B[str(i)], S[str(i)], f"❌ {r} ({cl(rk)})"), (S[str(i)], e, f"⭕ {cl(p)}\n{cl(pk)}")]
-items += [(OUT, 55.2, "궁금한 영어 표현 있나요?"), (55.2, 56.6, "댓글로 남겨 주세요!"),
-          (56.7, 65.4, "성인 영유, 자리가 빠르게 마감되고 있어요\n댓글 또는 프로필 링크를 확인해 주세요"), (65.4, seg["end"], "Bye-bye!")]
+    items += [(B[str(i)], max(S[str(i)], B[str(i)] + .7), f"❌ {r} ({cl(rk)})"), (max(S[str(i)], B[str(i)] + .7), e, f"⭕ {cl(p)}\n{cl(pk)}")]
+O = OUT - 51.57
+items += [(OUT, O + 55.2, "궁금한 영어 표현 있나요?"), (O + 55.2, O + 56.6, "댓글로 남겨 주세요!"),
+          (O + 56.7, O + 65.4, "성인 영유, 자리가 빠르게 마감되고 있어요\n댓글 또는 프로필 링크를 확인해 주세요"), (O + 65.4, seg["end"], "Bye-bye!")]
 open(sys.argv[1], "w").write("\n".join("%d\n%s --> %s\n%s\n" % (i + 1, ts(s), ts(e), x) for i, (s, e, x) in enumerate(items)))
 print(len(items), "srt entries")
 PY
