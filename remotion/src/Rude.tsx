@@ -54,12 +54,15 @@ const TALK: [number, number, string, string][] = [
 const HOOK: [number, string, string][] = [[0.0, 'I want coffee.', '커피 원해.'], [1.88, 'What?', '뭐?'], [2.62, 'Give me that.', '그거 줘.']];
 const BUS: [number, number] = [O + 56.7, SEG.end];   // seats are selling fast … bye-bye
 
-const Ko: React.FC<{text: string; size: number}> = ({text, size}) => <>{text.split('\n').map((l, i) => <div key={i}>{l.split(/(\[[^\]]+\])/).filter(Boolean).map((p, j) =>
+// estimated Gaegu width (em) of a line: Hangul ~.92, Latin/digits ~.5, spaces and punctuation ~.3
+const emW = (l: string) => [...l.replace(/\[|\]/g, '')].reduce((a, c) => a + (/[가-힣]/.test(c) ? .92 : /[\s.,!?~()…]/.test(c) ? .3 : /\p{Extended_Pictographic}/u.test(c) ? 1.1 : .5), 0);
+const fit = (l: string, size: number, w = 880) => Math.min(size, Math.floor(w / Math.max(1, emW(l))));
+const Ko: React.FC<{text: string; size: number}> = ({text, size}) => <>{text.split('\n').map((l, i) => <div key={i} style={{whiteSpace: 'nowrap', fontSize: fit(l, size)}}>{l.split(/(\[[^\]]+\])/).filter(Boolean).map((p, j) =>
   p.startsWith('[') ? <span key={j} style={{color: YEL}}>{p.slice(1, -1)}</span> : <span key={j}>{p}</span>)}</div>)}</>;
 // English that lights up word by word over [s, e]
 const En: React.FC<{s: number; e: number; text: string; t: number; size: number; base?: string; on?: string}> = ({s, e, text, t, size, base = CHALK, on = YEL}) => {
   const w = text.split(' '); const d = Math.max(.4, e - s);
-  return <div style={{fontFamily: PAT, fontSize: size, lineHeight: 1.08, textShadow: chalk}}>{w.map((x, i) => <span key={i} style={{color: t >= s + d * i / w.length ? on : base}}>{x}{i < w.length - 1 ? ' ' : ''}</span>)}</div>;
+  return <div style={{fontFamily: PAT, fontSize: size, lineHeight: 1.08, textShadow: chalk, textWrap: 'balance', wordBreak: 'keep-all'} as React.CSSProperties}>{w.map((x, i) => <span key={i} style={{color: t >= s + d * i / w.length ? on : base}}>{x}{i < w.length - 1 ? ' ' : ''}</span>)}</div>;
 };
 
 export const Rude: React.FC = () => {
@@ -149,17 +152,17 @@ export const Rude: React.FC = () => {
           <div style={{position: 'relative', display: 'inline-block', marginTop: 22, clipPath: `inset(-30% ${100 - 100 * interpolate(t, [b0, b0 + .4], [0, 1], clamp)}% -30% -5%)`,
             transform: `rotate(${(k % 2 ? 1.5 : -1.5)}deg) scale(${1 - .18 * strike})`, opacity: 1 - .5 * strike}}>
             <div style={{fontFamily: PAT, fontSize: rude.length > 16 ? 88 : 124, lineHeight: 1, whiteSpace: 'nowrap', color: CHALK, textShadow: chalk}}>"{rude}"</div>
-            <div style={{fontFamily: GAEGU, fontWeight: 700, textShadow: chalk, fontSize: 62, color: PINK}}>❌ {rko}</div>
+            <div style={{fontFamily: GAEGU, fontWeight: 700, textShadow: chalk, fontSize: fit('❌ ' + rko, 62), whiteSpace: 'nowrap', color: PINK}}>❌ {rko}</div>
             <svg style={{position: 'absolute', left: -20, top: 0, width: 'calc(100% + 40px)', height: '70%', overflow: 'visible'}} viewBox="0 0 100 20" preserveAspectRatio="none">
               <path d="M2 14 Q 30 8, 50 11 T 98 6" stroke={RED} strokeWidth="2.6" fill="none" strokeLinecap="round" pathLength={1} strokeDasharray="1" strokeDashoffset={1 - strike} /></svg>
           </div>
           {/* the polite line Mark says */}
           {t >= s0 && <div style={{marginTop: 26, opacity: Math.min(1, kp * 1.6), transform: `translateY(${(1 - kp) * 20}px)`, clipPath: `inset(-20% ${100 - 100 * interpolate(t, [s0, s0 + .5], [0, 1], clamp)}% -20% -5%)`}}>
             <span style={{fontFamily: CAP, fontSize: 42, color: INK, background: MINT, padding: '2px 16px', borderRadius: 8}}>⭕ 이렇게 말해요</span>
-            <div style={{marginTop: 10}}><En s={s0} e={end - .4} text={pol} t={t} size={pol.length > 40 ? 66 : pol.length > 28 ? 74 : 90} base={CHALK} on={YEL} /></div>
+            <div style={{marginTop: 10}}><En s={s0} e={end - .4} text={pol} t={t} size={pol.length > 40 ? 66 : pol.length > 22 ? 74 : 90} base={CHALK} on={YEL} /></div>
             <svg style={{display: 'block', margin: '0 auto', width: 520, height: 18}} viewBox="0 0 100 10" preserveAspectRatio="none">
               <path d="M2 6 Q 50 2, 98 6" stroke={YEL} strokeWidth="2" fill="none" strokeLinecap="round" opacity=".8" pathLength={1} strokeDasharray="1" strokeDashoffset={1 - interpolate(t, [s0 + .3, s0 + .8], [0, 1], clamp)} /></svg>
-            <div style={{fontFamily: GAEGU, fontWeight: 700, textShadow: chalk, fontSize: pko.length > 15 ? 58 : 70, color: SKY, marginTop: 2}}>{pko}</div></div>}
+            <div style={{fontFamily: GAEGU, fontWeight: 700, textShadow: chalk, fontSize: fit(pko, 70), whiteSpace: 'nowrap', color: SKY, marginTop: 2}}>{pko}</div></div>}
         </div>; })()}
 
       {/* the 성인 영유 bus: drives in on "seats are selling fast", leaves on "bye-bye" */}
