@@ -3,7 +3,7 @@
 // shrinking timer while Mark listens (a quiet moment from the raw take, ping-ponged). Timeline: rude_rep.json (projects/.../build_rep.py).
 // Same chalkboard look as Rude.tsx. Text in y 300–1450, x 90–990.
 import React from 'react';
-import {AbsoluteFill, Audio, OffthreadVideo, Loop, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Audio, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import REP from './rude_rep.json';
 import {Board, CAP, CHALK, En, GAEGU, INK, LILAC, MINT, PAT, PH, PINK, RED, SIT, SKY, YEL, chalk, clamp, fit, useFonts} from './Rude';
 
@@ -21,7 +21,11 @@ export const RudeRepeat: React.FC = () => {
   const k = cur.k ?? -1; const phase = cur.kind;
   const ph = k >= 0 ? PH[k] : null;
   const first = (kind: string) => IT.find((x) => x.k === k && x.kind === kind)!;
-  const listening = !cur.clip;   // Mark listens (idle clip) when he isn't speaking
+  // Joy: no ping-pong idle clip (his face went back and forth). The title card has no photo; on each rude line the photo plays the real
+  // second just before his polite line (muted), so it runs straight into him speaking.
+  const tit = IT.find((x) => x.kind === 'title')!;
+  const photo = interpolate(t, [tit.start, tit.start + .25, tit.start + tit.dur - .25, tit.start + tit.dur], [1, 0, 0, 1], clamp);
+  const lead = IT.filter((x) => x.kind === 'rude').map((x) => ({...x, clip: [IT.find((y) => y.k === x.k && y.kind === 'say')!.clip![0] - x.dur]}));
 
   return (
     <AbsoluteFill style={{overflow: 'hidden', background: '#2E4A3C'}}>
@@ -30,15 +34,16 @@ export const RudeRepeat: React.FC = () => {
       {IT.filter((x) => x.clip).map((x, i) => <Sequence key={i} from={Math.round(x.start * fps)} durationInFrames={Math.round(x.dur * fps)}>
         <Audio src={staticFile('rude/voice_clean.wav')} startFrom={Math.round(x.clip![0] * fps)} />
       </Sequence>)}
-      <div style={{position: 'absolute', left: 215, width: 650, top: 1010, height: 720, transform: `rotate(-1.2deg) translateY(${Math.sin(t * 2.2) * 3}px)`,
+      <div style={{position: 'absolute', left: 215, width: 650, top: 1010, height: 720, opacity: photo, transform: `rotate(-1.2deg) translateY(${Math.sin(t * 2.2) * 3 + (1 - photo) * 60}px)`,
         borderRadius: 30, border: `10px solid ${phase === 'turn' ? YEL : '#FFFDF6'}`, boxShadow: '0 22px 44px rgba(0,0,0,.5)', overflow: 'hidden', background: '#e9dcc4'}}>
         {IT.filter((x) => x.clip).map((x, i) => <Sequence key={i} from={Math.round(x.start * fps)} durationInFrames={Math.round(x.dur * fps)}>
           <OffthreadVideo src={staticFile('rude/main.mp4')} muted startFrom={Math.round(x.clip![0] * fps)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 48%',
             transform: x.kind === 'again' ? 'scale(1.08)' : 'none', transformOrigin: '50% 45%'}} /></Sequence>)}
-        {listening && <Loop durationInFrames={49}><OffthreadVideo src={staticFile('rude/idle.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 48%'}} /></Loop>}
+        {lead.map((x, i) => <Sequence key={'l' + i} from={Math.round(x.start * fps)} durationInFrames={Math.round(x.dur * fps)}>
+          <OffthreadVideo src={staticFile('rude/main.mp4')} muted startFrom={Math.round(x.clip[0] * fps)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 48%'}} /></Sequence>)}
         {phase === 'again' && <div style={{position: 'absolute', left: 20, top: 20, fontFamily: CAP, fontSize: 40, color: INK, background: SKY, padding: '2px 16px', borderRadius: 8}}>👂 한 번 더</div>}
               </div>
-      {[[195, 990, -28], [785, 985, 24]].map(([x, y, r], i) => <div key={i} style={{position: 'absolute', left: x, top: y, width: 120, height: 44, background: i ? 'rgba(255,201,228,.85)' : 'rgba(255,227,138,.85)',
+      {[[195, 990, -28], [785, 985, 24]].map(([x, y, r], i) => <div key={i} style={{position: 'absolute', left: x, top: y, opacity: photo, width: 120, height: 44, background: i ? 'rgba(255,201,228,.85)' : 'rgba(255,227,138,.85)',
         transform: `rotate(${r}deg)`, boxShadow: '0 3px 6px rgba(0,0,0,.2)'}} />)}
 
       {/* hook: the three blunt lines Mark says, one at a time */}
@@ -57,10 +62,10 @@ export const RudeRepeat: React.FC = () => {
         <div style={{fontFamily: CAP, fontSize: 52, color: INK, background: YEL, display: 'inline-block', padding: '2px 20px', borderRadius: 8, marginTop: 16}}>공손한 표현 1~5 ✨</div></div>}
       {/* title: how it works */}
       {phase === 'title' && (() => { const kk = sp(cur.start, 12, 220);
-        return <div style={{position: 'absolute', left: 90, right: 90, top: 420, textAlign: 'center', transform: `scale(${.8 + .2 * kk})`, opacity: Math.min(1, kk * 2)}}>
-          <div style={{fontFamily: GAEGU, fontWeight: 700, fontSize: fit('이렇게 말하지 말고', 96), color: CHALK, textShadow: chalk, whiteSpace: 'nowrap'}}>이렇게 말하지 말고</div>
-          <div style={{fontFamily: GAEGU, fontWeight: 700, fontSize: fit('따라 말해 보세요 🎤', 96), color: YEL, textShadow: chalk, whiteSpace: 'nowrap'}}>따라 말해 보세요 🎤</div>
-          <div style={{fontFamily: CAP, fontSize: 46, color: INK, background: MINT, display: 'inline-block', padding: '4px 20px', borderRadius: 10, marginTop: 20}}>두 번 듣고 👂👂 따라 말해 보세요 🎤</div></div>; })()}
+        return <div style={{position: 'absolute', left: 90, right: 90, top: 640, textAlign: 'center', transform: `scale(${.8 + .2 * kk})`, opacity: Math.min(1, kk * 2)}}>
+          <div style={{fontFamily: GAEGU, fontWeight: 700, fontSize: fit('이렇게 말하지 말고', 124), color: CHALK, textShadow: chalk, whiteSpace: 'nowrap'}}>이렇게 말하지 말고</div>
+          <div style={{fontFamily: GAEGU, fontWeight: 700, fontSize: fit('따라 말해 보세요 🎤', 124), color: YEL, textShadow: chalk, whiteSpace: 'nowrap'}}>따라 말해 보세요 🎤</div>
+          <div style={{fontFamily: CAP, fontSize: 54, color: INK, background: MINT, display: 'inline-block', padding: '6px 24px', borderRadius: 12, marginTop: 30}}>두 번 듣고 👂👂 따라 말해 보세요 🎤</div></div>; })()}
 
       {/* progress for the five */}
       {k >= 0 && <div style={{position: 'absolute', left: 230, right: 230, top: 310, display: 'flex', gap: 14}}>{[0, 1, 2, 3, 4].map((i) =>
