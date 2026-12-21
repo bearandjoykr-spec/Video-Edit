@@ -289,3 +289,11 @@ Remade from Mark's paper-collage version (Joy found its fonts 촌스러워). `re
 - When Mark is named, show his photo with the "Mark T 🇬🇧 / 20년 교육 경력" tag. Mom is labelled "영어 왕초보 엄마 🔰" (not "우리 엄마 💗").
 - Kids' English in handwriting, left and right of the head; Kakao quotes as real yellow/white bubbles with a "카톡" ding.
 - Real free stock video (Mixkit) behind a cut-out is OK when Joy asks for it (혼잣말 reel, 12 Dec): fill the matte's holes and hold thin fingers steady (`projects/2026-12-honjatmal/fix_matte.py`), white sticker outline.
+
+## Travel English game series (Joy, 21 Dec 2026)
+- "여행 영어 게임": one stage per reel (EP1 입국심사, then 카페, 식당, a final recap). Plan and storyboard: `projects/2026-12-travel-game/`.
+- Animated, not filmed: Joy is the player avatar (her brand photo as the head on a drawn body), Mark T 🇬🇧 is the officer (his brand photo with a drawn cap and uniform). Only voices are recorded.
+- No DAY number, no "출간까지 매일 업로드" line and no "DAY N+1" in these reels. The end card says "팔로우하고 STAGE 2 같이 봐요!" with "NEXT STAGE ▶ …".
+- Make it feel like a real game: a 자신감 gauge, item slots (cheat phrases), a boss HP bar, LV UP / EXP pops, a stage-select map, game-style SFX. Never copy GTA's type or screens.
+- Music: arcade-style 8-bit chiptune, from licensed free tracks (the Music source rule still applies; no real game soundtracks).
+- British English (holiday). Share line: "여행 가는 친구한테 보내주세요".
