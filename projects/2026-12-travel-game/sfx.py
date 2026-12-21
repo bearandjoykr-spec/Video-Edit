@@ -1,4 +1,5 @@
 # 8-bit game SFX for TravelGame1, synthesised here (no sounds copied from games). Frames match remotion/src/TravelGame.tsx (30 fps).
+# With the EP1 soundtrack (music/EP1_full_40s.mp3, delayed 0.7 s) the start jingle and clear fanfare come from the music, so they are not cued here.
 # Usage (repo root): .venv/bin/python projects/2026-12-travel-game/sfx.py OUT.wav
 import sys
 import numpy as np
@@ -64,7 +65,7 @@ S = {
 }
 
 CUES = [
-    (2, 'start'), (6, 'pop'), (14, 'pop'), (20, 'thud'), (28, 'step'), (36, 'step'), (44, 'step'), (52, 'step'),   # S1 hook (bob steps)
+    (6, 'pop'), (14, 'pop'), (20, 'thud'), (28, 'step'), (36, 'step'), (44, 'step'), (52, 'step'),   # S1 hook (bob steps)
     (79, 'thud'), *[(75 + i, 'step') for i in range(0, 24, 4)], (115, 'thud'), (121, 'pop'),                        # S2 mission, walk in, 탁
     (184, 'pop'), (194, 'whoosh'), (204, 'item'), (224, 'whoosh'), (234, 'item'), (239, 'select'), (269, 'select'),  # S3 items -> slots
     (302, 'pop'), (320, 'cursor'), (330, 'cursor'), (340, 'cursor'), (352, 'select'), (395, 'pop'),                  # S4 stage select
@@ -72,7 +73,7 @@ CUES = [
     (529, 'pop'), (559, 'pop'), (563, 'coin'), (570, 'up'), (577, 'lvup'), (593, 'pop'),                              # S6 Q2
     (649, 'alarm'), (659, 'pop'), *[(661 + i, 'type') for i in range(0, 16, 2)], (663, 'hit'), (679, 'down'),        # S7 boss, fast question, panic
     (715, 'whoosh'), (722, 'item'), (745, 'pop'), (775, 'coin'), (778, 'hit'), (790, 'hit'), (800, 'up'), (805, 'pop'),  # cheat used, answer, boss hp to 0
-    (844, 'stamp'), (854, 'pop'), (860, 'fanfare'), (874, 'lvup'), (892, 'pop'),                                       # S8 clear
+    (844, 'stamp'), (854, 'pop'), (874, 'lvup'), (892, 'pop'),                                       # S8 clear
     (962, 'pop'), *[(972 + i * 6, 'cursor') for i in range(5)], (1010, 'select'),                                     # S9 result rows
     (1097, 'pop'), (1109, 'pop'), (1117, 'pop'), (1125, 'pop'), (1163, 'tap'), (1165, 'select'), (1131, 'pop'),        # S10 end card, follow tap
 ]

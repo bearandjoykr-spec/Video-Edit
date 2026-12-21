@@ -297,5 +297,6 @@ Remade from Mark's paper-collage version (Joy found its fonts 촌스러워). `re
 - Big words, HUD and the cover use the pixel font Galmuri (OFL, `remotion/public/fonts/Galmuri11*.woff2`, licence `Galmuri-OFL.txt`); captions stay Pretendard. The cover title is game-style, not "여행 영어는 시험 아니고 게임이에요" (Joy found it weak).
 - No DAY number, no "출간까지 매일 업로드" line and no "DAY N+1" in these reels. The end card says "팔로우하고 STAGE 2 같이 봐요!" with "NEXT STAGE ▶ …".
 - Make it feel like a real game: a 자신감 gauge, item slots (cheat phrases), a boss HP bar, LV UP / EXP pops, a stage-select map, game-style SFX. Never copy GTA's type or screens.
-- Music: arcade-style 8-bit chiptune, from licensed free tracks (the Music source rule still applies; no real game soundtracks).
+- Music: the owner's own original 8-bit soundtrack (Joy, 21 Dec 2026), from the artifact https://claude.ai/artifact/4VXznmahZCQbq4kJinee8K (EP1_full_40s.mp3 plus loops and stings for later episodes). Joy chose it, so it overrides the Music source rule for this series. No real game soundtracks.
+- Pixel logo for this series: `projects/2026-12-travel-game/bearjoy-pixel-logo.png` (mark: `bearjoy-pixel-mark.svg`, drawn by `pixel_logo.py` from the brand bear, hat and butterfly). Use it on the end card instead of the painted logo.
 - British English (holiday). Share line: "여행 가는 친구한테 보내주세요".

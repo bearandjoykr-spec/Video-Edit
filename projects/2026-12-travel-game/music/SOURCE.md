@@ -1,3 +1,6 @@
+# Music used
+- EP1: `EP1_full_40s.mp3` (git-ignored) from Joy's soundtrack artifact https://claude.ai/artifact/4VXznmahZCQbq4kJinee8K, original, made from code. Delayed 0.7 s in the mix so the boss and clear sections land on the video; gain 0.6 under the SFX, loudnorm -15 LUFS.
+
 # Music candidates (not downloaded yet) — Pixabay Content License
 Joy asked to skip music for the first cut (21 Dec 2026). Prefer tracks without Content ID so Instagram does not flag the reel.
 

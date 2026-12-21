@@ -279,8 +279,8 @@ const S10: React.FC = () => {
   const hand = interpolate(f, [50, 68], [60, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   return (
     <AbsoluteFill style={{background: CREAM}}>
-      <Pop at={2} style={{left: 0, right: 0, top: 34}}><Img src={staticFile('travel/logo-full.png')} style={{width: 120}} /></Pop>
-      <Pop at={8} style={{left: 0, right: 0, top: 136, fontFamily: G, fontSize: 13, color: NAVY}}>STAGE 1 CLEAR ✅</Pop>
+      <Pop at={2} style={{left: 0, right: 0, top: 22}}><Img src={staticFile('travel/bearjoy-pixel-mark.svg')} style={{width: 118, imageRendering: 'pixelated'}} /><div style={{fontFamily: G, fontSize: 14, color: NAVY, marginTop: 4, textShadow: `1.5px 1.5px 0 ${BUTTER}`}}>The Bear &amp; Joy Co.</div></Pop>
+      <Pop at={8} style={{left: 0, right: 0, top: 143, fontFamily: G, fontSize: 13, color: NAVY}}>STAGE 1 CLEAR ✅</Pop>
       <Pop at={14} style={{left: 0, right: 0, top: 172, fontFamily: G, fontSize: 24, color: NAVY, lineHeight: 1.25}}>
         팔로우하고<br /><span style={{background: BUTTER, padding: '0 6px', borderRadius: 8}}>STAGE 2</span> 같이 봐요!
       </Pop>
