@@ -21,6 +21,7 @@ import {AdultPromo, PR} from './AdultPromo';
 import {AdultRecruit2} from './AdultRecruit2';
 import {AdultRecruit3} from './AdultRecruit3';
 import {NewYear27} from './NewYear27';
+import {TravelGame, TG_FRAMES} from './TravelGame';
 import ny27Plan from './newyear27.json';
 import {Phrases27} from './Phrases27';
 import ph27Plan from './phrases27.json';
@@ -203,5 +204,6 @@ export const Root: React.FC = () => (
       <Composition id="PreplyIntro" component={PreplyIntro} durationInFrames={(preplyPlan as unknown as PreplyPlan).frames} fps={30} width={1920} height={1080} defaultProps={{plan: preplyPlan as unknown as PreplyPlan, subtitles: true}} />
       <Composition id="PaperThink" component={PaperThink} durationInFrames={ptPlan.frames} fps={30} width={1080} height={1920} />
       <Composition id="SmallTalk" component={SmallTalk} durationInFrames={(talkPlan as unknown as TalkPlan).frames} fps={30} width={1080} height={1920} defaultProps={{plan: talkPlan as unknown as TalkPlan}} />
+      <Composition id="TravelGame1" component={TravelGame} durationInFrames={TG_FRAMES} fps={30} width={1080} height={1920} />
     </>
 );
