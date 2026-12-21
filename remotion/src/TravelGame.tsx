@@ -1,8 +1,11 @@
 // 여행 영어 게임 EP1 · STAGE 1 입국심사 (Joy, 21 Dec 2026). Storyboard: projects/2026-12-travel-game/storyboard.html
 // Drawn on a 270×480 stage and scaled ×4 to 1080×1920. SFX cues live in projects/2026-12-travel-game/sfx.py (same frame numbers).
 import React, {useEffect, useState} from 'react';
-import {AbsoluteFill, Freeze, Img, Sequence, continueRender, delayRender, interpolate, spring, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Img, continueRender, delayRender, interpolate, spring, staticFile, useCurrentFrame} from 'remotion';
 import holdsJson from './travel_holds.json';
+// Frames come from this context (scene-local or game time), so holds can show any game frame without Remotion Sequences.
+const FrameCtx = React.createContext<number | null>(null);
+const useF = () => { const real = useCurrentFrame(); const v = React.useContext(FrameCtx); return v ?? real; };
 
 const SRC_FRAMES = 1230;
 const HOLDS = holdsJson.holds as [number, number][];
@@ -27,20 +30,20 @@ const useFonts = () => {
 const sp = (f: number, at: number, stiff = 200, damp = 11) => (f < at ? 0 : spring({frame: f - at, fps: 30, config: {damping: damp, stiffness: stiff}}));
 
 const Pop: React.FC<{at: number; style?: React.CSSProperties; from?: number; children: React.ReactNode}> = ({at, style, from = 0.2, children}) => {
-  const f = useCurrentFrame();
+  const f = useF();
   if (f < at) return null;
   const s = sp(f, at);
-  return <div style={{position: 'absolute', textAlign: 'center', zIndex: 6, ...style, transform: `${style?.transform ?? ''} scale(${from + (1 - from) * s})`, opacity: Math.min(1, (f - at) / 3)}}>{children}</div>;
+  return <div style={{position: 'absolute', textAlign: 'center', zIndex: 6, wordBreak: 'keep-all', textWrap: 'balance', ...style, transform: `${style?.transform ?? ''} scale(${from + (1 - from) * s})`, opacity: Math.min(1, (f - at) / 3)}}>{children}</div>;
 };
 const Drop: React.FC<{at: number; style?: React.CSSProperties; children: React.ReactNode}> = ({at, style, children}) => {
-  const f = useCurrentFrame();
+  const f = useF();
   if (f < at) return null;
   const y = interpolate(sp(f, at, 160, 12), [0, 1], [-260, 0]);
   return <div style={{position: 'absolute', zIndex: 6, ...style, transform: `translateY(${y}px)`}}>{children}</div>;
 };
 
 const Joy: React.FC<{x: number; y: number; s?: number; walkIn?: [number, number, number]; hop?: number; bob?: boolean; shake?: boolean}> = ({x, y, s = 1, walkIn, hop, bob, shake}) => {
-  const f = useCurrentFrame();
+  const f = useF();
   let cx = x, dy = 0;
   if (walkIn) { const [a, b, fromX] = walkIn; cx = interpolate(f, [a, b], [fromX, x], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}); if (f >= a && f < b) dy = Math.floor(f / 4) % 2 ? -3 : 0; }
   if (bob) dy += Math.floor(f / 8) % 2 ? -2 : 0;
@@ -53,7 +56,7 @@ const Joy: React.FC<{x: number; y: number; s?: number; walkIn?: [number, number,
   );
 };
 const Officer: React.FC<{enter: number}> = ({enter}) => {
-  const f = useCurrentFrame();
+  const f = useF();
   const x = interpolate(sp(f, enter, 140, 14), [0, 1], [160, 0]);
   return (
     <div style={{position: 'absolute', left: 0, top: 0, width: 270, height: 480, transform: `translateX(${x}px)`}}>
@@ -66,7 +69,7 @@ const Officer: React.FC<{enter: number}> = ({enter}) => {
     </div>
   );
 };
-const Bubble: React.FC<{at: number; who: string; en: string; ko: string; pr?: string; fast?: boolean; until?: number; top?: number}> = ({at, who, en, ko, pr, fast, until, top = 104}) => (useCurrentFrame() >= (until ?? 1e9) ? null :
+const Bubble: React.FC<{at: number; who: string; en: string; ko: string; pr?: string; fast?: boolean; until?: number; top?: number}> = ({at, who, en, ko, pr, fast, until, top = 104}) => (useF() >= (until ?? 1e9) ? null :
   <Pop at={at} from={0.6} style={{left: 23, right: 23, top, textAlign: 'left', background: 'rgba(255,255,255,.96)', borderRadius: 14, padding: '8px 11px', color: NAVY, boxShadow: '0 3px 10px rgba(0,0,0,.2)', transformOrigin: '80% 100%'}}>
     <div style={{fontFamily: P, fontWeight: 700, fontSize: 10, color: '#7a8394'}}>Mark T 🇬🇧 · 심사관{fast ? ' (아주 빠르게)' : ''}</div>
     <div style={{fontFamily: "'Playfair Display', Georgia, serif", fontStyle: 'italic', fontWeight: 700, fontSize: 15, marginTop: 1}}>{en}</div>
@@ -82,14 +85,14 @@ const Answer: React.FC<{at: number; en: string; ko: string; pr: string; top?: nu
     <div style={{display: 'inline-block', marginTop: 3, background: 'rgba(246,240,186,.96)', color: NAVY, fontFamily: P, fontWeight: 800, fontSize: 12, padding: '3px 9px', borderRadius: 999}}>{pr}</div>
   </Pop>
 );
-const Tip: React.FC<{at: number; children: React.ReactNode}> = ({at, children}) => (
-  <Pop at={at} from={0.7} style={{left: 23, right: 23, top: 110, background: 'rgba(174,204,230,.96)', color: NAVY, fontFamily: P, fontWeight: 800, fontSize: 11.5, padding: '7px 8px', borderRadius: 10}}>{children}</Pop>
+const Tip: React.FC<{at: number; top?: number; children: React.ReactNode}> = ({at, top = 110, children}) => (
+  <Pop at={at} from={0.7} style={{left: 23, right: 23, top, background: 'rgba(174,204,230,.96)', color: NAVY, fontFamily: P, fontWeight: 800, fontSize: 11.5, padding: '7px 8px', borderRadius: 10}}>{children}</Pop>
 );
 const Cap: React.FC<{at: number; bottom?: number; children: React.ReactNode}> = ({at, bottom = 120, children}) => (
   <Pop at={at} from={0.9} style={{left: 23, right: 23, bottom, color: '#fff', fontFamily: P, fontWeight: 800, fontSize: 15, lineHeight: 1.35, textShadow: SH}}>{children}</Pop>
 );
 const Fx: React.FC<{at: number; x: number; y: number; size?: number; children: React.ReactNode; until?: number; style?: React.CSSProperties}> = ({at, x, y, size = 22, children, until, style}) => {
-  const f = useCurrentFrame();
+  const f = useF();
   if (until !== undefined && f >= until) return null;
   return <Pop at={at} style={{left: x, top: y, fontSize: size, zIndex: 7, ...style}}>{children}</Pop>;
 };
@@ -132,7 +135,7 @@ const S1: React.FC = () => (
   </AbsoluteFill>
 );
 const JoyPop: React.FC<{at: number}> = ({at}) => {
-  const f = useCurrentFrame();
+  const f = useF();
   if (f < at) return null;
   const s = sp(f, at, 220, 9);
   return <div style={{position: 'absolute', left: 0, top: 0, width: 270, height: 480, transform: `scale(${0.3 + 0.7 * s})`, transformOrigin: '135px 268px'}}><Joy x={85} y={118} s={1.2} bob /></div>;
@@ -155,11 +158,11 @@ const S3: React.FC = () => (
     <Pop at={4} style={{left: 0, right: 0, top: 106, fontFamily: G, fontSize: 21, color: BUTTER, textShadow: PIX}}>치트키 2개 획득!</Pop>
     <Item at={14} top={138} tag="🔁 다시 듣기" en="Sorry, could you say that again?" ko="다시 한 번 말해 주실래요?" pr="쏘리, 쿠쥬 세이 댓 어겐?" />
     <Item at={44} top={226} tag="⏸ 시간 멈춤" en="Just a moment, please." ko="잠시만요." pr="저스트 어 모먼트, 플리즈." />
-    <Cap at={80}>못 알아들어도 괜찮아요. <span style={{color: BUTTER}}>이 두 개</span>면 돼요</Cap>
+    <Cap at={80}><span style={{color: BUTTER}}>이 두 개</span>면 돼요!</Cap>
   </AbsoluteFill>
 );
 const S4: React.FC = () => {
-  const f = useCurrentFrame();
+  const f = useF();
   const nodes = [['🛂', 'STAGE 1 입국심사', '질문 3개 · 보스 1'], ['☕', 'STAGE 2 카페', ''], ['🍝', 'STAGE 3 식당', ''], ['🏆', '최종 스테이지', '']];
   const cur = f < 20 ? 3 : f < 30 ? 2 : f < 40 ? 1 : 0; // cursor moves up to stage 1
   const picked = f >= 52;
@@ -207,7 +210,7 @@ const S6: React.FC = () => (
   </AbsoluteFill>
 );
 const S7: React.FC = () => {
-  const f = useCurrentFrame();
+  const f = useF();
   const shaking = f >= 18 && f < 48;
   const sx = shaking ? Math.sin(f * 3.1) * 4 : 0, sy = shaking ? Math.cos(f * 2.7) * 3 : 0;
   const bossHp = interpolate(f, [130, 155], [100, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
@@ -230,7 +233,7 @@ const S7: React.FC = () => {
         <div style={{fontFamily: P, fontWeight: 800, fontSize: 10.5, color: '#5d7fa3'}}>쏘리, 쿠쥬 세이 댓 어겐?</div>
       </Drop>}
       <Answer at={130} en="At a hotel." ko="호텔이요." pr="앳 어 호텔" />
-      <Tip at={160}>💡 호텔 이름이 어려우면 예약 화면을 보여줘도 OK</Tip>
+      <Tip at={160} top={126}>💡 호텔 이름이 어려우면 예약 화면을 보여줘도 OK</Tip>
     </AbsoluteFill>
   );
 };
@@ -267,7 +270,7 @@ const S9: React.FC = () => {
   );
 };
 const Row: React.FC<{at: number; first: boolean; e: string; k: string; p: string}> = ({at, first, e, k, p}) => {
-  const f = useCurrentFrame();
+  const f = useF();
   return (
     <div style={{borderTop: first ? 'none' : '1px dashed #e3e0d2', padding: '4px 0', opacity: f < at ? 0 : Math.min(1, (f - at) / 4), transform: `translateX(${f < at ? 20 : interpolate(f - at, [0, 6], [20, 0], {extrapolateRight: 'clamp'})}px)`}}>
       <div style={{fontFamily: P, fontWeight: 900, fontSize: 12, whiteSpace: 'nowrap'}}>{e}</div>
@@ -276,7 +279,7 @@ const Row: React.FC<{at: number; first: boolean; e: string; k: string; p: string
   );
 };
 const S10: React.FC = () => {
-  const f = useCurrentFrame();
+  const f = useF();
   const tapped = f >= 70;
   const hand = interpolate(f, [50, 68], [60, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   return (
@@ -305,7 +308,7 @@ export const SCENES: [number, number, React.FC][] = [
 const HP: [number, number][] = [[0, 30], [180, 40], [470, 40], [480, 55], [565, 55], [575, 75], [680, 75], [686, 35], [775, 35], [795, 60], [860, 60], [880, 100]];
 
 const Hud: React.FC = () => {
-  const f = useCurrentFrame();
+  const f = useF();
   if (f < 75 || (f >= 300 && f < 375) || f >= 960) return null;
   const hp = interpolate(f, HP.map((x) => x[0]), HP.map((x) => x[1]), {extrapolateRight: 'clamp'});
   const low = f >= 686 && f < 775;
@@ -328,7 +331,7 @@ const Hud: React.FC = () => {
   );
 };
 const Progress: React.FC = () => {
-  const f = useCurrentFrame();
+  const f = useF();
   if (f >= 1095) return null;
   const p = (f / 1095) * 100;
   return (<>
@@ -339,10 +342,11 @@ const Progress: React.FC = () => {
 
 const Game: React.FC = () => {
   useFonts();
+  const f = useF();
   return (
     <AbsoluteFill style={{background: '#000'}}>
       <div style={{position: 'absolute', left: 0, top: 0, width: 270, height: 480, transform: 'scale(4)', transformOrigin: '0 0', overflow: 'hidden'}}>
-        {SCENES.map(([a, b, C], i) => <Sequence key={i} from={a} durationInFrames={b - a} layout="none"><AbsoluteFill><C /></AbsoluteFill></Sequence>)}
+        {SCENES.map(([a, b, C], i) => f >= a && f < b ? <FrameCtx.Provider key={i} value={f - a}><AbsoluteFill><C /></AbsoluteFill></FrameCtx.Provider> : null)}
         <Hud />
         <Progress />
       </div>
@@ -350,12 +354,18 @@ const Game: React.FC = () => {
   );
 };
 
-// Holds (Joy, 22 Dec: 'too fast to read'): play the game, hold still on chosen frames, play on. Output frame -> source frame.
+// Holds (Joy, 22 Dec: 'too fast to read'): play the game, hold still on chosen frames, play on. Output frame -> game frame.
+const srcFrame = (out: number) => {
+  let o = 0, src = 0;
+  for (const [at, len] of HOLDS) {
+    if (out < o + (at - src)) return src + (out - o);
+    o += at - src; src = at;
+    if (out < o + len) return at;
+    o += len;
+  }
+  return src + (out - o);
+};
 export const TravelGame: React.FC = () => {
-  const parts: React.ReactNode[] = []; let out = 0, src = 0;
-  [...HOLDS, [SRC_FRAMES, 0] as [number, number]].forEach(([at, len], i) => {
-    if (at > src) { parts.push(<Sequence key={'p' + i} from={out} durationInFrames={at - src} layout="none"><Sequence from={-src} layout="none"><Game /></Sequence></Sequence>); out += at - src; src = at; }
-    if (len > 0) { parts.push(<Sequence key={'h' + i} from={out} durationInFrames={len} layout="none"><Freeze frame={at}><Game /></Freeze></Sequence>); out += len; }
-  });
-  return <AbsoluteFill style={{background: '#000'}}>{parts}</AbsoluteFill>;
+  const out = useCurrentFrame();
+  return <FrameCtx.Provider value={srcFrame(out)}><Game /></FrameCtx.Provider>;
 };
