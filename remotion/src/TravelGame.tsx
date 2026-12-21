@@ -13,6 +13,8 @@ export const TG_FRAMES = SRC_FRAMES + HOLDS.reduce((a, h) => a + h[1], 0);
 const BUTTER = '#F6F0BA', SKY = '#AECCE6', NAVY = '#22304a', CREAM = '#fbf8ee';
 const G = "'Galmuri11', 'Pretendard', sans-serif";
 const P = "'Pretendard', sans-serif";
+const PRO = "'Gowun Dodum', 'Pretendard', sans-serif";   // Korean pronunciation (Joy, 22 Dec: its own rounded font, easier to read)
+const PROC = '#2c6aa6';
 const SH = '0 3px 10px rgba(0,0,0,.5)';
 const PIX = `2px 2px 0 ${NAVY}, 0 4px 10px rgba(0,0,0,.35)`;
 
@@ -21,7 +23,7 @@ const useFonts = () => {
   useEffect(() => {
     const list: [string, string, string][] = [
       ['Galmuri11', 'Galmuri11-Bold.woff2', '700'], ['Pretendard', 'Pretendard-Bold.woff2', '700'],
-      ['Pretendard', 'Pretendard-ExtraBold.woff2', '800'], ['Pretendard', 'Pretendard-Black.woff2', '900']];
+      ['Pretendard', 'Pretendard-ExtraBold.woff2', '800'], ['Pretendard', 'Pretendard-Black.woff2', '900'], ['Gowun Dodum', 'GowunDodum-Regular.ttf', '400']];
     Promise.all(list.map(([n, f, w]) => new FontFace(n, `url(${staticFile('fonts/' + f)})`, {weight: w}).load()))
       .then((fs) => { fs.forEach((x) => document.fonts.add(x)); continueRender(h); }).catch(() => continueRender(h));
   }, [h]);
@@ -73,7 +75,7 @@ const Bubble: React.FC<{at: number; who: string; en: string; ko: string; pr?: st
   <Pop at={at} from={0.6} style={{left: 23, right: 23, top, textAlign: 'left', background: 'rgba(255,255,255,.96)', borderRadius: 14, padding: '8px 11px', color: NAVY, boxShadow: '0 3px 10px rgba(0,0,0,.2)', transformOrigin: '80% 100%'}}>
     <div style={{fontFamily: P, fontWeight: 700, fontSize: 10, color: '#7a8394'}}>Mark T 🇬🇧 · 심사관{fast ? ' (아주 빠르게)' : ''}</div>
     <div style={{fontFamily: "'Playfair Display', Georgia, serif", fontStyle: 'italic', fontWeight: 700, fontSize: 15, marginTop: 1}}>{en}</div>
-    {pr && <div style={{fontFamily: P, fontWeight: 800, fontSize: 11.5, color: '#5d7fa3', marginTop: 1}}>{pr}</div>}
+    {pr && <div style={{fontFamily: PRO, fontSize: 12.5, color: PROC, marginTop: 1}}>{pr}</div>}
     <div style={{fontFamily: P, fontWeight: 700, fontSize: 12}}>{ko}</div>
     <div style={{position: 'absolute', right: 58, bottom: -9, borderLeft: '9px solid transparent', borderRight: '9px solid transparent', borderTop: '9px solid rgba(255,255,255,.96)'}} />
   </Pop>
@@ -82,7 +84,7 @@ const Answer: React.FC<{at: number; en: string; ko: string; pr: string; top?: nu
   <Pop at={at} style={{left: 23, right: 23, top}}>
     <div style={{fontFamily: P, fontWeight: 900, fontSize: 22, lineHeight: 1.15, color: SKY, textShadow: SH}}>{en}</div>
     <div style={{fontFamily: P, fontWeight: 800, fontSize: 14, color: '#fff', marginTop: 2, textShadow: SH}}>{ko}</div>
-    <div style={{display: 'inline-block', marginTop: 3, background: 'rgba(246,240,186,.96)', color: NAVY, fontFamily: P, fontWeight: 800, fontSize: 12, padding: '3px 9px', borderRadius: 999}}>{pr}</div>
+    <div style={{display: 'inline-block', marginTop: 3, background: 'rgba(246,240,186,.96)', color: NAVY, fontFamily: PRO, fontSize: 13, padding: '3px 10px', borderRadius: 999}}>{pr}</div>
   </Pop>
 );
 const Tip: React.FC<{at: number; top?: number; children: React.ReactNode}> = ({at, top = 110, children}) => (
@@ -101,7 +103,7 @@ const Item: React.FC<{at: number; top: number; tag: string; en: string; ko: stri
     <span style={{fontFamily: G, fontSize: 10, color: '#8a6d00', background: BUTTER, padding: '2px 7px', borderRadius: 6}}>{tag}</span>
     <div style={{fontFamily: P, fontWeight: 900, fontSize: 13, marginTop: 4, whiteSpace: 'nowrap'}}>{en}</div>
     <div style={{fontFamily: P, fontWeight: 700, fontSize: 11, marginTop: 2}}>{ko}</div>
-    <div style={{fontFamily: P, fontWeight: 800, fontSize: 11, color: '#5d7fa3'}}>{pr}</div>
+    <div style={{fontFamily: PRO, fontSize: 12, color: PROC, marginTop: 1}}>{pr}</div>
   </Drop>
 );
 const LvUp: React.FC<{at: number; x: number; y: number; children: React.ReactNode}> = ({at, x, y, children}) => (
@@ -230,7 +232,7 @@ const S7: React.FC = () => {
       {f < 130 && <Drop at={72} style={{left: 30, right: 30, top: 300, background: '#fff', borderRadius: 14, padding: '6px 8px', color: NAVY, textAlign: 'center', boxShadow: '0 4px 12px rgba(0,0,0,.25)'}}>
         <span style={{fontFamily: G, fontSize: 10, color: '#8a6d00', background: BUTTER, padding: '2px 7px', borderRadius: 6}}>🔁 치트키 사용!</span>
         <div style={{fontFamily: P, fontWeight: 900, fontSize: 12.5, marginTop: 3}}>Sorry, could you say that again?</div>
-        <div style={{fontFamily: P, fontWeight: 800, fontSize: 10.5, color: '#5d7fa3'}}>쏘리, 쿠쥬 세이 댓 어겐?</div>
+        <div style={{fontFamily: PRO, fontSize: 11.5, color: PROC}}>쏘리, 쿠쥬 세이 댓 어겐?</div>
       </Drop>}
       <Answer at={130} en="At a hotel." ko="호텔이요." pr="앳 어 호텔" />
       <Tip at={160} top={126}>💡 호텔 이름이 어려우면 예약 화면을 보여줘도 OK</Tip>
@@ -272,9 +274,9 @@ const S9: React.FC = () => {
 const Row: React.FC<{at: number; first: boolean; e: string; k: string; p: string}> = ({at, first, e, k, p}) => {
   const f = useF();
   return (
-    <div style={{borderTop: first ? 'none' : '1px dashed #e3e0d2', padding: '4px 0', opacity: f < at ? 0 : Math.min(1, (f - at) / 4), transform: `translateX(${f < at ? 20 : interpolate(f - at, [0, 6], [20, 0], {extrapolateRight: 'clamp'})}px)`}}>
+    <div style={{borderTop: first ? 'none' : '1px dashed #e3e0d2', padding: '3px 0', opacity: f < at ? 0 : Math.min(1, (f - at) / 4), transform: `translateX(${f < at ? 20 : interpolate(f - at, [0, 6], [20, 0], {extrapolateRight: 'clamp'})}px)`}}>
       <div style={{fontFamily: P, fontWeight: 900, fontSize: 12, whiteSpace: 'nowrap'}}>{e}</div>
-      <div style={{fontFamily: P, fontWeight: 700, fontSize: 10, whiteSpace: 'nowrap'}}>{k} · <span style={{color: '#5d7fa3', fontWeight: 800}}>{p}</span></div>
+      <div style={{fontFamily: P, fontWeight: 700, fontSize: 10, whiteSpace: 'nowrap'}}>{k} · <span style={{fontFamily: PRO, fontWeight: 400, fontSize: 11, color: PROC}}>{p}</span></div>
     </div>
   );
 };
