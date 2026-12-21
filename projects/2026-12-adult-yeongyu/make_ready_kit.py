@@ -49,7 +49,7 @@ def room(icon, name, who, lines):
                 f'<div style="font-size:23px;color:{SUB};font-weight:700">{who}</div></div></div>'
                 + "".join(f'<div style="font-size:28px;line-height:1.5;margin-top:12px">{x}</div>' for x in lines), pad="30px 34px")
 PAGES[3] = HEAD.format(t="Ready03") + title("카톡방은 딱 두 개", "Two KakaoTalk rooms") + room(
-    "🙌", "응원방 · Cub Class", "같은 반 다 같이 · 서로 으쌰으쌰",
+    "📢", "공지방 · Cub Class", "같은 반 다 같이 · 개강하면 수업도 여기서",
     ["12/21부터 <b>예습 카드</b>가 올라와요", "1/4부터 <b>아침 7시 등원 음성</b>과 수업 영상", "보고 나면 <b>이모티콘 꾹!</b> ‘오늘도 했어요’ <span class='e'>👍</span>"]) + room(
     "🏠", "숙제방 · 나만의 방", "나 + Joy쌤 + Mark쌤, 딱 셋",
     ["<b>숙제 보내는 곳</b> (다른 사람은 안 들어요)", "평일엔 조이쌤 체크 <span class='e'>✅</span> + 도장", "금요일 발표는 <b>마크쌤 음성 피드백</b> <span class='e'>🎧</span>"]) + FOOT.format(lab=LAB[3])
