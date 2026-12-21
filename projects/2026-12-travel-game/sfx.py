@@ -78,7 +78,7 @@ CUES = [
     (715, 'whoosh'), (722, 'item'), (745, 'pop'), (775, 'coin'), (778, 'hit'), (790, 'hit'), (800, 'up'), (805, 'pop'),  # cheat used, answer, boss hp to 0
     (844, 'stamp'), (854, 'pop'), (874, 'lvup'), (892, 'pop'),                                       # S8 clear
     (962, 'pop'), *[(972 + i * 6, 'cursor') for i in range(5)], (1010, 'select'),                                     # S9 result rows
-    (1097, 'pop'), (1109, 'pop'), (1117, 'pop'), (1125, 'pop'), (1163, 'tap'), (1165, 'select'), (1131, 'pop'),        # S10 end card, follow tap
+    (1097, 'pop'), (1109, 'pop'), (1117, 'pop'), (1125, 'pop'), (1163, 'tap'), (1165, 'select'),        # S10 end card, follow tap (Kakao button removed, Joy 22 Dec)
 ]
 for fr, name in CUES:
     s = S[name]; i = int(REMAP(fr) / FPS * SR)

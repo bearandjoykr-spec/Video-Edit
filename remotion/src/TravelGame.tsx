@@ -284,19 +284,16 @@ const S10: React.FC = () => {
   const hand = interpolate(f, [50, 68], [60, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   return (
     <AbsoluteFill style={{background: CREAM}}>
-      <Pop at={2} style={{left: 0, right: 0, top: 78}}><Img src={staticFile('travel/bearjoy-pixel-mark.svg')} style={{width: 66, imageRendering: 'pixelated'}} /><div style={{fontFamily: G, fontSize: 14, color: NAVY, marginTop: 4, textShadow: `1.5px 1.5px 0 ${BUTTER}`}}>The Bear &amp; Joy Co.</div></Pop>
-      <Pop at={8} style={{left: 0, right: 0, top: 172, fontFamily: G, fontSize: 13, color: NAVY}}>STAGE 1 CLEAR ✅</Pop>
-      <Pop at={14} style={{left: 0, right: 0, top: 198, fontFamily: G, fontSize: 19, color: NAVY, lineHeight: 1.25}}>
+      <Pop at={2} style={{left: 0, right: 0, top: 100}}><Img src={staticFile('travel/bearjoy-pixel-mark.svg')} style={{width: 66, imageRendering: 'pixelated'}} /><div style={{fontFamily: G, fontSize: 14, color: NAVY, marginTop: 4, textShadow: `1.5px 1.5px 0 ${BUTTER}`}}>The Bear &amp; Joy Co.</div></Pop>
+      <Pop at={8} style={{left: 0, right: 0, top: 194, fontFamily: G, fontSize: 13, color: NAVY}}>STAGE 1 CLEAR ✅</Pop>
+      <Pop at={14} style={{left: 0, right: 0, top: 220, fontFamily: G, fontSize: 19, color: NAVY, lineHeight: 1.25}}>
         팔로우하고<br /><span style={{background: BUTTER, padding: '0 6px', borderRadius: 8}}>STAGE 2</span> 같이 봐요!
       </Pop>
-      <Pop at={22} style={{left: 0, right: 0, top: 256, fontFamily: G, fontSize: 14, color: '#5d7fa3'}}>NEXT STAGE ▶ ☕ 카페</Pop>
-      <Pop at={30} style={{left: 0, right: 0, top: 276}}>
+      <Pop at={22} style={{left: 0, right: 0, top: 278, fontFamily: G, fontSize: 14, color: '#5d7fa3'}}>NEXT STAGE ▶ ☕ 카페</Pop>
+      <Pop at={30} style={{left: 0, right: 0, top: 308}}>
         <span style={{display: 'inline-block', background: tapped ? NAVY : '#fff', color: tapped ? '#fff' : NAVY, fontFamily: G, borderRadius: 999, padding: '8px 24px', fontSize: 15, boxShadow: '0 4px 12px rgba(0,0,0,.25)', transform: `scale(${f >= 68 && f < 74 ? 0.92 : 1})`}}>{tapped ? '팔로잉 ✓' : '＋ 팔로우'}</span>
       </Pop>
-      {f >= 50 && f < 90 ? <div style={{position: 'absolute', left: 160 + hand, top: 296 + hand, fontSize: 26, zIndex: 9}}>👆</div> : null}
-      <Pop at={36} style={{left: 0, right: 0, top: 320}}>
-        <span style={{display: 'inline-block', background: '#FEE500', color: '#3c1e1e', fontFamily: P, fontWeight: 800, borderRadius: 10, padding: '7px 16px', fontSize: 12}}>💬 카카오톡 채널에서 자료 받기</span>
-      </Pop>
+      {f >= 50 && f < 90 ? <div style={{position: 'absolute', left: 160 + hand, top: 328 + hand, fontSize: 26, zIndex: 9}}>👆</div> : null}
     </AbsoluteFill>
   );
 };
