@@ -2,8 +2,10 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<title>여행 영어 게임 EP1 · 입국심사 — 스토리보드 v3</title>
+<title>여행 영어 게임 EP1 · 입국심사 — 스토리보드 v4</title>
 <style>
+@font-face{font-family:G;font-weight:700;src:url(../../remotion/public/fonts/Galmuri11-Bold.woff2)}
+@font-face{font-family:G;font-weight:400;src:url(../../remotion/public/fonts/Galmuri11.woff2)}
 @font-face{font-family:P;font-weight:700;src:url(../../remotion/public/fonts/Pretendard-Bold.woff2)}
 @font-face{font-family:P;font-weight:800;src:url(../../remotion/public/fonts/Pretendard-ExtraBold.woff2)}
 @font-face{font-family:P;font-weight:900;src:url(../../remotion/public/fonts/Pretendard-Black.woff2)}
@@ -109,19 +111,28 @@ section.box ol,section.box ul{margin:0;padding-left:20px;line-height:1.7;font-si
 .node .lk{margin-left:auto}
 .node.on{background:var(--butter);border-color:#fff;color:var(--navy);box-shadow:0 0 0 4px rgba(246,240,186,.35)}
 .node small{display:block;font-size:10px;font-weight:700;opacity:.8}
+.joy img.m{left:2px;top:24px;width:96px;height:126px;image-rendering:pixelated;filter:drop-shadow(0 3px 0 rgba(0,0,0,.25))}
+.off img.m{left:12px;top:2px;width:96px;height:126px;image-rendering:pixelated}
+.pop,.ui,.hud .lb,.lvup,.boss b,.node,.gfont{font-family:G,P,sans-serif !important;font-weight:700 !important}
+.pop .s{font-family:G,P,sans-serif}
+.cast img{width:auto !important;height:48px !important;image-rendering:pixelated}
+img.px{image-rendering:pixelated;width:auto !important}
+.sfx{display:inline-block;background:#fff3c4;color:#6b5a33;font-family:G,P,sans-serif;font-size:11px;padding:1px 6px;border-radius:5px;margin:1px 2px}
 </style>
 </head>
 <body>
 <header>
-  <h1>🎮 여행 영어 게임 EP1 · STAGE 1 입국심사 — 스토리보드 v3</h1>
+  <h1>🎮 여행 영어 게임 EP1 · STAGE 1 입국심사 — 스토리보드 v4</h1>
   <div class="sub">“여행 영어는 시험이 아니라 게임이에요.” 겁먹지 말고 미션 깨듯이. 시리즈 1편 (다음: STAGE 2 카페 → STAGE 3 식당 → 총정리)</div>
   <div class="cast">
-    <div><img src="../../brand/assets/joy-avatar.png">Joy 아바타 · 플레이어 🎮</div>
-    <div><img src="../../brand/assets/mark-avatar.png">Mark T 🇬🇧 · 입국심사관 캐릭터</div>
+    <div><img src="joy-minimi.svg">Joy 도트 아바타 · 플레이어 🎮</div>
+    <div><img src="mark-minimi.svg">Mark T 🇬🇧 도트 아바타 · 입국심사관</div>
   </div>
   <div class="meta">
     <span class="chip">⏱ 약 40초 · 9:16</span>
-    <span class="chip">🎞 애니메이션: 브랜드 사진 얼굴 + 그린 몸 (촬영 없음, 목소리만 녹음)</span>
+    <span class="chip">👾 사진 대신 직접 그린 도트 아바타 (미니미 느낌, 우리 캐릭터) · 촬영 없이 목소리만 녹음</span>
+    <span class="chip">🔊 아바타가 움직일 때마다 게임 효과음</span>
+    <span class="chip">🔤 큰 글씨·HUD는 도트 게임 폰트 Galmuri, 자막은 Pretendard</span>
     <span class="chip">🎨 Pretendard, 버터옐로/스카이블루, 박스 없는 팝</span>
     <span class="chip">🎵 라이선스 있는 무료 8비트 오락실 칩튠 (실제 게임 음악은 안 씀, 후보 중 귀로 골라주세요), 보스전 긴장 음악 → 클리어 팡파르</span>
     <span class="chip">🕹 게임 HUD: 자신감 게이지 · 아이템 칸 · 보스 체력바 · 스테이지 맵</span>
@@ -139,14 +150,14 @@ section.box ol,section.box ul{margin:0;padding-left:20px;line-height:1.7;font-si
     <div class="bar"><i style="width:3%"></i></div><span class="bear" style="left:2%">🐻</span>
     <div class="hud"><div class="hp"><span class="lb">❤️ 자신감</span><div class="g"><i style="width:30%"></i></div></div><div class="slots"><span class=""></span><span class=""></span></div></div>
     <div class="ui" style="top:76px;left:50%;transform:translateX(-50%)">PLAYER 1 READY ▶</div>
-    <div class="joy" style="left:85px;top:152px;--s:1.3"><img src="../../brand/assets/joy-avatar.png"><div class="bd"></div></div>
+    <div class="joy" style="left:85px;top:152px;--s:1.3"><img class="m" src="joy-minimi.svg"></div>
     <div class="fx" style="left:196px;top:236px;font-size:40px">🧳</div>
     <div class="fx" style="left:52px;top:120px;font-size:18px">✨</div>
-    <div class="pop sh" style="top:322px;font-size:29px"><span class="s">여행 영어는</span><span class="y">시험 아니고</span><br><span class="b">게임이에요 🎮</span></div>
+    <div class="pop sh" style="top:318px;font-size:27px"><span class="s">입국심사,</span><span class="y">이 치트키 5개면</span><br><span class="b">통과 🎮</span></div>
   </div>
   <div class="notes">
-    <div><span class="l">연출</span> 조이 아바타가 캐리어 옆에 ‘뿅’ 등장, 살짝 통통 튐</div>
-    <div><span class="l">대사 (Joy)</span> “여행 영어, 시험 아니고 게임이에요.”</div>
+    <div><span class="l">연출</span> 조이 아바타가 캐리어 옆에 ‘뿅’ 등장, 제자리 통통 <span class="sfx">뿅</span> <span class="sfx">삑삑</span></div>
+    <div><span class="l">대사 (Joy)</span> “입국심사, 이 치트키 5개면 통과해요.” (표지 문구와 같게, 표지 확정 후 맞춤)</div>
     <div><span class="l">효과</span> 8비트 “PLAYER 1” 시작음 + 큰 펀치인</div>
   </div>
 </div>
@@ -158,13 +169,13 @@ section.box ol,section.box ul{margin:0;padding-left:20px;line-height:1.7;font-si
     <div class="bar"><i style="width:10%"></i></div><span class="bear" style="left:9%">🐻</span>
     <div class="hud"><div class="hp"><span class="lb">❤️ 자신감</span><div class="g"><i style="width:40%"></i></div></div><div class="slots"><span class=""></span><span class=""></span></div></div>
     <div class="pop sh" style="top:66px;font-size:26px"><span class="s">NEW MISSION ✈️</span><span class="y">영어로 여행</span><br><span class="b">살아남기</span></div>
-    <div class="joy" style="left:100px;top:232px;--s:1.1"><img src="../../brand/assets/joy-avatar.png"><div class="bd"></div></div>
+    <div class="joy" style="left:100px;top:232px;--s:1.1"><img class="m" src="joy-minimi.svg"></div>
     <div class="fx" style="left:34px;top:300px;font-size:46px">🧳</div>
     <div class="fx" style="left:82px;top:296px;font-size:16px;color:#fff;font-weight:900">탁!</div>
     <div class="cap sh" style="bottom:30px">이번 여행, 영어로 <span class="y">내가</span> 다 한다!</div>
   </div>
   <div class="notes">
-    <div><span class="l">연출</span> 조이 아바타가 캐리어를 탁 닫고 주먹 불끈, 미션 카드가 위에서 쾅</div>
+    <div><span class="l">연출</span> 조이 아바타가 캐리어를 탁 닫고 주먹 불끈, 미션 카드가 위에서 쾅 <span class="sfx">탁</span> <span class="sfx">쿵!</span></div>
     <div><span class="l">대사 (Joy)</span> “이번 여행, 영어로 내가 다 한다!”</div>
     <div><span class="l">효과</span> 캐리어 닫는 소리 → 보잉 + 미션 팝</div>
   </div>
@@ -185,12 +196,12 @@ section.box ol,section.box ul{margin:0;padding-left:20px;line-height:1.7;font-si
       <div class="e">Just a moment, please.</div>
       <div class="k">잠시만요.</div>
       <div class="p">저스트 어 모먼트, 플리즈.</div></div>
-    <div class="joy" style="left:85px;top:300px;--s:.95"><img src="../../brand/assets/joy-avatar.png"><div class="bd"></div></div>
+    <div class="joy" style="left:85px;top:300px;--s:.95"><img class="m" src="joy-minimi.svg"></div>
     <div class="fx" style="left:52px;top:300px;font-size:18px">✨</div>
     <div class="fx" style="left:196px;top:320px;font-size:18px">✨</div>
   </div>
   <div class="notes">
-    <div><span class="l">연출</span> 카드 두 장이 하늘에서 떨어져 조이 아바타 위로 착 붙음</div>
+    <div><span class="l">연출</span> 카드 두 장이 하늘에서 떨어져 조이 아바타 위로 착 붙음 <span class="sfx">슈웅</span> <span class="sfx">띠리링</span> ×2</div>
     <div><span class="l">대사 (Joy)</span> “못 알아들어도 괜찮아요. 이 두 개면 돼요.”</div>
     <div><span class="l">효과</span> 아이템 획득 “띠리링” ×2, 카드가 오른쪽 위 아이템 칸으로 쏙</div>
   </div>
@@ -208,12 +219,12 @@ section.box ol,section.box ul{margin:0;padding-left:20px;line-height:1.7;font-si
       <div class="node"><span class="ic">🍝</span><div>STAGE 3 식당</div><span class="lk">🔒</span></div>
       <div class="node"><span class="ic">🏆</span><div>최종 스테이지</div><span class="lk">🔒</span></div>
     </div>
-    <img src="../../brand/assets/joy-avatar.png" style="position:absolute;left:4px;top:92px;width:40px;z-index:3">
+    <img class="px" src="joy-minimi.svg" style="position:absolute;left:2px;top:86px;height:50px;z-index:3">
     <div class="pop" style="top:400px;font-size:12px;color:#c9d2de;font-weight:700">
-      <img src="../../brand/assets/joy-avatar.png" style="width:34px;vertical-align:middle"> VS <img src="../../brand/assets/mark-avatar.png" style="width:34px;vertical-align:middle"> Mark T 🇬🇧</div>
+      <img class="px" src="joy-minimi.svg" style="height:44px;vertical-align:middle"> VS <img class="px" src="mark-minimi.svg" style="height:44px;vertical-align:middle"> Mark T 🇬🇧</div>
   </div>
   <div class="notes">
-    <div><span class="l">연출</span> 게임 맵 화면. 조이 얼굴 커서가 STAGE 1로 이동해 선택, 나머지는 잠김 🔒</div>
+    <div><span class="l">연출</span> 게임 맵 화면. 조이 아바타 커서가 STAGE 1로 이동해 선택, 나머지는 잠김 🔒 <span class="sfx">띡 띡</span> <span class="sfx">띠링!</span></div>
     <div><span class="l">효과</span> 음악이 스테이지 선택 BGM으로 바뀜 → 커서 띡띡 → 선택 “띠링!”</div>
     <div><span class="l">메모</span> 매 편마다 같은 맵 = 시리즈 진행이 한눈에 보임</div>
   </div>
@@ -226,15 +237,15 @@ section.box ol,section.box ul{margin:0;padding-left:20px;line-height:1.7;font-si
     <div class="bar"><i style="width:42%"></i></div><span class="bear" style="left:40%">🐻</span>
     <div class="hud"><div class="hp"><span class="lb">❤️ 자신감</span><div class="g"><i style="width:55%"></i></div></div><div class="slots"><span class="">🔁</span><span class="">⏸</span></div></div>
     <div class="q"><div class="who">Mark T 🇬🇧 · 심사관</div><div class="t">What's the purpose of your visit?</div>방문 목적이 뭐예요?</div>
-    <div class="off" style="right:10px;top:150px"><div class="cap"></div><img src="../../brand/assets/mark-avatar.png"><div class="bd"></div></div>
+    <div class="off" style="right:10px;top:150px"><img class="m" src="mark-minimi.svg"></div>
     <div class="desk" style="left:128px;right:0;top:250px"><span>IMMIGRATION 🛂</span></div>
-    <div class="joy" style="left:14px;top:168px;--s:.9"><img src="../../brand/assets/joy-avatar.png"><div class="bd"></div></div>
+    <div class="joy" style="left:14px;top:168px;--s:.9"><img class="m" src="joy-minimi.svg"></div>
     <div class="fx" style="left:88px;top:154px;font-size:22px">⏳</div>
     <div class="ans sh"><div class="e">I'm here on holiday.</div><div class="k">휴가 왔어요.</div><div class="p">아임 히어 온 홀리데이</div></div>
     <div class="tip">💡 “Holiday.” 한 단어만 말해도 통과!</div>
   </div>
   <div class="notes">
-    <div><span class="l">연출</span> 조이 아바타가 얼음처럼 멈춤 (머리 위 ⏳ 로딩) → 답이 뜨고 따라 말함</div>
+    <div><span class="l">연출</span> 조이 아바타가 얼음처럼 멈춤 (머리 위 ⏳ 로딩) → 답이 뜨고 따라 말함 <span class="sfx">삐빅</span> <span class="sfx">띵</span></div>
     <div><span class="l">효과</span> 로딩 뱅글 → 정답 팝 → 코인 “띵” + 게이지 상승</div>
     <div><span class="l">메모</span> 출장이면 “Business.”</div>
   </div>
@@ -247,16 +258,16 @@ section.box ol,section.box ul{margin:0;padding-left:20px;line-height:1.7;font-si
     <div class="bar"><i style="width:52%"></i></div><span class="bear" style="left:50%">🐻</span>
     <div class="hud"><div class="hp"><span class="lb">❤️ 자신감</span><div class="g"><i style="width:75%"></i></div></div><div class="slots"><span class="">🔁</span><span class="">⏸</span></div></div>
     <div class="q"><div class="who">Mark T 🇬🇧 · 심사관</div><div class="t">How long are you staying?</div>얼마나 머물러요?</div>
-    <div class="off" style="right:10px;top:150px"><div class="cap"></div><img src="../../brand/assets/mark-avatar.png"><div class="bd"></div></div>
+    <div class="off" style="right:10px;top:150px"><img class="m" src="mark-minimi.svg"></div>
     <div class="desk" style="left:128px;right:0;top:250px"><span>IMMIGRATION 🛂</span></div>
-    <div class="joy" style="left:14px;top:168px;--s:.9"><img src="../../brand/assets/joy-avatar.png"><div class="bd"></div></div>
+    <div class="joy" style="left:14px;top:168px;--s:.9"><img class="m" src="joy-minimi.svg"></div>
     <div class="fx" style="left:90px;top:156px;font-size:22px">☝️</div>
     <div class="lvup" style="left:16px;top:296px">LV UP! 자신감 +1</div>
     <div class="ans sh"><div class="e">For one week.</div><div class="k">일주일이요.</div><div class="p">포 원 위크</div></div>
     <div class="tip">💡 숫자만 바꾸면 끝: five days · two weeks</div>
   </div>
   <div class="notes">
-    <div><span class="l">연출</span> 이번엔 바로 대답, 손가락 하나 ☝️ 팝</div>
+    <div><span class="l">연출</span> 이번엔 바로 대답, 손가락 하나 ☝️ 팝 <span class="sfx">뾱</span> <span class="sfx">또로롱↑</span></div>
     <div><span class="l">효과</span> 레벨업 효과음 + LV UP 팝</div>
   </div>
 </div>
@@ -270,16 +281,16 @@ section.box ol,section.box ul{margin:0;padding-left:20px;line-height:1.7;font-si
     
     <div class="boss"><b>⚠️ BOSS</b><div class="g"><i></i></div></div>
     <div class="q"><div class="who">Mark T 🇬🇧 · 심사관 (아주 빠르게)</div><div class="t">Whereareyoustaying?</div>어디서 묵어요?</div>
-    <div class="off" style="right:10px;top:150px"><div class="cap"></div><img src="../../brand/assets/mark-avatar.png"><div class="bd"></div></div>
+    <div class="off" style="right:10px;top:150px"><img class="m" src="mark-minimi.svg"></div>
     <div class="desk" style="left:128px;right:0;top:250px"><span>IMMIGRATION 🛂</span></div>
-    <div class="joy" style="left:14px;top:168px;--s:.9"><img src="../../brand/assets/joy-avatar.png"><div class="bd"></div></div>
+    <div class="joy" style="left:14px;top:168px;--s:.9"><img class="m" src="joy-minimi.svg"></div>
     <div class="fx" style="left:84px;top:150px;font-size:15px;font-weight:900;color:var(--sky)" class="sh">💦 …네??</div>
     <div class="item" style="top:272px;left:40px;right:40px;text-align:center;padding:6px 8px"><span class="h">🔁 치트키 사용!</span><div class="e" style="font-size:12px">Sorry, could you say that again?</div></div>
     <div class="ans sh" style="top:338px"><div class="e">At a hotel.</div><div class="k">호텔이요.</div><div class="p">앳 어 호텔</div></div>
     <div class="tip">💡 호텔 이름이 어려우면 예약 화면을 보여줘도 OK</div>
   </div>
   <div class="notes">
-    <div><span class="l">연출</span> 빠른 질문에 화면 흔들림, 조이 아바타 💦 → 치트키 카드 사용 → 마크가 천천히 다시 → 대답</div>
+    <div><span class="l">연출</span> 빠른 질문에 화면 흔들림, 조이 아바타 💦 → 치트키 카드 사용 → 마크가 천천히 다시 → 대답 <span class="sfx">삐용삐용</span> <span class="sfx">뿌우↓</span> <span class="sfx">슈웅</span></div>
     <div><span class="l">음악</span> 보스 BGM (빠르고 긴장감)</div><div><span class="l">효과</span> 보스 등장 경고음, 게이지 뚝 떨어짐 → 아이템 사용음 → 보스 체력바 0 → 원래 음악 복귀 + 히트</div>
     <div><span class="l">메모</span> 영상의 핵심 메시지 장면</div>
   </div>
@@ -291,7 +302,7 @@ section.box ol,section.box ul{margin:0;padding-left:20px;line-height:1.7;font-si
   <div class="phone airport">
     <div class="bar"><i style="width:78%"></i></div><span class="bear" style="left:76%">🐻</span>
     <div class="hud"><div class="hp"><span class="lb">❤️ 자신감</span><div class="g"><i style="width:100%"></i></div></div><div class="slots"><span class="used">🔁</span><span class="">⏸</span></div></div>
-    <div class="joy" style="left:85px;top:86px;--s:1.05"><img src="../../brand/assets/joy-avatar.png"><div class="bd"></div></div>
+    <div class="joy" style="left:85px;top:86px;--s:1.05"><img class="m" src="joy-minimi.svg"></div>
     <div class="fx" style="left:40px;top:96px;font-size:26px">🙌</div>
     <div class="fx" style="left:192px;top:120px;font-size:30px;transform:rotate(-12deg)">🛂</div>
     <div class="fx" style="left:186px;top:160px;font-size:14px;font-weight:900;color:var(--butter)">쾅!</div>
@@ -300,7 +311,7 @@ section.box ol,section.box ul{margin:0;padding-left:20px;line-height:1.7;font-si
     <div class="cap sh" style="bottom:34px">틀려도 <span class="y">게임 오버</span> 없어요<span class="en">다시 물어보면 돼요</span></div>
   </div>
   <div class="notes">
-    <div><span class="l">연출</span> 여권 도장 쾅 → 조이 아바타 만세하며 점프</div>
+    <div><span class="l">연출</span> 여권 도장 쾅 → 조이 아바타 만세하며 점프 <span class="sfx">쾅!</span> <span class="sfx">뿅</span> <span class="sfx">빠밤!</span></div>
     <div><span class="l">대사 (Joy)</span> “틀려도 게임 오버 없어요. 다시 물어보면 돼요.”</div>
     <div><span class="l">효과</span> 도장 쾅 + 스테이지 클리어 팡파르 + EXP 코인 소리</div>
   </div>
@@ -320,7 +331,7 @@ section.box ol,section.box ul{margin:0;padding-left:20px;line-height:1.7;font-si
       <div class="row"><b>Sorry, could you say that again?</b>다시 말해 주실래요? · <span>쏘리, 쿠쥬 세이 댓 어겐?</span></div>
       <div class="row"><b>Just a moment, please.</b>잠시만요 · <span>저스트 어 모먼트, 플리즈</span></div>
     </div>
-    <div class="pop" style="top:395px;font-size:14px;color:var(--navy);font-weight:800">📸 캡처해 두세요<br>✈️ <span style="background:var(--butter);padding:0 5px;border-radius:5px">여행 가는 친구한테</span> 보내주세요 👆</div>
+    <div class="pop" style="top:395px;font-size:12px;color:var(--navy);font-weight:800">📸 캡처해 두세요<br>✈️ <span style="background:var(--butter);padding:0 5px;border-radius:5px">여행 가는 친구한테</span> 보내주세요 👆</div>
   </div>
   <div class="notes">
     <div><span class="l">메모</span> 4초 이상 멈춰서 캡처할 시간 주기. 같은 이미지를 1080×1350으로 따로 만들어 댓글/캐러셀용으로 제공</div>
@@ -333,7 +344,7 @@ section.box ol,section.box ul{margin:0;padding-left:20px;line-height:1.7;font-si
   <div class="phone" style="background:var(--cream)">
     <div class="pop" style="top:50px;font-size:13px;color:var(--navy)">[로고]</div>
     <div class="pop" style="top:90px;font-size:13px;color:var(--navy);font-weight:800">STAGE 1 CLEAR ✅</div>
-    <div class="pop" style="top:150px;font-size:28px;color:var(--navy)">팔로우하고<br><span style="background:var(--butter);padding:0 6px;border-radius:8px">STAGE 2</span> 같이 봐요!</div>
+    <div class="pop" style="top:150px;font-size:23px;color:var(--navy)">팔로우하고<br><span style="background:var(--butter);padding:0 6px;border-radius:8px">STAGE 2</span> 같이 봐요!</div>
     <div class="pop" style="top:250px;font-size:15px;color:#5d7fa3;font-weight:800">NEXT STAGE ▶ ☕ 카페</div>
     <div class="btn" style="top:305px">＋ 팔로우 👆</div>
     <div class="pop" style="top:380px;font-size:12px;color:var(--navy)">[카카오 버튼]</div>
@@ -356,9 +367,20 @@ section.box ol,section.box ul{margin:0;padding-left:20px;line-height:1.7;font-si
   </ol>
 </section>
 <section class="box">
+  <h2>🔊 움직임 = 게임 효과음</h2>
+  <ul>
+    <li>걷기 <span class="sfx">삑삑</span> · 점프/등장 <span class="sfx">뿅</span> · 메뉴 커서 <span class="sfx">띡</span> · 선택 <span class="sfx">띠링!</span></li>
+    <li>아이템 획득 <span class="sfx">띠리링</span> · 아이템 사용 <span class="sfx">슈웅</span> · 정답 <span class="sfx">띵 (코인)</span></li>
+    <li>게이지 상승 <span class="sfx">또로롱↑</span> · 게이지 하락 <span class="sfx">뿌우↓</span> · 보스 경고 <span class="sfx">삐용삐용</span></li>
+    <li>도장 <span class="sfx">쾅!</span> · 클리어 <span class="sfx">빠밤!</span> 팡파르 · 레벨업 <span class="sfx">LV UP</span></li>
+    <li>효과음은 이 맥에서 8비트 소리로 직접 합성 (게임 효과음 복사 없음). 음악은 라이선스 있는 칩튠 후보 중 선택</li>
+  </ul>
+</section>
+<section class="box">
   <h2>❓ 남은 확인</h2>
   <ul>
-        <li><b>표정</b>: 지금 사진은 둘 다 웃는 얼굴이라, 굳음·당황은 ⏳·💦 효과와 흔들림으로 표현해요. 놀란 표정 셀카가 있으면 더 재밌어요</li>
+        <li><b>표정</b>: 도트 아바타라 기본·굳음·당황(💦)·만세 표정을 따로 그려요</li>
+    <li><b>표지</b>: 시안 3개 중 하나 골라주세요 (covers.jpg)</li>
         <li><b>캡션</b>: “여행 가는 친구한테 보내주세요” 줄을 넣어 최종 단계에서 작성해요</li>
   </ul>
 </section>

@@ -292,7 +292,9 @@ Remade from Mark's paper-collage version (Joy found its fonts 촌스러워). `re
 
 ## Travel English game series (Joy, 21 Dec 2026)
 - "여행 영어 게임": one stage per reel (EP1 입국심사, then 카페, 식당, a final recap). Plan and storyboard: `projects/2026-12-travel-game/`.
-- Animated, not filmed: Joy is the player avatar (her brand photo as the head on a drawn body), Mark T 🇬🇧 is the officer (his brand photo with a drawn cap and uniform). Only voices are recorded.
+- Animated, not filmed: Joy and Mark T 🇬🇧 are original pixel "minimi"-style avatars drawn from their brand photos (`projects/2026-12-travel-game/minimi.py`; Joy long straight hair, Mark short hair with an officer cap). Never use Cyworld's or any other game's art. This series is the one exception to "always show Mark's photo". Only voices are recorded.
+- Every move makes a game sound (steps, jumps, cursor, items, coins, gauge up/down, boss alarm, stamp, fanfare). SFX are synthesised 8-bit sounds made on the Mac, never copied from games.
+- Big words, HUD and the cover use the pixel font Galmuri (OFL, `remotion/public/fonts/Galmuri11*.woff2`, licence `Galmuri-OFL.txt`); captions stay Pretendard. The cover title is game-style, not "여행 영어는 시험 아니고 게임이에요" (Joy found it weak).
 - No DAY number, no "출간까지 매일 업로드" line and no "DAY N+1" in these reels. The end card says "팔로우하고 STAGE 2 같이 봐요!" with "NEXT STAGE ▶ …".
 - Make it feel like a real game: a 자신감 gauge, item slots (cheat phrases), a boss HP bar, LV UP / EXP pops, a stage-select map, game-style SFX. Never copy GTA's type or screens.
 - Music: arcade-style 8-bit chiptune, from licensed free tracks (the Music source rule still applies; no real game soundtracks).
