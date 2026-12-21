@@ -1,9 +1,12 @@
 // 여행 영어 게임 EP1 · STAGE 1 입국심사 (Joy, 21 Dec 2026). Storyboard: projects/2026-12-travel-game/storyboard.html
 // Drawn on a 270×480 stage and scaled ×4 to 1080×1920. SFX cues live in projects/2026-12-travel-game/sfx.py (same frame numbers).
 import React, {useEffect, useState} from 'react';
-import {AbsoluteFill, Img, Sequence, continueRender, delayRender, interpolate, spring, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Freeze, Img, Sequence, continueRender, delayRender, interpolate, spring, staticFile, useCurrentFrame} from 'remotion';
+import holdsJson from './travel_holds.json';
 
-export const TG_FRAMES = 1230;
+const SRC_FRAMES = 1230;
+const HOLDS = holdsJson.holds as [number, number][];
+export const TG_FRAMES = SRC_FRAMES + HOLDS.reduce((a, h) => a + h[1], 0);
 const BUTTER = '#F6F0BA', SKY = '#AECCE6', NAVY = '#22304a', CREAM = '#fbf8ee';
 const G = "'Galmuri11', 'Pretendard', sans-serif";
 const P = "'Pretendard', sans-serif";
@@ -63,10 +66,11 @@ const Officer: React.FC<{enter: number}> = ({enter}) => {
     </div>
   );
 };
-const Bubble: React.FC<{at: number; who: string; en: string; ko: string; fast?: boolean}> = ({at, who, en, ko, fast}) => (
+const Bubble: React.FC<{at: number; who: string; en: string; ko: string; pr?: string; fast?: boolean}> = ({at, who, en, ko, pr, fast}) => (
   <Pop at={at} from={0.6} style={{left: 14, right: 14, top: 52, textAlign: 'left', background: 'rgba(255,255,255,.96)', borderRadius: 14, padding: '8px 11px', color: NAVY, boxShadow: '0 3px 10px rgba(0,0,0,.2)', transformOrigin: '80% 100%'}}>
     <div style={{fontFamily: P, fontWeight: 700, fontSize: 10, color: '#7a8394'}}>Mark T 🇬🇧 · 심사관{fast ? ' (아주 빠르게)' : ''}</div>
     <div style={{fontFamily: "'Playfair Display', Georgia, serif", fontStyle: 'italic', fontWeight: 700, fontSize: 15, marginTop: 1}}>{en}</div>
+    {pr && <div style={{fontFamily: P, fontWeight: 800, fontSize: 11.5, color: '#5d7fa3', marginTop: 1}}>{pr}</div>}
     <div style={{fontFamily: P, fontWeight: 700, fontSize: 12}}>{ko}</div>
     <div style={{position: 'absolute', right: 58, bottom: -9, borderLeft: '9px solid transparent', borderRight: '9px solid transparent', borderTop: '9px solid rgba(255,255,255,.96)'}} />
   </Pop>
@@ -188,21 +192,21 @@ const S5: React.FC = () => (
   <AbsoluteFill><Airport />
     <Officer enter={0} />
     <Joy x={14} y={168} s={0.9} walkIn={[0, 30, -110]} />
-    <Bubble at={34} who="" en="What's the purpose of your visit?" ko="방문 목적이 뭐예요?" />
+    <Bubble at={34} who="" en="What's the purpose of your visit?" pr="왓츠 더 퍼-퍼스 오브 유어 비짓?" ko="방문 목적이 뭐예요?" />
     <Fx at={52} x={88} y={156} until={94}>⏳</Fx>
     <Answer at={95} en="I'm here on holiday." ko="휴가 왔어요." pr="아임 히어 온 홀리데이" />
-    <Tip at={112}>💡 “Holiday.” 한 단어만 말해도 통과!</Tip>
+    <Tip at={112}>💡 “Holiday.”(홀리데이) 한 단어도 통과!</Tip>
   </AbsoluteFill>
 );
 const S6: React.FC = () => (
   <AbsoluteFill><Airport />
     <Officer enter={-30} />
     <Joy x={14} y={168} s={0.9} bob />
-    <Bubble at={4} who="" en="How long are you staying?" ko="얼마나 머물러요?" />
+    <Bubble at={4} who="" en="How long are you staying?" pr="하우 롱 아 유 스테잉?" ko="얼마나 머물러요?" />
     <Fx at={34} x={90} y={158}>☝️</Fx>
     <Answer at={38} en="For one week." ko="일주일이요." pr="포 원 위크" />
     <LvUp at={52} x={16} y={296}>LV UP! 자신감 +1</LvUp>
-    <Tip at={68}>💡 숫자만 바꾸면 끝: five days · two weeks</Tip>
+    <Tip at={68}>💡 숫자만 바꾸면 끝!<br />five days(파이브 데이즈)<br />two weeks(투 윅스)</Tip>
   </AbsoluteFill>
 );
 const S7: React.FC = () => {
@@ -220,12 +224,13 @@ const S7: React.FC = () => {
         <div style={{flex: 1, height: 10, borderRadius: 5, background: 'rgba(255,255,255,.25)', border: '1.5px solid #fff', overflow: 'hidden'}}><div style={{height: '100%', width: `${bossHp}%`, background: '#e07070'}} /></div>
       </Pop>
       {slow
-        ? <Bubble at={100} who="" en="Where are you staying?" ko="어디서 묵어요? (천천히)" />
-        : <Bubble at={14} who="" en="Whereareyoustaying?!" ko="어디서 묵어요?" fast />}
+        ? <Bubble at={100} who="" en="Where are you staying?" pr="웨어 아 유 스테잉?" ko="어디서 묵어요? (천천히)" />
+        : <Bubble at={14} who="" en="Whereareyoustaying?!" pr="웨어라유스테잉?!" ko="어디서 묵어요?" fast />}
       <Fx at={34} x={84} y={152} size={15} until={100} style={{fontFamily: G, color: SKY, textShadow: PIX}}>💦 …네??</Fx>
       <Drop at={72} style={{left: 40, right: 40, top: 272, background: '#fff', borderRadius: 14, padding: '6px 8px', color: NAVY, textAlign: 'center', boxShadow: '0 4px 12px rgba(0,0,0,.25)'}}>
         <span style={{fontFamily: G, fontSize: 10, color: '#8a6d00', background: BUTTER, padding: '2px 7px', borderRadius: 6}}>🔁 치트키 사용!</span>
         <div style={{fontFamily: P, fontWeight: 900, fontSize: 12.5, marginTop: 3}}>Sorry, could you say that again?</div>
+        <div style={{fontFamily: P, fontWeight: 800, fontSize: 10.5, color: '#5d7fa3'}}>쏘리, 쿠쥬 세이 댓 어겐?</div>
       </Drop>
       <Answer at={130} top={338} en="At a hotel." ko="호텔이요." pr="앳 어 호텔" />
       <Tip at={160}>💡 호텔 이름이 어려우면 예약 화면을 보여줘도 OK</Tip>
@@ -335,7 +340,7 @@ const Progress: React.FC = () => {
   </>);
 };
 
-export const TravelGame: React.FC = () => {
+const Game: React.FC = () => {
   useFonts();
   return (
     <AbsoluteFill style={{background: '#000'}}>
@@ -346,4 +351,14 @@ export const TravelGame: React.FC = () => {
       </div>
     </AbsoluteFill>
   );
+};
+
+// Holds (Joy, 22 Dec: 'too fast to read'): play the game, hold still on chosen frames, play on. Output frame -> source frame.
+export const TravelGame: React.FC = () => {
+  const parts: React.ReactNode[] = []; let out = 0, src = 0;
+  [...HOLDS, [SRC_FRAMES, 0] as [number, number]].forEach(([at, len], i) => {
+    if (at > src) { parts.push(<Sequence key={'p' + i} from={out} durationInFrames={at - src} layout="none"><Sequence from={-src} layout="none"><Game /></Sequence></Sequence>); out += at - src; src = at; }
+    if (len > 0) { parts.push(<Sequence key={'h' + i} from={out} durationInFrames={len} layout="none"><Freeze frame={at}><Game /></Freeze></Sequence>); out += len; }
+  });
+  return <AbsoluteFill style={{background: '#000'}}>{parts}</AbsoluteFill>;
 };

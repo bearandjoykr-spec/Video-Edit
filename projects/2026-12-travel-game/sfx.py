@@ -7,7 +7,10 @@ import wave
 
 SR = 48000
 FPS = 30
-DUR = 1230 / FPS
+import json
+HOLDS = json.load(open('remotion/src/travel_holds.json'))['holds']   # Joy, 22 Dec: holds so the English can be read
+REMAP = lambda fr: fr + sum(n for at, n in HOLDS if at < fr)
+DUR = (1230 + sum(n for _, n in HOLDS)) / FPS
 out = np.zeros(int(SR * DUR) + SR)
 
 def sq(f0, f1, dur, duty=0.5, vol=0.25, decay=6.0):
@@ -78,7 +81,7 @@ CUES = [
     (1097, 'pop'), (1109, 'pop'), (1117, 'pop'), (1125, 'pop'), (1163, 'tap'), (1165, 'select'), (1131, 'pop'),        # S10 end card, follow tap
 ]
 for fr, name in CUES:
-    s = S[name]; i = int(fr / FPS * SR)
+    s = S[name]; i = int(REMAP(fr) / FPS * SR)
     out[i:i + len(s)] += s[:max(0, len(out) - i)]
 out = out[:int(SR * DUR)]
 out = np.tanh(out * 1.2) * 0.7
