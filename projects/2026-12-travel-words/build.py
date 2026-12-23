@@ -30,6 +30,7 @@ if mode != "frame":
         c *= .10 / np.sqrt(np.mean(act ** 2)); n = int(.012 * sr); c[:n] *= np.linspace(0, 1, n); c[-2 * n:] *= np.linspace(1, 0, 2 * n); p = int(at * sr); y[p:p + len(c)] += c   # every line at the same loudness
     sf.write("renders/tw/voice.wav", y[:int(dur * sr)], sr); print("dur", round(dur, 2), "frames", N, items)
 if mode == "timeline": sys.exit()
+PK = 14
 W, H, S = 1080, 1920, .64; pw, ph = int(W * S) // 2 * 2, int(H * S) // 2 * 2; LX, RX, TOP = -44, W - pw + 34, H - ph
 class Src:      # random access inside a short window, decoded once
     def __init__(s, x, gray=False): s.f, s.gray, s.c = x, gray, {}
@@ -45,6 +46,13 @@ class Src:      # random access inside a short window, decoded once
 L, Rv, Ra = Src("renders/tw/L_white.mp4"), Src("renders/tw/R_white.mp4"), Src("renders/tw/R_matte.webm", True)
 def frame(n):
     x = n / FPS; g = next((s for s in seg if s[0] <= x < s[1]), seg[-1]); l = hold(g[2][0] + x - g[0], *g[2][1:]); r = hold(g[3][0] + x - g[0], *g[3][1:]) - R0
+    if x >= out:      # the ending: only pink Joy, in the middle (Joy)
+        c = np.full((H, W, 3), 255, np.uint8); a = L.get(round(l * FPS)); cx = 172; c[TOP:, cx:cx + pw] = a[:, :W - cx]
+        y0 = 1775; z = c[y0:, 560:].astype(np.float32); g = cv2.GaussianBlur(z, (0, 0), 5); pink = ((g[..., 2] - g[..., 1]) > PK).astype(np.uint8)   # her grey wall shadow beside the sweater -> white
+        pink = cv2.morphologyEx(cv2.copyMakeBorder(pink, 0, 60, 0, 0, cv2.BORDER_REPLICATE), cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (25, 25)))[:-60]
+        e = np.array([(np.where(r)[0].max() if r.any() else 0) for r in pink], np.float32); yy = np.arange(len(e)); q = np.polyfit(yy, e, 1); e = np.polyval(q, yy)      # one smooth hem line
+        k = np.clip((e[:, None] - np.arange(z.shape[1])[None]) / 5 + .5, 0, 1); el = np.clip((yy - 0) / 12, 0, 1)[:, None]; k = (1 - el + el * k)[..., None]
+        c[y0:, 560:] = np.clip(z * k + 255 * (1 - k), 0, 255); return c
     c = np.full((H, W, 3), 255, np.uint8); a = L.get(round(l * FPS)); c[TOP:, :LX + pw] = a[:, -LX:]
     i = round(r * FPS); b = Rv.get(i).astype(np.float32); m = Ra.get(i).astype(np.float32) / 255; m = np.maximum(m, np.clip((255 - b.min(2) - 12) / 40, 0, 1))[..., None]
     vis = W - RX; bg = c[TOP:, RX:].astype(np.float32); c[TOP:, RX:] = np.clip(np.minimum(b[:, :vis], 255) * m[:, :vis] + bg * (1 - m[:, :vis]), 0, 255); return c

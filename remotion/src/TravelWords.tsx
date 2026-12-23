@@ -43,7 +43,7 @@ export const TravelWords: React.FC<{cover?: boolean}> = ({cover}) => {
     <OffthreadVideo src={staticFile('tw/base.mp4')} muted style={{width: 1080, height: 1920, filter: 'brightness(1.03)'}} />
 
     {hook && <>
-      <div style={{position: 'absolute', left: 0, right: 0, top: 296, textAlign: 'center', fontFamily: PAP, fontWeight: 800, letterSpacing: '-.05em', lineHeight: 1.12, whiteSpace: 'nowrap'}}>
+      <div style={{position: 'absolute', left: 0, right: 0, top: 302, textAlign: 'center', fontFamily: PAP, fontWeight: 800, letterSpacing: '-.05em', lineHeight: 1.12, whiteSpace: 'nowrap'}}>
         <div style={{fontSize: 110}}>해외에서 <span style={{color: '#F0607A'}}>잘 안 통하는</span></div>
         <div style={{fontSize: 206, lineHeight: 1.1, marginTop: 6}}>단어, <span style={{background: `linear-gradient(transparent 60%, ${SKY} 60%)`}}>7개</span>만</div>
         <div style={{fontSize: 132}}>알고 가세요!</div></div>
@@ -70,9 +70,9 @@ export const TravelWords: React.FC<{cover?: boolean}> = ({cover}) => {
             <div style={{fontFamily: CAP, fontSize: 42, color: SUB, marginTop: 10, whiteSpace: 'nowrap'}}>{w.mean}</div></div></div>; })()}</>}
 
     {end && (() => { const c = END.find((x) => t >= x.s && t < x.e) ?? END[END.length - 1], k = sp(plan.out, 13, 170), ck = sp(c.s, 16, 260), cta = END[3].s, bk = sp(cta + .25, 11, 220);
-      return <><div style={{position: 'absolute', inset: 0, transform: `translateY(${(1 - k) * 60 + Math.sin(t * 2) * 5}px) scale(${.85 + .15 * k})`, transformOrigin: '50% 30%', opacity: Math.min(1, k * 1.5)}}><Free x={540} y={270} w={346} r={interpolate(t, [plan.out, plan.out + 7], [-3, 3], cl)} /></div>
-        {t >= cta + .25 && <div style={{position: 'absolute', left: 540, top: 800, transform: `translateX(-50%) scale(${bk})`, background: '#fff', border: `4px solid ${SKY}`, borderRadius: 50, padding: '10px 34px 12px', fontFamily: PRE, fontWeight: 800, fontSize: 48, whiteSpace: 'nowrap', boxShadow: '0 12px 28px rgba(40,60,110,.28)'}}>💬 카드</div>}
-        <div style={{position: 'absolute', left: 60, right: 60, top: 1262, textAlign: 'center', fontFamily: CAP, color: '#fff', textShadow: DARK, fontSize: 82, lineHeight: 1.2, letterSpacing: -1.5, whiteSpace: 'nowrap', opacity: Math.min(1, ck * 1.6), transform: `translateY(${(1 - ck) * 10}px)`}}>
-          {c.t.split('\n').map((l, j) => <div key={j}>{parts(l).map((p, q) => p[0] === '[' ? <span key={q} style={{color: c.c, fontSize: 104, fontFamily: JUA}}>{p.slice(1, -1)}</span> : <span key={q}>{p}</span>)}</div>)}</div></>; })()}
+      return <><div style={{position: 'absolute', inset: 0, transform: `translateY(${(1 - k) * 60 + Math.sin(t * 2) * 5}px) scale(${.85 + .15 * k})`, transformOrigin: '50% 30%', opacity: Math.min(1, k * 1.5)}}><Free x={540} y={304} w={318} r={interpolate(t, [plan.out, plan.out + 7], [-3, 3], cl)} /></div>
+        {t >= cta + .25 && <div style={{position: 'absolute', left: 540, top: 796, transform: `translateX(-50%) scale(${bk})`, background: '#fff', border: `4px solid ${SKY}`, borderRadius: 50, padding: '10px 34px 12px', fontFamily: PRE, fontWeight: 800, fontSize: 48, whiteSpace: 'nowrap', boxShadow: '0 12px 28px rgba(40,60,110,.28)'}}>💬 카드</div>}
+        <div style={{position: 'absolute', left: 60, right: 60, top: 1250, textAlign: 'center', fontFamily: CAP, color: '#fff', textShadow: DARK, fontSize: 72, lineHeight: 1.12, letterSpacing: -1.5, whiteSpace: 'nowrap', opacity: Math.min(1, ck * 1.6), transform: `translateY(${(1 - ck) * 10}px)`}}>
+          {c.t.split('\n').map((l, j) => <div key={j}>{parts(l).map((p, q) => p[0] === '[' ? <span key={q} style={{color: c.c, fontSize: 90, fontFamily: JUA}}>{p.slice(1, -1)}</span> : <span key={q}>{p}</span>)}</div>)}</div></>; })()}
   </AbsoluteFill>;
 };
