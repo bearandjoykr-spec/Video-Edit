@@ -10,7 +10,16 @@ import base64, tempfile
 def uri(name, px):
     t = os.path.join(tempfile.mkdtemp(), "a.png"); subprocess.run(["sips", "-Z", str(px), f"{R}/brand/assets/{name}", "--out", t], check=True, capture_output=True)
     return "data:image/png;base64," + base64.b64encode(open(t, "rb").read()).decode()
-WORD, MARK, JOY = uri("wordmark-navy.png", 700), uri("mark-avatar.png", 240), uri("joy-avatar.png", 240)
+WORD = uri("wordmark-navy.png", 700)
+# our own pixel minimi characters instead of photos (Joy): Joy as in the travel game, Mark without the officer cap, in a jumper
+_m = open(f"{R}/projects/2026-12-travel-game/minimi.py", encoding="utf-8").read(); G = {"__file__": ""}; exec(_m[_m.index("PAL = {"):_m.index("def svg")], G)
+_mk = G["MARK"].strip().splitlines()
+_mk[:5] = ["....KKKKKKKK....", "...KRRRRRRRRK...", "..KRRRRRRRRRRK..", "..KRRRRRRRRRRK..", "..KRRRRRRRRRRK.."]
+_mk[13:17] = ["..KLLLWWWWLLLK..", ".KLLLLLWWLLLLLK.", ".KSLLLLLLLLLLSK.", "..KLLLLLLLLLLK.."]
+def mini(rows):
+    q = "".join(f"<rect x='{x}' y='{y}' width='1.02' height='1.02' fill='{G['PAL'][c]}'/>" for y, w in enumerate(rows) for x, c in enumerate(w) if c != ".")
+    return f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 {len(rows)}' width='112' height='147' shape-rendering='crispEdges' style='display:block'>{q}</svg>"
+MARK, JOY = mini(_mk), mini(G["JOY"].strip().splitlines())
 INK, SUB, ACC = "#1E2D4D", "#5B6478", "#173B5C"
 HEAD = HEAD.replace("#FBF7EE", "#F5F0E6").replace("#2F3B2E", INK).replace("#CFEFCB", "#AECCE6")
 blocks = lambda: f'<img src="{WORD}" style="height:46px">'
@@ -19,7 +28,7 @@ e = lambda t: f"<span class='e'>{t}</span>"
 def wrap(k, body, n): return HEAD.format(t=k) + '<div style="flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:20px;position:relative">' + body + "</div>" + FT.format(lab=f"스몰톡 {n} / 5")
 def bub(who, en, pr, ko):
     m = who == "M"
-    face = f'<div style="flex:none;width:84px;text-align:center"><img src="{MARK if m else JOY}" style="width:84px;height:84px;border-radius:50%;object-fit:cover;display:block"><div style="font-family:Jua;font-size:22px;color:{SUB}">{"Mark" if m else "Joy"}</div></div>'
+    face = f'<div style="flex:none;width:112px;text-align:center">{MARK if m else JOY}<div style="font-family:Jua;font-size:22px;color:{SUB}">{"Mark" if m else "Joy"}</div></div>'
     b = (f'<div style="background:{"#fff" if m else "#D5E5F3"};border-radius:30px;padding:24px 32px;max-width:760px">'
          f'<div style="font-size:42px;font-weight:900;line-height:1.22;text-wrap:balance">{en}</div>'
          f'<div style="font-size:25px;font-weight:700;color:#3B78C9;margin-top:8px;text-wrap:balance">{pr}</div>'
