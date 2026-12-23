@@ -307,3 +307,4 @@ Remade from Mark's paper-collage version (Joy found its fonts 촌스러워). `re
 - Pure white background asked for: palm, fingers and mic must be cut out cleanly (`white.py`: wall plate + warm/dark mask on top of the matte).
 - When her tone drops after an energetic hook, change the scene there (colour wipe into a pixel skit). Avatars of Mark and Joy ask and answer; Mark speaks English.
 - A freebie is shown scrolling in a phone with its sentences pixelated.
+- v2 feedback (Joy): jump cuts made captions unreadable, so keep her own pauses and let two-line captions stay up; no colour-panel wipe with a word on it, use a soft dip to white. Flat pink/blue/yellow outlined bubbles and flat yellow titles looked 촌스러워: use pearl/ivory bubbles with a soft shadow and Playfair italic, and a champagne-blush-lilac gradient on the title keyword. In the "외국인을 만나면" part, English speech bubbles only, no avatars. Music for this reel: her own lo-fi track (`audio/lofi.mp3`, git-ignored).
