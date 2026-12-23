@@ -311,3 +311,6 @@ Remade from Mark's paper-collage version (Joy found its fonts 촌스러워). `re
 - v3 (Joy): on pure white the pearl bubbles vanished, so English bubbles are pastel blue with navy Playfair italic; the hook/thumbnail keyword "여기 주목" is handwritten Gaegu in soft pink (#FFC9E4), thickened and tightly spaced (replaces the gradient).
 - v5 (Joy): no whoosh sound on scene changes. Thumbnail and opening: no English bubbles; "영어" in white with a thin pink outline and glow; the freebie shown as two small cards with a pastel-blue "무료 자료 🎁" label.
 - v6 (Joy): the pink outline on "영어" was 별로; it is plain pastel blue (#A9D8FF), no outline.
+
+## Travel word card (Joy, 23 Dec 2026) — `projects/2026-12-travel-words/`
+- The DM freebie for the "해외에서 잘 안 통하는 단어 7개" reel: not the small-talk card style but travel-themed, and ONE image, a boarding pass (1080x1920) with each word, an example sentence, Korean and pronunciation. Do not strike the Konglish through (unreadable); mark it with ❌.
