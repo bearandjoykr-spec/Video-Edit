@@ -96,7 +96,7 @@ export const SmallTalkCards: React.FC<{cover?: boolean}> = ({cover}) => {
     {full && !cover && <AbsoluteFill style={{transform: `scale(${zoom})`, transformOrigin: on(T.me, T.chat) ? '50% 32%' : '50% 100%'}}><Joy /></AbsoluteFill>}
 
     {/* hook: what she used to say, floating round her head */}
-    {on(0, T.skit) && ((cover ? [['Wow!', 96, 270, -9, '#FF8FAB', 84, -1], ['So good!', 742, 262, 8, '#6FB3F2', 54, 1], ['Thank you!', 742, 760, -5, '#FFD84D', 46, 1]] : [['Wow!', 70, 420, -10, '#FF8FAB', 78, -1], ['So good!', 752, 330, 8, '#6FB3F2', 52, 1], ['Thank you!', 738, 530, -5, '#FFD84D', 46, 1]]) as [string, number, number, number, string, number, number][]).map(([w, x, y, rot, col, fs, d], i) => {
+    {on(0, T.skit) && ((cover ? [['Wow!', 96, 270, -9, '#FF8FAB', 84, -1], ['So good!', 722, 262, 8, '#6FB3F2', 54, 1], ['Thank you!', 706, 770, -5, '#FFD84D', 46, 1]] : [['Wow!', 70, 420, -10, '#FF8FAB', 78, -1], ['So good!', 752, 330, 8, '#6FB3F2', 52, 1], ['Thank you!', 738, 530, -5, '#FFD84D', 46, 1]]) as [string, number, number, number, string, number, number][]).map(([w, x, y, rot, col, fs, d], i) => {
       const go = interpolate(t, [2.3 + i * .05, 2.65 + i * .05], [0, 1], {...cl, easing: Easing.in(Easing.quad)});
       return <div key={w} style={{position: 'absolute', left: x, top: y + Math.sin(t * 6 + i * 2) * 9, background: col, color: NAVY, fontFamily: HAN, fontSize: fs, padding: '12px 26px', borderRadius: 34, border: `6px solid ${NAVY}`, whiteSpace: 'nowrap',
         transform: `translate(${d * go * 520}px, ${-go * 260}px) rotate(${rot + go * d * 70 + Math.sin(t * 7 + i) * 2}deg)`}}>{w}
