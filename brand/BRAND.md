@@ -300,3 +300,10 @@ Remade from Mark's paper-collage version (Joy found its fonts 촌스러워). `re
 - Music: the owner's own original 8-bit soundtrack (Joy, 21 Dec 2026), from the artifact https://claude.ai/artifact/4VXznmahZCQbq4kJinee8K (EP1_full_40s.mp3 plus loops and stings for later episodes). Joy chose it, so it overrides the Music source rule for this series. No real game soundtracks.
 - Pixel logo for this series: `projects/2026-12-travel-game/bearjoy-pixel-logo.png` (mark: `bearjoy-pixel-mark.svg`, drawn by `pixel_logo.py` from the brand bear, hat and butterfly). Use it on the end card instead of the painted logo.
 - British English (holiday). Share line: "여행 가는 친구한테 보내주세요".
+
+## Small-talk DM cards + lead reel (Joy, 23 Dec 2026) — `projects/2026-12-smalltalk-cards/`
+- DM cards for Instagram commenters carry Bear & Joy branding only (no 어른이 영유), with the pixel minimi characters instead of our faces (`projects/2026-12-adult-yeongyu/make_smalltalk_cards.py`).
+- "성인 영유 첫 번째 소개 영상" = the ★ proven reel (blue-striped cardigan, wood wall): its three caption layers (box chip, main, point note in another font) are the reference, not the AdultLux reel. Fonts and keyword colours may change per scene so it never gets dull.
+- Pure white background asked for: palm, fingers and mic must be cut out cleanly (`white.py`: wall plate + warm/dark mask on top of the matte).
+- When her tone drops after an energetic hook, change the scene there (colour wipe into a pixel skit). Avatars of Mark and Joy ask and answer; Mark speaks English.
+- A freebie is shown scrolling in a phone with its sentences pixelated.

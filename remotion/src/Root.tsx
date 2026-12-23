@@ -130,6 +130,7 @@ const reelV2 = (id: string, plan: PlanV2) => (
     defaultProps={{plan}} />
 );
 
+import {SmallTalkCards, STC_FRAMES} from './SmallTalkCards';
 export const Root: React.FC = () => (
   <>
     <Composition id="Hello" component={Hello} durationInFrames={60} fps={30} width={1280} height={720} />
@@ -206,6 +207,7 @@ export const Root: React.FC = () => (
       <Composition id="PaperThink" component={PaperThink} durationInFrames={ptPlan.frames} fps={30} width={1080} height={1920} />
       <Composition id="SmallTalk" component={SmallTalk} durationInFrames={(talkPlan as unknown as TalkPlan).frames} fps={30} width={1080} height={1920} defaultProps={{plan: talkPlan as unknown as TalkPlan}} />
       <Composition id="TravelStory" component={TravelStory} durationInFrames={1} fps={30} width={1080} height={1920} defaultProps={{slide: 0}} />
+      <Composition id="SmallTalkCards" component={SmallTalkCards} durationInFrames={STC_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="TravelGame1" component={TravelGame} durationInFrames={TG_FRAMES} fps={30} width={1080} height={1920} />
     </>
 );
