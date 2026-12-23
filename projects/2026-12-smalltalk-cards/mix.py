@@ -8,7 +8,7 @@ def real(c):
         if c < acc + b - a: return a + c - acc
         acc += b - a
     return SEG[-1][1]
-S = [(1.76, "impact", -24), *[(x - .2, "whoosh", -23) for x in (2.88, 9.08, 14.2, 21.08, 26.9)], *[(x, "pop", -23) for x in (3.5, 4.5, 6.2, 6.62, 7.2, 11.6, 12.4, 14.7, 17.86, 18.95, 20.15, 27.1)],
+S = [(1.76, "impact", -24), *[(x, "pop", -23) for x in (3.5, 4.5, 6.2, 6.62, 7.2, 11.6, 12.4, 14.7, 17.86, 18.95, 20.15, 27.1)],
      (16.25, "sparkle", -23), (25.0, "pop", -21), (25.7, "chime", -23), *[(27.4 + .14 * i, "pop", -28) for i in (1, 2, 3)], (30.45, "sparkle", -26)]
 S = [(real(t), K + n + ".wav", g) for t, n, g in S] + [(real(29.05), "projects/2026-12-mom-english/audio/sfx_kakao.wav", -14)]
 ins = ["-i", "remotion/public/stc/main.mp4"]; fc = [f"[0:a]aformat=sample_rates=48000:channel_layouts=stereo,apad=whole_dur={dur},atrim=0:{dur}[v]"]; lab = ["[v]"]

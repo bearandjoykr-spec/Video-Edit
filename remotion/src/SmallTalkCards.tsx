@@ -51,7 +51,7 @@ export const SmallTalkCards: React.FC<{cover?: boolean}> = ({cover}) => {
   const f = useCurrentFrame(), t = toCut(f / 30);
   const sp = (s: number, d = 13, st = 220) => t < s ? 0 : spring({frame: Math.round((t - s) * 30), fps: 30, config: {damping: d, stiffness: st, mass: .6}});
   const on = (a: number, b: number) => t >= a && t < b;
-  const cap: Cap | undefined = cover ? {s: 0, e: 99, t: '영어 잘하고 싶은 사람\n[여기 주목]', chip: ['영국식 스몰톡 카드 무료 🎁', 'lux'], big: true, kc: '#FFC9E4', kf: HAND} : CAPS.find((c) => t >= c.s && t < c.e);
+  const cap: Cap | undefined = cover ? {s: 0, e: 99, t: '영어 잘하고 싶은 사람\n[여기 주목]', chip: ['영국 원어민 스몰톡 🇬🇧', 'lux'], big: true, kc: '#FFC9E4', kf: HAND} : CAPS.find((c) => t >= c.s && t < c.e);
   const skit = false, chat = on(T.chat, T.phone), phone = on(T.phone, T.cta), stage = skit || chat;
   const full = !stage && !phone;
   const mode = stage ? 'stage' : phone ? 'phone' : 'full';
@@ -71,7 +71,7 @@ export const SmallTalkCards: React.FC<{cover?: boolean}> = ({cover}) => {
       {cap.chip && mode !== 'phone' && <div style={{marginBottom: 14}}><span style={{display: 'inline-block', fontSize: cap.big ? 50 : 40, color: cap.chip[1] === 'lux' ? '#3A3350' : '#1E2A22', background: cap.chip[1] === 'lux' ? 'linear-gradient(100deg, #FFFDF8, #F6ECF6)' : cap.chip[1], padding: cap.chip[1] === 'lux' ? '8px 28px' : '4px 20px', textShadow: 'none', borderRadius: cap.chip[1] === 'lux' ? 40 : 6, ...(cap.chip[1] === 'lux' ? {fontFamily: PRE, fontWeight: 800, fontSize: 38, letterSpacing: -.5, boxShadow: '0 6px 18px rgba(0,0,0,.25)'} : {})}}>{cap.chip[0]}</span></div>}
       {lines.map((l, i) => { const lk = i && cap.l2 ? sp(cap.l2, 14, 260) : 1, size = cap.big ? all : Math.max(all, Math.min(fit(l), 72));
         return <div key={i} style={{fontSize: size, lineHeight: 1.24, whiteSpace: 'nowrap', opacity: Math.min(1, lk * 1.6), transform: `translateY(${(1 - lk) * 12}px)`}}>
-          {parts(l).map((p, j) => p[0] === '[' ? <span key={j} style={{fontSize: size * (cap.big ? (cover ? 2.25 : 1.8) : 1.3), ...(cap.big ? {WebkitTextStroke: `9px ${cap.kc}`, paintOrder: 'stroke fill', letterSpacing: '-.15em', wordSpacing: '-.12em', lineHeight: 1.05, textShadow: '0 2px 3px rgba(20,12,35,.8), 0 4px 18px rgba(20,12,35,.7)'} : {}), fontFamily: cap.kf ?? CAP, fontWeight: cap.kf === HAND ? 700 : cap.kf === PAP ? 800 : 400, ...(cap.kc === 'lux' && light ? luxText : {color: light ? (cap.kc ?? MINT) : NAVY, background: light ? 'none' : `linear-gradient(transparent 58%, ${cap.kc ?? MINT} 58%)`})}}>{p.slice(1, -1)}</span> : <span key={j}>{p}</span>)}</div>; })}
+          {parts(l).map((p, j) => p[0] === '[' ? <span key={j} style={{fontSize: size * (cap.big ? (cover ? 2.25 : 1.8) : 1.3), ...(cap.big ? {WebkitTextStroke: `9px ${cap.kc}`, paintOrder: 'stroke fill', letterSpacing: '-.15em', wordSpacing: '-.12em', lineHeight: 1.05, textShadow: '0 2px 3px rgba(20,12,35,.8), 0 4px 18px rgba(20,12,35,.7)'} : {}), fontFamily: cap.kf ?? CAP, fontWeight: cap.kf === HAND ? 700 : cap.kf === PAP ? 800 : 400, ...(cap.kc === 'lux' && light ? luxText : {color: light ? (cap.kc ?? MINT) : NAVY, background: light ? 'none' : `linear-gradient(transparent 58%, ${cap.kc ?? MINT} 58%)`})}}>{p.slice(1, -1)}</span> : <span key={j}>{cap.big && p.includes('영어') ? <><span style={{WebkitTextStroke: '11px #FF86BE', paintOrder: 'stroke fill', textShadow: '0 0 22px rgba(255,120,185,.75)', marginRight: '.04em'}}>영어</span>{p.replace('영어', '')}</> : p}</span>)}</div>; })}
       {cap.note && mode !== 'phone' && <div style={{fontFamily: HAND, fontWeight: 700, fontSize: 58, color: light ? YEL : CORAL, marginTop: 8}}>{cap.note}</div>}
     </div>; };
 
@@ -94,13 +94,12 @@ export const SmallTalkCards: React.FC<{cover?: boolean}> = ({cover}) => {
   const pk = sp(T.phone, 15, 160), sk = sp(skit ? T.skit : T.chat, 15, 170);
 
   return <AbsoluteFill style={{background: '#fff', overflow: 'hidden'}}>
-    {cover && <Img src={staticFile('stc/cover.png')} style={{position: 'absolute', width: 1080, height: 1920}} />}
+    {cover && <Img src={staticFile('stc/cover.png')} style={{position: 'absolute', width: 1080, height: 1920, top: 90}} />}
     {full && !cover && <AbsoluteFill style={{transform: `scale(${zoom})`, transformOrigin: on(T.me, T.chat) ? '50% 32%' : '50% 100%'}}><Joy /></AbsoluteFill>}
 
     {/* hook: what she used to say, floating round her head */}
     {(() => { type B = {w: string; sub?: string; x: number; y: number; fs: number; d: 'L' | 'R'; s: number; e: number; c: number};
-      const L: B[] = cover ? [{w: 'Wow!', x: 70, y: 262, fs: 108, d: 'R', s: -9, e: 99, c: 0}, {w: 'So good!', x: 690, y: 236, fs: 70, d: 'L', s: -9, e: 99, c: 1}, {w: 'Thank you!', x: 668, y: 760, fs: 62, d: 'L', s: -9, e: 99, c: 2}]
-        : [{w: 'Wow! ', x: 60, y: 420, fs: 92, d: 'R', s: -9, e: T.skit, c: 0}, {w: 'So good! ', x: 716, y: 318, fs: 64, d: 'L', s: -9, e: T.skit, c: 1}, {w: 'Thank you! ', x: 700, y: 540, fs: 58, d: 'L', s: -9, e: T.skit, c: 2},
+      const L: B[] = cover ? [] : [
           {w: 'Gorgeous day, isn’t it?', sub: '날씨 정말 좋네요, 그렇죠?', x: 90, y: 300, fs: 56, d: 'L', s: 3.5, e: T.back, c: 0}, {w: 'Haha…', x: 790, y: 520, fs: 56, d: 'L', s: 4.5, e: 6.1, c: 1},
           {w: 'Wow!', x: 800, y: 480, fs: 66, d: 'L', s: 6.2, e: T.back, c: 1}, {w: 'So good!', x: 780, y: 640, fs: 52, d: 'L', s: 6.62, e: T.back, c: 2}, {w: 'Thank you!', x: 740, y: 800, fs: 52, d: 'L', s: 7.2, e: T.back, c: 1}];
       const G = ['linear-gradient(135deg, #BFE0FA, #9CCBF3)', 'linear-gradient(135deg, #CFE8FC, #AFD6F7)', 'linear-gradient(135deg, #B4D6F8, #98C3EF)'];   // pastel blue: pearl vanished on the white (Joy)
@@ -109,6 +108,11 @@ export const SmallTalkCards: React.FC<{cover?: boolean}> = ({cover}) => {
           boxShadow: '0 14px 34px rgba(60,45,90,.20), 0 2px 6px rgba(60,45,90,.10), inset 0 0 0 1.5px rgba(255,255,255,.9)', transform: `translateY(${(1 - k) * 24}px) scale(${.92 + .08 * k})`}}>
           <div style={{fontFamily: "'Playfair Display', serif", fontWeight: 600, fontStyle: 'italic', fontSize: b.fs, lineHeight: 1.15}}>{b.w}</div>
           {b.sub && <div style={{fontFamily: PRE, fontWeight: 600, fontSize: 28, color: '#3F5677', marginTop: 4}}>{b.sub}</div>}</div>; }); })()}
+
+    {/* the freebie, shown from the first frame and on the thumbnail (Joy) */}
+    {(cover || t < T.skit) && <div style={{position: 'absolute', left: cover ? 62 : 56, top: cover ? 262 : 300, width: 300, height: 330, transform: `translateY(${cover ? 0 : Math.sin(t * 2.2) * 6}px)`}}>
+      {[[1178, 88, 14, 9], [0, 22, 6, -7]].map(([y, x, top, rot], i) => <div key={i} style={{position: 'absolute', left: x, top, width: 184, height: 232, borderRadius: 16, overflow: 'hidden', border: '5px solid #fff', boxSizing: 'border-box', boxShadow: '0 12px 28px rgba(40,50,90,.32)', transform: `rotate(${rot}deg)`}}><Img src={staticFile('stc/strip.png')} style={{position: 'absolute', width: 184, left: -5, top: -y * .4 - 5}} /></div>)}
+      <div style={{position: 'absolute', left: -4, top: 196, transform: 'rotate(-4deg)', background: 'linear-gradient(135deg, #BFE0FA, #92C5F2)', border: '4px solid #fff', borderRadius: 44, padding: '9px 24px 11px', fontFamily: PAP, fontWeight: 800, fontSize: 46, letterSpacing: -1.5, color: '#1E2D4D', whiteSpace: 'nowrap', boxShadow: '0 10px 24px rgba(40,60,110,.3)'}}>무료 자료 🎁</div></div>}
 
     {/* feelings, handwritten on the white */}
     <Note s={9.9} e={T.me} x={78} y={330} r={-8} size={62}>할 말은<br />많은데…</Note>
