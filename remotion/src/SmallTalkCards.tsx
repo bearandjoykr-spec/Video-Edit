@@ -37,7 +37,7 @@ const CAPS: Cap[] = [
   {s: 24.54, e: 26.88, t: '[팔로우] 분들에게만\n살짝 공유할게요', l2: 25.8, chip: ['무료 🎁', PINK], kc: MINT, kf: PAP},
   {s: 26.92, e: 29.04, t: '댓글에 ["스몰톡"]\n남겨 주시면', l2: 28.1, chip: ['댓글 이벤트 🎁', 'lux'], kc: 'lux', kf: PAP},
   {s: 29.04, e: 30.3, t: '바로 [메시지]로\n보내드릴게요', l2: 29.72, kc: 'lux', kf: PAP},
-  {s: 30.3, e: 32.8, t: '그럼 [내일] 만나요\n안녕! 👋', l2: 31.76},
+  {s: 30.3, e: 32.8, t: '그럼 [내일] 만나요'},
 ];
 const parts = (l: string) => l.split(/(\[[^\]]+\])/).filter(Boolean);
 // the hook/CTA keyword: soft pearl gradient (champagne -> blush -> lilac), never a flat primary colour (Joy)
@@ -160,7 +160,6 @@ export const SmallTalkCards: React.FC<{cover?: boolean}> = ({cover}) => {
 
     <Caps />
 
-    {/* scene changes: a soft dip through white (the colour panels and "혹시…?" flew past too fast, Joy) */}
-    {[T.skit + .02, T.back, T.chat, T.phone, T.cta].map((c, i) => t > c - .2 && t < c + .3 && <AbsoluteFill key={i} style={{background: '#fff', opacity: interpolate(t, [c - .18, c - .02, c + .02, c + .28], [0, 1, 1, 0], cl)}} />)}
+    {/* scene changes are plain cuts: no fades over Joy's face (Joy) */}
   </AbsoluteFill>;
 };
