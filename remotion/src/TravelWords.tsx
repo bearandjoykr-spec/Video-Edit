@@ -25,6 +25,8 @@ const W: {ko: string; en: string; size: number; sub?: string; say: string; mean:
   {ko: '원 플러스 원', en: 'buy one,\nget one free', size: 70, say: 'Is this\n[buy one, get one free]?', mean: '이거 원 플러스 원이에요?'},
   {ko: '서비스', en: 'on the house', size: 73, say: 'Is this\n[on the house]?', mean: '이거 서비스예요?'},
   {ko: '더치페이', en: 'split the bill', size: 78, say: 'Can we [split the bill],\nplease?', mean: '따로 계산할 수 있을까요?'}];
+// repeat after Mark: [stressed syllable] in the Korean reading
+const SAY: [string, string, number][] = [['socket', '[소]킷', 150], ['wake-up call', '[웨]이크업 콜', 122], ['conditioner', '컨[디]셔너', 128], ['suitcase', '[수]트케이스', 146], ['buy one, get one free', '바이 [원], 겟 원 [프리]', 80], ['on the house', '온 더 [하]우스', 118], ['split the bill', '스플릿 더 [빌]', 122]];
 const O = plan.out - plan.o0;   // source second -> reel second, for the ending
 const END = [{s: 39.1, e: 40.72, t: '바로 쓸 수 있는\n[예문]까지', c: MINT}, {s: 40.72, e: 42.3, t: '[카드 한 장]에\n담았어요', c: MINT}, {s: 42.3, e: 43.12, t: '받고 싶은 분들은', c: SKY}, {s: 43.12, e: 45.6, t: '댓글로 ["카드"]\n남겨 주세요', c: PINK}, {s: 45.6, e: 60, t: '여행 가는 [친구]에게\n보내 주세요 ✈️', c: SKY}].map((x) => ({...x, s: x.s + O, e: x.e + O}));
 const parts = (l: string) => l.split(/(\[[^\]]+\])/).filter(Boolean);
@@ -68,6 +70,26 @@ export const TravelWords: React.FC<{cover?: boolean}> = ({cover}) => {
           <div style={{width: 172, flex: 'none', textAlign: 'center'}}><Img src={staticFile('tw/mark.png')} style={{width: 160, height: 160, borderRadius: '50%', boxShadow: `0 0 0 ${pulse * 10}px rgba(169,216,255,.75)`}} /><div style={{fontFamily: PRE, fontWeight: 800, fontSize: 27, marginTop: 8, whiteSpace: 'nowrap'}}>🇬🇧 마크</div></div>
           <div><div style={{fontFamily: PRE, fontWeight: 800, fontSize: 52, lineHeight: 1.22, letterSpacing: '-.03em', whiteSpace: 'pre'}}>{w.say.split('\n').map((l, j) => <div key={j}>{mark(l, MINT)}</div>)}</div>
             <div style={{fontFamily: CAP, fontSize: 42, color: SUB, marginTop: 10, whiteSpace: 'nowrap'}}>{w.mean}</div></div></div>; })()}</>}
+
+    {!hook && t >= plan.practice[0].s && t < plan.out && (() => { const n = plan.practice.findIndex((x) => t >= x.s && t < x.e), P = plan.practice[Math.max(0, n)], k = sp(P.s, 16, 230), intro = t < plan.practice[0].mark - .2;
+      const you = t >= P.say - .1, talk = t >= P.mark && t < P.me, pulse = talk ? .5 + .5 * Math.sin(t * 13) : 0, bar = interpolate(t, [P.say - .1, P.e - .1], [0, 100], cl), [en, ko, size] = SAY[Math.max(0, n)];
+      if (intro) return <div style={{position: 'absolute', left: 0, right: 0, top: 380, textAlign: 'center', opacity: Math.min(1, k * 1.5), transform: `scale(${.9 + .1 * k})`, fontFamily: PAP, fontWeight: 800, letterSpacing: '-.045em', lineHeight: 1.16, whiteSpace: 'nowrap'}}>
+        <div style={{fontSize: 92}}>이제 마크쌤 따라</div><div style={{fontSize: 150}}><span style={{background: `linear-gradient(transparent 60%, ${SKY} 60%)`}}>말해 보세요!</span></div></div>;
+      // listen: Mark's face large with the English word; repeat: the Korean reading large
+      const count = <span style={{position: 'absolute', right: 34, top: 26, fontFamily: JUA, fontSize: 40, color: '#8A94A8'}}><span style={{color: NAVY}}>{n + 1}</span> / 7</span>;
+      const koSize = [210, 150, 178, 164, 104, 134, 140][Math.max(0, n)], y = sp(P.say - .1, 10);
+      return <div style={{position: 'absolute', left: 60, right: 60, top: 302, height: 560, background: '#F3F9FF', border: `4px solid ${you ? '#8FDB8A' : SKY}`, borderRadius: 46, boxSizing: 'border-box', textAlign: 'center', boxShadow: '0 12px 30px rgba(60,90,140,.14)', overflow: 'hidden'}}>
+        {count}
+        {!you ? <>
+          <Img src={staticFile('tw/mark.png')} style={{display: 'block', width: 296, height: 296, borderRadius: '50%', margin: '26px auto 0', boxShadow: `0 0 0 ${pulse * 16}px rgba(169,216,255,.7)`, transform: `scale(${.92 + .08 * k})`}} />
+          <div style={{height: 206, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: PAP, fontWeight: 800, fontSize: size, letterSpacing: '-.04em', color: '#2A6BC2', whiteSpace: 'nowrap'}}>{en}</div>
+        </> : <>
+          <div style={{height: 108, marginTop: 28, display: 'flex', alignItems: 'center', justifyContent: 'center'}}><span style={{background: MINT, borderRadius: 44, padding: '12px 34px 14px', fontFamily: PRE, fontWeight: 800, fontSize: 46, letterSpacing: -1, transform: `scale(${.9 + .1 * y})`}}>🗣️ 따라 말해 보세요!</span></div>
+          <div style={{height: 228, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: JUA, fontSize: koSize, letterSpacing: -2, whiteSpace: 'pre', transform: `scale(${.92 + .08 * y})`}}><span>{parts(ko).map((p, j) => p[0] === '[' ? <span key={j} style={{color: '#F0607A'}}>{p.slice(1, -1)}</span> : <span key={j}>{p}</span>)}</span></div>
+          <div style={{fontFamily: PAP, fontWeight: 800, fontSize: 62, letterSpacing: '-.03em', color: '#2A6BC2', whiteSpace: 'nowrap'}}>{en}</div>
+          <div style={{fontFamily: PRE, fontWeight: 600, fontSize: 29, color: SUB, marginTop: 12}}><span style={{color: '#F0607A', fontWeight: 800}}>분홍색</span>은 더 힘줘서!</div>
+        </>}
+        <div style={{position: 'absolute', left: 0, bottom: 0, height: 14, width: `${bar}%`, background: '#8FDB8A'}} /></div>; })()}
 
     {end && (() => { const c = END.find((x) => t >= x.s && t < x.e) ?? END[END.length - 1], k = sp(plan.out, 13, 170), ck = sp(c.s, 16, 260), cta = END[3].s, bk = sp(cta + .25, 11, 220);
       return <><div style={{position: 'absolute', inset: 0, transform: `translateY(${(1 - k) * 60 + Math.sin(t * 2) * 5}px) scale(${.85 + .15 * k})`, transformOrigin: '50% 30%', opacity: Math.min(1, k * 1.5)}}><Free x={540} y={304} w={318} r={interpolate(t, [plan.out, plan.out + 7], [-3, 3], cl)} /></div>

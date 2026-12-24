@@ -1,7 +1,7 @@
 """Voices + light SFX + Joy's lo-fi track 16 LU under, ducked, -14 LUFS. Usage: .venv/bin/python projects/2026-12-travel-words/mix.py PICTURE OUT"""
 import json, re, subprocess, sys
 pic, out = sys.argv[1:3]; J = json.load(open("remotion/src/data/travelWords.json")); dur = J["frames"] / 30; K = "projects/2026-11-day34-bookguide/versions/main/audio/sfx_"; o = J["out"] - J["o0"]
-S = [x for i in J["items"] for x in ((i["word"], "pop", -27), (i["en"], "pop", -23), (i["mark"] - .15, "chime", -31))] + [(J["out"] + .05, "sparkle", -25), (43.4 + o, "pop", -21)]
+S = [x for i in J["items"] for x in ((i["word"], "pop", -27), (i["en"], "pop", -23), (i["mark"] - .15, "chime", -31))] + [(J["practice"][0]["s"] + .1, "sparkle", -25)] + [(p["say"] - .05, "pop", -28) for p in J["practice"]] + [(J["out"] + .05, "sparkle", -25), (43.4 + o, "pop", -21)]
 VO, MUS = "renders/tw/voice.wav", "projects/2026-12-smalltalk-cards/audio/lofi.mp3"
 lufs = lambda f: float(re.findall(r"I:\s+(-?[\d.]+) LUFS", subprocess.run(["ffmpeg", "-hide_banner", "-i", f, "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr)[-1])
 gain = lufs(VO) - 16 - lufs(MUS); F = "aformat=sample_rates=48000:channel_layouts=stereo"

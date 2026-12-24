@@ -316,3 +316,7 @@ Remade from Mark's paper-collage version (Joy found its fonts 촌스러워). `re
 - The DM freebie for the "해외에서 잘 안 통하는 단어 7개" reel: not the small-talk card style but travel-themed, and ONE image, a boarding pass (1080x1920) with each word, an example sentence, Korean and pronunciation. Do not strike the Konglish through (unreadable); mark it with ❌.
 - The reel (`projects/2026-12-travel-words/`, `TravelWords.tsx`): two Joys side by side on ONE pure white background (Joy: "아예 흰 바탕으로, 배경색 같도록"). Left says the Konglish, right the English, then Mark's example with a small photo (never his "one, two"). Whoever is not speaking stands still and listens. Comment keyword: "카드".
 - Reel ending: only pink Joy, centred (Joy). All ending text and the card sit inside y 300-1450.
+
+### Repeat after Mark (Joy, 24 Dec 2026, travel words reel)
+- Word reels can end with a repeat-after-me part. Listening: Mark's face large, his voice and the English word. Repeating: the Korean reading large, stressed syllable in pink. Example: `projects/2026-12-travel-words/`.
+- Joy's face should look bright and fresh, never green. When two takes sit side by side, match the darker or greener one to the better one (`GRADE` in that project's `build.py`).
