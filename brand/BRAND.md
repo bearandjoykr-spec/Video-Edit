@@ -320,3 +320,7 @@ Remade from Mark's paper-collage version (Joy found its fonts 촌스러워). `re
 ### Repeat after Mark (Joy, 24 Dec 2026, travel words reel)
 - Word reels can end with a repeat-after-me part. Listening: Mark's face large, his voice and the English word. Repeating: the Korean reading large, stressed syllable in pink. Example: `projects/2026-12-travel-words/`.
 - Joy's face should look bright and fresh, never green. When two takes sit side by side, match the darker or greener one to the better one (`GRADE` in that project's `build.py`).
+
+### Christmas message reel (Joy, 25 Dec 2026)
+- Emotional greeting format: Joy asks a warm question, Mark's voice reads the lines as a letter that writes itself and scrolls, Joy ends by asking viewers to send the video on. No teaching, no comment keyword. Example: `projects/2026-12-christmas/` (drawn room behind Joy, music box "Silent Night" synthesised in the repo).
+- A plain wall behind Joy makes a clean seasonal background possible. Check every frame where her hand waves.
