@@ -1,6 +1,6 @@
-# 🐻 Cub Class · Week 1 lesson video scripts (English version)
+# 🐻 Beginner Class · Week 1 lesson video scripts (English version)
 
-Mon–Thu, 4 videos, **about 8 min each** · v4, 17 December 2026 · Joy and Mark film separately; the editor joins the cuts
+4 lessons Mon–Thu (**about 8 min each**) + 1 Friday show video · v5, 26 December 2026 · Joy and Mark film separately; the editor joins the cuts
 
 ## The idea behind this version
 1. **Easy base sentences.** Even true beginners can follow.
@@ -10,36 +10,36 @@ Mon–Thu, 4 videos, **about 8 min each** · v4, 17 December 2026 · Joy and Mar
 5. **Mark's 1-minute British story** each day: what makes this class different. Change any detail to fit your own life.
 
 **Build-up → Friday's 30-second self-intro**
-> Mon: Hello! I'm Jenny, and I'm a coffee lover.
-> Tue: + I'm from Busan. I live in a flat in Seoul.
-> Wed: + I love K-dramas. I don't like Mondays!
-> Thu: + I've got a dog.
-> Fri: + Lovely to meet you!
+> 월 / Mon: Hello! I'm Jenny, and I'm a coffee lover.
+> 화 / Tue: + I'm from Busan. I live in a flat in Seoul.
+> 수 / Wed: + I love K-dramas. I don't like Mondays!
+> 목 / Thu: + I've got a dog.
+> 금 / Fri: + Lovely to meet you! → 30초 / 30 seconds
 
 ## How to read this script
 - **Mark** speaks English. **Joy** speaks Korean; her lines are given here in English, *in italics*.
-- 🖥 = on-screen card (editor) · `⏸` = 2-second pause to repeat · `⏳` = 5-second pause to answer
+- 🖥 = on-screen card (editor) · `⏸` = 2-second pause to repeat · `⏳` = 5-second pause to answer · `⏱` = 10 seconds to speak longer
 - **[Mon-05]** etc. is the cut number, the same as in your shot list.
 
-## Every lesson runs the same way (about 8 min)
+## Every lesson runs the same way (Mon–Thu)
 | Step | Time | What |
 |---|---|---|
-| 0 Hello | 0:00–0:30 | Hello + today's plan + review of yesterday (Tue–Thu) |
-| ① Sound | 0:30–1:50 | One sound, 3 words, word pairs + sound quiz |
-| ② Sentence | 1:50–3:10 | Today's sentence + 3-speed shadowing |
-| ③ 🇬🇧 Twist | 3:10–4:00 | Textbook English → what Mark really says. Just one |
-| ④ Swap | 4:00–5:10 | Two rounds: repeat → students say it first |
-| ⑤ Answer me | 5:10–5:50 | Mark asks; students answer with today's sentence (5 s) |
-| ⑥ Dialogue | 5:50–7:00 | Short dialogue → role-play (students take Joy's part) |
-| ⑦ British story | 7:00–7:50 | Mark's 1-minute story about Britain (subtitled) |
-| ⑧ Build-up + homework | 7:50–8:40 | Line by line → all at once, homework, today's twist once more |
+| 0 Hello | 0:00–0:35 | Hello + today's plan + review of yesterday (Tue–Thu) |
+| ① Sound | 0:35–1:40 | One sound, 3 words, word pairs + sound quiz |
+| ② Sentence | 1:40–2:40 | Today's sentence + 3-speed shadowing |
+| ③ 🇬🇧 Twist | 2:40–3:05 | Textbook English → what Mark really says. Just one |
+| ④ Swap | 3:05–4:15 | Two rounds: repeat → students say it first |
+| ⑤ Answer me | 4:15–4:45 | Mark asks; students answer with today's sentence (5 s) |
+| ⑥ Dialogue | 4:45–5:35 | Short dialogue → role-play (students take Joy's part) |
+| ⑦ British story | 5:35–6:30 | Mark's 1-minute story about Britain (subtitled) |
+| ⑧ Build-up + homework | 6:30–8:05 | Line by line → all at once, homework, today's twist once more |
 
 ---
 
 ## DAY 1 (Mon) · Hello! I'm ___. · 🇬🇧 Lovely to meet you!
 
 ### 0 · Hello + today's plan
-[Mon-01] **Mark** Hello, everyone! I'm Mark. Welcome to Cub Class!
+[Mon-01] **Mark** Hello, everyone! I'm Mark. Welcome to the Beginner Class!
 [Mon-02] **Joy** *Hello, everyone! I'm Joy. It's finally day one. Today we learn your first self-intro line, the way British people really say it.*
 > 🖥 Today's plan: ① /æ/ ② Hello! I'm ___. ③ 🇬🇧 Lovely to meet you! ④ Swap ⑤ Answer me ⑥ Meetup dialogue ⑦ British story ⑧ Build-up + homework
 [Mon-03] **Joy** *The first days may feel easy. In English kindergartens, kids start with phonics even if they know the alphabet: strong basics stop you giving up later. You'll speak more every day; by Friday, a 30-second self-intro!*
@@ -74,12 +74,14 @@ Mon–Thu, 4 videos, **about 8 min each** · v4, 17 December 2026 · Joy and Mar
 ### ④ Swap (two rounds)
 [Mon-21] **Joy** *Just change the blank. You can say things about yourself too. Round one: repeat after Mark!*
 [Mon-22] **Mark** I'm Jenny. ⏸ I'm a teacher. ⏸ I'm a student. ⏸
-[Mon-23] **Joy** *Put 'a' before a job: a teacher, a student.*
+[Mon-23] **Joy** *Put 'a' before a job: a teacher, a student. Find your own job on the screen!*
+> 🖥 Your job: an office worker · a nurse · a designer · a mum · a dad ('an' before a vowel sound)
 [Mon-24] **Mark** I'm a coffee lover. ⏸
 [Mon-25] **Joy** *'Coffee lover' = someone who loves coffee. Anything + 'lover' describes you: a dog lover, a book lover!*
 [Mon-26] **Mark** I'm new here. ⏸
 [Mon-27] **Joy** *Round two! Look at the Korean on screen and say it first. Then Mark says the answer.*
 [Mon-28] **Mark** Ready? ⏳ I'm a teacher. ⏳ I'm a student. ⏳ I'm a coffee lover. ⏳ I'm new here. Brilliant!
+> 🖥 Round 2 Korean prompts, in the same order
 > 🖥 Round 1: 5 lines (current line in sky blue) / Round 2: Korean first → English answer after 5 s
 
 ### ⑤ Answer me
@@ -100,7 +102,8 @@ Mon–Thu, 4 videos, **about 8 min each** · v4, 17 December 2026 · Joy and Mar
 ### ⑦ Mark's British story · Lovely!
 [Mon-39] **Joy** *Mark's one-minute British story! You don't need every word. Relax and read the subtitles.*
 [Mon-40] **Mark** In England, we say 'lovely' all the time. A cup of tea? Lovely. A sunny day? Lovely. A rainy day? Hmm… still lovely! At the shop, I say: 'Lovely, thank you!' On the bus, the driver says: 'Thanks, love!' It's a warm, friendly word. So when you meet someone new, smile and say: 'Lovely to meet you!'
-[Mon-41] **Joy** *Even bus drivers say 'Thanks, love!' Britain is the land of 'lovely'.*
+> 🖥 Korean subtitles for the line above
+[Mon-41] **Joy** *Even bus drivers say 'Thanks, love!' Here 'love' isn't romance; it's a warm way to address someone.*
 > 🖥 English + Korean subtitles, one sentence at a time
 
 ### ⑧ Build-up + homework
@@ -146,7 +149,7 @@ Mon–Thu, 4 videos, **about 8 min each** · v4, 17 December 2026 · Joy and Mar
 [Tue-12] **Mark** Slowly. I'm from … England. ⏸ I live in … Seoul. ⏸ Normal. I'm from England. I live in Seoul. ⏸ My speed. I'm from England. I live in Seoul. ⏸
 
 ### ③ 🇬🇧 Twist · flat
-[Tue-13] **Joy** *You learnt 'apartment'. In Britain they say this.*
+[Tue-13] **Joy** *You learnt 'apartment'. That's right, but in Britain they say this.*
 [Tue-14] **Mark** Flat. ⏸ I live in a flat. ⏸
 [Tue-15] **Joy** *In British dramas, 'flat' means apartment. Mark's home English.*
 > 🖥 📘 apartment → 🇬🇧 **flat**
@@ -156,6 +159,7 @@ Mon–Thu, 4 videos, **about 8 min each** · v4, 17 December 2026 · Joy and Mar
 [Tue-17] **Joy** *'In' twice! 'A flat in Seoul.'*
 > 🖥 Round 2 🔄 Korean first, you speak first!
 [Tue-18] **Mark** Ready? ⏳ I'm from Busan. ⏳ I live in Seoul. ⏳ I live in a flat. ⏳ I live in a flat in Seoul. Lovely!
+> 🖥 Round 2 Korean prompts, in the same order
 
 ### ⑤ Answer me
 [Tue-19] **Joy** *'Where are you from?' and 'Where do you live?' Answer in 5 seconds!*
@@ -163,22 +167,25 @@ Mon–Thu, 4 videos, **about 8 min each** · v4, 17 December 2026 · Joy and Mar
 [Tue-21] **Mark** Where do you live? ⏳ … I live in a flat in Seoul.
 
 ### ⑥ Dialogue
+[Tue-21a] **Mark** Where are you from?
 [Tue-22] **Joy** *I'm from Daegu. I live in Seoul. (in English)*
 [Tue-23] **Mark** I'm from England. I live in Seoul, too!
 [Tue-24] **Joy** *Oh! I live in a flat. (in English)*
 [Tue-25] **Mark** Me too! I live in a small flat.
 [Tue-26] **Joy** *'Me too!' is the easiest way to agree. Role-play now: put your own story in Joy's lines.*
-[Tue-27] **Mark** ⏳ I'm from England. I live in Seoul, too! ⏳ Me too! I live in a small flat. Well done!
+[Tue-27] **Mark** Where are you from? ⏳ I'm from England. I live in Seoul, too! Where do you live? ⏳ Lovely! I live in a small flat. Well done!
 
 ### ⑦ Mark's British story · flat
 [Tue-28] **Joy** *Mark's British story: what homes do British people live in?*
 [Tue-29] **Mark** In Britain, many young people live in a flat. A flat is often small. Sometimes it's above a shop, or in an old house. Many old flats have no lift, so you walk up the stairs. And British people love to say 'my flat'. 'Come to my flat for tea!' In Korea, I live in a flat too. But here it's on the fifteenth floor, with a lift. Lovely!
+> 🖥 Korean subtitles for the line above
 [Tue-30] **Joy** *Many British flats have no lift! 'Lift' is the British word; Americans say 'elevator'.*
 > 🖥 English + Korean subtitles
 
 ### ⑧ Build-up + homework
 [Tue-31] **Joy** *Yesterday's + today's! Line by line, then all at once.*
-[Tue-32] **Mark** Hello! I'm Mark, and I'm a teacher. ⏸ I'm from England. ⏸ I live in a flat in Seoul. ⏸ All together! ⏸⏸
+[Tue-32] **Mark** Hello! I'm Mark, and I'm a teacher. ⏸ I'm from England. ⏸ I live in a flat in Seoul. ⏸ All together! ⏱ Now your story! ⏱
+> 🖥 ① Mark's lines all at once → ② your story: Hello! I'm ___, and I'm ___. I'm from ___. I live in ___.
 [Tue-33] **Joy** *Homework by 9 pm!*
 [Tue-34] **Joy** *(reads the homework)*
 1. Sound: egg, bed, pen
@@ -228,6 +235,7 @@ Mon–Thu, 4 videos, **about 8 min each** · v4, 17 December 2026 · Joy and Mar
 [Wed-18] **Joy** *Nobody likes Mondays!*
 > 🖥 Round 2 🔄 Korean first, you speak first!
 [Wed-19] **Mark** Ready? ⏳ I love K-dramas. ⏳ I like coffee. ⏳ I don't like cucumbers. ⏳ I don't like Mondays! Brilliant!
+> 🖥 Round 2 Korean prompts, in the same order
 
 ### ⑤ Answer me
 [Wed-20] **Joy** *'Do you like ___?' Answer with 'I love…' or 'I don't like…'!*
@@ -240,17 +248,19 @@ Mon–Thu, 4 videos, **about 8 min each** · v4, 17 December 2026 · Joy and Mar
 [Wed-25] **Mark** Coffee? Oh no!
 [Wed-26] **Joy** *And I love cats. (in English)*
 [Wed-27] **Mark** Me too!
-[Wed-28] **Joy** *Role-play: put what you like into Joy's lines.*
-[Wed-29] **Mark** I love tea. ⏳ Coffee? Oh no! ⏳ Me too! Lovely!
+[Wed-28] **Joy** *Role-play: Mark asks; say one thing you love and one thing you don't like.*
+[Wed-29] **Mark** I love tea. What do you love? ⏳ Oh, lovely! And what don't you like? ⏳ Ha! Me too. Brilliant!
 
 ### ⑦ Mark's British story · tea
 [Wed-30] **Joy** *Britain means tea! Mark's tea story.*
 [Wed-31] **Mark** British people love tea. We drink it in the morning, at work, and after dinner. We drink it with milk. Bad day? 'Let's have a cup of tea.' Good news? 'Let's have a cup of tea!' When a friend comes to my flat, the first thing I say is: 'Tea?' I love tea. And I'm not sorry!
+> 🖥 Korean subtitles for the line above
 [Wed-32] **Joy** *Good day or bad day: 'Let's have a cup of tea.'*
 > 🖥 English + Korean subtitles
 
 ### ⑧ Build-up + homework
-[Wed-33] **Mark** Hello! I'm Mark, and I'm a teacher. ⏸ I'm from England. ⏸ I live in a flat in Seoul. ⏸ I love tea. I don't like coffee! ⏸ All together! ⏸⏸
+[Wed-33] **Mark** Hello! I'm Mark, and I'm a teacher. ⏸ I'm from England. ⏸ I live in a flat in Seoul. ⏸ I love tea. I don't like coffee! ⏸ All together! ⏱ Now your story! ⏱
+> 🖥 ① Mark's lines all at once → ② your story: Hello! I'm ___, and I'm ___. I'm from ___. I live in ___. I love ___. I don't like ___.
 [Wed-34] **Joy** *Homework by 9 pm!*
 [Wed-35] **Joy** *(reads the homework)*
 1. Sound: sit, big, fish
@@ -288,9 +298,9 @@ Mon–Thu, 4 videos, **about 8 min each** · v4, 17 December 2026 · Joy and Mar
 [Thu-11] **Mark** Slowly. I have … a cat. ⏸ Normal. I have a cat. ⏸ My speed. I have two brothers. ⏸
 
 ### ③ 🇬🇧 Twist · I've got
-[Thu-12] **Joy** *In Britain, 'I've got' is far more common than 'I have'. Same meaning.*
+[Thu-12] **Joy** *In everyday British conversation, people very often say 'I've got' for 'I have'. Same meaning.*
 [Thu-13] **Mark** I've got a cat. ⏸ I've got two brothers. ⏸
-[Thu-14] **Joy** *American dramas: 'I have'. British dramas: 'I've got'!*
+[Thu-14] **Joy** *'I have' is right too. Know both and British dramas get easier to follow!*
 > 🖥 📘 I have a dog. → 🇬🇧 **I've got a dog.**
 
 ### ④ Swap (two rounds)
@@ -298,29 +308,34 @@ Mon–Thu, 4 videos, **about 8 min each** · v4, 17 December 2026 · Joy and Mar
 [Thu-16] **Joy** *'I've got a question!' Use it in class or at work.*
 > 🖥 Round 2 🔄 Korean first, you speak first!
 [Thu-17] **Mark** Ready? ⏳ I've got a dog. ⏳ I've got two kids. ⏳ I've got a sister. ⏳ I've got a question! Brilliant!
+> 🖥 Round 2 Korean prompts, in the same order
 
 ### ⑤ Answer me
-[Thu-18] **Joy** *'Have you got ___?' Answer with 'I've got…'!*
+[Thu-18] **Joy** *'Have you got ___?' If yes, 'I've got…'. If not, just 'No, I haven't.'*
+> 🖥 ⭕ I've got a dog. / ❌ No, I haven't.
 [Thu-19] **Mark** Have you got a pet? ⏳ … I've got a cat… in my stories!
 [Thu-20] **Mark** Have you got brothers or sisters? ⏳ … I've got two brothers.
 
 ### ⑥ Dialogue
+[Thu-20a] **Mark** Have you got a pet?
 [Thu-21] **Joy** *I've got a dog. His name is Bori. (in English)*
 [Thu-22] **Mark** Aww! I've got a cat… in my story.
 [Thu-23] **Joy** *I've got two sisters. (in English)*
-[Thu-24] **Mark** I've got twelve students!
+[Thu-24] **Mark** I've got lots of lovely students!
 [Thu-25] **Joy** *Mark's students are you! Role-play: your story in Joy's lines.*
-[Thu-26] **Mark** ⏳ Aww! I've got a cat… in my story. ⏳ I've got twelve students! Lovely!
+[Thu-26] **Mark** Have you got a pet? ⏳ Oh, lovely! I've got a cat… in my story. Have you got brothers or sisters? ⏳ I've got lots of lovely students! Well done!
 
 ### ⑦ Mark's British story · I've got
 [Thu-27] **Joy** *How many times a day do Brits say 'I've got'?*
 [Thu-28] **Mark** In Britain, you hear 'I've got' everywhere. In the morning: 'I've got a meeting at nine.' At lunch: 'I've got ten minutes.' Feeling ill? 'I've got a cold.' And with friends: 'I've got a new dog!' British people love dogs. You can see dogs in shops, on trains, even in cafés. Have you got a dog? Tell me tomorrow!
+> 🖥 Korean subtitles for the line above
 [Thu-29] **Joy** *In Britain, dogs even go into cafés!*
 > 🖥 English + Korean subtitles
 
 ### ⑧ Build-up + homework + Friday preview
-[Thu-30] **Mark** Listen. This is my whole week. ⏸
-> Hello! I'm Mark, and I'm a teacher. I'm from England. I live in a flat in Seoul. I love tea. I don't like coffee! I've got a cat… in my stories. Lovely to meet you!
+[Thu-30] **Mark** Listen. This is my whole week. Hello! I'm Mark, and I'm a teacher. I'm from England. I live in a flat in Seoul. I love tea. I don't like coffee! I've got a cat… in my stories. Lovely to meet you!
+> 🖥 Korean subtitles for the line above
+[Thu-30a] **Mark** Now you, line by line. Hello! I'm … ⏳ I'm from … ⏳ I live in … ⏳ I love … ⏳ I don't like … ⏳ I've got … ⏳ Lovely to meet you! ⏸
 [Thu-31] **Joy** *This is tomorrow's show! This week's lines together make a 30-second self-intro. Homework by 9 pm!*
 [Thu-32] **Joy** *(reads the homework)*
 1. Sound: cup, bus, sun
@@ -335,11 +350,40 @@ Mon–Thu, 4 videos, **about 8 min each** · v4, 17 December 2026 · Joy and Mar
 
 ---
 
+## DAY 5 (Fri) · First Friday show · 30-second self-intro
+
+### 0 · Hello + warm-up
+[Fri-01] **Mark** Good morning, everyone! It's Friday. It's show day!
+[Fri-02] **Joy** *It's our first show day! Nothing new today. Just join this week's sentences.*
+[Fri-03] **Mark** Let's warm up. Apple. ⏸ Egg. ⏸ Fish. ⏸ Cup. ⏸ Lovely!
+> 🖥 This week's sounds: /æ/ apple · /e/ egg · /ɪ/ fish · /ʌ/ cup
+
+### ① Mark's model talk
+[Fri-04] **Mark** Listen to me first. Hello! I'm Mark, and I'm a teacher. I'm from England. I live in a flat in Seoul. I love tea. I don't like coffee! I've got a cat… in my stories. Lovely to meet you!
+> 🖥 Korean subtitles for the line above
+> 🖥 English + Korean subtitles, one sentence at a time
+
+### ② Make your own script
+[Fri-05] **Joy** *Now I'll do it. Watch what goes in the blanks.*
+[Fri-06] **Joy** *Joy's own example (in English)*
+> 🖥 Fill-in script: Hello! I'm ___, and I'm ___. / I'm from ___. I live in ___. / I love ___. I don't like ___. / I've got ___. / Lovely to meet you!
+[Fri-07] **Joy** *Pause here and fill in your own story. Writing the sounds in Korean is fine.*
+
+### ③ Practise line by line
+[Fri-08] **Mark** Ready? Hello! I'm … ⏳ I'm from … ⏳ I live in … ⏳ I love … ⏳ I don't like … ⏳ I've got … ⏳ Lovely to meet you! ⏸ Brilliant!
+
+### ④ Send your show
+[Fri-09] **Joy** *Voice or video, in your homework room before midnight. No face needed, reading is fine. Getting to the end is success!*
+[Fri-10] **Joy** *Tomorrow Mark listens to each one and sends voice feedback.*
+[Fri-11] **Mark** Take a breath, smile, and go. I can't wait to hear you!
+
+---
+
 ## Filming separately: rules for both of you
 - **Landscape (16:9), plain wall, you on the right of the frame.** Leave the **left 40% empty** for the cards.
 - **Camera at eye level, chest up, same distance for both.** Then the cuts match when joined.
 - **Look into the lens.** In dialogue cuts too, talk to the lens (the students), not off to the side.
 - **One clip per cut, file named with the cut number** (e.g. Mon-04). Hold still and smile for 1 second before and after.
-- **No need to wait out ⏸ / ⏳ pauses.** Say a line, pause briefly; the 2- and 5-second gaps are added in editing.
+- **No need to wait out ⏸ / ⏳ / ⏱ pauses.** Say a line, pause briefly; the 2-, 5- and 10-second gaps are added in editing.
 - If you slip, redo just that cut. Natural laughs stay in.
 

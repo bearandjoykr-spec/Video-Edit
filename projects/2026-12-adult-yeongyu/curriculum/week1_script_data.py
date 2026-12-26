@@ -8,24 +8,24 @@
 #   ("HW", [ko lines], [en lines])     homework list (Joy says it; card shows it)
 # ⏸ = 2-second pause to repeat · ⏳ = 5-second pause to answer
 
-STEPS_KO = [("0 인사", "0:00–0:30", "인사 + 오늘의 순서 + 어제 복습(화~목)"),
-            ("① 소리", "0:30–1:50", "소리 하나, 단어 3개, 짝 단어 + 소리 퀴즈"),
-            ("② 문장", "1:50–3:10", "오늘의 문장 + 쉐도잉 3단계"),
-            ("③ 🇬🇧 한 끗", "3:10–4:00", "교과서 영어 → 마크쌤 영어, 딱 하나"),
-            ("④ 바꿔 말하기", "4:00–5:10", "두 바퀴: 따라 하기 → 내가 먼저 말하기"),
-            ("⑤ 대답해 보기", "5:10–5:50", "마크쌤 질문에 오늘 문장으로 대답 (5초)"),
-            ("⑥ 대화", "5:50–7:00", "미니 대화 → 역할극 (조이쌤 자리에 내가)"),
-            ("⑦ 영국 이야기", "7:00–7:50", "마크쌤의 1분 영국 이야기 (자막)"),
-            ("⑧ 이어 말하기 + 숙제", "7:50–8:40", "한 줄씩 → 한 번에, 숙제, 오늘의 한 끗 한 번 더")]
-STEPS_EN = [("0 Hello", "0:00–0:30", "Hello + today's plan + review of yesterday (Tue–Thu)"),
-            ("① Sound", "0:30–1:50", "One sound, 3 words, word pairs + sound quiz"),
-            ("② Sentence", "1:50–3:10", "Today's sentence + 3-speed shadowing"),
-            ("③ 🇬🇧 Twist", "3:10–4:00", "Textbook English → what Mark really says. Just one"),
-            ("④ Swap", "4:00–5:10", "Two rounds: repeat → students say it first"),
-            ("⑤ Answer me", "5:10–5:50", "Mark asks; students answer with today's sentence (5 s)"),
-            ("⑥ Dialogue", "5:50–7:00", "Short dialogue → role-play (students take Joy's part)"),
-            ("⑦ British story", "7:00–7:50", "Mark's 1-minute story about Britain (subtitled)"),
-            ("⑧ Build-up + homework", "7:50–8:40", "Line by line → all at once, homework, today's twist once more")]
+STEPS_KO = [("0 인사", "0:00–0:35", "인사 + 오늘의 순서 + 어제 복습(화~목)"),
+            ("① 소리", "0:35–1:40", "소리 하나, 단어 3개, 짝 단어 + 소리 퀴즈"),
+            ("② 문장", "1:40–2:40", "오늘의 문장 + 쉐도잉 3단계"),
+            ("③ 🇬🇧 한 끗", "2:40–3:05", "교과서 영어 → 마크쌤 영어, 딱 하나"),
+            ("④ 바꿔 말하기", "3:05–4:15", "두 바퀴: 따라 하기 → 내가 먼저 말하기"),
+            ("⑤ 대답해 보기", "4:15–4:45", "마크쌤 질문에 오늘 문장으로 대답 (5초)"),
+            ("⑥ 대화", "4:45–5:35", "미니 대화 → 역할극 (조이쌤 자리에 내가)"),
+            ("⑦ 영국 이야기", "5:35–6:30", "마크쌤의 1분 영국 이야기 (자막)"),
+            ("⑧ 이어 말하기 + 숙제", "6:30–8:05", "한 줄씩 → 한 번에, 숙제, 오늘의 한 끗 한 번 더")]
+STEPS_EN = [("0 Hello", "0:00–0:35", "Hello + today's plan + review of yesterday (Tue–Thu)"),
+            ("① Sound", "0:35–1:40", "One sound, 3 words, word pairs + sound quiz"),
+            ("② Sentence", "1:40–2:40", "Today's sentence + 3-speed shadowing"),
+            ("③ 🇬🇧 Twist", "2:40–3:05", "Textbook English → what Mark really says. Just one"),
+            ("④ Swap", "3:05–4:15", "Two rounds: repeat → students say it first"),
+            ("⑤ Answer me", "4:15–4:45", "Mark asks; students answer with today's sentence (5 s)"),
+            ("⑥ Dialogue", "4:45–5:35", "Short dialogue → role-play (students take Joy's part)"),
+            ("⑦ British story", "5:35–6:30", "Mark's 1-minute story about Britain (subtitled)"),
+            ("⑧ Build-up + homework", "6:30–8:05", "Line by line → all at once, homework, today's twist once more")]
 
 DAYS = []
 
@@ -484,3 +484,91 @@ REACT_M = [("R-01", "Laugh out loud (3 s)"),
            ("R-07", "\"Aww!\" (warm, for pets and stories)"),
            ("R-08", "Wave + \"Hello!\" and \"Bye!\" (one each)"),
            ("R-09", "Hold up a mug of tea and smile 🫖 (for Wednesday)")]
+
+# ================================================================ v5 (Joy, 26 Dec 2026)
+# Class names are 초급반 (Beginner) and 중급반 (Intermediate), not Cub Class / Bear Class.
+# Cut numbers from v4.2 do not move: new cuts are "M+" / "J+" and take the previous number + a letter (목-41a).
+def _sub(d, kind, start, new):
+    hits = [(s[1], i) for s in DAYS[d]["sections"] for i, it in enumerate(s[1]) if it[0] == kind and it[1].startswith(start)]
+    assert len(hits) == 1, (d, start, len(hits))
+    lst, i = hits[0]
+    lst[i:i + 1] = new if isinstance(new, list) else [new]
+
+_sub(0, "M", "Hello, everyone! I'm Mark. Welcome", ("M", "Hello, everyone! I'm Mark. Welcome to the Beginner Class!"))
+_sub(0, "J", "직업 앞에는 a를", [
+ ("J", "직업 앞에는 a를 붙여요. a teacher, a student. 화면에서 내 직업도 찾아보세요!",
+       "Put 'a' before a job: a teacher, a student. Find your own job on the screen!"),
+ ("C", "내 직업 넣기: an office worker 회사원 · a nurse 간호사 · a designer 디자이너 · a mum 엄마 · a dad 아빠 (a·e·i·o·u 소리 앞에는 an)",
+       "Your job: an office worker · a nurse · a designer · a mum · a dad ('an' before a vowel sound)")])
+_sub(0, "J", "버스 기사님도", ("J", "버스 기사님도 \"Thanks, love!\" 한대요 😊 여기서 love는 '사랑'이 아니라 손님을 다정하게 부르는 말이에요.",
+       "Even bus drivers say 'Thanks, love!' Here 'love' isn't romance; it's a warm way to address someone."))
+
+_sub(1, "J", "아파트, 영어로", ("J", "아파트, 영어로 apartment라고 배우셨죠? 맞아요. 그런데 영국에서는 이렇게 말해요.",
+       "You learnt 'apartment'. That's right, but in Britain they say this."))
+_sub(1, "J", "I'm from Daegu.", [("M+", "Where are you from?"), ("J", "I'm from Daegu. I live in Seoul.", "I'm from Daegu. I live in Seoul. (in English)")])
+_sub(1, "M", "⏳ I'm from England. I live in Seoul, too!", ("M", "Where are you from? ⏳ I'm from England. I live in Seoul, too! Where do you live? ⏳ Lovely! I live in a small flat. Well done!"))
+_sub(1, "M", "Hello! I'm Mark, and I'm a teacher. ⏸ I'm from", [
+ ("M", "Hello! I'm Mark, and I'm a teacher. ⏸ I'm from England. ⏸ I live in a flat in Seoul. ⏸ All together! ⏱ Now your story! ⏱"),
+ ("C", "① 마크쌤 문장 한 번에 → ② 내 이야기로: Hello! I'm ___, and I'm ___. I'm from ___. I live in ___.",
+       "① Mark's lines all at once → ② your story: Hello! I'm ___, and I'm ___. I'm from ___. I live in ___.")])
+
+_sub(2, "M", "I love tea. ⏳ Coffee?", ("M", "I love tea. What do you love? ⏳ Oh, lovely! And what don't you like? ⏳ Ha! Me too. Brilliant!"))
+_sub(2, "J", "이제 역할극!", ("J", "이제 역할극! 마크쌤이 물어보면 좋아하는 것 하나, 싫어하는 것 하나를 말해요.",
+       "Role-play: Mark asks; say one thing you love and one thing you don't like."))
+_sub(2, "M", "Hello! I'm Mark, and I'm a teacher. ⏸ I'm from", [
+ ("M", "Hello! I'm Mark, and I'm a teacher. ⏸ I'm from England. ⏸ I live in a flat in Seoul. ⏸ I love tea. I don't like coffee! ⏸ All together! ⏱ Now your story! ⏱"),
+ ("C", "① 마크쌤 문장 한 번에 → ② 내 이야기로: Hello! I'm ___, and I'm ___. I'm from ___. I live in ___. I love ___. I don't like ___.",
+       "① Mark's lines all at once → ② your story: Hello! I'm ___, and I'm ___. I'm from ___. I live in ___. I love ___. I don't like ___.")])
+
+_sub(3, "J", "영국에서는 I have보다", ("J", "영국 사람들은 일상 대화에서 I have 대신 I've got을 정말 많이 써요. 뜻은 똑같아요.",
+       "In everyday British conversation, people very often say 'I've got' for 'I have'. Same meaning."))
+_sub(3, "J", "미국 드라마에선", ("J", "I have도 맞는 말이에요. 둘 다 알아 두면 영국 드라마가 더 잘 들려요!",
+       "'I have' is right too. Know both and British dramas get easier to follow!"))
+_sub(3, "J", "Have you got ___?", [
+ ("J", "Have you got ___? 는 \"___ 있어요?\" 있으면 I've got, 없으면 No, I haven't 한마디면 돼요!",
+       "'Have you got ___?' If yes, 'I've got…'. If not, just 'No, I haven't.'"),
+ ("C", "⭕ I've got a dog. / ❌ No, I haven't. 🗣 노우, 아이 해븐트", "⭕ I've got a dog. / ❌ No, I haven't.")])
+_sub(3, "J", "I've got a dog. His name", [("M+", "Have you got a pet?"), ("J", "I've got a dog. His name is Bori.", "I've got a dog. His name is Bori. (in English)")])
+_sub(3, "M", "I've got twelve students!", ("M", "I've got lots of lovely students!"))
+_sub(3, "M", "⏳ Aww!", ("M", "Have you got a pet? ⏳ Oh, lovely! I've got a cat… in my story. Have you got brothers or sisters? ⏳ I've got lots of lovely students! Well done!"))
+# The 30-second model had no cut number, so it was missing from Mark's shot list. It is now part of his cut.
+_sub(3, "M", "Listen. This is my whole week.", [
+ ("M", "Listen. This is my whole week. Hello! I'm Mark, and I'm a teacher. I'm from England. I live in a flat in Seoul. I love tea. I don't like coffee! I've got a cat… in my stories. Lovely to meet you!"),
+ ("M+", "Now you, line by line. Hello! I'm … ⏳ I'm from … ⏳ I live in … ⏳ I love … ⏳ I don't like … ⏳ I've got … ⏳ Lovely to meet you! ⏸")])
+for _s in DAYS[3]["sections"]:
+    _s[1][:] = [it for it in _s[1] if it[0] != "Q"]
+
+DAYS.append(dict(
+ ko="DAY 5 (금) · 첫 발표회 · 30초 자기소개", en="DAY 5 (Fri) · First Friday show · 30-second self-intro",
+ tag=("금", "Fri"), times={"0": "0:00–0:30", "①": "0:30–1:00", "②": "1:00–1:25", "③": "1:25–2:15", "④": "2:15–2:40"},
+ sub=("이번 주 소리 4개 복습", "새 문장 없음 · no new sentences"),
+ sections=[
+  (("0 · 인사 + 입 풀기", "0 · Hello + warm-up"), [
+   ("M", "Good morning, everyone! It's Friday. It's show day!"),
+   ("J", "첫 발표회 날이에요 🎉 오늘은 새로 배우는 문장이 없어요. 이번 주에 말한 문장을 이으면 끝!", "It's our first show day! Nothing new today. Just join this week's sentences."),
+   ("M", "Let's warm up. Apple. ⏸ Egg. ⏸ Fish. ⏸ Cup. ⏸ Lovely!"),
+   ("C", "이번 주 소리: /æ/ apple · /e/ egg · /ɪ/ fish · /ʌ/ cup", "This week's sounds: /æ/ apple · /e/ egg · /ɪ/ fish · /ʌ/ cup"),
+  ]),
+  (("① 마크쌤 시범", "① Mark's model talk"), [
+   ("M", "Listen to me first. Hello! I'm Mark, and I'm a teacher. I'm from England. I live in a flat in Seoul. I love tea. I don't like coffee! I've got a cat… in my stories. Lovely to meet you!"),
+   ("C", "영어 + 한국어 자막 (한 문장씩)", "English + Korean subtitles, one sentence at a time"),
+  ]),
+  (("② 내 대본 만들기", "② Make your own script"), [
+   ("J", "이번엔 조이쌤이 해 볼게요. 빈칸에 뭘 넣는지 봐 주세요.", "Now I'll do it. Watch what goes in the blanks."),
+   ("J", "Hello! I'm Joy, and I'm a teacher. I'm from Daegu. I live in Seoul. I love coffee. I don't like tea! I've got a dog. Lovely to meet you!", "Joy's own example (in English)"),
+   ("C", "빈칸 대본: Hello! I'm ___, and I'm ___. / I'm from ___. I live in ___. / I love ___. I don't like ___. / I've got ___. / Lovely to meet you!",
+         "Fill-in script: Hello! I'm ___, and I'm ___. / I'm from ___. I live in ___. / I love ___. I don't like ___. / I've got ___. / Lovely to meet you!"),
+   ("J", "여기서 영상을 잠깐 멈추고, 빈칸에 내 이야기를 적어 보세요. 한글로 발음을 적어도 괜찮아요.", "Pause here and fill in your own story. Writing the sounds in Korean is fine."),
+  ]),
+  (("③ 한 줄씩 연습", "③ Practise line by line"), [
+   ("M", "Ready? Hello! I'm … ⏳ I'm from … ⏳ I live in … ⏳ I love … ⏳ I don't like … ⏳ I've got … ⏳ Lovely to meet you! ⏸ Brilliant!"),
+  ]),
+  (("④ 발표 보내기", "④ Send your show"), [
+   ("J", "녹음이든 영상이든 편한 걸로, 오늘 자정 전까지 내 숙제방에 보내 주세요. 얼굴이 안 나와도, 종이를 보고 읽어도 괜찮아요. 끝까지 말하면 성공이에요!",
+         "Voice or video, in your homework room before midnight. No face needed, reading is fine. Getting to the end is success!"),
+   ("J", "내일은 마크쌤이 한 분 한 분 듣고 음성으로 피드백을 보내 드려요 🎧", "Tomorrow Mark listens to each one and sends voice feedback."),
+   ("M", "Take a breath, smile, and go. I can't wait to hear you!"),
+  ]),
+ ]))
+exec(open(os.path.join(HERE, "week1_subtitles.py"), encoding="utf8").read())
+add_ko(DAYS, B_SWAP, B_STORY, B_MODEL)

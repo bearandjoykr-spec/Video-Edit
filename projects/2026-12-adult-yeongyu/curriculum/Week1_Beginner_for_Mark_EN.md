@@ -1,7 +1,7 @@
-# Cub Class (beginners) · Week 1 plan, for Mark
+# Beginner Class (초급반) · Week 1 plan, for Mark
 
-**Mon 4 Jan – Fri 8 Jan 2027 · Theme: "This is me" (introducing yourself)** · v4, 17 Dec 2026
-Full lesson scripts: `Week1_Lesson_Scripts_English` (everything, Joy's lines translated). **Your shot list: `Week1_Shot_list_Mark`** (only your cuts, numbered). Joy and you film separately; the editor joins the cuts by number.
+**Mon 4 Jan – Fri 8 Jan 2027 · Theme: "This is me" (introducing yourself)** · v5, 26 Dec 2026
+Full lesson scripts: `Beginner_Week1_Lesson_Scripts_English` (everything, Joy's lines translated). **Your shot list: `Beginner_Week1_Shot_list_Mark`** (only your cuts, numbered). Joy and you film separately; the editor joins the cuts by number.
 
 ## The idea behind the week
 The learners are true beginners, and many cannot read English yet. The base sentences are easy on purpose.
@@ -27,9 +27,9 @@ The learners are true beginners, and many cannot read English yet. The base sent
 ## What you record for Week 1 (your checklist)
 | What | How many | Length | Goes to |
 |---|---|---|---|
-| Lesson video cuts (your part; Joy films hers separately) | about 18–20 cuts a day, 4 days | about 8 min per finished video | class cheer room |
+| Lesson video cuts (your part; Joy films hers separately) | about 21–25 short cuts a day, Mon–Thu | about 8 min per finished video | class cheer room |
 | Morning voice note ("Good morning, class!") + routine English ("Time to wake up / eat / go / bed!") | 5 (Mon–Fri) | about 1 min | class cheer room, 7 am |
-| Friday model talk | 1 | 30 sec | class cheer room, Fri morning |
+| Friday show video (warm-up, model talk, line-by-line practice) | 5 cuts | about 2.5 min finished | class cheer room, Fri morning |
 | Goodnight story (voice) | 5 (Mon–Fri) | about 1 min | class cheer room, at night |
 | Saturday voice feedback on each Friday show | 1 per student (12 now) | 20–40 sec each | each student's homework room |
 
@@ -38,15 +38,15 @@ Please record all of Week 1 **before 4 Jan**.
 ## Every lesson runs the same way (about 8 min)
 | Step | Time | What |
 |---|---|---|
-| 0 Hello | 0:00–0:30 | Hello + today's plan + review of yesterday (Tue–Thu) |
-| ① Sound | 0:30–1:50 | One sound, 3 words, pairs + sound quiz. Mouth close-up |
-| ② Sentence | 1:50–3:10 | Today's sentence + 3-speed shadowing |
-| ③ 🇬🇧 Twist | 3:10–4:00 | Textbook English → what you really say. Just one |
-| ④ Swap | 4:00–5:10 | Two rounds: repeat → students say it first |
-| ⑤ Answer me | 5:10–5:50 | You ask; students answer with today's sentence (5 s) |
-| ⑥ Dialogue | 5:50–7:00 | Mark & Joy → role-play (students take Joy's part) |
-| ⑦ British story | 7:00–7:50 | Your 1-minute story about Britain (subtitled) |
-| ⑧ Build-up + homework | 7:50–8:40 | Line by line → all at once, homework, today's twist once more |
+| 0 Hello | 0:00–0:35 | Hello + today's plan + review of yesterday (Tue–Thu) |
+| ① Sound | 0:35–1:40 | One sound, 3 words, word pairs + sound quiz |
+| ② Sentence | 1:40–2:40 | Today's sentence + 3-speed shadowing |
+| ③ 🇬🇧 Twist | 2:40–3:05 | Textbook English → what Mark really says. Just one |
+| ④ Swap | 3:05–4:15 | Two rounds: repeat → students say it first |
+| ⑤ Answer me | 4:15–4:45 | Mark asks; students answer with today's sentence (5 s) |
+| ⑥ Dialogue | 4:45–5:35 | Short dialogue → role-play (students take Joy's part) |
+| ⑦ British story | 5:35–6:30 | Mark's 1-minute story about Britain (subtitled) |
+| ⑧ Build-up + homework | 6:30–8:05 | Line by line → all at once, homework, today's twist once more |
 
 **Homework (Mon–Thu, same 3 steps).** Students post a voice or video recording in their homework room by 9 pm (the next day is OK). Joy checks it and stamps it.
 1. Sound: the 3 sound words.
@@ -72,3 +72,16 @@ One voice note per student, 20–40 seconds: their name → one thing they did w
 
 ## Filming notes
 See the rules at the top of your shot list: landscape, plain wall, you on the right, left 40% empty, eye level, chest up, look into the lens, one clip per cut named with its number. No need to wait out the pauses; they are added in editing.
+
+## What changed on 26 Dec (v5)
+The class is now called the **Beginner Class**, not Cub Class. All old cut numbers stay the same. If you have already filmed, you only need these:
+| Cut | Why |
+|---|---|
+| **Mon-01** | New class name |
+| **Tue-21a, Thu-20a** (new) | You ask a question first, so Joy's line has something to answer |
+| **Tue-27, Wed-29, Thu-26** | Role-play: you now ask, so students know when to speak, and your reply fits any answer |
+| **Tue-32, Wed-33** | One extra line: "Now your story!" |
+| **Thu-24** | "Lots of lovely students" instead of a number |
+| **Thu-30** | Your 30-second model talk. It was missing from your old shot list |
+| **Thu-30a** (new) | Line-by-line practice for students |
+| **Fri-01 to Fri-11** (yours only) | New Friday show video |

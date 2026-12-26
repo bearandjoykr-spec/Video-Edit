@@ -1,14 +1,16 @@
-# 🎬 Mark's shot list · Cub Class Week 1 (Mon–Thu)
+# 🎬 Mark's shot list · Beginner Class, Week 1 (Mon–Fri)
 
 Only **your** cuts, in order. Joy films hers separately; the editor joins them by number.
-*(Joy: …)* in grey shows what Joy has just said, so you know where you are. Full script: Week1_Lesson_Scripts_English.
+*(Joy: …)* in grey shows what Joy has just said, so you know where you are. Full script: Beginner_Week1_Lesson_Scripts_English.
+
+**Already filmed v4.2?** Redo only Mon-01, Tue-27, Tue-32, Wed-29, Wed-33, Thu-24, Thu-26, Thu-30, and add Tue-21a, Thu-20a, Thu-30a and Friday. Everything else is unchanged.
 
 ## Filming separately: rules for both of you
 - **Landscape (16:9), plain wall, you on the right of the frame.** Leave the **left 40% empty** for the cards.
 - **Camera at eye level, chest up, same distance for both.** Then the cuts match when joined.
 - **Look into the lens.** In dialogue cuts too, talk to the lens (the students), not off to the side.
 - **One clip per cut, file named with the cut number** (e.g. Mon-04). Hold still and smile for 1 second before and after.
-- **No need to wait out ⏸ / ⏳ pauses.** Say a line, pause briefly; the 2- and 5-second gaps are added in editing.
+- **No need to wait out ⏸ / ⏳ / ⏱ pauses.** Say a line, pause briefly; the 2-, 5- and 10-second gaps are added in editing.
 - If you slip, redo just that cut. Natural laughs stay in.
 
 ---
@@ -16,7 +18,7 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 ## DAY 1 (Mon) · Hello! I'm ___. · 🇬🇧 Lovely to meet you!
 
 ### 0 · Hello + today's plan
-**[Mon-01]** Hello, everyone! I'm Mark. Welcome to Cub Class!
+**[Mon-01]** Hello, everyone! I'm Mark. Welcome to the Beginner Class!
 > *(Joy: The first days may feel easy. In English kindergartens, kids start with phonics …)*
 **[Mon-04]** Easy first, then step by step. You can do this!
 
@@ -45,7 +47,7 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 
 ### ④ Swap (two rounds)
 **[Mon-22]** I'm Jenny. ⏸ I'm a teacher. ⏸ I'm a student. ⏸
-> *(Joy: Put 'a' before a job: a teacher, a student.)*
+> *(Joy: Put 'a' before a job: a teacher, a student. Find your own job on the screen!)*
 **[Mon-24]** I'm a coffee lover. ⏸
 > *(Joy: 'Coffee lover' = someone who loves coffee. Anything + 'lover' describes you: a d…)*
 **[Mon-26]** I'm new here. ⏸
@@ -99,7 +101,7 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 > *(Joy: 'Live' is short, 'liv', not 'laiv'.)*
 **[Tue-11]** Live. ⏸ I live in Seoul. ⏸
 **[Tue-12]** Slowly. I'm from … England. ⏸ I live in … Seoul. ⏸ Normal. I'm from England. I live in Seoul. ⏸ My speed. I'm from England. I live in Seoul. ⏸
-> *(Joy: You learnt 'apartment'. In Britain they say this.)*
+> *(Joy: You learnt 'apartment'. That's right, but in Britain they say this.)*
 
 ### ③ 🇬🇧 Twist · flat
 **[Tue-14]** Flat. ⏸ I live in a flat. ⏸
@@ -114,14 +116,15 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 ### ⑤ Answer me
 **[Tue-20]** Where are you from? ⏳ … I'm from England.
 **[Tue-21]** Where do you live? ⏳ … I live in a flat in Seoul.
-> *(Joy: I'm from Daegu. I live in Seoul. (in English))*
 
 ### ⑥ Dialogue
+**[Tue-21a]** Where are you from?
+> *(Joy: I'm from Daegu. I live in Seoul. (in English))*
 **[Tue-23]** I'm from England. I live in Seoul, too!
 > *(Joy: Oh! I live in a flat. (in English))*
 **[Tue-25]** Me too! I live in a small flat.
 > *(Joy: 'Me too!' is the easiest way to agree. Role-play now: put your own story in Joy'…)*
-**[Tue-27]** ⏳ I'm from England. I live in Seoul, too! ⏳ Me too! I live in a small flat. Well done!
+**[Tue-27]** Where are you from? ⏳ I'm from England. I live in Seoul, too! Where do you live? ⏳ Lovely! I live in a small flat. Well done!
 > *(Joy: Mark's British story: what homes do British people live in?)*
 
 ### ⑦ Mark's British story · flat
@@ -129,12 +132,12 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 > *(Joy: Yesterday's + today's! Line by line, then all at once.)*
 
 ### ⑧ Build-up + homework
-**[Tue-32]** Hello! I'm Mark, and I'm a teacher. ⏸ I'm from England. ⏸ I live in a flat in Seoul. ⏸ All together! ⏸⏸
+**[Tue-32]** Hello! I'm Mark, and I'm a teacher. ⏸ I'm from England. ⏸ I live in a flat in Seoul. ⏸ All together! ⏱ Now your story! ⏱
 > *(Joy: reads the homework)*
 **[Tue-35]** I live in ___. ⏸ I live in a flat. ⏸ One more time: I live in a flat. ⏸
 **[Tue-36]** Two days done. Lovely work!
 
-*20 cuts*
+*21 cuts*
 
 ---
 
@@ -180,8 +183,8 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 **[Wed-25]** Coffee? Oh no!
 > *(Joy: And I love cats. (in English))*
 **[Wed-27]** Me too!
-> *(Joy: Role-play: put what you like into Joy's lines.)*
-**[Wed-29]** I love tea. ⏳ Coffee? Oh no! ⏳ Me too! Lovely!
+> *(Joy: Role-play: Mark asks; say one thing you love and one thing you don't like.)*
+**[Wed-29]** I love tea. What do you love? ⏳ Oh, lovely! And what don't you like? ⏳ Ha! Me too. Brilliant!
 > *(Joy: Britain means tea! Mark's tea story.)*
 
 ### ⑦ Mark's British story · tea
@@ -189,7 +192,7 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 > *(Joy: Good day or bad day: 'Let's have a cup of tea.')*
 
 ### ⑧ Build-up + homework
-**[Wed-33]** Hello! I'm Mark, and I'm a teacher. ⏸ I'm from England. ⏸ I live in a flat in Seoul. ⏸ I love tea. I don't like coffee! ⏸ All together! ⏸⏸
+**[Wed-33]** Hello! I'm Mark, and I'm a teacher. ⏸ I'm from England. ⏸ I live in a flat in Seoul. ⏸ I love tea. I don't like coffee! ⏸ All together! ⏱ Now your story! ⏱
 > *(Joy: reads the homework)*
 **[Wed-36]** I like ___. ⏸ I LOVE ___! ⏸ One more time: I LOVE ___! ⏸
 **[Wed-37]** See you tomorrow!
@@ -216,29 +219,30 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 > *(Joy: Start with 'I have ___'. One: 'a'. Two or more: number + 's'.)*
 **[Thu-10]** I have a cat. ⏸ I have two cats. ⏸
 **[Thu-11]** Slowly. I have … a cat. ⏸ Normal. I have a cat. ⏸ My speed. I have two brothers. ⏸
-> *(Joy: In Britain, 'I've got' is far more common than 'I have'. Same meaning.)*
+> *(Joy: In everyday British conversation, people very often say 'I've got' for 'I have'.…)*
 
 ### ③ 🇬🇧 Twist · I've got
 **[Thu-13]** I've got a cat. ⏸ I've got two brothers. ⏸
-> *(Joy: American dramas: 'I have'. British dramas: 'I've got'!)*
+> *(Joy: 'I have' is right too. Know both and British dramas get easier to follow!)*
 
 ### ④ Swap (two rounds)
 **[Thu-15]** I've got a dog. ⏸ I've got a cat. ⏸ I've got two kids. ⏸ I've got a sister. ⏸ I've got a question! ⏸
 > *(Joy: 'I've got a question!' Use it in class or at work.)*
 **[Thu-17]** Ready? ⏳ I've got a dog. ⏳ I've got two kids. ⏳ I've got a sister. ⏳ I've got a question! Brilliant!
-> *(Joy: 'Have you got ___?' Answer with 'I've got…'!)*
+> *(Joy: 'Have you got ___?' If yes, 'I've got…'. If not, just 'No, I haven't.')*
 
 ### ⑤ Answer me
 **[Thu-19]** Have you got a pet? ⏳ … I've got a cat… in my stories!
 **[Thu-20]** Have you got brothers or sisters? ⏳ … I've got two brothers.
-> *(Joy: I've got a dog. His name is Bori. (in English))*
 
 ### ⑥ Dialogue
+**[Thu-20a]** Have you got a pet?
+> *(Joy: I've got a dog. His name is Bori. (in English))*
 **[Thu-22]** Aww! I've got a cat… in my story.
 > *(Joy: I've got two sisters. (in English))*
-**[Thu-24]** I've got twelve students!
+**[Thu-24]** I've got lots of lovely students!
 > *(Joy: Mark's students are you! Role-play: your story in Joy's lines.)*
-**[Thu-26]** ⏳ Aww! I've got a cat… in my story. ⏳ I've got twelve students! Lovely!
+**[Thu-26]** Have you got a pet? ⏳ Oh, lovely! I've got a cat… in my story. Have you got brothers or sisters? ⏳ I've got lots of lovely students! Well done!
 > *(Joy: How many times a day do Brits say 'I've got'?)*
 
 ### ⑦ Mark's British story · I've got
@@ -246,12 +250,35 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 > *(Joy: In Britain, dogs even go into cafés!)*
 
 ### ⑧ Build-up + homework + Friday preview
-**[Thu-30]** Listen. This is my whole week. ⏸
+**[Thu-30]** Listen. This is my whole week. Hello! I'm Mark, and I'm a teacher. I'm from England. I live in a flat in Seoul. I love tea. I don't like coffee! I've got a cat… in my stories. Lovely to meet you!
+**[Thu-30a]** Now you, line by line. Hello! I'm … ⏳ I'm from … ⏳ I live in … ⏳ I love … ⏳ I don't like … ⏳ I've got … ⏳ Lovely to meet you! ⏸
 > *(Joy: Tomorrow morning: Mark's model video and a fill-in script in the cheer room. Sen…)*
 **[Thu-34]** I have ___. ⏸ I've got ___. ⏸ One more time: I've got ___. ⏸
 **[Thu-35]** I can't wait to hear you. See you tomorrow!
 
-*20 cuts*
+*22 cuts*
+
+---
+
+## DAY 5 (Fri) · First Friday show · 30-second self-intro
+
+### 0 · Hello + warm-up
+**[Fri-01]** Good morning, everyone! It's Friday. It's show day!
+> *(Joy: It's our first show day! Nothing new today. Just join this week's sentences.)*
+**[Fri-03]** Let's warm up. Apple. ⏸ Egg. ⏸ Fish. ⏸ Cup. ⏸ Lovely!
+
+### ① Mark's model talk
+**[Fri-04]** Listen to me first. Hello! I'm Mark, and I'm a teacher. I'm from England. I live in a flat in Seoul. I love tea. I don't like coffee! I've got a cat… in my stories. Lovely to meet you!
+> *(Joy: Pause here and fill in your own story. Writing the sounds in Korean is fine.)*
+
+### ③ Practise line by line
+**[Fri-08]** Ready? Hello! I'm … ⏳ I'm from … ⏳ I live in … ⏳ I love … ⏳ I don't like … ⏳ I've got … ⏳ Lovely to meet you! ⏸ Brilliant!
+> *(Joy: Tomorrow Mark listens to each one and sends voice feedback.)*
+
+### ④ Send your show
+**[Fri-11]** Take a breath, smile, and go. I can't wait to hear you!
+
+*5 cuts*
 
 ---
 
