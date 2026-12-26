@@ -572,3 +572,5 @@ DAYS.append(dict(
  ]))
 exec(open(os.path.join(HERE, "week1_subtitles.py"), encoding="utf8").read())
 add_ko(DAYS, B_SWAP, B_STORY, B_MODEL)
+exec(open(os.path.join(HERE, "week1_trim.py"), encoding="utf8").read())
+trim(DAYS, B_TRIM, True)

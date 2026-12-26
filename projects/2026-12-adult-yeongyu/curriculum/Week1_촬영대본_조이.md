@@ -3,7 +3,7 @@
 **조이쌤 컷만** 순서대로 모았어요. 마크쌤은 따로 찍고, 편집에서 번호대로 이어 붙여요.
 (마크쌤: …)은 바로 앞에 마크쌤이 하는 말이에요. 흐름만 보시면 돼요. 전체 대본: 초급반_1주차_수업영상대본_한국어
 
-**v4.2로 이미 찍으셨다면** 월-23, 월-41, 화-13, 수-28, 목-12, 목-14, 목-18만 다시 찍고, 금요일 컷을 새로 찍으면 돼요. 나머지 번호와 대사는 그대로예요.
+**v4.2로 이미 찍으셨다면** 월-23, 월-41, 화-13, 수-28, 목-12, 목-18만 다시 찍고, 금요일 컷을 새로 찍으면 돼요. 나머지 대사는 그대로예요. 중간에 비는 번호는 설명을 줄이면서 뺀 컷이라 찍지 않아도 돼요.
 
 ## 따로 찍을 때 규칙 (두 분 똑같이)
 - **가로(16:9), 민무늬 벽, 사람은 화면 오른쪽.** 화면 **왼쪽 40%는 비워 두기**: 설명 카드 자리예요.
@@ -35,17 +35,13 @@
 **[월-12]** I'm은 I am을 붙인 말이에요. 붙여서 '아임'.
 > (마크쌤: I'm. ⏸ I'm Mark. ⏸ Hello! I'm Mark. ⏸)
 **[월-14]** 이제 쉐도잉! 마크쌤 바로 뒤에서 그림자처럼 따라 해요. 천천히, 보통, 마크쌤 속도, 세 번이에요.
-> (마크쌤: Now you. Hello! I'm … ⏸ Your name! Lovely.)
+> (마크쌤: Lovely to meet you! ⏸)
 
 ### ③ 🇬🇧 한 끗 · Lovely to meet you!
-**[월-17]** 오늘의 영국식 한 끗! 우리가 아는 Nice to meet you, 마크쌤은 이렇게 말해요.
-> (마크쌤: Lovely to meet you! ⏸)
 **[월-19]** lovely는 영국 사람들이 정말 자주 써요. '좋은, 반가운, 멋진'을 다 lovely로 해요. 마크쌤이 "Lovely!" 하면 잘했다는 뜻이에요 😊
-> (마크쌤: Lovely to meet you. ⏸ Lovely to meet you! ⏸)
+> (마크쌤: I'm Jenny. ⏸ I'm a teacher. ⏸ I'm a student. ⏸)
 
 ### ④ 바꿔 말하기 (두 바퀴)
-**[월-21]** 빈칸만 바꿔 볼게요. 이름 말고 나에 대한 것도 넣을 수 있어요. 첫 바퀴는 따라 하세요!
-> (마크쌤: I'm Jenny. ⏸ I'm a teacher. ⏸ I'm a student. ⏸)
 **[월-23]** 직업 앞에는 a를 붙여요. a teacher, a student. 화면에서 내 직업도 찾아보세요!
 > (마크쌤: I'm a coffee lover. ⏸)
 **[월-25]** coffee lover는 "커피를 정말 좋아하는 사람". 좋아하는 것 + lover로 나를 소개할 수 있어요. a dog lover, a book lover!
@@ -55,33 +51,27 @@
 
 ### ⑤ 대답해 보기
 **[월-29]** 이제 마크쌤이 여러분한테 물어봐요. What's your name? 은 "이름이 뭐예요?" 오늘 배운 문장으로 대답하면 돼요. 5초 드릴게요!
-> (마크쌤: Are you new here? ⏳ … Yes! I'm new here.)
+> (마크쌤: Hello! I'm Mark.)
 
 ### ⑥ 대화 · 영어 모임에서 처음 만났을 때
-**[월-32]** 영어 모임에 처음 간 날이에요. 마크쌤이 먼저 인사해요.
-> (마크쌤: Hello! I'm Mark.)
 **[월-34]** Hello! I'm Joy. I'm new here.
 > (마크쌤: Oh, lovely to meet you, Joy!)
 **[월-36]** Lovely to meet you, too!
 **[월-37]** 아까 배운 I'm new here, 이럴 때 써요. "저 처음 왔어요." 이제 역할극! 여러분이 조이예요. 조이쌤 자리가 비어 있어요.
-> (마크쌤: Hello! I'm Mark. ⏳ Oh, lovely to meet you! ⏳ Well done!)
+> (마크쌤: In England, we say 'lovely' all the time. A cup of tea? Lovely. A sunn…)
 
 ### ⑦ 마크쌤의 영국 이야기 · Lovely!
-**[월-39]** 마크쌤의 1분 영국 이야기! 다 못 알아들어도 괜찮아요. 자막 보면서 편하게 들어요.
-> (마크쌤: In England, we say 'lovely' all the time. A cup of tea? Lovely. A sunn…)
 **[월-41]** 버스 기사님도 "Thanks, love!" 한대요 😊 여기서 love는 '사랑'이 아니라 손님을 다정하게 부르는 말이에요.
+> (마크쌤: Your turn: Hello! I'm ___, and I'm ___. ⏳)
 
 ### ⑧ 이어 말하기 + 숙제
-**[월-42]** 오늘의 이어 말하기! 두 문장을 and로 붙여요. 한 줄씩 따라 하고, 그다음 한 번에!
-> (마크쌤: Your turn: Hello! I'm ___, and I'm ___. ⏳)
-**[월-45]** 숙제는 밤 9시까지 내 숙제방에!
 **[월-46]** 숙제 읽어 주기:
 1. 소리: apple, cat, bag
 2. 따라 말하기: Hello! I'm Mark. Lovely to meet you! 두 번
 3. 이어 말하기: **Hello! I'm ___, and I'm ___.** (예: Hello! I'm Jenny, and I'm a coffee lover.)
 **[월-47]** 오늘 녹음은 입학 녹음이에요. 졸업 날 다시 들려 드릴게요 😊 다 보셨으면 응원방에 이모티콘 꾹! 👍
 
-*컷 24개*
+*컷 18개*
 
 ---
 
@@ -103,16 +93,6 @@
 
 ### ③ 🇬🇧 한 끗 · flat
 **[화-13]** 아파트, 영어로 apartment라고 배우셨죠? 맞아요. 그런데 영국에서는 이렇게 말해요.
-> (마크쌤: Flat. ⏸ I live in a flat. ⏸)
-**[화-15]** 영국 드라마에서 flat이 나오면 '아파트'예요. 마크쌤 고향 말이에요 🇬🇧
-> (마크쌤: I'm from Busan. ⏸ I'm from Korea. ⏸ I live in Seoul. ⏸ I live in a fla…)
-
-### ④ 바꿔 말하기 (두 바퀴)
-**[화-17]** in이 두 번! "서울에 있는 플랫에 살아요."
-> (마크쌤: Ready? ⏳ I'm from Busan. ⏳ I live in Seoul. ⏳ I live in a flat. ⏳ I li…)
-
-### ⑤ 대답해 보기
-**[화-19]** Where are you from? 은 "어디 출신이에요?", Where do you live? 는 "어디 살아요?" 5초 안에 대답!
 > (마크쌤: Where are you from?)
 
 ### ⑥ 대화
@@ -121,25 +101,19 @@
 **[화-24]** Oh! I live in a flat.
 > (마크쌤: Me too! I live in a small flat.)
 **[화-26]** Me too! "나도!" 제일 쉬운 맞장구예요. 이제 역할극! 조이쌤 자리에 여러분 이야기를 넣어요.
-> (마크쌤: Where are you from? ⏳ I'm from England. I live in Seoul, too! Where do…)
+> (마크쌤: In Britain, many young people live in a flat. A flat is often small. S…)
 
 ### ⑦ 마크쌤의 영국 이야기 · flat
-**[화-28]** 마크쌤의 영국 이야기! 영국 사람들은 어떤 집에 살까요?
-> (마크쌤: In Britain, many young people live in a flat. A flat is often small. S…)
 **[화-30]** 영국 플랫은 엘리베이터 없는 곳이 많대요 😮 마크쌤이 말한 lift가 바로 영국식 '엘리베이터'예요. 미국에선 elevator, 영국에선 lift!
+> (마크쌤: Hello! I'm Mark, and I'm a teacher. ⏸ I'm from England. ⏸ I live in a …)
 
 ### ⑧ 이어 말하기 + 숙제
-**[화-31]** 어제 문장 + 오늘 문장! 한 줄씩, 그다음 한 번에.
-> (마크쌤: Hello! I'm Mark, and I'm a teacher. ⏸ I'm from England. ⏸ I live in a …)
-**[화-33]** 숙제는 밤 9시까지!
 **[화-34]** 숙제 읽어 주기:
 1. 소리: egg, bed, pen
 2. 따라 말하기: I'm from England. I live in a flat. 두 번
 3. 이어 말하기: **어제 문장 + I'm from ___. I live in ___.**
-> (마크쌤: Two days done. Lovely work!)
-**[화-37]** 응원방에 이모티콘 꾹! 👍
 
-*컷 17개*
+*컷 10개*
 
 ---
 
@@ -152,26 +126,14 @@
 
 ### ① 소리 /ɪ/
 **[수-05]** '이'를 짧게, 힘 빼고. 길게 '이-' 하면 다른 단어가 돼요.
-> (마크쌤: Sit ⏸ seat. ⏸ Ship ⏸ sheep. ⏸ Sit, big, fish. ⏸)
-**[수-07]** ship은 배, sheep은 양 🐑
 > (마크쌤: I like tea. ⏸ I don't like coffee. ⏸ Yes, I'm British!)
 
 ### ② 문장
 **[수-10]** don't = do not, '돈트'. 끝의 t는 아주 살짝. 고양이처럼 셀 수 있는 건 끝에 s: I like cats. 커피처럼 셀 수 없으면 그대로: I like coffee.
-> (마크쌤: Slowly. I like … tea. ⏸ I don't like … coffee. ⏸ Normal. I like tea. I…)
+> (마크쌤: I love tea. ⏸)
 
 ### ③ 🇬🇧 한 끗 · I LOVE ___
-**[수-13]** "I like it very much" 배우셨죠? 진짜 좋아하면 그냥 이렇게 말해요.
-> (마크쌤: I love tea. ⏸)
 **[수-15]** 강세는 LOVE에 꾹! 마음을 담아서.
-> (마크쌤: I love K-dramas. ⏸ I love cats. ⏸ I like coffee. ⏸ I don't like cucumb…)
-
-### ④ 바꿔 말하기 (두 바퀴)
-**[수-18]** 월요일 싫은 건 전 세계 공통이죠 😂
-> (마크쌤: Ready? ⏳ I love K-dramas. ⏳ I like coffee. ⏳ I don't like cucumbers. ⏳…)
-
-### ⑤ 대답해 보기
-**[수-20]** Do you like ___? 는 "___ 좋아해요?" 좋으면 I love, 싫으면 I don't like로 대답해요!
 > (마크쌤: I love tea.)
 
 ### ⑥ 대화
@@ -180,24 +142,15 @@
 **[수-26]** And I love cats.
 > (마크쌤: Me too!)
 **[수-28]** 이제 역할극! 마크쌤이 물어보면 좋아하는 것 하나, 싫어하는 것 하나를 말해요.
-> (마크쌤: I love tea. What do you love? ⏳ Oh, lovely! And what don't you like? ⏳…)
-
-### ⑦ 마크쌤의 영국 이야기 · tea
-**[수-30]** 영국 하면 역시 홍차! 마크쌤의 차 이야기예요.
-> (마크쌤: British people love tea. We drink it in the morning, at work, and afte…)
-**[수-32]** 좋은 일에도 나쁜 일에도 "차 한잔하자" 😄
 > (마크쌤: Hello! I'm Mark, and I'm a teacher. ⏸ I'm from England. ⏸ I live in a …)
 
 ### ⑧ 이어 말하기 + 숙제
-**[수-34]** 숙제는 밤 9시까지!
 **[수-35]** 숙제 읽어 주기:
 1. 소리: sit, big, fish
 2. 따라 말하기: I love tea. I don't like coffee. 두 번
 3. 이어 말하기: **어제까지 문장 + I love ___. I don't like ___.**
-> (마크쌤: See you tomorrow!)
-**[수-38]** 응원방에 이모티콘 꾹! 👍
 
-*컷 16개*
+*컷 8개*
 
 ---
 
@@ -218,12 +171,6 @@
 
 ### ③ 🇬🇧 한 끗 · I've got
 **[목-12]** 영국 사람들은 일상 대화에서 I have 대신 I've got을 정말 많이 써요. 뜻은 똑같아요.
-> (마크쌤: I've got a cat. ⏸ I've got two brothers. ⏸)
-**[목-14]** I have도 맞는 말이에요. 둘 다 알아 두면 영국 드라마가 더 잘 들려요!
-> (마크쌤: I've got a dog. ⏸ I've got a cat. ⏸ I've got two kids. ⏸ I've got a si…)
-
-### ④ 바꿔 말하기 (두 바퀴)
-**[목-16]** I've got a question! "질문 있어요!" 수업에서도, 회사에서도 바로 써요.
 > (마크쌤: Ready? ⏳ I've got a dog. ⏳ I've got two kids. ⏳ I've got a sister. ⏳ I…)
 
 ### ⑤ 대답해 보기
@@ -236,12 +183,6 @@
 **[목-23]** I've got two sisters.
 > (마크쌤: I've got lots of lovely students!)
 **[목-25]** 마크쌤 학생이 바로 여러분이에요 😊 이제 역할극! 조이쌤 자리에 내 이야기를.
-> (마크쌤: Have you got a pet? ⏳ Oh, lovely! I've got a cat… in my story. Have yo…)
-
-### ⑦ 마크쌤의 영국 이야기 · I've got
-**[목-27]** 영국 사람들은 I've got을 하루에 몇 번이나 쓸까요?
-> (마크쌤: In Britain, you hear 'I've got' everywhere. In the morning: 'I've got …)
-**[목-29]** 영국은 카페에도 강아지가 같이 들어간대요 🐶
 > (마크쌤: Now you, line by line. Hello! I'm … ⏳ I'm from … ⏳ I live in … ⏳ I lov…)
 
 ### ⑧ 이어 말하기 + 숙제 + 금요일 예고
@@ -251,10 +192,8 @@
 2. 따라 말하기: I've got a cat. I've got two brothers. 두 번
 3. 이어 말하기: **어제까지 문장 + I've got ___.**
 **[목-33]** 내일 아침 응원방에 마크쌤 시범 영상이랑 빈칸 대본이 올라가요. 녹음이나 영상으로 자정 전까지 보내 주세요.
-> (마크쌤: I can't wait to hear you. See you tomorrow!)
-**[목-36]** 응원방에 이모티콘 꾹! 👍
 
-*컷 16개*
+*컷 11개*
 
 ---
 

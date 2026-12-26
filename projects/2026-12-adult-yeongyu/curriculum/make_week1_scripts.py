@@ -35,6 +35,8 @@ def cuts(day):
             if it[0] in ("M", "J", "HW"):
                 n += 1; extra = 0
                 yield (sk, se), it, f"{n:02d}"
+            elif it[0] == "X":                   # removed cut: its number stays unused
+                n += 1; extra = 0
             elif it[0] in ("M+", "J+"):          # inserted later: keeps every other number the same
                 extra += 1
                 yield (sk, se), (it[0][0],) + it[1:], f"{n:02d}{chr(96 + extra)}"
@@ -150,7 +152,7 @@ def shots(who):
              "**조이쌤 컷만** 순서대로 모았어요. 마크쌤은 따로 찍고, 편집에서 번호대로 이어 붙여요.",
              "(마크쌤: …)은 바로 앞에 마크쌤이 하는 말이에요. 흐름만 보시면 돼요. 전체 대본: " + LV_KO + "_1주차_수업영상대본_한국어", ""]
     if not en and not MID:
-        o += ["**v4.2로 이미 찍으셨다면** 월-23, 월-41, 화-13, 수-28, 목-12, 목-14, 목-18만 다시 찍고, 금요일 컷을 새로 찍으면 돼요. 나머지 번호와 대사는 그대로예요.", ""]
+        o += ["**v4.2로 이미 찍으셨다면** 월-23, 월-41, 화-13, 수-28, 목-12, 목-18만 다시 찍고, 금요일 컷을 새로 찍으면 돼요. 나머지 대사는 그대로예요. 중간에 비는 번호는 설명을 줄이면서 뺀 컷이라 찍지 않아도 돼요.", ""]
     if en and not MID:
         o += ["**Already filmed v4.2?** Redo only Mon-01, Tue-27, Tue-32, Wed-29, Wed-33, Thu-24, Thu-26, Thu-30, and add Tue-21a, Thu-20a, Thu-30a and Friday. Everything else is unchanged.", ""]
     o.append(FILM_EN if en else FILM_KO)
@@ -256,14 +258,15 @@ for name, text in files.items():
 
 # rough length check: English 1.8 words/s, Korean 6.5 syllables/s, ⏸ 2.5 s, ⏳ 5.5 s, +4 s per card
 for day in DAYS:
-    sec = 0
+    sec = 0; lastM = 0
     for _, it, _ in cuts(day):
+        before = sec
         if it[0] == "M" or it[0] == "Q":
-            t = it[1]; sec += len(re.findall(r"[A-Za-z']+", t)) / (1.9 if MID else 1.4) + t.count("⏸") * 2.5 + t.count("⏳") * 5.5 + t.count("⏱") * 10
+            t = it[1]; sec += len(re.findall(r"[A-Za-z']+", t)) / (1.9 if MID else 1.4) + t.count("⏸") * 2.5 + t.count("⏳") * 5.5 + t.count("⏱") * 10; lastM = sec - before
         elif it[0] == "J":
             sec += len(re.sub(r"[^가-힣]", "", it[1])) / 6.5 + len(re.findall(r"[A-Za-z']+", it[1])) / 2.5
         elif it[0] == "HW":
             sec += sum(len(x) for x in it[1]) / 8
         elif it[0] == "C":
-            sec += 2
+            sec += 2 + (lastM if it[1].startswith('🔁 역할극 한 번 더') else 0)
     print(day["tag"][1], "≈ %.1f min" % (sec / 60))

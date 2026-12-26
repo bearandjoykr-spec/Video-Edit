@@ -427,3 +427,5 @@ exec(open(os.path.join(HERE, "week1_script_data.py"), encoding="utf8").read(), _
 REACT_J, REACT_M = _ns["REACT_J"], _ns["REACT_M"]
 exec(open(os.path.join(HERE, "week1_subtitles.py"), encoding="utf8").read())
 add_ko(DAYS, I_SWAP, I_STORY, I_MODEL)
+exec(open(os.path.join(HERE, "week1_trim.py"), encoding="utf8").read())
+trim(DAYS, I_TRIM, False)
