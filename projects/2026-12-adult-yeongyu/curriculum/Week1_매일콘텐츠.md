@@ -31,7 +31,7 @@
 
 ## DAY 2 (화)
 ### ☀️ 아침 7시 등원 음성 (Mark)
-> Good morning, class! Did you say "Time to wake up!" today? Brilliant. Today's sentence: **I'm from England. I live in Seoul.** Say it with me. I'm from England. I live in Seoul. Now you: I'm from … I live in … Great! Today's sound is /e/, like **egg**. Egg! See you in class!
+> Good morning, class! Did you say "Time to wake up!" today? Brilliant. Today's sentence: **I'm from Oxford. I live in England.** Say it with me. I'm from Oxford. I live in England. Now you: I'm from … I live in … Great! Today's sound is /e/, like **egg**. Egg! See you in class!
 ### 🗣 틈틈이 일과 영어
 **Time to eat!** 먹을 시간!
 ### 🍪 12시 간식 카드
@@ -41,14 +41,14 @@
 > Pat is on my **bed**. Pat is a cat. Pat is my friend now.
 > "Pat, where are you from?"
 > "Meow. I'm from Paris."
-> "Paris! Wow. I'm from England. I live in Seoul."
+> "Paris! Wow. I'm from Oxford. I live in England."
 > "Meow. I live in your bag."
-> I get an **egg** and a **pen**. I draw a map. England… Paris… Seoul.
-> "Pat, this is your home now. You live in Seoul, too."
+> I get an **egg** and a **pen**. I draw a map. Paris… Oxford… home!
+> "Pat, this is your home now. You live in England, too."
 > Pat sits on the map. Pat is happy.
 > Good night, class. Good night, Pat!
 
-일어날 시간이야, 마크! 화요일이에요. 팻이 내 침대 위에 있어요. 팻은 고양이예요. 이제 내 친구예요. "팻, 넌 어디서 왔어?" "야옹. 난 파리에서 왔어." "파리! 와. 난 영국에서 왔어. 서울에 살아." "야옹. 난 네 가방에 살아." 나는 달걀과 펜을 가져와 지도를 그려요. 영국… 파리… 서울. "팻, 이제 여기가 네 집이야. 너도 서울에 사는 거야." 팻이 지도 위에 앉아요. 팻은 행복해요. 잘 자요, 여러분. 잘 자, 팻!
+일어날 시간이야, 마크! 화요일이에요. 팻이 내 침대 위에 있어요. 팻은 고양이예요. 이제 내 친구예요. "팻, 넌 어디서 왔어?" "야옹. 난 파리에서 왔어." "파리! 와. 난 옥스퍼드에서 왔어. 영국에 살아." "야옹. 난 네 가방에 살아." 나는 달걀과 펜을 가져와 지도를 그려요. 파리… 옥스퍼드… 우리 집! "팻, 이제 여기가 네 집이야. 너도 영국에 사는 거야." 팻이 지도 위에 앉아요. 팻은 행복해요. 잘 자요, 여러분. 잘 자, 팻!
 ### ✏️ 한 줄 일기 예시 (선택)
 > I'm from Busan. I live in Seoul with my family.
 
@@ -56,7 +56,7 @@
 
 ## DAY 3 (수)
 ### ☀️ 아침 7시 등원 음성 (Mark)
-> Good morning, class! Day three. You're doing so well. Today's sentence: **I like tea. I don't like coffee.** Yes, I'm British! Say it with me. I like tea. I don't like coffee. Now you: I like … I don't like … Today's sound is /ɪ/, like **sit**. Sit! See you in class!
+> Good morning, class! Day three. You're doing so well. Today's sentence: **I like tea. I don't like Mondays.** Say it with me. I like tea. I don't like Mondays. Now you: I like … I don't like … Today's sound is /ɪ/, like **sit**. Sit! See you in class!
 ### 🗣 틈틈이 일과 영어
 **Time to go!** 갈 시간!
 ### 🍪 12시 간식 카드
@@ -80,7 +80,7 @@
 
 ## DAY 4 (목)
 ### ☀️ 아침 7시 등원 음성 (Mark)
-> Good morning, class! Day four. Tomorrow is our first Friday show! Today's sentence: **I have a cat. I have two brothers.** Say it with me. I have a cat. Now you: I have … Lovely! Today's sound is /ʌ/, like **cup**. Cup! See you in class!
+> Good morning, class! Day four. Tomorrow is our first Friday show! Today's sentence: **I have a cat. I have two dogs.** Say it with me. I have a cat. Now you: I have … Lovely! Today's sound is /ʌ/, like **cup**. Cup! See you in class!
 ### 🗣 틈틈이 일과 영어
 **Time for bed!** 잘 시간!
 ### 🍪 12시 간식 카드
@@ -110,11 +110,11 @@
 > It's Friday. Show day! Pat sits on my **bed**. Pat looks at me.
 > "Meow. Mark, I have a show, too."
 > "You? Okay, Pat. Go!"
-> "Hello! I'm Pat. I'm from Paris. I live in Seoul… in Mark's **bag**. I love **fish**. I don't like tea. I've got a friend. His name is Mark. Lovely to meet you!"
+> "Hello! I'm Pat. I'm from Paris. I live in England… in Mark's **bag**. I love **fish**. I don't like tea. I've got a friend. His name is Mark. Lovely to meet you!"
 > I clap. Clap, clap, clap! "Brilliant, Pat!"
 > Pat is happy. I'm happy. And you, class? You did it too.
 > Good night, class. Have a lovely weekend!
 
-금요일이에요. 발표회 날! 팻이 내 침대에 앉아 나를 봐요. "야옹. 마크, 나도 발표할 거 있어." "네가? 좋아, 팻. 해 봐!" "안녕! 난 팻이야. 파리에서 왔어. 서울에 살아… 마크 가방 속에. 난 생선을 정말 좋아해. 차는 안 좋아해. 친구가 한 명 있어. 이름은 마크야. 만나서 정말 반가워!" 나는 손뼉을 쳐요. 짝짝짝! "훌륭해, 팻!" 팻도 행복하고, 나도 행복해요. 여러분은요? 여러분도 해냈어요. 잘 자요, 여러분. 멋진 주말 보내요!
+금요일이에요. 발표회 날! 팻이 내 침대에 앉아 나를 봐요. "야옹. 마크, 나도 발표할 거 있어." "네가? 좋아, 팻. 해 봐!" "안녕! 난 팻이야. 파리에서 왔어. 영국에 살아… 마크 가방 속에. 난 생선을 정말 좋아해. 차는 안 좋아해. 친구가 한 명 있어. 이름은 마크야. 만나서 정말 반가워!" 나는 손뼉을 쳐요. 짝짝짝! "훌륭해, 팻!" 팻도 행복하고, 나도 행복해요. 여러분은요? 여러분도 해냈어요. 잘 자요, 여러분. 멋진 주말 보내요!
 ### ✏️ 한 줄 일기 예시 (선택)
 > I did my first English show today!

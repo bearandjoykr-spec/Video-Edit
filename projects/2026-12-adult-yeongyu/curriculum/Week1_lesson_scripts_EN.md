@@ -140,13 +140,13 @@
 > 🖥 Quiz: ① bad ② bed / ① man ② men / ① pan ② pen
 
 ### ② Sentence
-[Tue-08] **Mark** I'm from England. ⏸ I live in Seoul. ⏸
+[Tue-08] **Mark** I'm from Oxford. ⏸ I live in England. ⏸
 [Tue-09] **Joy** *'I'm from' = where you grew up. 'I live in' = where you live now. Use both.*
 [Tue-10] **Joy** *'Live' is short, 'liv', not 'laiv'.*
-[Tue-11] **Mark** Live. ⏸ I live in Seoul. ⏸
+[Tue-11] **Mark** Live. ⏸ I live in England. ⏸
 > 🖥 🏡 I'm from ___ = hometown / 📍 I live in ___ = now
 > 🖥 🔁 Shadowing: ① slow ② normal ③ Mark's speed
-[Tue-12] **Mark** Slowly. I'm from … England. ⏸ I live in … Seoul. ⏸ Normal. I'm from England. I live in Seoul. ⏸ My speed. I'm from England. I live in Seoul. ⏸
+[Tue-12] **Mark** Slowly. I'm from … Oxford. ⏸ I live in … England. ⏸ Normal. I'm from Oxford. I live in England. ⏸ My speed. I'm from Oxford. I live in England. ⏸
 
 ### ③ 🇬🇧 Twist · flat
 [Tue-13] **Joy** *You learnt 'apartment'. That's right, but in Britain they say this.*
@@ -162,33 +162,33 @@
 
 ### ⑤ Answer me
 > 🖥 Meaning of the two questions
-[Tue-20] **Mark** Where are you from? ⏳ … I'm from England.
-[Tue-21] **Mark** Where do you live? ⏳ … I live in a flat in Seoul.
+[Tue-20] **Mark** Where are you from? ⏳ … I'm from Oxford.
+[Tue-21] **Mark** Where do you live? ⏳ … I live in England.
 
 ### ⑥ Dialogue
 [Tue-21a] **Mark** Where are you from?
-[Tue-22] **Joy** *I'm from Daegu. I live in Seoul. (in English)*
-[Tue-23] **Mark** I'm from England. I live in Seoul, too!
+[Tue-22] **Joy** *I'm from Seoul, and I live in Seoul. (in English)*
+[Tue-23] **Mark** Lovely! I'm from Oxford. I live in England.
 [Tue-24] **Joy** *Oh! I live in a flat. (in English)*
 [Tue-25] **Mark** Me too! I live in a small flat.
 [Tue-26] **Joy** *'Me too!' is the easiest way to agree. Role-play now: put your own story in Joy's lines.*
-[Tue-27] **Mark** Where are you from? ⏳ I'm from England. I live in Seoul, too! Where do you live? ⏳ Lovely! I live in a small flat. Well done!
+[Tue-27] **Mark** Where are you from? ⏳ Lovely! I'm from Oxford. Where do you live? ⏳ Lovely! I live in a small flat. Well done!
 > 🖥 🔁 Role-play once more! (editor: replay Mark's cut above)
 
 ### ⑦ Mark's British story · flat
-[Tue-29] **Mark** In Britain, many young people live in a flat. A flat is often small. Sometimes it's above a shop, or in an old house. Many old flats have no lift, so you walk up the stairs. And British people love to say 'my flat'. 'Come to my flat for tea!' In Korea, I live in a flat too. But here it's on the fifteenth floor, with a lift. Lovely!
+[Tue-29] **Mark** In Britain, many young people live in a flat. A flat is often small. Sometimes it's above a shop, or in an old house. Many old flats have no lift, so you walk up the stairs. And British people love to say 'my flat'. 'Come to my flat for tea!' In Seoul, flats are very different. They are tall and new, with a lift. Lovely!
 > 🖥 Korean subtitles for the line above
 [Tue-30] **Joy** *Many British flats have no lift! 'Lift' is the British word; Americans say 'elevator'.*
 > 🖥 English + Korean subtitles
 
 ### ⑧ Build-up + homework
 > 🖥 🗣 Line by line → all at once → your story
-[Tue-32] **Mark** Hello! I'm Mark, and I'm a teacher. ⏸ I'm from England. ⏸ I live in a flat in Seoul. ⏸ All together! ⏱ Now your story! ⏱
+[Tue-32] **Mark** Hello! I'm Mark, and I'm a teacher. ⏸ I'm from Oxford. ⏸ I live in England. ⏸ All together! ⏱ Now your story! ⏱
 > 🖥 ① Mark's lines all at once → ② your story: Hello! I'm ___, and I'm ___. I'm from ___. I live in ___.
 > 🖥 ✏️ Homework by 9 pm in your homework room (next day is OK)
 [Tue-34] **Joy** *(reads the homework)*
 1. Sound: egg, bed, pen
-2. Repeat: I'm from England. I live in a flat. (twice)
+2. Repeat: I'm from Oxford. I live in a flat. (twice)
 3. Build-up: **yesterday's sentence + I'm from ___. I live in ___.**
 > 🖥 ⭐ Today's twist once more!
 [Tue-35] **Mark** I live in ___. ⏸ I live in a flat. ⏸ One more time: I live in a flat. ⏸
@@ -215,12 +215,12 @@
 > 🖥 Quiz: ① ship ② sheep / ① sit ② seat / ① fill ② feel
 
 ### ② Sentence
-[Wed-09] **Mark** I like tea. ⏸ I don't like coffee. ⏸ Yes, I'm British!
+[Wed-09] **Mark** I like tea. ⏸ I like coffee, too. ⏸ I don't like Mondays! ⏸
 [Wed-10] **Joy** *'Don't' = do not; light 't'. Countable things take 's' (I like cats); coffee stays the same.*
 [Wed-11] **Mark** I like cats. ⏸ I like tea. ⏸
 > 🖥 I like cat**s**. (countable) / I like coffee. (uncountable)
 > 🖥 🔁 Shadowing: ① slow ② normal ③ Mark's speed
-[Wed-12] **Mark** Slowly. I like … tea. ⏸ I don't like … coffee. ⏸ Normal. I like tea. I don't like coffee. ⏸ My speed. I like tea. I don't like coffee! ⏸
+[Wed-12] **Mark** Slowly. I like … tea. ⏸ I don't like … Mondays. ⏸ Normal. I like tea. I don't like Mondays. ⏸ My speed. I like tea. I don't like Mondays! ⏸
 
 ### ③ 🇬🇧 Twist · I LOVE ___
 [Wed-14] **Mark** I love tea. ⏸
@@ -236,31 +236,32 @@
 
 ### ⑤ Answer me
 > 🖥 Do you like ___? → I love ___. / I don't like ___.
-[Wed-21] **Mark** Do you like coffee? ⏳ … I don't like coffee. I love tea!
+[Wed-21] **Mark** Do you like coffee? ⏳ … Yes! I love coffee. And I love tea!
 [Wed-22] **Mark** Do you like Mondays? ⏳ … I don't like Mondays!
 
 ### ⑥ Dialogue
 [Wed-23] **Mark** I love tea.
-[Wed-24] **Joy** *I don't like tea. I love coffee! (in English)*
-[Wed-25] **Mark** Coffee? Oh no!
-[Wed-26] **Joy** *And I love cats. (in English)*
+[Wed-24] **Joy** *Me too! And I love iced coffee! (in English)*
+[Wed-25] **Mark** Iced coffee? In winter?
+> 🖥 iced coffee (not 'ice coffee') · In winter?
+[Wed-26] **Joy** *Yes! And I love dogs. (in English)*
 [Wed-27] **Mark** Me too!
 [Wed-28] **Joy** *Role-play: Mark asks; say one thing you love and one thing you don't like.*
-[Wed-29] **Mark** I love tea. What do you love? ⏳ Oh, lovely! And what don't you like? ⏳ Ha! Me too. Brilliant!
+[Wed-29] **Mark** I love tea. What do you love? ⏳ Oh, lovely! And what don't you like? ⏳ Ha! I don't like Mondays. Brilliant!
 > 🖥 🔁 Role-play once more! (editor: replay Mark's cut above)
 
 ### ⑦ Mark's British story · tea
-[Wed-31] **Mark** British people love tea. We drink it in the morning, at work, and after dinner. We drink it with milk. Bad day? 'Let's have a cup of tea.' Good news? 'Let's have a cup of tea!' When a friend comes to my flat, the first thing I say is: 'Tea?' I love tea. And I'm not sorry!
+[Wed-31] **Mark** British people love tea. We drink it in the morning, at work, and after dinner. We drink it with milk. Bad day? 'Let's have a cup of tea.' Good news? 'Let's have a cup of tea!' When a friend comes to see me, the first thing I say is: 'Tea?' I love tea. And I'm not sorry!
 > 🖥 Korean subtitles for the line above
 > 🖥 English + Korean subtitles
 
 ### ⑧ Build-up + homework
-[Wed-33] **Mark** Hello! I'm Mark, and I'm a teacher. ⏸ I'm from England. ⏸ I live in a flat in Seoul. ⏸ I love tea. I don't like coffee! ⏸ All together! ⏱ Now your story! ⏱
+[Wed-33] **Mark** Hello! I'm Mark, and I'm a teacher. ⏸ I'm from Oxford. ⏸ I live in England. ⏸ I love tea and coffee. I don't like Mondays! ⏸ All together! ⏱ Now your story! ⏱
 > 🖥 ① Mark's lines all at once → ② your story: Hello! I'm ___, and I'm ___. I'm from ___. I live in ___. I love ___. I don't like ___.
 > 🖥 ✏️ Homework by 9 pm in your homework room (next day is OK)
 [Wed-35] **Joy** *(reads the homework)*
 1. Sound: sit, big, fish
-2. Repeat: I love tea. I don't like coffee. (twice)
+2. Repeat: I love tea. I don't like Mondays. (twice)
 3. Build-up: **everything so far + I love ___. I don't like ___.**
 > 🖥 ⭐ Today's twist once more!
 [Wed-36] **Mark** I like ___. ⏸ I LOVE ___! ⏸ One more time: I LOVE ___! ⏸
@@ -286,16 +287,16 @@
 > 🖥 Quiz: ① cup ② cap / ① bug ② bag / ① bus ② boss
 
 ### ② Sentence
-[Thu-08] **Mark** I have a cat. ⏸ I have two brothers. ⏸
+[Thu-08] **Mark** I have a cat. ⏸ I have two dogs. ⏸
 [Thu-09] **Joy** *Start with 'I have ___'. One: 'a'. Two or more: number + 's'.*
 [Thu-10] **Mark** I have a cat. ⏸ I have two cats. ⏸
 > 🖥 I have **a** cat. / I have **two** cat**s**.
 > 🖥 🔁 Shadowing: ① slow ② normal ③ Mark's speed
-[Thu-11] **Mark** Slowly. I have … a cat. ⏸ Normal. I have a cat. ⏸ My speed. I have two brothers. ⏸
+[Thu-11] **Mark** Slowly. I have … a cat. ⏸ Normal. I have a cat. ⏸ My speed. I have two dogs. ⏸
 
 ### ③ 🇬🇧 Twist · I've got
 [Thu-12] **Joy** *In everyday British conversation, people very often say 'I've got' for 'I have'. Same meaning.*
-[Thu-13] **Mark** I've got a cat. ⏸ I've got two brothers. ⏸
+[Thu-13] **Mark** I've got a cat. ⏸ I've got two dogs. ⏸
 > 🖥 'I have' is right too ⭕ Same meaning
 > 🖥 📘 I have a dog. → 🇬🇧 **I've got a dog.**
 
@@ -309,17 +310,18 @@
 ### ⑤ Answer me
 [Thu-18] **Joy** *'Have you got ___?' If yes, 'I've got…'. If not, just 'No, I haven't.'*
 > 🖥 ⭕ I've got a dog. / ❌ No, I haven't.
-[Thu-19] **Mark** Have you got a pet? ⏳ … I've got a cat… in my stories!
-[Thu-20] **Mark** Have you got brothers or sisters? ⏳ … I've got two brothers.
+[Thu-19] **Mark** Have you got a pet? ⏳ … I've got two dogs!
+[Thu-20] **Mark** Have you got brothers or sisters? ⏳ … Lovely!
 
 ### ⑥ Dialogue
 [Thu-20a] **Mark** Have you got a pet?
-[Thu-21] **Joy** *I've got a dog. His name is Bori. (in English)*
-[Thu-22] **Mark** Aww! I've got a cat… in my story.
-[Thu-23] **Joy** *I've got two sisters. (in English)*
+[Thu-21] **Joy** *I've got a dog. My dog's name is Sarang. It means 'love'! (in English)*
+[Thu-22] **Mark** Aww! I've got two dogs!
+[Thu-23] **Joy** *I've got a brother and a sister. (in English)*
+> 🖥 Korean has separate words for older and younger; English just says brother / sister
 [Thu-24] **Mark** I've got lots of lovely students!
 [Thu-25] **Joy** *Mark's students are you! Role-play: your story in Joy's lines.*
-[Thu-26] **Mark** Have you got a pet? ⏳ Oh, lovely! I've got a cat… in my story. Have you got brothers or sisters? ⏳ I've got lots of lovely students! Well done!
+[Thu-26] **Mark** Have you got a pet? ⏳ Oh, lovely! I've got two dogs. Have you got brothers or sisters? ⏳ I've got lots of lovely students! Well done!
 > 🖥 🔁 Role-play once more! (editor: replay Mark's cut above)
 
 ### ⑦ Mark's British story · I've got
@@ -328,13 +330,13 @@
 > 🖥 English + Korean subtitles
 
 ### ⑧ Build-up + homework + Friday preview
-[Thu-30] **Mark** Listen. This is my whole week. Hello! I'm Mark, and I'm a teacher. I'm from England. I live in a flat in Seoul. I love tea. I don't like coffee! I've got a cat… in my stories. Lovely to meet you!
+[Thu-30] **Mark** Listen. This is my whole week. Hello! I'm Mark, and I'm a teacher. I'm from Oxford. I live in England. I love tea and coffee. I don't like Mondays! I've got two dogs, and a cat… in my stories. Lovely to meet you!
 > 🖥 Korean subtitles for the line above
 [Thu-30a] **Mark** Now you, line by line. Hello! I'm … ⏳ I'm from … ⏳ I live in … ⏳ I love … ⏳ I don't like … ⏳ I've got … ⏳ Lovely to meet you! ⏸
 [Thu-31] **Joy** *This is tomorrow's show! This week's lines together make a 30-second self-intro. Homework by 9 pm!*
 [Thu-32] **Joy** *(reads the homework)*
 1. Sound: cup, bus, sun
-2. Repeat: I've got a cat. I've got two brothers. (twice)
+2. Repeat: I've got a cat. I've got two dogs. (twice)
 3. Build-up: **everything so far + I've got ___.**
 [Thu-33] **Joy** *Tomorrow morning: Mark's model video and a fill-in script in the cheer room. Send yours before midnight.*
 > 🖥 ⭐ Today's twist once more!
@@ -354,7 +356,7 @@
 > 🖥 This week's sounds: /æ/ apple · /e/ egg · /ɪ/ fish · /ʌ/ cup
 
 ### ① Mark's model talk
-[Fri-04] **Mark** Listen to me first. Hello! I'm Mark, and I'm a teacher. I'm from England. I live in a flat in Seoul. I love tea. I don't like coffee! I've got a cat… in my stories. Lovely to meet you!
+[Fri-04] **Mark** Listen to me first. Hello! I'm Mark, and I'm a teacher. I'm from Oxford. I live in England. I love tea and coffee. I don't like Mondays! I've got two dogs, and a cat… in my stories. Lovely to meet you!
 > 🖥 Korean subtitles for the line above
 > 🖥 English + Korean subtitles, one sentence at a time
 

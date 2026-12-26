@@ -86,10 +86,10 @@
 [Int-Mon-24] **Mark** Hi, I don't think we've met. I'm Mark.
 [Int-Mon-25] **Joy** *Hi, Mark! I'm Joy, and I work as a teacher. (in English)*
 [Int-Mon-26] **Mark** Oh, me too! Can I get you a coffee?
-[Int-Mon-27] **Joy** *Yes, please! I'm a bit of a coffee addict. (in English)*
-[Int-Mon-28] **Mark** Ha! I'm more of a tea person.
+[Int-Mon-27] **Joy** *Yes, please! An iced coffee. I'm a bit of a coffee addict. (in English)*
+[Int-Mon-28] **Mark** Iced? In winter? Ha! Lovely.
 [Int-Mon-29] **Joy** *'I don't think we've met' is perfect for starting a chat. Role-play: put your story in Joy's lines.*
-[Int-Mon-30] **Mark** Hi, I don't think we've met. I'm Mark. ⏱ Oh, that sounds interesting! Can I get you a coffee? ⏳ Lovely. I'm more of a tea person. Well done!
+[Int-Mon-30] **Mark** Hi, I don't think we've met. I'm Mark. ⏱ Oh, that sounds interesting! Can I get you a coffee? ⏳ Lovely. I think I'll have a tea. Well done!
 > 🖥 🔁 Role-play once more! (editor: replay Mark's cut above)
 > 🖥 5 lines / role-play: Joy's lines blank · No coffee? 'No, thank you. I'm more of a tea person.'
 
@@ -102,7 +102,7 @@
 
 ### ⑧ Long talk + homework
 > 🖥 🗣 Line by line → all at once → your story
-[Int-Mon-33] **Mark** Hello, I'm Mark, and I work as a teacher. ⏸ I'm from England, but I live in Seoul. ⏸ I'm a bit of a tea addict. ⏸ All together! ⏱ Now your story! ⏱⏱
+[Int-Mon-33] **Mark** Hello, I'm Mark, and I work as a teacher. ⏸ I'm from Oxford, and I live in England. ⏸ I'm a bit of a tea addict. ⏸ All together! ⏱ Now your story! ⏱⏱
 > 🖥 Your story: Hello, I'm ___, and I work as/in/for ___. I'm from ___, and I live in ___. I'm a bit of a ___. (+ one more)
 > 🖥 ✏️ Homework by 9 pm in your homework room (next day is OK)
 [Int-Mon-34] **Joy** *(reads the homework)*
@@ -233,8 +233,8 @@
 
 ### ⑤ One more sentence
 > 🖥 What do you like most about ___? · Answer + why
-[Int-Wed-17] **Mark** What do you like most about your town? ⏱ … What I like most about Seoul is the food. It's never boring.
-[Int-Wed-18] **Mark** Is there anything you're not keen on? ⏱ … I'm not keen on coffee. Sorry, Joy!
+[Int-Wed-17] **Mark** What do you like most about your town? ⏱ … Lovely! And what I like most about Seoul is the food. It's never boring.
+[Int-Wed-18] **Mark** Is there anything you're not keen on? ⏱ … I'm not very keen on Mondays. Sorry, Monday!
 
 ### ⑥ Dialogue · Talking about life in London
 > 🖥 📍 Joy is new in London; Mark is a colleague
@@ -258,7 +258,7 @@
 > 🖥 English + Korean subtitles, then the question and answer
 
 ### ⑧ Long talk + homework
-[Int-Wed-30] **Mark** I've been teaching for over twenty years. ⏸ What I like most about my job is the people. ⏸ What I like most about Seoul is the food. ⏸ I'm not keen on coffee, though. ⏸ All together! ⏱ Now your story! ⏱⏱
+[Int-Wed-30] **Mark** I've been teaching for over twenty years. ⏸ What I like most about my job is the people. ⏸ What I like most about Seoul is the food. ⏸ I'm not keen on Mondays, though. ⏸ All together! ⏱ Now your story! ⏱⏱
 > 🖥 Your story: everything so far + What I like most about ___ is ___. + I'm not keen on ___, though.
 > 🖥 ✏️ Homework by 9 pm in your homework room (next day is OK)
 [Int-Wed-31] **Joy** *(reads the homework)*
@@ -335,7 +335,7 @@
 > 🖥 English + Korean subtitles, then the question and answer
 
 ### ⑧ Long talk + homework + Friday preview
-[Int-Thu-27] **Mark** Listen. This is my whole week. Hello, I'm Mark, and I work as a teacher. I'm a bit of a tea addict. I'm from England, but I live in Seoul. I've been teaching for over twenty years, and I've been drinking tea for even longer! What I like most about my job is the people. Every class is different. What I like most about Seoul is the food. I'm not keen on coffee, though. I'm the sort of person who needs tea first. So if I look sleepy, just bring me a cup! Lovely to meet you!
+[Int-Thu-27] **Mark** Listen. This is my whole week. Hello, I'm Mark, and I work as a teacher. I'm a bit of a tea addict. I'm from Oxford, and I live in England. I've been teaching for over twenty years, and I've been drinking tea for even longer! What I like most about my job is the people. Every class is different. What I like most about Seoul is the food. I'm not keen on Mondays, though. I'm the sort of person who needs tea first. So if I look sleepy, just bring me a cup! Lovely to meet you!
 > 🖥 Korean subtitles for the line above
 [Int-Thu-28] **Joy** *That's tomorrow's 1-minute intro! Look how much you've collected since Monday.*
 [Int-Thu-29] **Mark** Now you. I'm …, and I work … ⏳ I've been … ⏳ What I like most … ⏳ I'm not keen on … ⏳ I'm the sort of person … who … ⏳ Lovely to meet you! ⏸
@@ -358,7 +358,7 @@
 > 🖥 This week: linking · joined sounds · stress on MOST · pause before 'who'
 
 ### ① Mark's model talk
-[Int-Fri-04] **Mark** Listen to me first. Hello, I'm Mark, and I work as a teacher. I'm a bit of a tea addict. I'm from England, but I live in Seoul. I've been teaching for over twenty years, and I've been drinking tea for even longer! What I like most about my job is the people. Every class is different. What I like most about Seoul is the food. I'm not keen on coffee, though. I'm the sort of person who needs tea first. So if I look sleepy, just bring me a cup! Lovely to meet you!
+[Int-Fri-04] **Mark** Listen to me first. Hello, I'm Mark, and I work as a teacher. I'm a bit of a tea addict. I'm from Oxford, and I live in England. I've been teaching for over twenty years, and I've been drinking tea for even longer! What I like most about my job is the people. Every class is different. What I like most about Seoul is the food. I'm not keen on Mondays, though. I'm the sort of person who needs tea first. So if I look sleepy, just bring me a cup! Lovely to meet you!
 > 🖥 Korean subtitles for the line above
 > 🖥 English + Korean subtitles · this week's expressions in sky blue
 

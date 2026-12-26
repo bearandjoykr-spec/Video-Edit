@@ -75,10 +75,10 @@
 [중월-24 / Int-Mon-24] **Mark** Hi, I don't think we've met. I'm Mark.
 [중월-25 / Int-Mon-25] **Joy** Hi, Mark! I'm Joy, and I work as a teacher.
 [중월-26 / Int-Mon-26] **Mark** Oh, me too! Can I get you a coffee?
-[중월-27 / Int-Mon-27] **Joy** Yes, please! I'm a bit of a coffee addict.
-[중월-28 / Int-Mon-28] **Mark** Ha! I'm more of a tea person.
+[중월-27 / Int-Mon-27] **Joy** Yes, please! An iced coffee. I'm a bit of a coffee addict.
+[중월-28 / Int-Mon-28] **Mark** Iced? In winter? Ha! Lovely.
 [중월-29 / Int-Mon-29] **Joy** I don't think we've met는 "처음 뵙는 것 같아요." 먼저 말 걸 때 딱 좋아요. 이제 역할극! 조이쌤 자리에 내 이야기를 넣어요. *('I don't think we've met' is perfect for starting a chat. Role-play: put your story in Joy's lines.)*
-[중월-30 / Int-Mon-30] **Mark** Hi, I don't think we've met. I'm Mark. ⏱ Oh, that sounds interesting! Can I get you a coffee? ⏳ Lovely. I'm more of a tea person. Well done!
+[중월-30 / Int-Mon-30] **Mark** Hi, I don't think we've met. I'm Mark. ⏱ Oh, that sounds interesting! Can I get you a coffee? ⏳ Lovely. I think I'll have a tea. Well done!
 > 🖥 🔁 역할극 한 번 더! (편집: 바로 위 마크쌤 컷을 한 번 더 재생) *(🔁 Role-play once more! (editor: replay Mark's cut above))*
 > 🖥 대화 5줄 / 역할극: 조이 줄은 빈칸 · 커피가 싫으면 No, thank you. I'm more of a tea person. *(5 lines / role-play: Joy's lines blank · No coffee? 'No, thank you. I'm more of a tea person.')*
 
@@ -91,7 +91,7 @@
 
 ### ⑧ 길게 말하기 + 숙제 · Long talk + homework
 > 🖥 🗣 한 줄씩 → 한 번에 → 내 이야기 *(🗣 Line by line → all at once → your story)*
-[중월-33 / Int-Mon-33] **Mark** Hello, I'm Mark, and I work as a teacher. ⏸ I'm from England, but I live in Seoul. ⏸ I'm a bit of a tea addict. ⏸ All together! ⏱ Now your story! ⏱⏱
+[중월-33 / Int-Mon-33] **Mark** Hello, I'm Mark, and I work as a teacher. ⏸ I'm from Oxford, and I live in England. ⏸ I'm a bit of a tea addict. ⏸ All together! ⏱ Now your story! ⏱⏱
 > 🖥 내 이야기: Hello, I'm ___, and I work as/in/for ___. I'm from ___, and I live in ___. I'm a bit of a ___. (+ 한 문장 더) *(Your story: Hello, I'm ___, and I work as/in/for ___. I'm from ___, and I live in ___. I'm a bit of a ___. (+ one more))*
 > 🖥 ✏️ 숙제는 밤 9시까지 내 숙제방에 · 바쁜 날은 다음 날까지 *(✏️ Homework by 9 pm in your homework room (next day is OK))*
 [중월-34 / Int-Mon-34] **Joy** 숙제 읽어 주기 *(reads the homework)*
@@ -224,8 +224,8 @@
 
 ### ⑤ 한 문장 더 · One more sentence
 > 🖥 What do you like most about ___? ___에서 뭐가 제일 좋아요? · 대답 + 왜 좋은지 *(What do you like most about ___? · Answer + why)*
-[중수-17 / Int-Wed-17] **Mark** What do you like most about your town? ⏱ … What I like most about Seoul is the food. It's never boring.
-[중수-18 / Int-Wed-18] **Mark** Is there anything you're not keen on? ⏱ … I'm not keen on coffee. Sorry, Joy!
+[중수-17 / Int-Wed-17] **Mark** What do you like most about your town? ⏱ … Lovely! And what I like most about Seoul is the food. It's never boring.
+[중수-18 / Int-Wed-18] **Mark** Is there anything you're not keen on? ⏱ … I'm not very keen on Mondays. Sorry, Monday!
 
 ### ⑥ 대화 · 런던 생활 이야기 · Dialogue · Talking about life in London
 > 🖥 📍 런던에 온 지 얼마 안 된 조이, 동료 마크 *(📍 Joy is new in London; Mark is a colleague)*
@@ -249,7 +249,7 @@
 > 🖥 영어 + 한국어 자막 (한 문장씩) → 끝나면 질문과 정답 *(English + Korean subtitles, then the question and answer)*
 
 ### ⑧ 길게 말하기 + 숙제 · Long talk + homework
-[중수-30 / Int-Wed-30] **Mark** I've been teaching for over twenty years. ⏸ What I like most about my job is the people. ⏸ What I like most about Seoul is the food. ⏸ I'm not keen on coffee, though. ⏸ All together! ⏱ Now your story! ⏱⏱
+[중수-30 / Int-Wed-30] **Mark** I've been teaching for over twenty years. ⏸ What I like most about my job is the people. ⏸ What I like most about Seoul is the food. ⏸ I'm not keen on Mondays, though. ⏸ All together! ⏱ Now your story! ⏱⏱
 > 🖥 내 이야기: 어제까지 문장 + What I like most about ___ is ___. + I'm not keen on ___, though. · though = '그런데' (문장 끝에) *(Your story: everything so far + What I like most about ___ is ___. + I'm not keen on ___, though.)*
 > 🖥 ✏️ 숙제는 밤 9시까지 내 숙제방에 · 바쁜 날은 다음 날까지 *(✏️ Homework by 9 pm in your homework room (next day is OK))*
 [중수-31 / Int-Wed-31] **Joy** 숙제 읽어 주기 *(reads the homework)*
@@ -327,8 +327,8 @@
 > 🖥 영어 + 한국어 자막 (한 문장씩) → 끝나면 질문과 정답 *(English + Korean subtitles, then the question and answer)*
 
 ### ⑧ 길게 말하기 + 숙제 + 금요일 예고 · Long talk + homework + Friday preview
-[중목-27 / Int-Thu-27] **Mark** Listen. This is my whole week. Hello, I'm Mark, and I work as a teacher. I'm a bit of a tea addict. I'm from England, but I live in Seoul. I've been teaching for over twenty years, and I've been drinking tea for even longer! What I like most about my job is the people. Every class is different. What I like most about Seoul is the food. I'm not keen on coffee, though. I'm the sort of person who needs tea first. So if I look sleepy, just bring me a cup! Lovely to meet you!
-> 🖥 한국어 자막: 안녕하세요, 저는 마크이고 선생님으로 일해요. 차를 좀 많이 좋아해요. 영국에서 왔지만 서울에 살아요. 20년 넘게 가르쳐 왔고, 차는 그보다 더 오래 마셔 왔어요! 제 일에서 제일 좋은 건 사람들이에요. 수업마다 다 다르거든요. 서울에서 제일 좋은 건 음식이에요. 커피는 별로 안 좋아하지만요. 저는 차부터 마셔야 하는 사람이에요. 그러니 졸려 보이면 차 한 잔만 가져다주세요! 만나서 정말 반가워요! *(Korean subtitles for the line above)*
+[중목-27 / Int-Thu-27] **Mark** Listen. This is my whole week. Hello, I'm Mark, and I work as a teacher. I'm a bit of a tea addict. I'm from Oxford, and I live in England. I've been teaching for over twenty years, and I've been drinking tea for even longer! What I like most about my job is the people. Every class is different. What I like most about Seoul is the food. I'm not keen on Mondays, though. I'm the sort of person who needs tea first. So if I look sleepy, just bring me a cup! Lovely to meet you!
+> 🖥 한국어 자막: 안녕하세요, 저는 마크이고 선생님으로 일해요. 차를 좀 많이 좋아해요. 옥스퍼드 출신이고, 영국에 살아요. 20년 넘게 가르쳐 왔고, 차는 그보다 더 오래 마셔 왔어요! 제 일에서 제일 좋은 건 사람들이에요. 수업마다 다 다르거든요. 서울에서 제일 좋은 건 음식이에요. 월요일은 별로 안 좋아하지만요. 저는 차부터 마셔야 하는 사람이에요. 그러니 졸려 보이면 차 한 잔만 가져다주세요! 만나서 정말 반가워요! *(Korean subtitles for the line above)*
 [중목-28 / Int-Thu-28] **Joy** 이게 내일 할 1분 자기소개예요! 월요일부터 한 문장씩 모은 게 이만큼 됐어요. *(That's tomorrow's 1-minute intro! Look how much you've collected since Monday.)*
 [중목-29 / Int-Thu-29] **Mark** Now you. I'm …, and I work … ⏳ I've been … ⏳ What I like most … ⏳ I'm not keen on … ⏳ I'm the sort of person … who … ⏳ Lovely to meet you! ⏸
 > 🖥 ✏️ 숙제는 밤 9시까지 내 숙제방에 · 바쁜 날은 다음 날까지 *(✏️ Homework by 9 pm in your homework room (next day is OK))*
@@ -351,8 +351,8 @@
 > 🖥 이번 주 말하기: 언다이 (잇기) · 아이브빈 (연음) · MOST (강세) · who 앞 ✂️ (끊기) *(This week: linking · joined sounds · stress on MOST · pause before 'who')*
 
 ### ① 마크쌤 시범 · Mark's model talk
-[중금-04 / Int-Fri-04] **Mark** Listen to me first. Hello, I'm Mark, and I work as a teacher. I'm a bit of a tea addict. I'm from England, but I live in Seoul. I've been teaching for over twenty years, and I've been drinking tea for even longer! What I like most about my job is the people. Every class is different. What I like most about Seoul is the food. I'm not keen on coffee, though. I'm the sort of person who needs tea first. So if I look sleepy, just bring me a cup! Lovely to meet you!
-> 🖥 한국어 자막: 안녕하세요, 저는 마크이고 선생님으로 일해요. 차를 좀 많이 좋아해요. 영국에서 왔지만 서울에 살아요. 20년 넘게 가르쳐 왔고, 차는 그보다 더 오래 마셔 왔어요! 제 일에서 제일 좋은 건 사람들이에요. 수업마다 다 다르거든요. 서울에서 제일 좋은 건 음식이에요. 커피는 별로 안 좋아하지만요. 저는 차부터 마셔야 하는 사람이에요. 그러니 졸려 보이면 차 한 잔만 가져다주세요! 만나서 정말 반가워요! *(Korean subtitles for the line above)*
+[중금-04 / Int-Fri-04] **Mark** Listen to me first. Hello, I'm Mark, and I work as a teacher. I'm a bit of a tea addict. I'm from Oxford, and I live in England. I've been teaching for over twenty years, and I've been drinking tea for even longer! What I like most about my job is the people. Every class is different. What I like most about Seoul is the food. I'm not keen on Mondays, though. I'm the sort of person who needs tea first. So if I look sleepy, just bring me a cup! Lovely to meet you!
+> 🖥 한국어 자막: 안녕하세요, 저는 마크이고 선생님으로 일해요. 차를 좀 많이 좋아해요. 옥스퍼드 출신이고, 영국에 살아요. 20년 넘게 가르쳐 왔고, 차는 그보다 더 오래 마셔 왔어요! 제 일에서 제일 좋은 건 사람들이에요. 수업마다 다 다르거든요. 서울에서 제일 좋은 건 음식이에요. 월요일은 별로 안 좋아하지만요. 저는 차부터 마셔야 하는 사람이에요. 그러니 졸려 보이면 차 한 잔만 가져다주세요! 만나서 정말 반가워요! *(Korean subtitles for the line above)*
 > 🖥 영어 + 한국어 자막 · 이번 주 표현이 나오면 하늘색으로 *(English + Korean subtitles · this week's expressions in sky blue)*
 
 ### ② 내 대본 만들기 · Make your own script
@@ -384,7 +384,7 @@
 | R-06 엄지 척 👍 + "Lovely!" *(Thumbs up + "Lovely!")* | R-06 Thumbs up + "Lovely!" / "Brilliant!" |
 | R-07 "맞아요, 맞아요!" 맞장구 *("That's right!" (in Korean))* | R-07 "Aww!" (warm, for pets and stories) |
 | R-08 손 흔들며 "안녕~" (시작용, 끝용 각각) *(Wave + "Hi!" and "Bye!" (one each))* | R-08 Wave + "Hello!" and "Bye!" (one each) |
-| R-09 커피잔 들고 웃기 ☕ (수요일 대화용) *(Hold up a coffee cup and smile (for Wednesday's dialogue))* | R-09 Hold up a mug of tea and smile 🫖 (for Wednesday) |
+| R-09 아이스커피 들고 웃기 🧊 (수요일 대화용) *(Hold up an iced coffee and smile (for Wednesday's dialogue))* | R-09 Hold up a mug of tea and smile 🫖 (for Wednesday) |
 
 ---
 

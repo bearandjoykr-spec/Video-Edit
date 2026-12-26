@@ -91,11 +91,11 @@ DAYS.append(dict(
    ("M", "Hi, I don't think we've met. I'm Mark."),
    E("Hi, Mark! I'm Joy, and I work as a teacher."),
    ("M", "Oh, me too! Can I get you a coffee?"),
-   E("Yes, please! I'm a bit of a coffee addict."),
-   ("M", "Ha! I'm more of a tea person."),
+   E("Yes, please! An iced coffee. I'm a bit of a coffee addict."),
+   ("M", "Iced? In winter? Ha! Lovely."),
    ("J", "I don't think we've met는 \"처음 뵙는 것 같아요.\" 먼저 말 걸 때 딱 좋아요. 이제 역할극! 조이쌤 자리에 내 이야기를 넣어요.",
          "'I don't think we've met' is perfect for starting a chat. Role-play: put your story in Joy's lines."),
-   ("M", "Hi, I don't think we've met. I'm Mark. ⏱ Oh, that sounds interesting! Can I get you a coffee? ⏳ Lovely. I'm more of a tea person. Well done!"),
+   ("M", "Hi, I don't think we've met. I'm Mark. ⏱ Oh, that sounds interesting! Can I get you a coffee? ⏳ Lovely. I think I'll have a tea. Well done!"),
    ("C", "대화 5줄 / 역할극: 조이 줄은 빈칸 · 커피가 싫으면 No, thank you. I'm more of a tea person.", "5 lines / role-play: Joy's lines blank · No coffee? 'No, thank you. I'm more of a tea person.'"),
   ]),
   (("⑦ 마크쌤의 영국 이야기 · A bit", "⑦ Mark's British story · A bit"), [
@@ -110,7 +110,7 @@ DAYS.append(dict(
   ]),
   (("⑧ 길게 말하기 + 숙제", "⑧ Long talk + homework"), [
    ("J", "이제 길게 말해 봐요. 한 줄씩 따라 하고, 한 번에, 그다음 내 이야기로!", "Now the long talk: line by line, all at once, then your own story!"),
-   ("M", "Hello, I'm Mark, and I work as a teacher. ⏸ I'm from England, but I live in Seoul. ⏸ I'm a bit of a tea addict. ⏸ All together! ⏱ Now your story! ⏱⏱"),
+   ("M", "Hello, I'm Mark, and I work as a teacher. ⏸ I'm from Oxford, and I live in England. ⏸ I'm a bit of a tea addict. ⏸ All together! ⏱ Now your story! ⏱⏱"),
    ("C", "내 이야기: Hello, I'm ___, and I work as/in/for ___. I'm from ___, and I live in ___. I'm a bit of a ___. (+ 한 문장 더)",
          "Your story: Hello, I'm ___, and I work as/in/for ___. I'm from ___, and I live in ___. I'm a bit of a ___. (+ one more)"),
    ("J", "숙제는 밤 9시까지 내 숙제방에! 오늘은 30초만 넘겨도 훌륭해요. 목요일까지 1분으로 늘려 가요.",
@@ -260,8 +260,8 @@ DAYS.append(dict(
   ]),
   (("⑤ 한 문장 더", "⑤ One more sentence"), [
    ("J", "What do you like most about ___? \"___에서 뭐가 제일 좋아요?\" 답하고, 왜 좋은지 한 문장 더!", "'What do you like most about ___?' Answer, then add why!"),
-   ("M", "What do you like most about your town? ⏱ … What I like most about Seoul is the food. It's never boring."),
-   ("M", "Is there anything you're not keen on? ⏱ … I'm not keen on coffee. Sorry, Joy!"),
+   ("M", "What do you like most about your town? ⏱ … Lovely! And what I like most about Seoul is the food. It's never boring."),
+   ("M", "Is there anything you're not keen on? ⏱ … I'm not very keen on Mondays. Sorry, Monday!"),
   ]),
   (("⑥ 대화 · 런던 생활 이야기", "⑥ Dialogue · Talking about life in London"), [
    ("J", "런던에 온 지 얼마 안 된 조이에게, 동료 마크가 물어봐요.", "Joy is new in London. Mark, a colleague, asks how it's going."),
@@ -287,7 +287,7 @@ DAYS.append(dict(
    ("J", "\"Mmm, interesting!\" 했다가 케이크를 한 조각 더 받으면 큰일이죠 😂", "Say 'interesting' and you may get a second slice!"), _SUBS,
   ]),
   (("⑧ 길게 말하기 + 숙제", "⑧ Long talk + homework"), [
-   ("M", "I've been teaching for over twenty years. ⏸ What I like most about my job is the people. ⏸ What I like most about Seoul is the food. ⏸ I'm not keen on coffee, though. ⏸ All together! ⏱ Now your story! ⏱⏱"),
+   ("M", "I've been teaching for over twenty years. ⏸ What I like most about my job is the people. ⏸ What I like most about Seoul is the food. ⏸ I'm not keen on Mondays, though. ⏸ All together! ⏱ Now your story! ⏱⏱"),
    ("C", "내 이야기: 어제까지 문장 + What I like most about ___ is ___. + I'm not keen on ___, though. · though = '그런데' (문장 끝에)",
          "Your story: everything so far + What I like most about ___ is ___. + I'm not keen on ___, though."),
    ("J", "숙제는 밤 9시까지! 좋아하는 이유 한 문장을 꼭 붙여 주세요.", "Homework by 9 pm! Be sure to add one sentence saying why."),
@@ -370,9 +370,9 @@ DAYS.append(dict(
    ("J", "우리 탕수육 부먹 찍먹이랑 똑같죠? 😂 영국엔 우유 먼저냐, 차 먼저냐가 있어요.", "Just like Korea's great debate: pour the sauce on sweet-and-sour pork, or dip it?"), _SUBS,
   ]),
   (("⑧ 길게 말하기 + 숙제 + 금요일 예고", "⑧ Long talk + homework + Friday preview"), [
-   ("M", "Listen. This is my whole week. Hello, I'm Mark, and I work as a teacher. I'm a bit of a tea addict. I'm from England, but I live in Seoul. "
+   ("M", "Listen. This is my whole week. Hello, I'm Mark, and I work as a teacher. I'm a bit of a tea addict. I'm from Oxford, and I live in England. "
          "I've been teaching for over twenty years, and I've been drinking tea for even longer! What I like most about my job is the people. Every class is different. "
-         "What I like most about Seoul is the food. I'm not keen on coffee, though. I'm the sort of person who needs tea first. So if I look sleepy, just bring me a cup! Lovely to meet you!"),
+         "What I like most about Seoul is the food. I'm not keen on Mondays, though. I'm the sort of person who needs tea first. So if I look sleepy, just bring me a cup! Lovely to meet you!"),
    ("J", "이게 내일 할 1분 자기소개예요! 월요일부터 한 문장씩 모은 게 이만큼 됐어요.", "That's tomorrow's 1-minute intro! Look how much you've collected since Monday."),
    ("M", "Now you. I'm …, and I work … ⏳ I've been … ⏳ What I like most … ⏳ I'm not keen on … ⏳ I'm the sort of person … who … ⏳ Lovely to meet you! ⏸"),
    ("J", "숙제는 밤 9시까지! 오늘은 1분에 도전해요.", "Homework by 9 pm! Go for one full minute today."),
@@ -401,9 +401,9 @@ DAYS.append(dict(
    ("C", "이번 주 말하기: 언다이 (잇기) · 아이브빈 (연음) · MOST (강세) · who 앞 ✂️ (끊기)", "This week: linking · joined sounds · stress on MOST · pause before 'who'"),
   ]),
   (("① 마크쌤 시범", "① Mark's model talk"), [
-   ("M", "Listen to me first. Hello, I'm Mark, and I work as a teacher. I'm a bit of a tea addict. I'm from England, but I live in Seoul. "
+   ("M", "Listen to me first. Hello, I'm Mark, and I work as a teacher. I'm a bit of a tea addict. I'm from Oxford, and I live in England. "
          "I've been teaching for over twenty years, and I've been drinking tea for even longer! What I like most about my job is the people. Every class is different. "
-         "What I like most about Seoul is the food. I'm not keen on coffee, though. I'm the sort of person who needs tea first. So if I look sleepy, just bring me a cup! Lovely to meet you!"),
+         "What I like most about Seoul is the food. I'm not keen on Mondays, though. I'm the sort of person who needs tea first. So if I look sleepy, just bring me a cup! Lovely to meet you!"),
    ("C", "영어 + 한국어 자막 · 이번 주 표현이 나오면 하늘색으로", "English + Korean subtitles · this week's expressions in sky blue"),
   ]),
   (("② 내 대본 만들기", "② Make your own script"), [

@@ -55,7 +55,7 @@ Please record all of Week 1 **before 4 Jan**.
 
 ## Friday show
 **Your model talk (30 sec)**
-> Hello! I'm Mark, and I'm a teacher. I'm from England. I live in a flat in Seoul. I love tea. I don't like coffee! I've got a cat… in my stories. Lovely to meet you!
+> Hello! I'm Mark, and I'm a teacher. I'm from Oxford. I live in England. I love tea and coffee. I don't like Mondays! I've got two dogs, and a cat… in my stories. Lovely to meet you!
 
 **Script frame** (Joy posts it with your video)
 > Hello! I'm ___, and I'm ___.
@@ -73,14 +73,20 @@ One voice note per student, 20–40 seconds: their name → one thing they did w
 ## Filming notes
 See the rules at the top of your shot list: landscape, plain wall, you on the right, left 40% empty, eye level, chest up, look into the lens, one clip per cut named with its number. No need to wait out the pauses; they are added in editing.
 
+## Please check these facts about you
+Joy confirmed: you are in the UK now, and you like both tea and coffee. From your tutor intro video: you grew up in Oxford and have two dogs.
+Please tell Joy if any of these is wrong, or no longer true: two dogs, living in a flat (beginner Tuesday only), over twenty years of teaching, being a bit of a bookworm, putting the milk in last, dipping biscuits, not liking Mondays.
+
 ## What changed on 26 Dec (v5)
 The class is now called the **Beginner Class**, not Cub Class. All old cut numbers stay the same. If you have already filmed, you only need these:
 | Cut | Why |
 |---|---|
 | **Mon-01** | New class name |
 | **Tue-21a, Thu-20a** (new) | You ask a question first, so Joy's line has something to answer |
+| **Tue-08, 11, 12, 20, 21, 23, 29, 32** | True facts: you're from Oxford and live in England now |
+| **Wed-09, 12, 21, 25, 31, 33** | True facts: you like both tea and coffee. Tue-32 and Wed-33 also add "Now your story!" |
+| **Thu-08, 11, 13, 19, 20, 22** | Your two dogs, instead of brothers and the cat |
 | **Tue-27, Wed-29, Thu-26** | Role-play: you now ask, so students know when to speak, and your reply fits any answer |
-| **Tue-32, Wed-33** | One extra line: "Now your story!" |
 | **Thu-24** | "Lots of lovely students" instead of a number |
 | **Thu-30** | Your 30-second model talk. It was missing from your old shot list |
 | **Thu-30a** (new) | Line-by-line practice for students |

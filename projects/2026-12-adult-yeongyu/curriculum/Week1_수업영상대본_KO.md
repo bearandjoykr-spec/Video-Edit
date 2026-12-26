@@ -139,13 +139,13 @@
 > 🖥 퀴즈: ① bad ② bed / ① man ② men / ① pan ② pen
 
 ### ② 문장
-[화-08] **Mark** I'm from England. ⏸ I live in Seoul. ⏸
+[화-08] **Mark** I'm from Oxford. ⏸ I live in England. ⏸
 [화-09] **Joy** I'm from = 고향, 자란 곳. I live in = 지금 사는 곳. 부산에서 자라서 서울에 살면 둘 다 쓰면 돼요.
 [화-10] **Joy** live는 짧게 '리브'예요. '라이브'가 아니에요.
-[화-11] **Mark** Live. ⏸ I live in Seoul. ⏸
+[화-11] **Mark** Live. ⏸ I live in England. ⏸
 > 🖥 🏡 I'm from ___ = 고향 / 📍 I live in ___ = 지금 사는 곳
 > 🖥 🔁 쉐도잉: ① 천천히 ② 보통 ③ 마크쌤 속도
-[화-12] **Mark** Slowly. I'm from … England. ⏸ I live in … Seoul. ⏸ Normal. I'm from England. I live in Seoul. ⏸ My speed. I'm from England. I live in Seoul. ⏸
+[화-12] **Mark** Slowly. I'm from … Oxford. ⏸ I live in … England. ⏸ Normal. I'm from Oxford. I live in England. ⏸ My speed. I'm from Oxford. I live in England. ⏸
 
 ### ③ 🇬🇧 한 끗 · flat
 [화-13] **Joy** 아파트, 영어로 apartment라고 배우셨죠? 맞아요. 그런데 영국에서는 이렇게 말해요.
@@ -161,33 +161,33 @@
 
 ### ⑤ 대답해 보기
 > 🖥 Where are you from? 어디 출신이에요? · Where do you live? 어디 살아요?
-[화-20] **Mark** Where are you from? ⏳ … I'm from England.
-[화-21] **Mark** Where do you live? ⏳ … I live in a flat in Seoul.
+[화-20] **Mark** Where are you from? ⏳ … I'm from Oxford.
+[화-21] **Mark** Where do you live? ⏳ … I live in England.
 
 ### ⑥ 대화
 [화-21a] **Mark** Where are you from?
-[화-22] **Joy** I'm from Daegu. I live in Seoul.
-[화-23] **Mark** I'm from England. I live in Seoul, too!
+[화-22] **Joy** I'm from Seoul, and I live in Seoul.
+[화-23] **Mark** Lovely! I'm from Oxford. I live in England.
 [화-24] **Joy** Oh! I live in a flat.
 [화-25] **Mark** Me too! I live in a small flat.
 [화-26] **Joy** Me too! "나도!" 제일 쉬운 맞장구예요. 이제 역할극! 조이쌤 자리에 여러분 이야기를 넣어요.
-[화-27] **Mark** Where are you from? ⏳ I'm from England. I live in Seoul, too! Where do you live? ⏳ Lovely! I live in a small flat. Well done!
+[화-27] **Mark** Where are you from? ⏳ Lovely! I'm from Oxford. Where do you live? ⏳ Lovely! I live in a small flat. Well done!
 > 🖥 🔁 역할극 한 번 더! (편집: 바로 위 마크쌤 컷을 한 번 더 재생)
 
 ### ⑦ 마크쌤의 영국 이야기 · flat
-[화-29] **Mark** In Britain, many young people live in a flat. A flat is often small. Sometimes it's above a shop, or in an old house. Many old flats have no lift, so you walk up the stairs. And British people love to say 'my flat'. 'Come to my flat for tea!' In Korea, I live in a flat too. But here it's on the fifteenth floor, with a lift. Lovely!
-> 🖥 한국어 자막: 영국에서는 많은 젊은이가 플랫에 살아요. 플랫은 작은 곳이 많아요. 가게 위층에 있기도 하고, 오래된 집 안에 있기도 해요. 오래된 플랫에는 엘리베이터가 없는 곳이 많아서 계단으로 올라가요. 영국 사람들은 '우리 집(my flat)'이라는 말을 정말 좋아해요. "우리 집에 차 마시러 와!" 한국에서 저도 플랫에 살아요. 그런데 여기는 15층이고, 엘리베이터도 있어요. 러블리!
+[화-29] **Mark** In Britain, many young people live in a flat. A flat is often small. Sometimes it's above a shop, or in an old house. Many old flats have no lift, so you walk up the stairs. And British people love to say 'my flat'. 'Come to my flat for tea!' In Seoul, flats are very different. They are tall and new, with a lift. Lovely!
+> 🖥 한국어 자막: 영국에서는 많은 젊은이가 플랫에 살아요. 플랫은 작은 곳이 많아요. 가게 위층에 있기도 하고, 오래된 집 안에 있기도 해요. 오래된 플랫에는 엘리베이터가 없는 곳이 많아서 계단으로 올라가요. 영국 사람들은 '우리 집(my flat)'이라는 말을 정말 좋아해요. "우리 집에 차 마시러 와!" 서울의 아파트는 아주 달라요. 높고 새 건물이고, 엘리베이터도 있어요. 러블리!
 [화-30] **Joy** 영국 플랫은 엘리베이터 없는 곳이 많대요 😮 마크쌤이 말한 lift가 바로 영국식 '엘리베이터'예요. 미국에선 elevator, 영국에선 lift!
 > 🖥 영어 + 한국어 자막 (한 문장씩)
 
 ### ⑧ 이어 말하기 + 숙제
 > 🖥 🗣 한 줄씩 → 한 번에 → 내 이야기
-[화-32] **Mark** Hello! I'm Mark, and I'm a teacher. ⏸ I'm from England. ⏸ I live in a flat in Seoul. ⏸ All together! ⏱ Now your story! ⏱
+[화-32] **Mark** Hello! I'm Mark, and I'm a teacher. ⏸ I'm from Oxford. ⏸ I live in England. ⏸ All together! ⏱ Now your story! ⏱
 > 🖥 ① 마크쌤 문장 한 번에 → ② 내 이야기로: Hello! I'm ___, and I'm ___. I'm from ___. I live in ___.
 > 🖥 ✏️ 숙제는 밤 9시까지 내 숙제방에 · 바쁜 날은 다음 날까지
 [화-34] **Joy** (숙제 읽어 주기)
 1. 소리: egg, bed, pen
-2. 따라 말하기: I'm from England. I live in a flat. 두 번
+2. 따라 말하기: I'm from Oxford. I live in a flat. 두 번
 3. 이어 말하기: **어제 문장 + I'm from ___. I live in ___.**
 > 🖥 ⭐ 오늘의 한 끗 한 번 더!
 [화-35] **Mark** I live in ___. ⏸ I live in a flat. ⏸ One more time: I live in a flat. ⏸
@@ -214,12 +214,12 @@
 > 🖥 퀴즈: ① ship ② sheep / ① sit ② seat / ① fill ② feel
 
 ### ② 문장
-[수-09] **Mark** I like tea. ⏸ I don't like coffee. ⏸ Yes, I'm British!
+[수-09] **Mark** I like tea. ⏸ I like coffee, too. ⏸ I don't like Mondays! ⏸
 [수-10] **Joy** don't = do not, '돈트'. 끝의 t는 아주 살짝. 고양이처럼 셀 수 있는 건 끝에 s: I like cats. 커피처럼 셀 수 없으면 그대로: I like coffee.
 [수-11] **Mark** I like cats. ⏸ I like tea. ⏸
 > 🖥 I like cat**s**. (셀 수 있음) / I like coffee. (셀 수 없음)
 > 🖥 🔁 쉐도잉: ① 천천히 ② 보통 ③ 마크쌤 속도
-[수-12] **Mark** Slowly. I like … tea. ⏸ I don't like … coffee. ⏸ Normal. I like tea. I don't like coffee. ⏸ My speed. I like tea. I don't like coffee! ⏸
+[수-12] **Mark** Slowly. I like … tea. ⏸ I don't like … Mondays. ⏸ Normal. I like tea. I don't like Mondays. ⏸ My speed. I like tea. I don't like Mondays! ⏸
 
 ### ③ 🇬🇧 한 끗 · I LOVE ___
 [수-14] **Mark** I love tea. ⏸
@@ -235,31 +235,32 @@
 
 ### ⑤ 대답해 보기
 > 🖥 Do you like ___? ___ 좋아해요? → I love ___. / I don't like ___.
-[수-21] **Mark** Do you like coffee? ⏳ … I don't like coffee. I love tea!
+[수-21] **Mark** Do you like coffee? ⏳ … Yes! I love coffee. And I love tea!
 [수-22] **Mark** Do you like Mondays? ⏳ … I don't like Mondays!
 
 ### ⑥ 대화
 [수-23] **Mark** I love tea.
-[수-24] **Joy** I don't like tea. I love coffee!
-[수-25] **Mark** Coffee? Oh no!
-[수-26] **Joy** And I love cats.
+[수-24] **Joy** Me too! And I love iced coffee!
+[수-25] **Mark** Iced coffee? In winter?
+> 🖥 iced coffee 🧊 아이스커피 (ice coffee ❌) · In winter? 겨울에도요?
+[수-26] **Joy** Yes! And I love dogs.
 [수-27] **Mark** Me too!
 [수-28] **Joy** 이제 역할극! 마크쌤이 물어보면 좋아하는 것 하나, 싫어하는 것 하나를 말해요.
-[수-29] **Mark** I love tea. What do you love? ⏳ Oh, lovely! And what don't you like? ⏳ Ha! Me too. Brilliant!
+[수-29] **Mark** I love tea. What do you love? ⏳ Oh, lovely! And what don't you like? ⏳ Ha! I don't like Mondays. Brilliant!
 > 🖥 🔁 역할극 한 번 더! (편집: 바로 위 마크쌤 컷을 한 번 더 재생)
 
 ### ⑦ 마크쌤의 영국 이야기 · tea
-[수-31] **Mark** British people love tea. We drink it in the morning, at work, and after dinner. We drink it with milk. Bad day? 'Let's have a cup of tea.' Good news? 'Let's have a cup of tea!' When a friend comes to my flat, the first thing I say is: 'Tea?' I love tea. And I'm not sorry!
-> 🖥 한국어 자막: 영국 사람들은 차를 정말 좋아해요. 아침에도, 일할 때도, 저녁 먹고 나서도 마셔요. 우유를 넣어서 마시죠. 힘든 날? "차 한잔하자." 좋은 소식? "차 한잔하자!" 친구가 우리 집에 오면, 제가 제일 먼저 하는 말은 "차 마실래?"예요. 저는 차를 정말 좋아해요. 전혀 미안하지 않아요!
+[수-31] **Mark** British people love tea. We drink it in the morning, at work, and after dinner. We drink it with milk. Bad day? 'Let's have a cup of tea.' Good news? 'Let's have a cup of tea!' When a friend comes to see me, the first thing I say is: 'Tea?' I love tea. And I'm not sorry!
+> 🖥 한국어 자막: 영국 사람들은 차를 정말 좋아해요. 아침에도, 일할 때도, 저녁 먹고 나서도 마셔요. 우유를 넣어서 마시죠. 힘든 날? "차 한잔하자." 좋은 소식? "차 한잔하자!" 친구가 저를 보러 오면, 제가 제일 먼저 하는 말은 "차 마실래?"예요. 저는 차를 정말 좋아해요. 전혀 미안하지 않아요!
 > 🖥 영어 + 한국어 자막 (한 문장씩)
 
 ### ⑧ 이어 말하기 + 숙제
-[수-33] **Mark** Hello! I'm Mark, and I'm a teacher. ⏸ I'm from England. ⏸ I live in a flat in Seoul. ⏸ I love tea. I don't like coffee! ⏸ All together! ⏱ Now your story! ⏱
+[수-33] **Mark** Hello! I'm Mark, and I'm a teacher. ⏸ I'm from Oxford. ⏸ I live in England. ⏸ I love tea and coffee. I don't like Mondays! ⏸ All together! ⏱ Now your story! ⏱
 > 🖥 ① 마크쌤 문장 한 번에 → ② 내 이야기로: Hello! I'm ___, and I'm ___. I'm from ___. I live in ___. I love ___. I don't like ___.
 > 🖥 ✏️ 숙제는 밤 9시까지 내 숙제방에 · 바쁜 날은 다음 날까지
 [수-35] **Joy** (숙제 읽어 주기)
 1. 소리: sit, big, fish
-2. 따라 말하기: I love tea. I don't like coffee. 두 번
+2. 따라 말하기: I love tea. I don't like Mondays. 두 번
 3. 이어 말하기: **어제까지 문장 + I love ___. I don't like ___.**
 > 🖥 ⭐ 오늘의 한 끗 한 번 더!
 [수-36] **Mark** I like ___. ⏸ I LOVE ___! ⏸ One more time: I LOVE ___! ⏸
@@ -285,16 +286,16 @@
 > 🖥 퀴즈: ① cup ② cap / ① bug ② bag / ① bus ② boss
 
 ### ② 문장
-[목-08] **Mark** I have a cat. ⏸ I have two brothers. ⏸
+[목-08] **Mark** I have a cat. ⏸ I have two dogs. ⏸
 [목-09] **Joy** 가족 소개는 I have ___로 시작하면 쉬워요. 하나면 a, 둘 이상이면 숫자 + s.
 [목-10] **Mark** I have a cat. ⏸ I have two cats. ⏸
 > 🖥 I have **a** cat. / I have **two** cat**s**.
 > 🖥 🔁 쉐도잉: ① 천천히 ② 보통 ③ 마크쌤 속도
-[목-11] **Mark** Slowly. I have … a cat. ⏸ Normal. I have a cat. ⏸ My speed. I have two brothers. ⏸
+[목-11] **Mark** Slowly. I have … a cat. ⏸ Normal. I have a cat. ⏸ My speed. I have two dogs. ⏸
 
 ### ③ 🇬🇧 한 끗 · I've got
 [목-12] **Joy** 영국 사람들은 일상 대화에서 I have 대신 I've got을 정말 많이 써요. 뜻은 똑같아요.
-[목-13] **Mark** I've got a cat. ⏸ I've got two brothers. ⏸
+[목-13] **Mark** I've got a cat. ⏸ I've got two dogs. ⏸
 > 🖥 I have도 맞아요 ⭕ 뜻은 똑같아요
 > 🖥 📘 I have a dog. → 🇬🇧 **I've got a dog.** 🗣 아이브 갓 어 독
 
@@ -308,17 +309,18 @@
 ### ⑤ 대답해 보기
 [목-18] **Joy** Have you got ___? 는 "___ 있어요?" 있으면 I've got, 없으면 No, I haven't 한마디면 돼요!
 > 🖥 ⭕ I've got a dog. / ❌ No, I haven't. 🗣 노우, 아이 해븐트
-[목-19] **Mark** Have you got a pet? ⏳ … I've got a cat… in my stories!
-[목-20] **Mark** Have you got brothers or sisters? ⏳ … I've got two brothers.
+[목-19] **Mark** Have you got a pet? ⏳ … I've got two dogs!
+[목-20] **Mark** Have you got brothers or sisters? ⏳ … Lovely!
 
 ### ⑥ 대화
 [목-20a] **Mark** Have you got a pet?
-[목-21] **Joy** I've got a dog. His name is Bori.
-[목-22] **Mark** Aww! I've got a cat… in my story.
-[목-23] **Joy** I've got two sisters.
+[목-21] **Joy** I've got a dog. My dog's name is Sarang. It means 'love'!
+[목-22] **Mark** Aww! I've got two dogs!
+[목-23] **Joy** I've got a brother and a sister.
+> 🖥 오빠 · 형 · 남동생 = brother / 언니 · 누나 · 여동생 = sister
 [목-24] **Mark** I've got lots of lovely students!
 [목-25] **Joy** 마크쌤 학생이 바로 여러분이에요 😊 이제 역할극! 조이쌤 자리에 내 이야기를.
-[목-26] **Mark** Have you got a pet? ⏳ Oh, lovely! I've got a cat… in my story. Have you got brothers or sisters? ⏳ I've got lots of lovely students! Well done!
+[목-26] **Mark** Have you got a pet? ⏳ Oh, lovely! I've got two dogs. Have you got brothers or sisters? ⏳ I've got lots of lovely students! Well done!
 > 🖥 🔁 역할극 한 번 더! (편집: 바로 위 마크쌤 컷을 한 번 더 재생)
 
 ### ⑦ 마크쌤의 영국 이야기 · I've got
@@ -327,13 +329,13 @@
 > 🖥 영어 + 한국어 자막 (한 문장씩)
 
 ### ⑧ 이어 말하기 + 숙제 + 금요일 예고
-[목-30] **Mark** Listen. This is my whole week. Hello! I'm Mark, and I'm a teacher. I'm from England. I live in a flat in Seoul. I love tea. I don't like coffee! I've got a cat… in my stories. Lovely to meet you!
-> 🖥 한국어 자막: 안녕하세요! 저는 마크이고, 선생님이에요. 영국에서 왔어요. 서울에 있는 아파트에 살아요. 차를 정말 좋아해요. 커피는 안 좋아해요! 고양이가 있어요… 제 이야기 속에요. 만나서 정말 반가워요!
+[목-30] **Mark** Listen. This is my whole week. Hello! I'm Mark, and I'm a teacher. I'm from Oxford. I live in England. I love tea and coffee. I don't like Mondays! I've got two dogs, and a cat… in my stories. Lovely to meet you!
+> 🖥 한국어 자막: 안녕하세요! 저는 마크이고, 선생님이에요. 옥스퍼드 출신이고, 영국에 살아요. 차와 커피를 정말 좋아해요. 월요일은 싫어요! 강아지가 두 마리 있고, 고양이도 있어요… 제 이야기 속에요. 만나서 정말 반가워요!
 [목-30a] **Mark** Now you, line by line. Hello! I'm … ⏳ I'm from … ⏳ I live in … ⏳ I love … ⏳ I don't like … ⏳ I've got … ⏳ Lovely to meet you! ⏸
 [목-31] **Joy** 이게 바로 내일 발표예요! 이번 주에 배운 걸 다 이으면 30초 자기소개가 돼요. 숙제는 밤 9시까지!
 [목-32] **Joy** (숙제 읽어 주기)
 1. 소리: cup, bus, sun
-2. 따라 말하기: I've got a cat. I've got two brothers. 두 번
+2. 따라 말하기: I've got a cat. I've got two dogs. 두 번
 3. 이어 말하기: **어제까지 문장 + I've got ___.**
 [목-33] **Joy** 내일 아침 응원방에 마크쌤 시범 영상이랑 빈칸 대본이 올라가요. 녹음이나 영상으로 자정 전까지 보내 주세요.
 > 🖥 ⭐ 오늘의 한 끗 한 번 더!
@@ -353,13 +355,13 @@
 > 🖥 이번 주 소리: /æ/ apple · /e/ egg · /ɪ/ fish · /ʌ/ cup
 
 ### ① 마크쌤 시범
-[금-04] **Mark** Listen to me first. Hello! I'm Mark, and I'm a teacher. I'm from England. I live in a flat in Seoul. I love tea. I don't like coffee! I've got a cat… in my stories. Lovely to meet you!
-> 🖥 한국어 자막: 안녕하세요! 저는 마크이고, 선생님이에요. 영국에서 왔어요. 서울에 있는 아파트에 살아요. 차를 정말 좋아해요. 커피는 안 좋아해요! 고양이가 있어요… 제 이야기 속에요. 만나서 정말 반가워요!
+[금-04] **Mark** Listen to me first. Hello! I'm Mark, and I'm a teacher. I'm from Oxford. I live in England. I love tea and coffee. I don't like Mondays! I've got two dogs, and a cat… in my stories. Lovely to meet you!
+> 🖥 한국어 자막: 안녕하세요! 저는 마크이고, 선생님이에요. 옥스퍼드 출신이고, 영국에 살아요. 차와 커피를 정말 좋아해요. 월요일은 싫어요! 강아지가 두 마리 있고, 고양이도 있어요… 제 이야기 속에요. 만나서 정말 반가워요!
 > 🖥 영어 + 한국어 자막 (한 문장씩)
 
 ### ② 내 대본 만들기
 [금-05] **Joy** 이번엔 조이쌤이 해 볼게요. 빈칸에 뭘 넣는지 봐 주세요.
-[금-06] **Joy** Hello! I'm Joy, and I'm a teacher. I'm from Daegu. I live in Seoul. I love coffee. I don't like tea! I've got a dog. Lovely to meet you!
+[금-06] **Joy** Hello! I'm Joy, and I'm a teacher. I'm from Seoul, and I live in Seoul. I love iced coffee. I don't like Mondays! I've got a dog. Lovely to meet you!
 > 🖥 빈칸 대본: Hello! I'm ___, and I'm ___. / I'm from ___. I live in ___. / I love ___. I don't like ___. / I've got ___. / Lovely to meet you!
 [금-07] **Joy** 여기서 영상을 잠깐 멈추고, 빈칸에 내 이야기를 적어 보세요. 한글로 발음을 적어도 괜찮아요.
 

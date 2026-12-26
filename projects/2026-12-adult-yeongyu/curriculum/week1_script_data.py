@@ -151,14 +151,14 @@ DAYS.append(dict(
    ("C", "/e/ · egg 에그 · bed 베드 · pen 펜 · 짝 단어 bag–bed · pan–pen", "/e/ · egg · bed · pen · pairs bag–bed · pan–pen"),
   ]),
   (("② 문장", "② Sentence"), [
-   ("M", "I'm from England. ⏸ I live in Seoul. ⏸"),
+   ("M", "I'm from Oxford. ⏸ I live in England. ⏸"),
    ("J", "I'm from = 고향, 자란 곳. I live in = 지금 사는 곳. 부산에서 자라서 서울에 살면 둘 다 쓰면 돼요.",
          "'I'm from' = where you grew up. 'I live in' = where you live now. Use both."),
    ("J", "live는 짧게 '리브'예요. '라이브'가 아니에요.", "'Live' is short, 'liv', not 'laiv'."),
-   ("M", "Live. ⏸ I live in Seoul. ⏸"),
+   ("M", "Live. ⏸ I live in England. ⏸"),
    ("C", "🏡 I'm from ___ = 고향 / 📍 I live in ___ = 지금 사는 곳", "🏡 I'm from ___ = hometown / 📍 I live in ___ = now"),
    ("J", "쉐도잉 세 번! 천천히, 보통, 마크쌤 속도.", "Shadowing three times: slow, normal, Mark's speed."),
-   ("M", "Slowly. I'm from … England. ⏸ I live in … Seoul. ⏸ Normal. I'm from England. I live in Seoul. ⏸ My speed. I'm from England. I live in Seoul. ⏸"),
+   ("M", "Slowly. I'm from … Oxford. ⏸ I live in … England. ⏸ Normal. I'm from Oxford. I live in England. ⏸ My speed. I'm from Oxford. I live in England. ⏸"),
   ]),
   (("③ 🇬🇧 한 끗 · flat", "③ 🇬🇧 Twist · flat"), [
    ("J", "아파트, 영어로 apartment라고 배우셨죠? 영국에서는 이렇게 말해요.", "You learnt 'apartment'. In Britain they say this."),
@@ -175,12 +175,12 @@ DAYS.append(dict(
   (("⑤ 대답해 보기", "⑤ Answer me"), [
    ("J", "Where are you from? 은 \"어디 출신이에요?\", Where do you live? 는 \"어디 살아요?\" 5초 안에 대답!",
          "'Where are you from?' and 'Where do you live?' Answer in 5 seconds!"),
-   ("M", "Where are you from? ⏳ … I'm from England."),
-   ("M", "Where do you live? ⏳ … I live in a flat in Seoul."),
+   ("M", "Where are you from? ⏳ … I'm from Oxford."),
+   ("M", "Where do you live? ⏳ … I live in England."),
   ]),
   (("⑥ 대화", "⑥ Dialogue"), [
-   ("J", "I'm from Daegu. I live in Seoul.", "I'm from Daegu. I live in Seoul. (in English)"),
-   ("M", "I'm from England. I live in Seoul, too!"),
+   ("J", "I'm from Seoul, and I live in Seoul.", "I'm from Seoul, and I live in Seoul. (in English)"),
+   ("M", "Lovely! I'm from Oxford. I live in England."),
    ("J", "Oh! I live in a flat.", "Oh! I live in a flat. (in English)"),
    ("M", "Me too! I live in a small flat."),
    ("J", "Me too! \"나도!\" 제일 쉬운 맞장구예요. 이제 역할극! 조이쌤 자리에 여러분 이야기를 넣어요.",
@@ -192,17 +192,17 @@ DAYS.append(dict(
    ("M", "In Britain, many young people live in a flat. A flat is often small. "
          "Sometimes it's above a shop, or in an old house. Many old flats have no lift, so you walk up the stairs. "
          "And British people love to say 'my flat'. 'Come to my flat for tea!' "
-         "In Korea, I live in a flat too. But here it's on the fifteenth floor, with a lift. Lovely!"),
+         "In Seoul, flats are very different. They are tall and new, with a lift. Lovely!"),
    ("J", "영국 플랫은 엘리베이터 없는 곳이 많대요 😮 마크쌤이 말한 lift가 바로 영국식 '엘리베이터'예요. 미국에선 elevator, 영국에선 lift!", "Many British flats have no lift! 'Lift' is the British word; Americans say 'elevator'."),
    ("C", "영어 + 한국어 자막 (한 문장씩)", "English + Korean subtitles"),
   ]),
   (("⑧ 이어 말하기 + 숙제", "⑧ Build-up + homework"), [
    ("J", "어제 문장 + 오늘 문장! 한 줄씩, 그다음 한 번에.", "Yesterday's + today's! Line by line, then all at once."),
-   ("M", "Hello! I'm Mark, and I'm a teacher. ⏸ I'm from England. ⏸ I live in a flat in Seoul. ⏸ All together! ⏸⏸"),
+   ("M", "Hello! I'm Mark, and I'm a teacher. ⏸ I'm from Oxford. ⏸ I live in England. ⏸ All together! ⏸⏸"),
    ("J", "숙제는 밤 9시까지!", "Homework by 9 pm!"),
-   ("HW", ["소리: egg, bed, pen", "따라 말하기: I'm from England. I live in a flat. 두 번",
+   ("HW", ["소리: egg, bed, pen", "따라 말하기: I'm from Oxford. I live in a flat. 두 번",
            "이어 말하기: **어제 문장 + I'm from ___. I live in ___.**"],
-          ["Sound: egg, bed, pen", "Repeat: I'm from England. I live in a flat. (twice)",
+          ["Sound: egg, bed, pen", "Repeat: I'm from Oxford. I live in a flat. (twice)",
            "Build-up: **yesterday's sentence + I'm from ___. I live in ___.**"]),
    ("M", "Two days done. Lovely work!"),
    ("J", "응원방에 이모티콘 꾹! 👍", "Tap an emoji in the cheer room!"),
@@ -229,13 +229,13 @@ DAYS.append(dict(
    ("J", "ship은 배, sheep은 양 🐑", "Ship = boat, sheep = the animal."),
   ]),
   (("② 문장", "② Sentence"), [
-   ("M", "I like tea. ⏸ I don't like coffee. ⏸ Yes, I'm British!"),
+   ("M", "I like tea. ⏸ I like coffee, too. ⏸ I don't like Mondays! ⏸"),
    ("J", "don't = do not, '돈트'. 끝의 t는 아주 살짝. 고양이처럼 셀 수 있는 건 끝에 s: I like cats. 커피처럼 셀 수 없으면 그대로: I like coffee.",
          "'Don't' = do not; light 't'. Countable things take 's' (I like cats); coffee stays the same."),
    ("M", "I like cats. ⏸ I like tea. ⏸"),
    ("C", "I like cat**s**. (셀 수 있음) / I like coffee. (셀 수 없음)", "I like cat**s**. (countable) / I like coffee. (uncountable)"),
    ("J", "쉐도잉 세 번!", "Shadowing three times!"),
-   ("M", "Slowly. I like … tea. ⏸ I don't like … coffee. ⏸ Normal. I like tea. I don't like coffee. ⏸ My speed. I like tea. I don't like coffee! ⏸"),
+   ("M", "Slowly. I like … tea. ⏸ I don't like … Mondays. ⏸ Normal. I like tea. I don't like Mondays. ⏸ My speed. I like tea. I don't like Mondays! ⏸"),
   ]),
   (("③ 🇬🇧 한 끗 · I LOVE ___", "③ 🇬🇧 Twist · I LOVE ___"), [
    ("J", "\"I like it very much\" 배우셨죠? 진짜 좋아하면 그냥 이렇게 말해요.", "You learnt 'I like it very much'. If you really like it, just say this."),
@@ -252,14 +252,15 @@ DAYS.append(dict(
   (("⑤ 대답해 보기", "⑤ Answer me"), [
    ("J", "Do you like ___? 는 \"___ 좋아해요?\" 좋으면 I love, 싫으면 I don't like로 대답해요!",
          "'Do you like ___?' Answer with 'I love…' or 'I don't like…'!"),
-   ("M", "Do you like coffee? ⏳ … I don't like coffee. I love tea!"),
+   ("M", "Do you like coffee? ⏳ … Yes! I love coffee. And I love tea!"),
    ("M", "Do you like Mondays? ⏳ … I don't like Mondays!"),
   ]),
   (("⑥ 대화", "⑥ Dialogue"), [
    ("M", "I love tea."),
-   ("J", "I don't like tea. I love coffee!", "I don't like tea. I love coffee! (in English)"),
-   ("M", "Coffee? Oh no!"),
-   ("J", "And I love cats.", "And I love cats. (in English)"),
+   ("J", "Me too! And I love iced coffee!", "Me too! And I love iced coffee! (in English)"),
+   ("M", "Iced coffee? In winter?"),
+   ("C", "iced coffee 🧊 아이스커피 (ice coffee ❌) · In winter? 겨울에도요?", "iced coffee (not 'ice coffee') · In winter?"),
+   ("J", "Yes! And I love dogs.", "Yes! And I love dogs. (in English)"),
    ("M", "Me too!"),
    ("J", "이제 역할극! 조이쌤 자리에 내가 좋아하는 걸 넣어 봐요.", "Role-play: put what you like into Joy's lines."),
    ("M", "I love tea. ⏳ Coffee? Oh no! ⏳ Me too! Lovely!"),
@@ -268,17 +269,17 @@ DAYS.append(dict(
    ("J", "영국 하면 역시 홍차! 마크쌤의 차 이야기예요.", "Britain means tea! Mark's tea story."),
    ("M", "British people love tea. We drink it in the morning, at work, and after dinner. "
          "We drink it with milk. Bad day? 'Let's have a cup of tea.' Good news? 'Let's have a cup of tea!' "
-         "When a friend comes to my flat, the first thing I say is: 'Tea?' "
+         "When a friend comes to see me, the first thing I say is: 'Tea?' "
          "I love tea. And I'm not sorry!"),
    ("J", "좋은 일에도 나쁜 일에도 \"차 한잔하자\" 😄", "Good day or bad day: 'Let's have a cup of tea.'"),
    ("C", "영어 + 한국어 자막 (한 문장씩)", "English + Korean subtitles"),
   ]),
   (("⑧ 이어 말하기 + 숙제", "⑧ Build-up + homework"), [
-   ("M", "Hello! I'm Mark, and I'm a teacher. ⏸ I'm from England. ⏸ I live in a flat in Seoul. ⏸ I love tea. I don't like coffee! ⏸ All together! ⏸⏸"),
+   ("M", "Hello! I'm Mark, and I'm a teacher. ⏸ I'm from Oxford. ⏸ I live in England. ⏸ I love tea and coffee. I don't like Mondays! ⏸ All together! ⏸⏸"),
    ("J", "숙제는 밤 9시까지!", "Homework by 9 pm!"),
-   ("HW", ["소리: sit, big, fish", "따라 말하기: I love tea. I don't like coffee. 두 번",
+   ("HW", ["소리: sit, big, fish", "따라 말하기: I love tea. I don't like Mondays. 두 번",
            "이어 말하기: **어제까지 문장 + I love ___. I don't like ___.**"],
-          ["Sound: sit, big, fish", "Repeat: I love tea. I don't like coffee. (twice)",
+          ["Sound: sit, big, fish", "Repeat: I love tea. I don't like Mondays. (twice)",
            "Build-up: **everything so far + I love ___. I don't like ___.**"]),
    ("M", "See you tomorrow!"),
    ("J", "응원방에 이모티콘 꾹! 👍", "Tap an emoji in the cheer room!"),
@@ -304,16 +305,16 @@ DAYS.append(dict(
    ("M", "Cup ⏸ cap. ⏸ Bug ⏸ bag. ⏸ Cup, bus, sun. ⏸ Lovely!"),
   ]),
   (("② 문장", "② Sentence"), [
-   ("M", "I have a cat. ⏸ I have two brothers. ⏸"),
+   ("M", "I have a cat. ⏸ I have two dogs. ⏸"),
    ("J", "가족 소개는 I have ___로 시작하면 쉬워요. 하나면 a, 둘 이상이면 숫자 + s.", "Start with 'I have ___'. One: 'a'. Two or more: number + 's'."),
    ("M", "I have a cat. ⏸ I have two cats. ⏸"),
    ("C", "I have **a** cat. / I have **two** cat**s**.", "I have **a** cat. / I have **two** cat**s**."),
    ("J", "쉐도잉 세 번!", "Shadowing three times!"),
-   ("M", "Slowly. I have … a cat. ⏸ Normal. I have a cat. ⏸ My speed. I have two brothers. ⏸"),
+   ("M", "Slowly. I have … a cat. ⏸ Normal. I have a cat. ⏸ My speed. I have two dogs. ⏸"),
   ]),
   (("③ 🇬🇧 한 끗 · I've got", "③ 🇬🇧 Twist · I've got"), [
    ("J", "영국에서는 I have보다 I've got을 훨씬 많이 써요. 뜻은 똑같아요.", "In Britain, 'I've got' is far more common than 'I have'. Same meaning."),
-   ("M", "I've got a cat. ⏸ I've got two brothers. ⏸"),
+   ("M", "I've got a cat. ⏸ I've got two dogs. ⏸"),
    ("J", "미국 드라마에선 I have, 영국 드라마에선 I've got! 둘 다 알아 두면 들려요.", "American dramas: 'I have'. British dramas: 'I've got'!"),
    ("C", "📘 I have a dog. → 🇬🇧 **I've got a dog.** 🗣 아이브 갓 어 독", "📘 I have a dog. → 🇬🇧 **I've got a dog.**"),
   ]),
@@ -325,16 +326,17 @@ DAYS.append(dict(
   ]),
   (("⑤ 대답해 보기", "⑤ Answer me"), [
    ("J", "Have you got ___? 는 \"___ 있어요?\" I've got으로 대답해요!", "'Have you got ___?' Answer with 'I've got…'!"),
-   ("M", "Have you got a pet? ⏳ … I've got a cat… in my stories!"),
-   ("M", "Have you got brothers or sisters? ⏳ … I've got two brothers."),
+   ("M", "Have you got a pet? ⏳ … I've got two dogs!"),
+   ("M", "Have you got brothers or sisters? ⏳ … Lovely!"),
   ]),
   (("⑥ 대화", "⑥ Dialogue"), [
-   ("J", "I've got a dog. His name is Bori.", "I've got a dog. His name is Bori. (in English)"),
-   ("M", "Aww! I've got a cat… in my story."),
-   ("J", "I've got two sisters.", "I've got two sisters. (in English)"),
+   ("J", "I've got a dog. My dog's name is Sarang. It means 'love'!", "I've got a dog. My dog's name is Sarang. It means 'love'! (in English)"),
+   ("M", "Aww! I've got two dogs!"),
+   ("J", "I've got a brother and a sister.", "I've got a brother and a sister. (in English)"),
+   ("C", "오빠 · 형 · 남동생 = brother / 언니 · 누나 · 여동생 = sister", "Korean has separate words for older and younger; English just says brother / sister"),
    ("M", "I've got twelve students!"),
    ("J", "마크쌤 학생이 바로 여러분이에요 😊 이제 역할극! 조이쌤 자리에 내 이야기를.", "Mark's students are you! Role-play: your story in Joy's lines."),
-   ("M", "⏳ Aww! I've got a cat… in my story. ⏳ I've got twelve students! Lovely!"),
+   ("M", "⏳ Aww! I've got two dogs! ⏳ I've got twelve students! Lovely!"),
   ]),
   (("⑦ 마크쌤의 영국 이야기 · I've got", "⑦ Mark's British story · I've got"), [
    ("J", "영국 사람들은 I've got을 하루에 몇 번이나 쓸까요?", "How many times a day do Brits say 'I've got'?"),
@@ -348,12 +350,12 @@ DAYS.append(dict(
   ]),
   (("⑧ 이어 말하기 + 숙제 + 금요일 예고", "⑧ Build-up + homework + Friday preview"), [
    ("M", "Listen. This is my whole week. ⏸"),
-   ("Q", "Hello! I'm Mark, and I'm a teacher. I'm from England. I live in a flat in Seoul. I love tea. I don't like coffee! I've got a cat… in my stories. Lovely to meet you!"),
+   ("Q", "Hello! I'm Mark, and I'm a teacher. I'm from Oxford. I live in England. I love tea and coffee. I don't like Mondays! I've got two dogs, and a cat… in my stories. Lovely to meet you!"),
    ("J", "이게 바로 내일 발표예요! 이번 주에 배운 걸 다 이으면 30초 자기소개가 돼요. 숙제는 밤 9시까지!",
          "This is tomorrow's show! This week's lines together make a 30-second self-intro. Homework by 9 pm!"),
-   ("HW", ["소리: cup, bus, sun", "따라 말하기: I've got a cat. I've got two brothers. 두 번",
+   ("HW", ["소리: cup, bus, sun", "따라 말하기: I've got a cat. I've got two dogs. 두 번",
            "이어 말하기: **어제까지 문장 + I've got ___.**"],
-          ["Sound: cup, bus, sun", "Repeat: I've got a cat. I've got two brothers. (twice)",
+          ["Sound: cup, bus, sun", "Repeat: I've got a cat. I've got two dogs. (twice)",
            "Build-up: **everything so far + I've got ___.**"]),
    ("J", "내일 아침 응원방에 마크쌤 시범 영상이랑 빈칸 대본이 올라가요. 녹음이나 영상으로 자정 전까지 보내 주세요.",
          "Tomorrow morning: Mark's model video and a fill-in script in the cheer room. Send yours before midnight."),
@@ -474,7 +476,7 @@ REACT_J = [("R-01", "소리 내어 웃기 (3초)", "Laugh out loud (3 s)"),
            ("R-06", "엄지 척 👍 + \"Lovely!\"", "Thumbs up + \"Lovely!\""),
            ("R-07", "\"맞아요, 맞아요!\" 맞장구", "\"That's right!\" (in Korean)"),
            ("R-08", "손 흔들며 \"안녕~\" (시작용, 끝용 각각)", "Wave + \"Hi!\" and \"Bye!\" (one each)"),
-           ("R-09", "커피잔 들고 웃기 ☕ (수요일 대화용)", "Hold up a coffee cup and smile (for Wednesday's dialogue)")]
+           ("R-09", "아이스커피 들고 웃기 🧊 (수요일 대화용)", "Hold up an iced coffee and smile (for Wednesday's dialogue)")]
 REACT_M = [("R-01", "Laugh out loud (3 s)"),
            ("R-02", "Nod and smile (3 s)"),
            ("R-03", "Listening face, small nods, as if Joy is talking (5 s)"),
@@ -505,18 +507,18 @@ _sub(0, "J", "버스 기사님도", ("J", "버스 기사님도 \"Thanks, love!\"
 
 _sub(1, "J", "아파트, 영어로", ("J", "아파트, 영어로 apartment라고 배우셨죠? 맞아요. 그런데 영국에서는 이렇게 말해요.",
        "You learnt 'apartment'. That's right, but in Britain they say this."))
-_sub(1, "J", "I'm from Daegu.", [("M+", "Where are you from?"), ("J", "I'm from Daegu. I live in Seoul.", "I'm from Daegu. I live in Seoul. (in English)")])
-_sub(1, "M", "⏳ I'm from England. I live in Seoul, too!", ("M", "Where are you from? ⏳ I'm from England. I live in Seoul, too! Where do you live? ⏳ Lovely! I live in a small flat. Well done!"))
+_sub(1, "J", "I'm from Seoul, and", [("M+", "Where are you from?"), ("J", "I'm from Seoul, and I live in Seoul.", "I'm from Seoul, and I live in Seoul. (in English)")])
+_sub(1, "M", "⏳ I'm from England. I live in Seoul, too!", ("M", "Where are you from? ⏳ Lovely! I'm from Oxford. Where do you live? ⏳ Lovely! I live in a small flat. Well done!"))
 _sub(1, "M", "Hello! I'm Mark, and I'm a teacher. ⏸ I'm from", [
- ("M", "Hello! I'm Mark, and I'm a teacher. ⏸ I'm from England. ⏸ I live in a flat in Seoul. ⏸ All together! ⏱ Now your story! ⏱"),
+ ("M", "Hello! I'm Mark, and I'm a teacher. ⏸ I'm from Oxford. ⏸ I live in England. ⏸ All together! ⏱ Now your story! ⏱"),
  ("C", "① 마크쌤 문장 한 번에 → ② 내 이야기로: Hello! I'm ___, and I'm ___. I'm from ___. I live in ___.",
        "① Mark's lines all at once → ② your story: Hello! I'm ___, and I'm ___. I'm from ___. I live in ___.")])
 
-_sub(2, "M", "I love tea. ⏳ Coffee?", ("M", "I love tea. What do you love? ⏳ Oh, lovely! And what don't you like? ⏳ Ha! Me too. Brilliant!"))
+_sub(2, "M", "I love tea. ⏳ Coffee?", ("M", "I love tea. What do you love? ⏳ Oh, lovely! And what don't you like? ⏳ Ha! I don't like Mondays. Brilliant!"))
 _sub(2, "J", "이제 역할극!", ("J", "이제 역할극! 마크쌤이 물어보면 좋아하는 것 하나, 싫어하는 것 하나를 말해요.",
        "Role-play: Mark asks; say one thing you love and one thing you don't like."))
 _sub(2, "M", "Hello! I'm Mark, and I'm a teacher. ⏸ I'm from", [
- ("M", "Hello! I'm Mark, and I'm a teacher. ⏸ I'm from England. ⏸ I live in a flat in Seoul. ⏸ I love tea. I don't like coffee! ⏸ All together! ⏱ Now your story! ⏱"),
+ ("M", "Hello! I'm Mark, and I'm a teacher. ⏸ I'm from Oxford. ⏸ I live in England. ⏸ I love tea and coffee. I don't like Mondays! ⏸ All together! ⏱ Now your story! ⏱"),
  ("C", "① 마크쌤 문장 한 번에 → ② 내 이야기로: Hello! I'm ___, and I'm ___. I'm from ___. I live in ___. I love ___. I don't like ___.",
        "① Mark's lines all at once → ② your story: Hello! I'm ___, and I'm ___. I'm from ___. I live in ___. I love ___. I don't like ___.")])
 
@@ -528,12 +530,12 @@ _sub(3, "J", "Have you got ___?", [
  ("J", "Have you got ___? 는 \"___ 있어요?\" 있으면 I've got, 없으면 No, I haven't 한마디면 돼요!",
        "'Have you got ___?' If yes, 'I've got…'. If not, just 'No, I haven't.'"),
  ("C", "⭕ I've got a dog. / ❌ No, I haven't. 🗣 노우, 아이 해븐트", "⭕ I've got a dog. / ❌ No, I haven't.")])
-_sub(3, "J", "I've got a dog. His name", [("M+", "Have you got a pet?"), ("J", "I've got a dog. His name is Bori.", "I've got a dog. His name is Bori. (in English)")])
+_sub(3, "J", "I've got a dog. My dog's name", [("M+", "Have you got a pet?"), ("J", "I've got a dog. My dog's name is Sarang. It means 'love'!", "I've got a dog. My dog's name is Sarang. It means 'love'! (in English)")])
 _sub(3, "M", "I've got twelve students!", ("M", "I've got lots of lovely students!"))
-_sub(3, "M", "⏳ Aww!", ("M", "Have you got a pet? ⏳ Oh, lovely! I've got a cat… in my story. Have you got brothers or sisters? ⏳ I've got lots of lovely students! Well done!"))
+_sub(3, "M", "⏳ Aww!", ("M", "Have you got a pet? ⏳ Oh, lovely! I've got two dogs. Have you got brothers or sisters? ⏳ I've got lots of lovely students! Well done!"))
 # The 30-second model had no cut number, so it was missing from Mark's shot list. It is now part of his cut.
 _sub(3, "M", "Listen. This is my whole week.", [
- ("M", "Listen. This is my whole week. Hello! I'm Mark, and I'm a teacher. I'm from England. I live in a flat in Seoul. I love tea. I don't like coffee! I've got a cat… in my stories. Lovely to meet you!"),
+ ("M", "Listen. This is my whole week. Hello! I'm Mark, and I'm a teacher. I'm from Oxford. I live in England. I love tea and coffee. I don't like Mondays! I've got two dogs, and a cat… in my stories. Lovely to meet you!"),
  ("M+", "Now you, line by line. Hello! I'm … ⏳ I'm from … ⏳ I live in … ⏳ I love … ⏳ I don't like … ⏳ I've got … ⏳ Lovely to meet you! ⏸")])
 for _s in DAYS[3]["sections"]:
     _s[1][:] = [it for it in _s[1] if it[0] != "Q"]
@@ -550,12 +552,12 @@ DAYS.append(dict(
    ("C", "이번 주 소리: /æ/ apple · /e/ egg · /ɪ/ fish · /ʌ/ cup", "This week's sounds: /æ/ apple · /e/ egg · /ɪ/ fish · /ʌ/ cup"),
   ]),
   (("① 마크쌤 시범", "① Mark's model talk"), [
-   ("M", "Listen to me first. Hello! I'm Mark, and I'm a teacher. I'm from England. I live in a flat in Seoul. I love tea. I don't like coffee! I've got a cat… in my stories. Lovely to meet you!"),
+   ("M", "Listen to me first. Hello! I'm Mark, and I'm a teacher. I'm from Oxford. I live in England. I love tea and coffee. I don't like Mondays! I've got two dogs, and a cat… in my stories. Lovely to meet you!"),
    ("C", "영어 + 한국어 자막 (한 문장씩)", "English + Korean subtitles, one sentence at a time"),
   ]),
   (("② 내 대본 만들기", "② Make your own script"), [
    ("J", "이번엔 조이쌤이 해 볼게요. 빈칸에 뭘 넣는지 봐 주세요.", "Now I'll do it. Watch what goes in the blanks."),
-   ("J", "Hello! I'm Joy, and I'm a teacher. I'm from Daegu. I live in Seoul. I love coffee. I don't like tea! I've got a dog. Lovely to meet you!", "Joy's own example (in English)"),
+   ("J", "Hello! I'm Joy, and I'm a teacher. I'm from Seoul, and I live in Seoul. I love iced coffee. I don't like Mondays! I've got a dog. Lovely to meet you!", "Joy's own example (in English)"),
    ("C", "빈칸 대본: Hello! I'm ___, and I'm ___. / I'm from ___. I live in ___. / I love ___. I don't like ___. / I've got ___. / Lovely to meet you!",
          "Fill-in script: Hello! I'm ___, and I'm ___. / I'm from ___. I live in ___. / I love ___. I don't like ___. / I've got ___. / Lovely to meet you!"),
    ("J", "여기서 영상을 잠깐 멈추고, 빈칸에 내 이야기를 적어 보세요. 한글로 발음을 적어도 괜찮아요.", "Pause here and fill in your own story. Writing the sounds in Korean is fine."),

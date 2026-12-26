@@ -48,10 +48,10 @@
 ### ⑥ 대화 · 모임에서 처음 만났을 때
 **[중월-25]** Hi, Mark! I'm Joy, and I work as a teacher.
 > (마크쌤: Oh, me too! Can I get you a coffee?)
-**[중월-27]** Yes, please! I'm a bit of a coffee addict.
-> (마크쌤: Ha! I'm more of a tea person.)
+**[중월-27]** Yes, please! An iced coffee. I'm a bit of a coffee addict.
+> (마크쌤: Iced? In winter? Ha! Lovely.)
 **[중월-29]** I don't think we've met는 "처음 뵙는 것 같아요." 먼저 말 걸 때 딱 좋아요. 이제 역할극! 조이쌤 자리에 내 이야기를 넣어요.
-> (마크쌤: Hello, I'm Mark, and I work as a teacher. ⏸ I'm from England, but I li…)
+> (마크쌤: Hello, I'm Mark, and I work as a teacher. ⏸ I'm from Oxford, and I liv…)
 
 ### ⑧ 길게 말하기 + 숙제
 **[중월-34]** 숙제 읽어 주기:
@@ -219,6 +219,6 @@
 **[Joy_R-06]** 엄지 척 👍 + "Lovely!"
 **[Joy_R-07]** "맞아요, 맞아요!" 맞장구
 **[Joy_R-08]** 손 흔들며 "안녕~" (시작용, 끝용 각각)
-**[Joy_R-09]** 커피잔 들고 웃기 ☕ (수요일 대화용)
+**[Joy_R-09]** 아이스커피 들고 웃기 🧊 (수요일 대화용)
 
 **두 화면 맞추기:** 창문을 마주 보고(자연광), 뒤는 밝은 민무늬 벽, 휴대폰은 눈높이, 가슴 위까지. 색감과 크기는 편집에서 맞춰요.
