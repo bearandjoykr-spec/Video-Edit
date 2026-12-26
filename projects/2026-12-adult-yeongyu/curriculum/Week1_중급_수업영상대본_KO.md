@@ -39,44 +39,44 @@
 
 ### 0 · 인사 + 오늘의 순서
 [중월-01] **Mark** Hello, everyone! I'm Mark. Welcome to the Intermediate Class!
-[중월-02] **Joy** 안녕하세요, 조이쌤이에요! 이름 한마디로 끝나던 자기소개, 금요일엔 1분으로 늘려 볼 거예요.
+[중월-02] **Joy** 안녕하세요, 여러분! 조이쌤이에요. 영어로 자기소개할 때 이름만 말하고 나면 할 말이 없어지잖아요. 이번 주에 조금씩 늘려서, 금요일에는 1분 동안 내 이야기를 해 볼 거예요.
 > 🖥 오늘의 순서: ① I'm ___, and I work as ___. ② and로 이어 말하기 ③ 🇬🇧 a bit of a ___ ④ 바꿔 말하기 ⑤ 한 문장 더 ⑥ 대화 ⑦ 영국 이야기 ⑧ 길게 말하기 + 숙제
-[중월-03] **Joy** 중급반 약속은 하나예요. 대답하고, 한 문장 더! 완벽하지 않아도 멈추지 말고 이어 가요.
+[중월-03] **Joy** 중급반에서는 약속을 딱 하나만 할게요. 대답한 다음에 꼭 한 문장을 더 붙이는 거예요. 조금 틀려도 괜찮으니까 멈추지 말고 계속 말해 주세요.
 [중월-04] **Mark** Answer, then add one more. You can do this!
 
 ### ① 오늘의 표현 · I'm ___, and I work as ___.
 [중월-05] **Mark** I'm Mark, and I work as a teacher. ⏸
-[중월-06] **Joy** work as 뒤에는 직업 이름, work in 뒤에는 분야, work for 뒤에는 회사예요.
+[중월-06] **Joy** 직업 이름을 말할 때는 work as를 쓰고요, 어떤 분야에서 일하는지 말할 때는 work in, 회사를 말할 때는 work for를 쓰시면 돼요.
 [중월-07] **Mark** I work as a nurse. ⏸ I work in marketing. ⏸ I work for a small company. ⏸
 > 🖥 work **as** a nurse (직업) / work **in** marketing (분야) / work **for** a small company (회사)
-[중월-08] **Joy** 회사원이라고 I work as an office worker라고 하면 어색해요. 사무실에서 일하면 work in an office. 아이를 돌보거나 은퇴하셨다면 이렇게요.
+[중월-08] **Joy** 그런데 회사원이라고 할 때 I work as an office worker라고 하면 조금 어색하게 들려요. 사무실에서 일하시는 분은 I work in an office라고 하시면 되고요, 아이를 돌보고 계시거나 은퇴하셨다면 마크쌤이 말하는 대로 따라 해 보세요.
 [중월-09] **Mark** I work in an office. ⏸ I'm a full-time mum. ⏸ I'm retired. ⏸
 > 🖥 😐 ~~I work as an office worker.~~ → 😊 **I work in an office.** · 전업주부·육아 I'm a full-time mum / dad. · 은퇴 I'm retired. · 구직 중 I'm between jobs.
 
 ### ② 자연스럽게 말하기 · and로 잇기
-[중월-10] **Joy** 여기서 and는 '앤드'라고 힘주지 않아요. 힘을 빼고 뒤의 I에 붙여서 '언다이'.
+[중월-10] **Joy** 여기서 and를 '앤드' 하고 또박또박 읽으면 말이 뚝 끊겨요. 힘을 빼고 뒤에 오는 I에 붙여서 '언다이' 하고 말해 보세요.
 [중월-11] **Mark** And I. ⏸ And I work. ⏸ I'm Mark, and I work as a teacher. ⏸
 [중월-12] **Mark** Work as a. ⏸ I work as a teacher. ⏸
 > 🖥 and‿I 언다이 · work‿as‿a 워-커저
-[중월-13] **Joy** 이제 쉐도잉! 마크쌤 바로 뒤에서 그림자처럼 따라 해요. 천천히, 보통, 마크쌤 속도예요.
+[중월-13] **Joy** 이번에는 쉐도잉을 해 볼 거예요. 마크쌤이 말하면 그림자처럼 바로 뒤에서 따라 하시면 돼요. 천천히 한 번, 보통 속도로 한 번, 그리고 마크쌤이 평소에 말하는 속도로 한 번 가 볼게요.
 [중월-14] **Mark** Slowly. I'm Mark, … and I work … as a teacher. ⏸ Normal. I'm Mark, and I work as a teacher. ⏸ My speed. I'm Mark, and I work as a teacher! ⏸
 
 ### ③ 🇬🇧 한 끗 · a bit of a ___
 [중월-15] **Mark** I'm a bit of a tea addict. ⏸
-[중월-16] **Joy** a bit of a ___, "제가 좀 ___예요." 살짝 겸손하고 유머 있게 들려요. 붙여서 '어 비터버'.
+[중월-16] **Joy** a bit of a는 '제가 좀 그런 편이에요' 하는 느낌이에요. 살짝 겸손하면서도 재치 있게 들려요. 말할 때는 '어 비터버' 하고 쭉 붙여 주시면 돼요.
 [중월-17] **Mark** A bit of a. ⏸ I'm a bit of a bookworm. ⏸ I'm a bit of a night owl. ⏸
 > 🖥 📘 I really like tea. → 🇬🇧 **I'm a bit of a tea addict.** 🗣 아임 어 비터버 티- 애딕트 · bookworm 책벌레 · night owl 올빼미형 · foodie 미식가
 
 ### ④ 바꿔 말하기 (두 바퀴)
 > 🖥 1바퀴 🔄 마크쌤 따라 하기
 [중월-18] **Mark** I'm Jenny, and I work as a designer. ⏸ I'm Tom, and I work in sales. ⏸ I'm Mina, and I work for a bank. ⏸ I'm a full-time mum, and I'm a bit of a foodie. ⏸ I'm a student, and I'm a bit of a night owl. ⏸
-[중월-19] **Joy** 두 번째 바퀴! 화면의 한국어를 보고 먼저 말해요. 그다음 마크쌤이 정답을 말해요.
+[중월-19] **Joy** 이번에는 여러분이 먼저 말해 볼 차례예요. 화면에 한국어가 나오면 영어로 바로 말해 보세요. 잠시 뒤에 마크쌤이 정답을 들려줄 거예요.
 [중월-20] **Mark** Ready? ⏳ I'm Jenny, and I work as a designer. ⏳ I'm Tom, and I work in sales. ⏳ I'm a full-time mum, and I'm a bit of a foodie. ⏳ I'm a student, and I'm a bit of a night owl. Brilliant!
 > 🖥 2바퀴 한국어: ① 저는 제니이고, 디자이너로 일해요. ② 저는 톰이고, 영업 일을 해요. ③ 저는 전업맘이고, 좀 미식가예요. ④ 저는 학생이고, 좀 올빼미형이에요.
 > 🖥 1바퀴: 5줄 / 2바퀴: 한국어만 먼저 → 5초 뒤 영어 정답
 
 ### ⑤ 한 문장 더
-[중월-21] **Joy** What do you do? 는 "지금 뭐 해요?"가 아니라 "무슨 일 하세요?"예요. 대답하고 한 문장 더, 10초 드릴게요!
+[중월-21] **Joy** What do you do?는 지금 뭐 하고 있냐는 말이 아니라, 무슨 일 하시냐고 묻는 말이에요. 대답하고 나서 한 문장 더 붙이는 거 기억하시죠? 10초 드릴게요!
 [중월-22] **Mark** What do you do? ⏱ … I work as a teacher. I really love it.
 [중월-23] **Mark** What do you do for fun? ⏱ … I read a lot. I'm a bit of a bookworm.
 
@@ -87,7 +87,7 @@
 [중월-26] **Mark** Oh, me too! Can I get you a coffee?
 [중월-27] **Joy** Yes, please! An iced coffee. I'm a bit of a coffee addict.
 [중월-28] **Mark** Iced? In winter? Ha! Lovely.
-[중월-29] **Joy** I don't think we've met는 "처음 뵙는 것 같아요." 먼저 말 걸 때 딱 좋아요. 이제 역할극! 조이쌤 자리에 내 이야기를 넣어요.
+[중월-29] **Joy** I don't think we've met은 '우리 처음 뵙는 것 같은데요' 하는 말이에요. 모르는 사람한테 먼저 말 걸 때 쓰기 참 좋아요. 자, 이제 저 대신 여러분이 마크쌤이랑 이야기해 보세요!
 [중월-30] **Mark** Hi, I don't think we've met. I'm Mark. ⏱ Oh, that sounds interesting! Can I get you a coffee? ⏳ Lovely. I think I'll have a tea. Well done!
 > 🖥 🔁 역할극 한 번 더! (편집: 바로 위 마크쌤 컷을 한 번 더 재생)
 > 🖥 대화 5줄 / 역할극: 조이 줄은 빈칸 · 커피가 싫으면 No, thank you. I'm more of a tea person.
@@ -104,11 +104,9 @@
 [중월-33] **Mark** Hello, I'm Mark, and I work as a teacher. ⏸ I'm from Oxford, and I live in England. ⏸ I'm a bit of a tea addict. ⏸ All together! ⏱ Now your story! ⏱⏱
 > 🖥 내 이야기: Hello, I'm ___, and I work as/in/for ___. I'm from ___, and I live in ___. I'm a bit of a ___. (+ 한 문장 더)
 > 🖥 ✏️ 숙제는 밤 9시까지 내 숙제방에 · 바쁜 날은 다음 날까지
-[중월-34] **Joy** (숙제 읽어 주기)
-1. 입 풀기: I'm Mark, and I work as a teacher. 두 번 (언다이, 워-커저)
-2. 내 이야기 말하기 (30초부터 1분까지): **I'm ___, and I work ___. I'm a bit of a ___.** + 한 문장 더
-3. 막히면: 어떤 일인가요? · 쉬는 날엔 뭘 하나요? · 요즘 빠진 건요?
-[중월-35] **Joy** 오늘 녹음은 입학 녹음이에요. 졸업 날 2분 스피치와 나란히 들려 드릴게요 😊 다 보셨으면 응원방에 이모티콘 꾹! 👍
+[중월-34] **Joy** 오늘 숙제 알려 드릴게요. 먼저 I'm Mark, and I work as a teacher. 이 문장을 두 번 말하면서 입을 풀어 주세요. 그다음에는 내 이름이랑 하는 일, 그리고 내가 좀 어떤 사람인지까지 넣어서 30초 넘게 말해 보시는 거예요. 말이 막히면 화면에 있는 질문에 하나씩 대답하듯이 이어 가 보세요.
+> 🖥 ✏️ 오늘의 숙제 ① 입 풀기: I'm Mark, and I work as a teacher. 두 번 (언다이, 워-커저) ② 내 이야기 말하기 (30초부터 1분까지): **I'm ___, and I work ___. I'm a bit of a ___.** + 한 문장 더 ③ 막히면: 어떤 일인가요? · 쉬는 날엔 뭘 하나요? · 요즘 빠진 건요?
+[중월-35] **Joy** 오늘 녹음은 입학 녹음이에요. 제가 잘 가지고 있다가, 졸업하는 날 여러분의 2분 스피치랑 나란히 들려 드릴게요. 영상 다 보셨으면 응원방에 이모티콘 하나 꼭 눌러 주세요!
 > 🖥 ⭐ 오늘의 한 끗 한 번 더!
 [중월-36] **Mark** I'm a bit of a … ⏳ Lovely! I'm a bit of a tea addict. ⏸
 [중월-37] **Mark** Well done, everyone. See you tomorrow!
@@ -119,20 +117,20 @@
 
 ### 0 · 인사 + 오늘의 순서
 [중화-01] **Mark** Hello again, everyone! Lovely to see you.
-[중화-02] **Joy** 어제는 '지금의 나'였죠. 오늘은 '예전부터 쭉 해 온 것'을 말해요. 이 표현 하나로 내 이야기에 시간이 생겨요.
+[중화-02] **Joy** 어제는 지금의 나를 소개했죠? 오늘은 내가 예전부터 쭉 해 온 일을 말해 볼 거예요. 이것만 할 줄 알아도 내 이야기가 훨씬 풍성해져요.
 > 🖥 ① I've been ___ing for ___. ② 연음 ③ 🇬🇧 for ages ④ 바꿔 말하기 ⑤ 한 문장 더 ⑥ 대화 ⑦ 영국 이야기 ⑧ 길게 말하기 + 숙제
 > 🖥 🔙 어제 복습 · 대답 + 한 문장 더
 [중화-03] **Mark** What do you do? ⏱ … And what do you do for fun? ⏱ … Lovely!
 
 ### ① 오늘의 표현 · I've been ___ing for ___.
-[중화-04] **Joy** "영어 배운 지 3년 됐어요." I'm learning English for three years라고 하기 쉬워요. 예전에 시작해서 지금도 하고 있으면 이렇게 말해요.
+[중화-04] **Joy** '영어 배운 지 3년 됐어요' 이 말을 하려고 하면, I'm learning English for three years가 먼저 나오기 쉬워요. 그런데 예전에 시작해서 지금까지 하고 있는 일은 이렇게 말해야 해요.
 [중화-05] **Mark** I've been learning English for three years. ⏸
-[중화-06] **Joy** I've been, 동사에 ing, 그리고 for. for 뒤에는 기간, since 뒤에는 시작한 때가 와요.
+[중화-06] **Joy** I've been 뒤에 동사를 ing로 붙이시면 돼요. 그리고 3년, 6개월처럼 기간을 말할 때는 for를 쓰고, 지난여름처럼 시작한 때를 말할 때는 since를 써요.
 [중화-07] **Mark** For three years. ⏸ For six months. ⏸ Since last summer. ⏸ Since I was twenty. ⏸
 > 🖥 😐 ~~I'm learning English for three years.~~ → 😊 **I've been learning English for three years.** / **for** + 기간 (six months) · **since** + 시작한 때 (last summer)
 
 ### ② 자연스럽게 말하기 · 연음
-[중화-08] **Joy** I've been은 힘 빼고 빠르게 '아이브빈', 힘은 뒤의 동사에. been 뒤에 모음이 오면 붙어요. been eating은 '비니-팅'!
+[중화-08] **Joy** I've been은 힘을 빼고 '아이브빈' 하고 빠르게 지나가시고, 힘은 그 뒤에 오는 동사에 주세요. 그리고 been eating처럼 뒤에 모음이 오면 두 단어가 붙어서 '비니-팅'처럼 들려요.
 [중화-09] **Mark** I've been. ⏸ I've been learning. ⏸ Been eating. ⏸ I've been eating well. ⏸
 [중화-10] **Mark** Learning English. ⏸ I've been learning English. ⏸
 > 🖥 been‿eating 비니-팅 · learning‿English 러-닝잉글리시
@@ -141,7 +139,7 @@
 
 ### ③ 🇬🇧 한 끗 · for ages
 [중화-12] **Mark** For ages. ⏸ I've been waiting for ages! ⏸
-[중화-13] **Joy** ages는 '나이들'이 아니라 '아주 오래'예요. 10분 기다리고도 for ages라고 해요 😄
+[중화-13] **Joy** ages라고 하니까 나이 얘기인가 싶으시죠? 여기서는 '아주 오래'라는 뜻이에요. 버스를 10분만 기다려도 for ages라고 할 수 있어요.
 [중화-14] **Mark** I've been learning English for ages. ⏸
 > 🖥 📘 for a long time → 🇬🇧 **for ages** 🗣 포 에이지즈
 
@@ -165,7 +163,7 @@
 [중화-23] **Mark** Lovely! How are you finding it?
 [중화-24] **Joy** I love it, but I've been missing Korean food.
 [중화-25] **Mark** Oh, look! Here's the bus.
-[중화-26] **Joy** How are you finding it? 은 '찾는다'가 아니라 "지내 보니 어때요?"예요. 이제 역할극!
+[중화-26] **Joy** 마크쌤이 How are you finding it? 하고 물었는데, 뭘 찾았냐는 말이 아니에요. '지내 보니까 어때요?' 하고 묻는 거예요. 자, 이제 여러분이 마크쌤한테 대답해 보세요!
 [중화-27] **Mark** Excuse me, have you been waiting long? ⏳ Oh dear. Are you here on holiday? ⏱ Lovely! How are you finding it? ⏱ Oh, look! Here's the bus. Well done!
 > 🖥 🔁 역할극 한 번 더! (편집: 바로 위 마크쌤 컷을 한 번 더 재생)
 > 🖥 대화 7줄 / 역할극: 조이 줄은 빈칸
@@ -182,10 +180,8 @@
 [중화-30] **Mark** Hello, I'm Mark, and I work as a teacher. ⏸ I've been teaching for ages, ⏸ and I've been drinking tea for even longer! ⏸ All together! ⏱ Now your story! ⏱⏱
 > 🖥 내 이야기: 어제 문장 + I've been ___ing for ___. + 한 문장 더
 > 🖥 ✏️ 숙제는 밤 9시까지 내 숙제방에 · 바쁜 날은 다음 날까지
-[중화-31] **Joy** (숙제 읽어 주기)
-1. 입 풀기: I've been learning English for ages. 두 번 (아이브빈)
-2. 내 이야기 말하기 (40초부터 1분까지): **어제 문장 + I've been ___ing for ___.** + 한 문장 더
-3. 막히면: 지금 일은 얼마나 했나요? · 요즘 꾸준히 하는 건요? · 왜 시작했나요?
+[중화-31] **Joy** 오늘 숙제는요, 먼저 I've been learning English for ages. 이 문장을 두 번 말해 주세요. '아이브빈' 하고 붙이는 거 잊지 마시고요. 그다음에는 어제 녹음한 이야기에 내가 꾸준히 해 온 일을 하나 더해서 40초 넘게 말해 보세요. 왜 시작했는지까지 말하면 금방 채워질 거예요.
+> 🖥 ✏️ 오늘의 숙제 ① 입 풀기: I've been learning English for ages. 두 번 (아이브빈) ② 내 이야기 말하기 (40초부터 1분까지): **어제 문장 + I've been ___ing for ___.** + 한 문장 더 ③ 막히면: 지금 일은 얼마나 했나요? · 요즘 꾸준히 하는 건요? · 왜 시작했나요?
 > 🖥 ⭐ 오늘의 한 끗 한 번 더!
 [중화-32] **Mark** I've been waiting for ages! ⏸ I've been learning English for ages! ⏸
 [중화-33] **Mark** Two days done. Lovely work. See you tomorrow!
@@ -197,22 +193,22 @@
 
 ### 0 · 인사 + 오늘의 순서
 [중수-01] **Mark** Hello, everyone! Day three. You're doing so well.
-[중수-02] **Joy** 오늘은 좋아하는 것을 '콕 집어' 말해요. I like it에서 끝나지 않고, 뭐가 제일 좋은지까지요.
+[중수-02] **Joy** 오늘은 내가 좋아하는 걸 콕 집어서 말해 볼 거예요. 그냥 좋아요, 하고 끝내는 게 아니라 뭐가 제일 좋은지까지 말하는 거죠.
 > 🖥 ① What I like most about ___ is ___. ② 강세 MOST ③ 🇬🇧 I'm not keen on ④ 바꿔 말하기 ⑤ 한 문장 더 ⑥ 대화 ⑦ 영국 이야기 ⑧ 길게 말하기 + 숙제
 > 🖥 🔙 어제 복습 · 대답 + 한 문장 더
 [중수-03] **Mark** How long have you been learning English? ⏱ … What have you been doing this week? ⏱ … Brilliant!
 
 ### ① 오늘의 표현 · What I like most about ___ is ___.
-[중수-04] **Joy** "제일 좋은 건 음식이에요." The most thing I like… 하다가 막히셨죠? 이 덩어리를 통째로 가져가요.
+[중수-04] **Joy** '제일 좋은 건 음식이에요' 이 말을 하려다가 The most thing I like… 하고 막혀 보신 적 있으세요? 그럴 때는 이 표현을 통째로 외워 두시면 편해요.
 [중수-05] **Mark** What I like most about Seoul is the food. ⏸
-[중수-06] **Joy** What I like most가 '제일 좋아하는 것'. about 뒤에는 주제, is 뒤에는 답이에요.
+[중수-06] **Joy** What I like most까지가 '내가 제일 좋아하는 건'이라는 뜻이에요. about 뒤에는 뭐에 대해서 말하는지를 넣고, is 뒤에는 내 대답을 넣으시면 돼요.
 [중수-07] **Mark** What I like most … ⏸ about my job … ⏸ is the people. ⏸
 > 🖥 답이 동작이면 -ing: is stay**ing** at home
 [중수-08] **Mark** What I like most about winter is staying at home. ⏸
 > 🖥 😐 ~~The most thing I like~~ → 😊 **What I like most** / about + 주제 · is + 답 (the food / staying at home)
 
 ### ② 자연스럽게 말하기 · 강세 MOST
-[중수-09] **Joy** 꾹 누를 곳은 두 군데예요. MOST, 그리고 맨 끝의 답! 나머지는 가볍게 지나가요.
+[중수-09] **Joy** 이 문장은 길어 보여도 힘줄 데는 딱 두 군데예요. most를 꾹 눌러 주시고, 맨 끝에 나오는 대답도 한 번 더 눌러 주세요. 나머지는 가볍게 지나가시면 돼요.
 [중수-10] **Mark** What I like MOST ⏸ about Seoul is the FOOD. ⏸ What I like MOST about my job is the PEOPLE. ⏸
 > 🖥 What I like **MOST** about Seoul is the **FOOD**. · most‿about 모우스터바웃
 > 🖥 🔁 쉐도잉: ① 천천히 ② 보통 ③ 마크쌤 속도
@@ -220,7 +216,7 @@
 
 ### ③ 🇬🇧 한 끗 · I'm not keen on ___
 [중수-12] **Mark** I'm not keen on it. ⏸
-[중수-13] **Joy** keen on은 '아주 좋아하는'. not을 붙이면 "그건 별로 안 좋아해요." 음식이나 약속을 거절할 때 유용해요. 붙여서 '키-넌'.
+[중수-13] **Joy** keen on은 무언가를 아주 좋아한다는 뜻인데, 앞에 not을 붙이면 '저는 그건 별로예요' 하고 부드럽게 말하는 느낌이 돼요. 싫다고 딱 잘라 말하기 미안할 때 쓰기 좋아요. 두 단어를 붙여서 '키-넌' 하고 읽어 주세요.
 [중수-14] **Mark** I'm not keen on spicy food. ⏸ I'm not very keen on early mornings. ⏸
 > 🖥 📘 I don't like it. → 🇬🇧 **I'm not keen on it.** 🗣 아임 낫 키-넌 잇
 
@@ -244,7 +240,7 @@
 [중수-23] **Mark** Ha! Fair enough. Have you tried fish and chips?
 [중수-24] **Joy** Not yet. Is it good?
 [중수-25] **Mark** It's brilliant. Let's go!
-[중수-26] **Joy** Fair enough는 "그럴 만하네요." 의견이 달라도 기분 좋게 넘어가는 말이에요. 역할극은 내가 사는 동네로 대답해요!
+[중수-26] **Joy** Fair enough는 '그럴 수 있죠' 하는 말이에요. 나랑 생각이 달라도 기분 좋게 받아 줄 때 써요. 이번에는 마크쌤이 여러분 동네에 대해서 물어볼 거예요. 편하게 대답해 보세요!
 [중수-27] **Mark** So, how are you finding life in your town? ⏱ And is there anything you're not keen on? ⏱ Ha! Fair enough. Well done!
 > 🖥 🔁 역할극 한 번 더! (편집: 바로 위 마크쌤 컷을 한 번 더 재생)
 > 🖥 대화 7줄 / 역할극 힌트: What I like most about it is ___. · I'm not very keen on ___.
@@ -260,10 +256,8 @@
 [중수-30] **Mark** I've been teaching for ages. ⏸ What I like most about my job is the people. ⏸ What I like most about Seoul is the food. ⏸ I'm not keen on Mondays, though. ⏸ All together! ⏱ Now your story! ⏱⏱
 > 🖥 내 이야기: 어제까지 문장 + What I like most about ___ is ___. + I'm not keen on ___, though. · though = '그런데' (문장 끝에)
 > 🖥 ✏️ 숙제는 밤 9시까지 내 숙제방에 · 바쁜 날은 다음 날까지
-[중수-31] **Joy** (숙제 읽어 주기)
-1. 입 풀기: What I like MOST about Seoul is the FOOD. 두 번 (MOST에 꾹)
-2. 내 이야기 말하기 (50초부터 1분까지): **어제까지 문장 + What I like most about ___ is ___. I'm not keen on ___, though.** + 이유 한 문장
-3. 막히면: 내 일에서 제일 좋은 건? · 우리 동네에서는요? · 왜 좋아요?
+[중수-31] **Joy** 오늘 숙제예요. 먼저 What I like most about Seoul is the food. 이 문장을 두 번 말하면서 most를 꾹 눌러 주세요. 그다음에는 어제까지 만든 이야기에 내가 제일 좋아하는 거랑 별로 안 좋아하는 걸 하나씩 더해서 50초 넘게 말해 보세요. 왜 좋은지도 한 문장 꼭 붙여 주시고요.
+> 🖥 ✏️ 오늘의 숙제 ① 입 풀기: What I like MOST about Seoul is the FOOD. 두 번 (MOST에 꾹) ② 내 이야기 말하기 (50초부터 1분까지): **어제까지 문장 + What I like most about ___ is ___. I'm not keen on ___, though.** + 이유 한 문장 ③ 막히면: 내 일에서 제일 좋은 건? · 우리 동네에서는요? · 왜 좋아요?
 > 🖥 ⭐ 오늘의 한 끗 한 번 더!
 [중수-32] **Mark** I'm not keen on it. ⏸ I'm not very keen on Mondays. ⏸
 [중수-33] **Mark** See you tomorrow!
@@ -275,19 +269,19 @@
 
 ### 0 · 인사 + 오늘의 순서
 [중목-01] **Mark** Hello, everyone! Day four. Tomorrow is our first Friday show!
-[중목-02] **Joy** 오늘은 '나는 어떤 사람인지' 말해요. 이 문장까지 붙이면 1분 자기소개가 완성돼요!
+[중목-02] **Joy** 오늘은 내가 어떤 사람인지 말해 볼 거예요. 오늘 문장까지 붙이면 드디어 1분 자기소개가 완성돼요!
 > 🖥 ① I'm the kind of person who ___. ② 끊어 읽기 ③ 🇬🇧 the sort of person ④ 바꿔 말하기 ⑤ 한 문장 더 ⑥ 대화 ⑦ 영국 이야기 ⑧ 길게 말하기 + 숙제 + 금요일 예고
 > 🖥 🔙 어제 복습 · 대답 + 한 문장 더
 [중목-03] **Mark** What do you like most about weekends? ⏱ … Is there anything you're not keen on? ⏱ … Lovely!
 
 ### ① 오늘의 표현 · I'm the kind of person who ___.
 [중목-04] **Mark** I'm the kind of person who plans everything. ⏸
-[중목-05] **Joy** "저는 뭐든 계획하는 사람이에요." person은 한 사람이니까 who 뒤 동사에 s! plan이 아니라 plans예요.
+[중목-05] **Joy** 방금 마크쌤이 '저는 뭐든지 계획하는 사람이에요' 하고 말한 거예요. 여기서 person은 한 사람이니까, who 뒤에 오는 동사에 s를 꼭 붙여 주셔야 해요. plan이 아니라 plans, 이렇게요.
 [중목-06] **Mark** Who plans everything. ⏸ Who makes lists. ⏸ Who doesn't give up. ⏸
 > 🖥 😐 ~~who plan everything~~ → 😊 who plan**s** everything / 😐 ~~who don't give up~~ → 😊 who do**esn't** give up
 
 ### ② 자연스럽게 말하기 · 끊어 읽기
-[중목-07] **Joy** 문장이 길어지면 숨 쉴 자리가 필요해요. 끊는 곳은 딱 한 곳, who 바로 앞이에요.
+[중목-07] **Joy** 문장이 길어지면 중간에 숨 쉴 자리가 필요하잖아요. 그런데 아무 데서나 쉬면 듣는 사람이 헷갈려요. 이 문장은 who 바로 앞에서 한 번만 쉬어 주세요.
 [중목-08] **Mark** I'm the kind of person … ⏸ who makes lists. ⏸ I'm the kind of person … who makes lists. ⏸
 > 🖥 I'm the kind‿of person **✂️** who makes lists.
 > 🖥 🔁 쉐도잉: ① 천천히 ② 보통 ③ 마크쌤 속도
@@ -295,7 +289,7 @@
 
 ### ③ 🇬🇧 한 끗 · the sort of person
 [중목-10] **Mark** I'm the sort of person who needs tea first. ⏸
-[중목-11] **Joy** sort of, 붙여서 '소-터브'. kind of도 맞지만, sort of를 쓰면 영국 느낌이 확 나요 🇬🇧
+[중목-11] **Joy** sort of는 붙여서 '소-터브' 하고 읽어요. kind of라고 해도 똑같은 뜻인데, sort of를 쓰면 훨씬 영국 사람처럼 들려요.
 [중목-12] **Mark** The sort of person. ⏸ I'm the sort of person who talks to dogs. ⏸
 > 🖥 📘 the kind of person → 🇬🇧 **the sort of person** 🗣 더 소-터브 퍼-슨
 
@@ -320,7 +314,7 @@
 [중목-20] **Joy** I'm the kind of person who plans everything.
 [중목-21] **Mark** And I'm the sort of person who just turns up.
 [중목-22] **Joy** Then we're a good team!
-[중목-23] **Joy** just turn up은 "그냥 나타나다", 계획 없이 간다는 말이에요. 역할극! 나는 계획형인가요, 즉흥형인가요?
+[중목-23] **Joy** just turn up은 계획 없이 그냥 나타난다는 말이에요. 여러분은 여행 갈 때 계획을 다 세우는 편이세요, 아니면 일단 떠나는 편이세요? 마크쌤한테 직접 말해 보세요!
 [중목-24] **Mark** Shall we go to Busan this weekend? ⏳ Lovely! Are you a planner? ⏱ I'm the sort of person who just turns up. ⏳ Ha! We're a good team. Well done!
 > 🖥 🔁 역할극 한 번 더! (편집: 바로 위 마크쌤 컷을 한 번 더 재생)
 > 🖥 대화 6줄 / 역할극: 조이 줄은 빈칸
@@ -336,14 +330,12 @@
 ### ⑧ 길게 말하기 + 숙제 + 금요일 예고
 [중목-27] **Mark** Listen. This is my whole week. Hello, I'm Mark, and I work as a teacher. I'm a bit of a tea addict. I'm from Oxford, and I live in England. I've been teaching for ages, and I've been drinking tea for even longer! What I like most about my job is the people. Every class is different. What I like most about Seoul is the food. I'm not keen on Mondays, though. I'm the sort of person who needs tea first. So if I look sleepy, just bring me a cup! Lovely to meet you!
 > 🖥 한국어 자막: 안녕하세요, 저는 마크이고 선생님으로 일해요. 차를 좀 많이 좋아해요. 옥스퍼드 출신이고, 영국에 살아요. 아주 오래 가르쳐 왔고, 차는 그보다 더 오래 마셔 왔어요! 제 일에서 제일 좋은 건 사람들이에요. 수업마다 다 다르거든요. 서울에서 제일 좋은 건 음식이에요. 월요일은 별로 안 좋아하지만요. 저는 차부터 마셔야 하는 사람이에요. 그러니 졸려 보이면 차 한 잔만 가져다주세요! 만나서 정말 반가워요!
-[중목-28] **Joy** 이게 내일 할 1분 자기소개예요! 월요일부터 한 문장씩 모은 게 이만큼 됐어요.
+[중목-28] **Joy** 방금 들으신 게 내일 여러분이 하실 1분 자기소개예요. 월요일부터 한 문장씩 모았는데 벌써 이만큼이나 됐어요. 이제 한 줄씩 직접 말해 볼까요?
 [중목-29] **Mark** Now you. I'm …, and I work … ⏳ I've been … ⏳ What I like most … ⏳ I'm not keen on … ⏳ I'm the sort of person … who … ⏳ Lovely to meet you! ⏸
 > 🖥 ✏️ 숙제는 밤 9시까지 내 숙제방에 · 바쁜 날은 다음 날까지
-[중목-30] **Joy** (숙제 읽어 주기)
-1. 입 풀기: I'm the sort of person ✂️ who needs tea first. 두 번 (who 앞에서 쉬기)
-2. 내 이야기 말하기 (1분): **어제까지 문장 + I'm the kind (sort) of person who ___.** + 예를 드는 한 문장
-3. 막히면: 아침에 나는? · 여행 갈 때 나는? · 친구들이 뭐라고 해요?
-[중목-31] **Joy** 내일 아침 응원방에 마크쌤 시범 영상과 대본 틀이 올라가요. 녹음이나 영상으로 자정 전까지 보내 주세요. 응원방에 이모티콘도 꾹! 👍
+[중목-30] **Joy** 오늘은 먼저 I'm the sort of person who needs tea first. 이 문장을 두 번 말하면서, who 앞에서 한 번 쉬는 연습을 해 주세요. 그다음에는 어제까지 만든 이야기에 내가 어떤 사람인지를 더해서 1분을 채워 보세요. 예를 하나 들어 주면 훨씬 재미있어져요.
+> 🖥 ✏️ 오늘의 숙제 ① 입 풀기: I'm the sort of person ✂️ who needs tea first. 두 번 (who 앞에서 쉬기) ② 내 이야기 말하기 (1분): **어제까지 문장 + I'm the kind (sort) of person who ___.** + 예를 드는 한 문장 ③ 막히면: 아침에 나는? · 여행 갈 때 나는? · 친구들이 뭐라고 해요?
+[중목-31] **Joy** 내일 아침에는 응원방에 마크쌤 시범 영상이랑 대본 틀을 올려 드릴게요. 보시고 나서 녹음이든 영상이든 편한 걸로 내일 자정 전까지 보내 주세요. 오늘도 다 보셨으면 응원방에 이모티콘 하나 꼭 눌러 주시고요!
 [중목-32] **Mark** I can't wait to hear you. See you tomorrow!
 
 ---
@@ -352,7 +344,7 @@
 
 ### 0 · 인사 + 입 풀기
 [중금-01] **Mark** Good morning, everyone! It's Friday. It's show day!
-[중금-02] **Joy** 첫 발표회예요 🎉 새로 배우는 건 없어요. 이번 주 표현 네 개로 1분을 채워 봐요.
+[중금-02] **Joy** 드디어 첫 발표회 날이에요! 오늘은 새로 배우는 건 없고요, 이번 주에 배운 표현 네 개로 1분을 채워 볼 거예요.
 [중금-03] **Mark** Warm up with me. And I work as a … ⏸ I've been learning … ⏸ What I like MOST … ⏸ The kind of person … who … ⏸ Lovely!
 > 🖥 이번 주 말하기: 언다이 (잇기) · 아이브빈 (연음) · MOST (강세) · who 앞 ✂️ (끊기)
 
@@ -362,17 +354,17 @@
 > 🖥 영어 + 한국어 자막 · 이번 주 표현이 나오면 하늘색으로
 
 ### ② 내 대본 만들기
-[중금-05] **Joy** 대본 틀이에요. 빈칸만 채우면 30초쯤 돼요. 1분을 만드는 비결은 '한 문장 더'예요.
+[중금-05] **Joy** 화면에 보이는 게 오늘 쓸 대본 틀이에요. 빈칸만 채워도 30초쯤 되는데, 문장마다 한마디씩만 더 붙이면 금방 1분이 돼요.
 > 🖥 대본 틀: Hello, I'm ___, and I work as/in/for ___. I'm a bit of a ___. / I'm from ___, and I live in ___. / I've been ___ing for ___. (+ 왜, 어떻게) / What I like most about ___ is ___. (+ 이유) / I'm not keen on ___, though. / I'm the kind (sort) of person who ___. (+ 예) / Lovely to meet you!
-[중금-06] **Joy** 예를 들면 이렇게요. I've been doing yoga for two years. 여기에 한 문장 더, It helps me sleep.
-[중금-07] **Joy** 전체를 외우지 말고, 단어 몇 개만 적어 두고 말해 보세요. 그래야 읽는 느낌이 안 나요.
+[중금-06] **Joy** 예를 들어서 I've been doing yoga for two years. 하고 끝내지 말고, 뒤에 It helps me sleep. 하고 하나만 더 붙이는 거예요. 어렵지 않죠?
+[중금-07] **Joy** 대본을 통째로 외우려고 하지는 마세요. 중요한 단어 몇 개만 적어 두고 그걸 보면서 말하면, 읽는 느낌 없이 훨씬 자연스럽게 들려요.
 
 ### ③ 연습
 [중금-08] **Mark** Ready? Hello, I'm …, and … ⏱ I've been … ⏱ What I like most … ⏱ I'm not keen on … ⏳ I'm the sort of person … who … ⏱ Lovely to meet you! ⏸ Brilliant!
 
 ### ④ 발표 보내기
-[중금-09] **Joy** 녹음이든 영상이든, 오늘 자정 전까지 내 숙제방에 보내 주세요. 50초여도, 중간에 막혀도 괜찮아요. 멈추지 않고 끝까지 가면 성공!
-[중금-10] **Joy** 내일은 마크쌤이 한 분 한 분 듣고, 발음까지 음성으로 피드백해 드려요 🎧
+[중금-09] **Joy** 녹음이든 영상이든 편한 걸로 오늘 자정 전까지 숙제방에 보내 주세요. 50초만 돼도 괜찮고, 중간에 막혀도 괜찮아요. 멈추지 말고 끝까지만 가 보세요!
+[중금-10] **Joy** 내일은 마크쌤이 여러분 발표를 한 분 한 분 다 듣고, 발음까지 챙겨서 음성으로 피드백을 보내 드릴 거예요. 기대해 주세요!
 [중금-11] **Mark** Take a breath, smile, and tell me about you. I can't wait!
 
 ---

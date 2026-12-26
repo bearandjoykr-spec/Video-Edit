@@ -40,44 +40,44 @@
 
 ### 0 · Hello + today's plan
 [Int-Mon-01] **Mark** Hello, everyone! I'm Mark. Welcome to the Intermediate Class!
-[Int-Mon-02] **Joy** *Hello, I'm Joy! Your self-intro used to end after your name. By Friday it'll last a minute.*
+[Int-Mon-02] **Joy** *Hello, everyone! I'm Joy. You say your name in English, and then there's nothing left to say, right? We'll build it up this week, and on Friday you'll talk about yourself for a minute.*
 > 🖥 Today's plan: ① I'm ___, and I work as ___. ② Linking with 'and' ③ 🇬🇧 a bit of a ___ ④ Swap ⑤ One more sentence ⑥ Dialogue ⑦ British story ⑧ Long talk + homework
-[Int-Mon-03] **Joy** *One rule in this class: answer, then add one more sentence! It needn't be perfect. Just keep going.*
+[Int-Mon-03] **Joy** *Just one rule in this class: after you answer, always add one more sentence. Mistakes are fine, so don't stop.*
 [Int-Mon-04] **Mark** Answer, then add one more. You can do this!
 
 ### ① Expression · I'm ___, and I work as ___.
 [Int-Mon-05] **Mark** I'm Mark, and I work as a teacher. ⏸
-[Int-Mon-06] **Joy** *'Work as' + job, 'work in' + field, 'work for' + company.*
+[Int-Mon-06] **Joy** *Use 'work as' for a job title, 'work in' for a field, and 'work for' for a company.*
 [Int-Mon-07] **Mark** I work as a nurse. ⏸ I work in marketing. ⏸ I work for a small company. ⏸
 > 🖥 work **as** a nurse (job) / work **in** marketing (field) / work **for** a small company (employer)
-[Int-Mon-08] **Joy** *'I work as an office worker' sounds odd. Say 'I work in an office'. If you're at home with children or retired, say this.*
+[Int-Mon-08] **Joy** *'I work as an office worker' sounds a little odd. If you work in an office, say 'I work in an office'. If you look after children or you're retired, follow Mark.*
 [Int-Mon-09] **Mark** I work in an office. ⏸ I'm a full-time mum. ⏸ I'm retired. ⏸
 > 🖥 😐 ~~I work as an office worker.~~ → 😊 **I work in an office.** · I'm a full-time mum / dad. · I'm retired. · I'm between jobs.
 
 ### ② Sound natural · Linking with 'and'
-[Int-Mon-10] **Joy** *Don't stress 'and' here. Relax it and join it to 'I': 'ən-dai'.*
+[Int-Mon-10] **Joy** *If you pronounce 'and' fully, the sentence breaks up. Relax it and join it to 'I': 'un-dai'.*
 [Int-Mon-11] **Mark** And I. ⏸ And I work. ⏸ I'm Mark, and I work as a teacher. ⏸
 [Int-Mon-12] **Mark** Work as a. ⏸ I work as a teacher. ⏸
 > 🖥 and‿I · work‿as‿a
-[Int-Mon-13] **Joy** *Now shadowing: follow right behind Mark like a shadow. Slow, normal, Mark's speed.*
+[Int-Mon-13] **Joy** *Now shadowing. When Mark speaks, follow right behind like a shadow: once slowly, once at normal speed, and once at Mark's real speed.*
 [Int-Mon-14] **Mark** Slowly. I'm Mark, … and I work … as a teacher. ⏸ Normal. I'm Mark, and I work as a teacher. ⏸ My speed. I'm Mark, and I work as a teacher! ⏸
 
 ### ③ 🇬🇧 Twist · a bit of a ___
 [Int-Mon-15] **Mark** I'm a bit of a tea addict. ⏸
-[Int-Mon-16] **Joy** *'A bit of a ___': modest and a little funny. Join it up: 'ə-bi-tə-və'.*
+[Int-Mon-16] **Joy** *'A bit of a' feels like 'I'm a little that way'. It sounds modest and witty. Say it all joined up.*
 [Int-Mon-17] **Mark** A bit of a. ⏸ I'm a bit of a bookworm. ⏸ I'm a bit of a night owl. ⏸
 > 🖥 📘 I really like tea. → 🇬🇧 **I'm a bit of a tea addict.** · bookworm · night owl · foodie
 
 ### ④ Swap (two rounds)
 > 🖥 Round 1 🔄 Repeat after Mark
 [Int-Mon-18] **Mark** I'm Jenny, and I work as a designer. ⏸ I'm Tom, and I work in sales. ⏸ I'm Mina, and I work for a bank. ⏸ I'm a full-time mum, and I'm a bit of a foodie. ⏸ I'm a student, and I'm a bit of a night owl. ⏸
-[Int-Mon-19] **Joy** *Round two! See the Korean, say it first, then Mark says the answer.*
+[Int-Mon-19] **Joy** *Now you go first. When you see the Korean, say it in English. Mark gives the answer a moment later.*
 [Int-Mon-20] **Mark** Ready? ⏳ I'm Jenny, and I work as a designer. ⏳ I'm Tom, and I work in sales. ⏳ I'm a full-time mum, and I'm a bit of a foodie. ⏳ I'm a student, and I'm a bit of a night owl. Brilliant!
 > 🖥 Round 2 Korean prompts, in the same order
 > 🖥 Round 1: 5 lines / Round 2: Korean first → English after 5 s
 
 ### ⑤ One more sentence
-[Int-Mon-21] **Joy** *'What do you do?' asks about your job, not what you're doing now. Answer plus one more sentence: 10 seconds!*
+[Int-Mon-21] **Joy** *'What do you do?' asks about your job, not what you're doing now. Remember to add one more sentence? You've got 10 seconds!*
 [Int-Mon-22] **Mark** What do you do? ⏱ … I work as a teacher. I really love it.
 [Int-Mon-23] **Mark** What do you do for fun? ⏱ … I read a lot. I'm a bit of a bookworm.
 
@@ -88,7 +88,7 @@
 [Int-Mon-26] **Mark** Oh, me too! Can I get you a coffee?
 [Int-Mon-27] **Joy** *Yes, please! An iced coffee. I'm a bit of a coffee addict. (in English)*
 [Int-Mon-28] **Mark** Iced? In winter? Ha! Lovely.
-[Int-Mon-29] **Joy** *'I don't think we've met' is perfect for starting a chat. Role-play: put your story in Joy's lines.*
+[Int-Mon-29] **Joy** *'I don't think we've met' is a lovely way to start talking to a stranger. Now take my place and chat with Mark!*
 [Int-Mon-30] **Mark** Hi, I don't think we've met. I'm Mark. ⏱ Oh, that sounds interesting! Can I get you a coffee? ⏳ Lovely. I think I'll have a tea. Well done!
 > 🖥 🔁 Role-play once more! (editor: replay Mark's cut above)
 > 🖥 5 lines / role-play: Joy's lines blank · No coffee? 'No, thank you. I'm more of a tea person.'
@@ -105,11 +105,9 @@
 [Int-Mon-33] **Mark** Hello, I'm Mark, and I work as a teacher. ⏸ I'm from Oxford, and I live in England. ⏸ I'm a bit of a tea addict. ⏸ All together! ⏱ Now your story! ⏱⏱
 > 🖥 Your story: Hello, I'm ___, and I work as/in/for ___. I'm from ___, and I live in ___. I'm a bit of a ___. (+ one more)
 > 🖥 ✏️ Homework by 9 pm in your homework room (next day is OK)
-[Int-Mon-34] **Joy** *(reads the homework)*
-1. Warm-up: I'm Mark, and I work as a teacher. (twice, joined up)
-2. Your story (30 s to 1 min): **I'm ___, and I work ___. I'm a bit of a ___.** + one more sentence
-3. Stuck? What's your job like? · What do you do on days off? · What are you into lately?
-[Int-Mon-35] **Joy** *Today's recording is your first-day recording. At graduation we'll play it next to your 2-minute speech. Tap an emoji in the cheer room!*
+[Int-Mon-34] **Joy** *Here's the homework. Warm up by saying 'I'm Mark, and I work as a teacher' twice. Then give your name, your job and what you're a bit of, for over 30 seconds. If you get stuck, answer the questions on the screen one by one.*
+> 🖥 ✏️ Homework ① Warm-up: I'm Mark, and I work as a teacher. (twice, joined up) ② Your story (30 s to 1 min): **I'm ___, and I work ___. I'm a bit of a ___.** + one more sentence ③ Stuck? What's your job like? · What do you do on days off? · What are you into lately?
+[Int-Mon-35] **Joy** *Today's is your first-day recording. I'll keep it and play it next to your 2-minute speech at graduation. If you've finished the video, tap an emoji in the cheer room!*
 > 🖥 ⭐ Today's twist once more!
 [Int-Mon-36] **Mark** I'm a bit of a … ⏳ Lovely! I'm a bit of a tea addict. ⏸
 [Int-Mon-37] **Mark** Well done, everyone. See you tomorrow!
@@ -120,20 +118,20 @@
 
 ### 0 · Hello + today's plan
 [Int-Tue-01] **Mark** Hello again, everyone! Lovely to see you.
-[Int-Tue-02] **Joy** *Yesterday was 'me now'. Today: things you've been doing for a while. This one expression adds time to your story.*
+[Int-Tue-02] **Joy** *Yesterday was about you now. Today: something you've been doing for a while. It makes your story much richer.*
 > 🖥 ① I've been ___ing for ___. ② Joined sounds ③ 🇬🇧 for ages ④ Swap ⑤ One more sentence ⑥ Dialogue ⑦ British story ⑧ Long talk + homework
 > 🖥 🔙 Review · answer + one more sentence
 [Int-Tue-03] **Mark** What do you do? ⏱ … And what do you do for fun? ⏱ … Lovely!
 
 ### ① Expression · I've been ___ing for ___.
-[Int-Tue-04] **Joy** *'I'm learning English for three years' is the common mistake. If it started before and is still going, say this.*
+[Int-Tue-04] **Joy** *To say you've studied English for three years, 'I'm learning English for three years' slips out easily. But if it started before and is still going, say this.*
 [Int-Tue-05] **Mark** I've been learning English for three years. ⏸
-[Int-Tue-06] **Joy** *'I've been' + verb-ing + 'for'. 'For' + how long; 'since' + when it started.*
+[Int-Tue-06] **Joy** *After 'I've been', use verb-ing. Use 'for' with a length of time, and 'since' with the time it started.*
 [Int-Tue-07] **Mark** For three years. ⏸ For six months. ⏸ Since last summer. ⏸ Since I was twenty. ⏸
 > 🖥 😐 ~~I'm learning English for three years.~~ → 😊 **I've been learning English for three years.** / **for** + length · **since** + start
 
 ### ② Sound natural · Joined sounds
-[Int-Tue-08] **Joy** *Keep 'I've been' light and quick; put the weight on the verb. Before a vowel, 'been' joins up: 'bee-neating'.*
+[Int-Tue-08] **Joy** *Pass quickly over 'I've been' and put the weight on the verb. Before a vowel, as in 'been eating', the words join up: 'bee-neating'.*
 [Int-Tue-09] **Mark** I've been. ⏸ I've been learning. ⏸ Been eating. ⏸ I've been eating well. ⏸
 [Int-Tue-10] **Mark** Learning English. ⏸ I've been learning English. ⏸
 > 🖥 been‿eating · learning‿English
@@ -142,7 +140,7 @@
 
 ### ③ 🇬🇧 Twist · for ages
 [Int-Tue-12] **Mark** For ages. ⏸ I've been waiting for ages! ⏸
-[Int-Tue-13] **Joy** *'Ages' here means a very long time. People say it after ten minutes!*
+[Int-Tue-13] **Joy** *'Ages' looks as if it's about how old you are, but here it means 'a very long time'. You can say it after ten minutes at a bus stop.*
 [Int-Tue-14] **Mark** I've been learning English for ages. ⏸
 > 🖥 📘 for a long time → 🇬🇧 **for ages**
 
@@ -166,7 +164,7 @@
 [Int-Tue-23] **Mark** Lovely! How are you finding it?
 [Int-Tue-24] **Joy** *I love it, but I've been missing Korean food. (in English)*
 [Int-Tue-25] **Mark** Oh, look! Here's the bus.
-[Int-Tue-26] **Joy** *'How are you finding it?' = 'How do you like it so far?' Role-play now!*
+[Int-Tue-26] **Joy** *'How are you finding it?' isn't about finding something. It means 'How do you like it so far?' Now you answer Mark!*
 [Int-Tue-27] **Mark** Excuse me, have you been waiting long? ⏳ Oh dear. Are you here on holiday? ⏱ Lovely! How are you finding it? ⏱ Oh, look! Here's the bus. Well done!
 > 🖥 🔁 Role-play once more! (editor: replay Mark's cut above)
 > 🖥 7 lines / role-play: Joy's lines blank
@@ -183,10 +181,8 @@
 [Int-Tue-30] **Mark** Hello, I'm Mark, and I work as a teacher. ⏸ I've been teaching for ages, ⏸ and I've been drinking tea for even longer! ⏸ All together! ⏱ Now your story! ⏱⏱
 > 🖥 Your story: yesterday's lines + I've been ___ing for ___. + one more
 > 🖥 ✏️ Homework by 9 pm in your homework room (next day is OK)
-[Int-Tue-31] **Joy** *(reads the homework)*
-1. Warm-up: I've been learning English for ages. (twice)
-2. Your story (40 s to 1 min): **yesterday's lines + I've been ___ing for ___.** + one more sentence
-3. Stuck? How long have you had your job? · What do you do regularly? · Why did you start?
+[Int-Tue-31] **Joy** *Say 'I've been learning English for ages' twice, joined up. Then add something you've been doing to yesterday's story and speak for over 40 seconds. Say why you started and you'll fill it easily.*
+> 🖥 ✏️ Homework ① Warm-up: I've been learning English for ages. (twice) ② Your story (40 s to 1 min): **yesterday's lines + I've been ___ing for ___.** + one more sentence ③ Stuck? How long have you had your job? · What do you do regularly? · Why did you start?
 > 🖥 ⭐ Today's twist once more!
 [Int-Tue-32] **Mark** I've been waiting for ages! ⏸ I've been learning English for ages! ⏸
 [Int-Tue-33] **Mark** Two days done. Lovely work. See you tomorrow!
@@ -204,16 +200,16 @@
 [Int-Wed-03] **Mark** How long have you been learning English? ⏱ … What have you been doing this week? ⏱ … Brilliant!
 
 ### ① Expression · What I like most about ___ is ___.
-[Int-Wed-04] **Joy** *Ever got stuck on 'The most thing I like…'? Take this whole chunk instead.*
+[Int-Wed-04] **Joy** *Ever tried to say this and got stuck on 'The most thing I like…'? Just learn this whole chunk.*
 [Int-Wed-05] **Mark** What I like most about Seoul is the food. ⏸
-[Int-Wed-06] **Joy** *'What I like most' = the thing I like best. After 'about': the topic. After 'is': the answer.*
+[Int-Wed-06] **Joy** *'What I like most' means 'the thing I like best'. After 'about' comes the topic; after 'is', your answer.*
 [Int-Wed-07] **Mark** What I like most … ⏸ about my job … ⏸ is the people. ⏸
 > 🖥 Action → -ing: is stay**ing** at home
 [Int-Wed-08] **Mark** What I like most about winter is staying at home. ⏸
 > 🖥 😐 ~~The most thing I like~~ → 😊 **What I like most** / about + topic · is + answer (the food / staying at home)
 
 ### ② Sound natural · Stress on MOST
-[Int-Wed-09] **Joy** *Press on two places: MOST and the answer at the end. Glide over the rest.*
+[Int-Wed-09] **Joy** *It looks long, but you only press on two places: 'most', and the answer at the end. Glide over the rest.*
 [Int-Wed-10] **Mark** What I like MOST ⏸ about Seoul is the FOOD. ⏸ What I like MOST about my job is the PEOPLE. ⏸
 > 🖥 What I like **MOST** about Seoul is the **FOOD**. · most‿about
 > 🖥 🔁 Shadowing: ① slow ② normal ③ Mark's speed
@@ -221,7 +217,7 @@
 
 ### ③ 🇬🇧 Twist · I'm not keen on ___
 [Int-Wed-12] **Mark** I'm not keen on it. ⏸
-[Int-Wed-13] **Joy** *'Keen on' = fond of. With 'not', it's a gentle 'not really my thing'. Handy for food and invitations. Join it up.*
+[Int-Wed-13] **Joy** *'Keen on' means fond of. With 'not' it's a gentle 'not really my thing', good when a flat no feels rude. Join the two words up.*
 [Int-Wed-14] **Mark** I'm not keen on spicy food. ⏸ I'm not very keen on early mornings. ⏸
 > 🖥 📘 I don't like it. → 🇬🇧 **I'm not keen on it.**
 
@@ -245,7 +241,7 @@
 [Int-Wed-23] **Mark** Ha! Fair enough. Have you tried fish and chips?
 [Int-Wed-24] **Joy** *Not yet. Is it good? (in English)*
 [Int-Wed-25] **Mark** It's brilliant. Let's go!
-[Int-Wed-26] **Joy** *'Fair enough' accepts someone's view kindly. For the role-play, answer about your own town!*
+[Int-Wed-26] **Joy** *'Fair enough' accepts someone's view kindly, even if you don't agree. Now Mark will ask about your town. Answer freely!*
 [Int-Wed-27] **Mark** So, how are you finding life in your town? ⏱ And is there anything you're not keen on? ⏱ Ha! Fair enough. Well done!
 > 🖥 🔁 Role-play once more! (editor: replay Mark's cut above)
 > 🖥 7 lines / role-play hints: What I like most about it is ___. · I'm not very keen on ___.
@@ -261,10 +257,8 @@
 [Int-Wed-30] **Mark** I've been teaching for ages. ⏸ What I like most about my job is the people. ⏸ What I like most about Seoul is the food. ⏸ I'm not keen on Mondays, though. ⏸ All together! ⏱ Now your story! ⏱⏱
 > 🖥 Your story: everything so far + What I like most about ___ is ___. + I'm not keen on ___, though.
 > 🖥 ✏️ Homework by 9 pm in your homework room (next day is OK)
-[Int-Wed-31] **Joy** *(reads the homework)*
-1. Warm-up: What I like MOST about Seoul is the FOOD. (twice)
-2. Your story (50 s to 1 min): **everything so far + What I like most about ___ is ___. I'm not keen on ___, though.** + one reason
-3. Stuck? What's best about your job? · Your town? · Why?
+[Int-Wed-31] **Joy** *Say 'What I like most about Seoul is the food' twice, pressing on 'most'. Then add what you like most and what you're not keen on, for over 50 seconds. Be sure to say why.*
+> 🖥 ✏️ Homework ① Warm-up: What I like MOST about Seoul is the FOOD. (twice) ② Your story (50 s to 1 min): **everything so far + What I like most about ___ is ___. I'm not keen on ___, though.** + one reason ③ Stuck? What's best about your job? · Your town? · Why?
 > 🖥 ⭐ Today's twist once more!
 [Int-Wed-32] **Mark** I'm not keen on it. ⏸ I'm not very keen on Mondays. ⏸
 [Int-Wed-33] **Mark** See you tomorrow!
@@ -276,19 +270,19 @@
 
 ### 0 · Hello + today's plan
 [Int-Thu-01] **Mark** Hello, everyone! Day four. Tomorrow is our first Friday show!
-[Int-Thu-02] **Joy** *Today: what kind of person you are. Add this and your 1-minute intro is complete!*
+[Int-Thu-02] **Joy** *Today: what kind of person you are. Add this and your 1-minute self-intro is finally complete!*
 > 🖥 ① I'm the kind of person who ___. ② Pausing ③ 🇬🇧 the sort of person ④ Swap ⑤ One more sentence ⑥ Dialogue ⑦ British story ⑧ Long talk + homework + Friday preview
 > 🖥 🔙 Review · answer + one more sentence
 [Int-Thu-03] **Mark** What do you like most about weekends? ⏱ … Is there anything you're not keen on? ⏱ … Lovely!
 
 ### ① Expression · I'm the kind of person who ___.
 [Int-Thu-04] **Mark** I'm the kind of person who plans everything. ⏸
-[Int-Thu-05] **Joy** *'Person' is one person, so the verb after 'who' takes an -s: 'plans', not 'plan'.*
+[Int-Thu-05] **Joy** *Mark just said 'I'm someone who plans everything.' 'Person' is one person, so the verb after 'who' needs an 's': not 'plan' but 'plans'.*
 [Int-Thu-06] **Mark** Who plans everything. ⏸ Who makes lists. ⏸ Who doesn't give up. ⏸
 > 🖥 😐 ~~who plan everything~~ → 😊 who plan**s** everything / 😐 ~~who don't give up~~ → 😊 who do**esn't** give up
 
 ### ② Sound natural · Pausing
-[Int-Thu-07] **Joy** *Long sentences need a place to breathe. Just one: right before 'who'.*
+[Int-Thu-07] **Joy** *Long sentences need a place to breathe, but pausing anywhere confuses people. In this one, pause once, right before 'who'.*
 [Int-Thu-08] **Mark** I'm the kind of person … ⏸ who makes lists. ⏸ I'm the kind of person … who makes lists. ⏸
 > 🖥 I'm the kind‿of person **✂️** who makes lists.
 > 🖥 🔁 Shadowing: ① slow ② normal ③ Mark's speed
@@ -296,7 +290,7 @@
 
 ### ③ 🇬🇧 Twist · the sort of person
 [Int-Thu-10] **Mark** I'm the sort of person who needs tea first. ⏸
-[Int-Thu-11] **Joy** *'Sort of', joined up: 'sor-təv'. 'Kind of' is right too, but 'sort of' sounds very British.*
+[Int-Thu-11] **Joy** *Read 'sort of' joined up. 'Kind of' means the same, but 'sort of' sounds much more British.*
 [Int-Thu-12] **Mark** The sort of person. ⏸ I'm the sort of person who talks to dogs. ⏸
 > 🖥 📘 the kind of person → 🇬🇧 **the sort of person**
 
@@ -321,7 +315,7 @@
 [Int-Thu-20] **Joy** *I'm the kind of person who plans everything. (in English)*
 [Int-Thu-21] **Mark** And I'm the sort of person who just turns up.
 [Int-Thu-22] **Joy** *Then we're a good team! (in English)*
-[Int-Thu-23] **Joy** *'Just turn up' = go without a plan. Role-play! Planner or not?*
+[Int-Thu-23] **Joy** *'Just turn up' means to appear without a plan. Do you plan everything on a trip, or just go? Tell Mark yourself!*
 [Int-Thu-24] **Mark** Shall we go to Busan this weekend? ⏳ Lovely! Are you a planner? ⏱ I'm the sort of person who just turns up. ⏳ Ha! We're a good team. Well done!
 > 🖥 🔁 Role-play once more! (editor: replay Mark's cut above)
 > 🖥 6 lines / role-play: Joy's lines blank
@@ -337,14 +331,12 @@
 ### ⑧ Long talk + homework + Friday preview
 [Int-Thu-27] **Mark** Listen. This is my whole week. Hello, I'm Mark, and I work as a teacher. I'm a bit of a tea addict. I'm from Oxford, and I live in England. I've been teaching for ages, and I've been drinking tea for even longer! What I like most about my job is the people. Every class is different. What I like most about Seoul is the food. I'm not keen on Mondays, though. I'm the sort of person who needs tea first. So if I look sleepy, just bring me a cup! Lovely to meet you!
 > 🖥 Korean subtitles for the line above
-[Int-Thu-28] **Joy** *That's tomorrow's 1-minute intro! Look how much you've collected since Monday.*
+[Int-Thu-28] **Joy** *That's the 1-minute self-intro you'll give tomorrow. You've collected it line by line since Monday. Shall we say it line by line?*
 [Int-Thu-29] **Mark** Now you. I'm …, and I work … ⏳ I've been … ⏳ What I like most … ⏳ I'm not keen on … ⏳ I'm the sort of person … who … ⏳ Lovely to meet you! ⏸
 > 🖥 ✏️ Homework by 9 pm in your homework room (next day is OK)
-[Int-Thu-30] **Joy** *(reads the homework)*
-1. Warm-up: I'm the sort of person ✂️ who needs tea first. (twice, pause before 'who')
-2. Your story (1 min): **everything so far + I'm the kind (sort) of person who ___.** + one example
-3. Stuck? In the morning? · On a trip? · What do your friends say?
-[Int-Thu-31] **Joy** *Tomorrow morning: Mark's model and a script frame in the cheer room. Send yours before midnight. And tap an emoji!*
+[Int-Thu-30] **Joy** *Say 'I'm the sort of person who needs tea first' twice, pausing before 'who'. Then add what kind of person you are and fill one minute. An example makes it more fun.*
+> 🖥 ✏️ Homework ① Warm-up: I'm the sort of person ✂️ who needs tea first. (twice, pause before 'who') ② Your story (1 min): **everything so far + I'm the kind (sort) of person who ___.** + one example ③ Stuck? In the morning? · On a trip? · What do your friends say?
+[Int-Thu-31] **Joy** *Tomorrow morning I'll post Mark's model video and a script frame. Then send your voice or video recording before midnight tomorrow. And tap an emoji in the cheer room when you've finished today's!*
 [Int-Thu-32] **Mark** I can't wait to hear you. See you tomorrow!
 
 ---
@@ -353,7 +345,7 @@
 
 ### 0 · Hello + warm-up
 [Int-Fri-01] **Mark** Good morning, everyone! It's Friday. It's show day!
-[Int-Fri-02] **Joy** *Our first show! Nothing new. Fill one minute with this week's four expressions.*
+[Int-Fri-02] **Joy** *It's our first show day! Nothing new today. We'll fill one minute with this week's four expressions.*
 [Int-Fri-03] **Mark** Warm up with me. And I work as a … ⏸ I've been learning … ⏸ What I like MOST … ⏸ The kind of person … who … ⏸ Lovely!
 > 🖥 This week: linking · joined sounds · stress on MOST · pause before 'who'
 
@@ -363,17 +355,17 @@
 > 🖥 English + Korean subtitles · this week's expressions in sky blue
 
 ### ② Make your own script
-[Int-Fri-05] **Joy** *Here's the frame. Filling the blanks gives about 30 seconds. 'One more sentence' makes it a minute.*
+[Int-Fri-05] **Joy** *This is today's script frame. Filling the blanks gives about 30 seconds; add a little to each sentence and you'll soon reach a minute.*
 > 🖥 Script frame: Hello, I'm ___, and I work as/in/for ___. I'm a bit of a ___. / I'm from ___, and I live in ___. / I've been ___ing for ___. (+ why, how) / What I like most about ___ is ___. (+ reason) / I'm not keen on ___, though. / I'm the kind (sort) of person who ___. (+ example) / Lovely to meet you!
-[Int-Fri-06] **Joy** *For example: 'I've been doing yoga for two years.' One more: 'It helps me sleep.'*
-[Int-Fri-07] **Joy** *Don't memorise it all. Note a few key words and talk from them, so it doesn't sound read.*
+[Int-Fri-06] **Joy** *For example, don't stop at 'I've been doing yoga for two years.' Add 'It helps me sleep.' Not hard, is it?*
+[Int-Fri-07] **Joy** *Don't try to memorise it all. Note a few key words and talk from them; it sounds far more natural than reading.*
 
 ### ③ Practise
 [Int-Fri-08] **Mark** Ready? Hello, I'm …, and … ⏱ I've been … ⏱ What I like most … ⏱ I'm not keen on … ⏳ I'm the sort of person … who … ⏱ Lovely to meet you! ⏸ Brilliant!
 
 ### ④ Send your show
-[Int-Fri-09] **Joy** *Voice or video, in your homework room before midnight. 50 seconds is fine, and so is getting stuck. Keep going to the end and you've done it!*
-[Int-Fri-10] **Joy** *Tomorrow Mark listens to each one and sends voice feedback, pronunciation included.*
+[Int-Fri-09] **Joy** *Send voice or video to your homework room before midnight. 50 seconds is fine, and so is getting stuck. Just keep going to the end!*
+[Int-Fri-10] **Joy** *Tomorrow Mark listens to every one of you and sends voice feedback, pronunciation included. Look forward to it!*
 [Int-Fri-11] **Mark** Take a breath, smile, and tell me about you. I can't wait!
 
 ---
