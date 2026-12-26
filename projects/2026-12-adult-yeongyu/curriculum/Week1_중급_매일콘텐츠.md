@@ -1,6 +1,6 @@
 # 중급반 · 1주차 매일 콘텐츠
 
-아침 음성 · 간식 카드 · 굿나잇 스토리 · 세 줄 일기 · v1, 2026년 12월 26일
+아침 음성 · 간식 카드 · 굿나잇 스토리 · 세 줄 일기 · v2, 2026년 12월 26일
 수업 영상과 숙제는 `중급반_1주차_수업영상대본_합본`에 있어요. 영어는 마크쌤이 녹음하고, 한국어는 카드와 대본 이미지에 넣어요.
 
 **굿나잇 스토리는 월~금 이어지는 이야기예요.** 비 오는 런던 버스에서 주운 노란 우산의 주인을 찾아가요. 그날 배운 표현이 이야기 속에 다시 나와요. 천천히, 약 2분으로 읽어 주세요.
@@ -103,7 +103,7 @@
 
 ## DAY 5 (금)
 ### ☀️ 아침 7시 등원 음성 (Mark)
-> Good morning, class! It's Friday. It's show day! Today, tell me about you, for one whole minute. Don't worry about mistakes. If you stop, breathe, and add one more sentence. Watch my video first, then make your own. Send it before midnight. I can't wait to hear you!
+> Good morning, class! It's Friday. It's show day! First, listen to your recording from Monday. Then tell me about you, for one whole minute. You'll hear how far you've come! Don't worry about mistakes. If you stop, breathe, and add one more sentence. Watch my video first, then make your own. Send it before midnight. I can't wait to hear you!
 ### 🍪 12시 간식 카드
 점심에 딱 한 번만 소리 내어 연습! 1분을 재 보세요 ⏱ 짧으면 **한 문장 더!**
 ### 🌙 굿나잇 스토리 5 · The Yellow Umbrella Club

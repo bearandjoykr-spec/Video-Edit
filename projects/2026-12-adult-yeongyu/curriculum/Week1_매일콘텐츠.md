@@ -1,6 +1,6 @@
 # 초급반 · 1주차 매일 콘텐츠
 
-아침 음성 · 간식 카드 · 굿나잇 스토리 · 한 줄 일기 · v5, 2026년 12월 26일
+아침 음성 · 간식 카드 · 굿나잇 스토리 · 한 줄 일기 · v6, 2026년 12월 26일
 수업 영상과 숙제는 `초급반_1주차_수업영상대본_합본`에 있어요. 영어는 마크쌤이 녹음하고, 한국어는 카드와 대본 이미지에 넣어요.
 
 ---
@@ -103,7 +103,7 @@
 
 ## DAY 5 (금)
 ### ☀️ 아침 7시 등원 음성 (Mark)
-> Good morning, class! It's Friday. It's show day! Today, you talk about **you**. Thirty seconds. Listen to me first. *(시범은 금요일 영상 컷 금-04)* Your turn! Send it before midnight. I can't wait to hear you. Have fun!
+> Good morning, class! It's Friday. It's show day! First, listen to your recording from Monday. Then talk about **you**, for thirty seconds. You'll hear how far you've come! Watch today's video, and then it's your turn. Send it before midnight. I can't wait to hear you. Have fun!
 ### 🍪 12시 간식 카드
 오늘 발표 한 번만 소리 내서 연습! 30초면 끝나요.
 ### 🌙 굿나잇 스토리 5 · Pat's Big Show

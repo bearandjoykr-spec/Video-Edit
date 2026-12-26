@@ -9,7 +9,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 MID = os.environ.get("WEEK1_LEVEL") == "intermediate"
 exec(open(os.path.join(HERE, "week1_intermediate_data.py" if MID else "week1_script_data.py"), encoding="utf8").read())
 LV_KO, LV_EN = ("중급반", "Intermediate Class") if MID else ("초급반", "Beginner Class")
-VER_KO, VER_EN = ("v1, 2026년 12월 26일", "v1, 26 December 2026") if MID else ("v5, 2026년 12월 26일", "v5, 26 December 2026")
+VER_KO, VER_EN = ("v2, 2026년 12월 26일", "v2, 26 December 2026") if MID else ("v6, 2026년 12월 26일", "v6, 26 December 2026")
 LEN = "9" if MID else "8"
 if MID:
     BUILD = ["월 / Mon: I'm Jenny, and I work in marketing. I'm a bit of a foodie.",
@@ -17,15 +17,56 @@ if MID:
              "수 / Wed: + What I like most about my job is the people. I'm not keen on Mondays, though.",
              "목 / Thu: + I'm the sort of person who plans everything.",
              "금 / Fri: + Lovely to meet you! → 1분 / 1 minute"]
-    IDEA_KO = ["1. **대답 + 한 문장 더:** 짧은 정답보다 이어 가는 힘을 길러요.", "2. **하루에 표현 하나, 자연스럽게 말하는 법 하나:** 이어 말하기 → 연음 → 강세 → 끊어 읽기.",
-               "3. **🇬🇧 영국식 한 끗은 하루 딱 1개:** a bit of a · for ages · not keen on · the sort of.", "4. **한국인이 자주 틀리는 곳을 콕 집어요:** work as an office worker, I'm learning for 3 years 같은 문장.",
-               "5. **영국 이야기는 질문을 먼저:** 답을 찾으며 듣는 듣기 연습이에요."]
-    IDEA_EN = ["1. **Answer + one more sentence.** Keeping going matters more than a short correct answer.", "2. **One expression and one way to sound natural a day:** linking → joined sounds → stress → pausing.",
-               "3. **🇬🇧 One British twist a day:** a bit of a · for ages · not keen on · the sort of.", "4. **We target the mistakes Koreans really make,** e.g. 'I work as an office worker', 'I'm learning for 3 years'.",
-               "5. **Mark's British story starts with a question,** so it's listening practice too. Change any detail to fit your own life."]
 else:
     BUILD = ["월 / Mon: Hello! I'm Jenny, and I'm a coffee lover.", "화 / Tue: + I'm from Busan. I live in a flat in Seoul.",
              "수 / Wed: + I love K-dramas. I don't like Mondays!", "목 / Thu: + I've got a dog.", "금 / Fri: + Lovely to meet you! → 30초 / 30 seconds"]
+
+GOAL = ("1분", "one minute") if MID else ("30초", "30 seconds")
+IDEA_KO = [f"1. **느는 게 느껴지게:** 매일 같은 질문을 수업 처음과 끝에 두 번 받아요. 금요일에는 월요일 녹음을 듣고 {GOAL[0]} 발표를 해요.",
+           "2. **영국 사람 마크쌤 × 한국 사람 조이쌤:** 마크쌤은 진짜 영국 영어를, 조이쌤은 한국 사람이 막히는 이유와 두 나라 이야기를 맡아요.",
+           "3. **영어 소리는 전부 마크쌤:** 조이쌤은 발음을 가르치지 않고, 영어를 말하지 않아요. 필요한 영어는 화면 카드에 나와요.",
+           "4. **구경하는 대화는 없어요:** 학생이 마크쌤과 직접 대화해요. 힌트를 보고 한 번, 힌트 없이 한 번.",
+           "5. **🇬🇧 영국식 한 끗은 하루 딱 1개.** 조이쌤 말은 꼭 필요한 곳에만 있어요."]
+IDEA_EN = [f"1. **Students feel they're improving.** They get the same question at the start and end of every lesson. On Friday they listen to Monday's recording, then speak for {GOAL[1]}.",
+           "2. **British Mark × Korean Joy.** You bring real British English; Joy explains why Koreans get stuck and links British life to Korean life.",
+           "3. **All the English is in your voice.** Joy doesn't teach pronunciation or speak English on camera, so speak clearly and warmly.",
+           "4. **No dialogues to just watch.** Students talk to you directly: once with hints, once without.",
+           "5. **🇬🇧 One British twist a day.** Change any detail that isn't true for you, and tell Joy."]
+
+# timing, speaking count and card placeholders
+def spoke(t):
+    return t.count("⏸") + t.count("⏳") + t.count("⏱")
+def secs(it):
+    if it[0] == "M":
+        t = it[1]; return len(re.findall(r"[A-Za-z']+", t)) / (2.0 if MID else 1.6) + t.count("⏸") * 2.5 + t.count("⏳") * 5.5 + t.count("⏱") * 10
+    if it[0] == "J":
+        return len(re.sub(r"[^가-힣0-9]", "", it[1])) / 6.0 + 0.5
+    return 0.7
+def clock(s):
+    return f"{int(s // 60)}:{int(s % 60):02d}"
+week = 0
+for day in DAYS:
+    q = [it for it in day["sections"][0][1] if it[0] == "M" and "⏱" in it[1]]
+    n = t = 0; last = None; day["times"] = {}
+    for (sk, _), items in day["sections"]:
+        start = t
+        for it in items:
+            if it[0] == "C" and it[1].startswith("🔁"):
+                r = q[-1] if "오늘의 질문" in it[1] else last
+                n += spoke(r[1]); t += secs(r) + (10 if "20초" in it[1] else 0)
+            else:
+                t += secs(it)
+                if it[0] == "M":
+                    n += spoke(it[1]); last = it
+        day["times"][sk.split()[0]] = f"{clock(start)}–{clock(t)}"
+    week += n; day["n"], day["min"] = n, t / 60
+    for _, items in day["sections"]:
+        for i, it in enumerate(items):
+            if it[0] == "C":
+                items[i] = ("C",) + tuple(x.replace("{N}", str(n)).replace("{W}", str(week)) for x in it[1:])
+STEPS_KO = [(a, DAYS[0]["times"][a.split()[0]], c) for a, _, c in STEPS_KO]
+STEPS_EN = [(a, DAYS[0]["times"][a.split()[0]], c) for a, _, c in STEPS_EN]
+LEN = "8–10" if MID else "8"
 
 def cuts(day):
     """Number every spoken item (M/J/HW) in order: 월-01, 월-02 …"""
@@ -67,11 +108,7 @@ def head_ko():
     o = [f"# 🐻 성인 영유 {LV_KO} · 1주차 수업영상 대본 (한국어판)", "",
          f"월~목 수업 4편(**각 약 {LEN}분**) + 금요일 발표회 시범 1편 · {VER_KO} · 조이쌤과 마크쌤이 따로 찍어서 합쳐요", "",
          "## 이번 버전의 원칙",
-         "1. **기본 문장은 쉽게:** 진짜 왕초보도 안심하고 따라와요.",
-         "2. **🇬🇧 영국식 한 끗은 하루 딱 1개:** 아는 문장이어도 \"이건 새롭네\"가 하루 하나 남아요.",
-         "3. **이어 말하기:** 매일 한 줄씩 붙여서 금요일에 30초 자기소개가 돼요.",
-         "4. **8분은 새 내용이 아니라 '내가 말하는 시간'으로 채워요:** 쉐도잉, 두 바퀴 바꿔 말하기, 대답해 보기, 역할극.",
-         "5. **마크쌤의 1분 영국 이야기:** 우리 반만의 차별점이에요.", "",
+         *IDEA_KO, "",
          "**이어 말하기 → 금요일 30초 자기소개**",
          "> 월 Hello! I'm Jenny, and I'm a coffee lover.",
          "> 화 + I'm from Busan. I live in a flat in Seoul.",
@@ -83,8 +120,6 @@ def head_ko():
          "- 대사 앞 **[월-05]** 같은 번호는 촬영 컷 번호예요. 사람별 촬영 대본과 같아요.", "",
          "## 매번 같은 순서 (월~목)", "| 단계 | 시간 | 내용 |", "|---|---|---|"]
     o += [f"| {a} | {b} | {c} |" for a, b, c in STEPS_KO]
-    if MID:
-        i = o.index("## 이번 버전의 원칙"); j = o.index("**이어 말하기 → 금요일 30초 자기소개**"); o[i+1:j] = IDEA_KO + [""]
     return _build(o, "**이어 말하기 → 금요일 30초 자기소개**", "**한 문장씩 길게 → 금요일 1분 자기소개**")
 
 def _build(o, head, mid_head):
@@ -95,11 +130,7 @@ def head_en():
     o = [f"# 🐻 {LV_EN} · Week 1 lesson video scripts (English version)", "",
          f"4 lessons Mon–Thu (**about {LEN} min each**) + 1 Friday show video · {VER_EN} · Joy and Mark film separately; the editor joins the cuts", "",
          "## The idea behind this version",
-         "1. **Easy base sentences.** Even true beginners can follow.",
-         "2. **🇬🇧 One British twist a day.** Even students who know the sentence learn one thing a real Brit says.",
-         "3. **Build-up.** Each day adds one line; by Friday it's a 30-second self-introduction.",
-         "4. **The 8 minutes are filled with students speaking, not new content:** shadowing, two swap rounds, answering Mark, role-play.",
-         "5. **Mark's 1-minute British story** each day: what makes this class different. Change any detail to fit your own life.", "",
+         *IDEA_EN, "",
          "**Build-up → Friday's 30-second self-intro**",
          "> Mon: Hello! I'm Jenny, and I'm a coffee lover.",
          "> Tue: + I'm from Busan. I live in a flat in Seoul.",
@@ -112,8 +143,6 @@ def head_en():
          "- **[Mon-05]** etc. is the cut number, the same as in your shot list.", "",
          "## Every lesson runs the same way (Mon–Thu)", "| Step | Time | What |", "|---|---|---|"]
     o += [f"| {a} | {b} | {c} |" for a, b, c in STEPS_EN]
-    if MID:
-        a = o.index("## The idea behind this version"); b = o.index("**Build-up → Friday's 30-second self-intro**"); o[a+1:b] = IDEA_EN + [""]
     return _build(o, "**Build-up → Friday's 30-second self-intro**", "**Build-up → Friday's 1-minute self-intro**")
 
 def full(en):
@@ -151,10 +180,12 @@ def shots(who):
         o = [f"# 🎬 조이쌤 촬영 대본 · {LV_KO} 1주차 (월~금)", "",
              "**조이쌤 컷만** 순서대로 모았어요. 마크쌤은 따로 찍고, 편집에서 번호대로 이어 붙여요.",
              "(마크쌤: …)은 바로 앞에 마크쌤이 하는 말이에요. 흐름만 보시면 돼요. 전체 대본: " + LV_KO + "_1주차_수업영상대본_한국어", ""]
-    if not en and not MID:
-        o += ["**예전 대본(v4.2)으로 이미 찍으셨다면** 내용이 바뀐 월-23, 월-41, 화-13, 화-22, 화-26, 수-24, 수-26, 수-28, 목-12, 목-18, 목-21, 목-23, R-09와 금요일은 다시 찍어 주세요. 나머지는 말투만 자연스럽게 바꾼 거라 찍어 둔 컷을 그대로 써도 돼요. 중간에 비는 번호는 뺀 컷이에요.", ""]
-    if en and not MID:
-        o += ["**Already filmed v4.2?** See the list of changed cuts at the end of your Week 1 plan.", ""]
+    if en:
+        o += ["**New version (26 Dec).** The lessons and all cut numbers are new, so please use only this list.",
+              "**The students are your conversation partners.** After a question, stop for a moment and look into the lens as if you're listening. Then say your reply.", ""]
+    else:
+        o += ["**새 대본이에요 (12월 26일).** 수업 흐름과 컷 번호가 모두 바뀌었으니 예전 대본과 섞지 마세요.",
+              "**적힌 그대로 읽으시면 돼요.** 조이쌤 대사는 모두 우리말이에요. 영어는 마크쌤 목소리와 화면 카드로 나와요.", ""]
     o.append(FILM_EN if en else FILM_KO)
     for day in DAYS:
         o += ["---", "", f"## {day['en' if en else 'ko']}"]
@@ -256,17 +287,5 @@ for name, text in files.items():
     name = name.replace("Week1_", "Week1_중급_") if MID else name
     open(os.path.join(HERE, name), "w", encoding="utf8").write(text + "\n")
 
-# rough length check: English 1.8 words/s, Korean 6.5 syllables/s, ⏸ 2.5 s, ⏳ 5.5 s, +4 s per card
 for day in DAYS:
-    sec = 0; lastM = 0
-    for _, it, _ in cuts(day):
-        before = sec
-        if it[0] == "M" or it[0] == "Q":
-            t = it[1]; sec += len(re.findall(r"[A-Za-z']+", t)) / (1.9 if MID else 1.4) + t.count("⏸") * 2.5 + t.count("⏳") * 5.5 + t.count("⏱") * 10; lastM = sec - before
-        elif it[0] == "J":
-            sec += len(re.sub(r"[^가-힣]", "", it[1])) / 6.5 + len(re.findall(r"[A-Za-z']+", it[1])) / 2.5
-        elif it[0] == "HW":
-            sec += sum(len(x) for x in it[1]) / 8
-        elif it[0] == "C":
-            sec += 2 + (lastM if it[1].startswith('🔁 역할극 한 번 더') else 0)
-    print(day["tag"][1], "≈ %.1f min" % (sec / 60))
+    print(day["tag"][1], "≈ %.1f min" % day["min"], "speaks", day["n"], "Joy cuts", sum(it[0] == "J" for _, x in day["sections"] for it in x))
