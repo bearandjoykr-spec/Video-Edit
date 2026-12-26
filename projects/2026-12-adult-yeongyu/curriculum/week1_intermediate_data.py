@@ -201,7 +201,7 @@ DAYS.append(dict(
    ("J", "queue는 '줄'이에요. 미국에선 line, 영국에선 queue, 발음은 그냥 '큐-'!", "'Queue' is a line. Americans say 'line'. It's pronounced just like the letter Q!"), _SUBS,
   ]),
   (("⑧ 길게 말하기 + 숙제", "⑧ Long talk + homework"), [
-   ("M", "Hello, I'm Mark, and I work as a teacher. ⏸ I've been teaching for over twenty years, ⏸ and I've been drinking tea for even longer! ⏸ All together! ⏱ Now your story! ⏱⏱"),
+   ("M", "Hello, I'm Mark, and I work as a teacher. ⏸ I've been teaching for ages, ⏸ and I've been drinking tea for even longer! ⏸ All together! ⏱ Now your story! ⏱⏱"),
    ("C", "내 이야기: 어제 문장 + I've been ___ing for ___. + 한 문장 더", "Your story: yesterday's lines + I've been ___ing for ___. + one more"),
    ("J", "숙제는 밤 9시까지! 어제보다 10초만 더 길게 말해 봐요.", "Homework by 9 pm! Aim for ten seconds longer than yesterday."),
    ("HW", ["입 풀기: I've been learning English for ages. 두 번 (아이브빈)",
@@ -287,7 +287,7 @@ DAYS.append(dict(
    ("J", "\"Mmm, interesting!\" 했다가 케이크를 한 조각 더 받으면 큰일이죠 😂", "Say 'interesting' and you may get a second slice!"), _SUBS,
   ]),
   (("⑧ 길게 말하기 + 숙제", "⑧ Long talk + homework"), [
-   ("M", "I've been teaching for over twenty years. ⏸ What I like most about my job is the people. ⏸ What I like most about Seoul is the food. ⏸ I'm not keen on Mondays, though. ⏸ All together! ⏱ Now your story! ⏱⏱"),
+   ("M", "I've been teaching for ages. ⏸ What I like most about my job is the people. ⏸ What I like most about Seoul is the food. ⏸ I'm not keen on Mondays, though. ⏸ All together! ⏱ Now your story! ⏱⏱"),
    ("C", "내 이야기: 어제까지 문장 + What I like most about ___ is ___. + I'm not keen on ___, though. · though = '그런데' (문장 끝에)",
          "Your story: everything so far + What I like most about ___ is ___. + I'm not keen on ___, though."),
    ("J", "숙제는 밤 9시까지! 좋아하는 이유 한 문장을 꼭 붙여 주세요.", "Homework by 9 pm! Be sure to add one sentence saying why."),
@@ -371,7 +371,7 @@ DAYS.append(dict(
   ]),
   (("⑧ 길게 말하기 + 숙제 + 금요일 예고", "⑧ Long talk + homework + Friday preview"), [
    ("M", "Listen. This is my whole week. Hello, I'm Mark, and I work as a teacher. I'm a bit of a tea addict. I'm from Oxford, and I live in England. "
-         "I've been teaching for over twenty years, and I've been drinking tea for even longer! What I like most about my job is the people. Every class is different. "
+         "I've been teaching for ages, and I've been drinking tea for even longer! What I like most about my job is the people. Every class is different. "
          "What I like most about Seoul is the food. I'm not keen on Mondays, though. I'm the sort of person who needs tea first. So if I look sleepy, just bring me a cup! Lovely to meet you!"),
    ("J", "이게 내일 할 1분 자기소개예요! 월요일부터 한 문장씩 모은 게 이만큼 됐어요.", "That's tomorrow's 1-minute intro! Look how much you've collected since Monday."),
    ("M", "Now you. I'm …, and I work … ⏳ I've been … ⏳ What I like most … ⏳ I'm not keen on … ⏳ I'm the sort of person … who … ⏳ Lovely to meet you! ⏸"),
@@ -402,7 +402,7 @@ DAYS.append(dict(
   ]),
   (("① 마크쌤 시범", "① Mark's model talk"), [
    ("M", "Listen to me first. Hello, I'm Mark, and I work as a teacher. I'm a bit of a tea addict. I'm from Oxford, and I live in England. "
-         "I've been teaching for over twenty years, and I've been drinking tea for even longer! What I like most about my job is the people. Every class is different. "
+         "I've been teaching for ages, and I've been drinking tea for even longer! What I like most about my job is the people. Every class is different. "
          "What I like most about Seoul is the food. I'm not keen on Mondays, though. I'm the sort of person who needs tea first. So if I look sleepy, just bring me a cup! Lovely to meet you!"),
    ("C", "영어 + 한국어 자막 · 이번 주 표현이 나오면 하늘색으로", "English + Korean subtitles · this week's expressions in sky blue"),
   ]),

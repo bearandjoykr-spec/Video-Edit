@@ -93,7 +93,7 @@
 **[중화-24]** I love it, but I've been missing Korean food.
 > (마크쌤: Oh, look! Here's the bus.)
 **[중화-26]** How are you finding it? 은 '찾는다'가 아니라 "지내 보니 어때요?"예요. 이제 역할극!
-> (마크쌤: Hello, I'm Mark, and I work as a teacher. ⏸ I've been teaching for ove…)
+> (마크쌤: Hello, I'm Mark, and I work as a teacher. ⏸ I've been teaching for age…)
 
 ### ⑧ 길게 말하기 + 숙제
 **[중화-31]** 숙제 읽어 주기:
@@ -134,7 +134,7 @@
 **[중수-24]** Not yet. Is it good?
 > (마크쌤: It's brilliant. Let's go!)
 **[중수-26]** Fair enough는 "그럴 만하네요." 의견이 달라도 기분 좋게 넘어가는 말이에요. 역할극은 내가 사는 동네로 대답해요!
-> (마크쌤: I've been teaching for over twenty years. ⏸ What I like most about my …)
+> (마크쌤: I've been teaching for ages. ⏸ What I like most about my job is the pe…)
 
 ### ⑧ 길게 말하기 + 숙제
 **[중수-31]** 숙제 읽어 주기:

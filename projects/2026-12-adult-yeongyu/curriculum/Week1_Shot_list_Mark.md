@@ -115,9 +115,9 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 > *(Joy: I'm from Seoul, and I live in Seoul. (in English))*
 **[Tue-23]** Lovely! I'm from Oxford. I live in England.
 > *(Joy: Oh! I live in a flat. (in English))*
-**[Tue-25]** Me too! I live in a small flat.
-> *(Joy: 'Me too!' is the easiest way to agree. Role-play now: put your own story in Joy'…)*
-**[Tue-27]** Where are you from? ⏳ Lovely! I'm from Oxford. Where do you live? ⏳ Lovely! I live in a small flat. Well done!
+**[Tue-25]** A flat? Lovely!
+> *(Joy: 'Lovely!' is all you need to react. Role-play now: put your own story in Joy's l…)*
+**[Tue-27]** Where are you from? ⏳ Lovely! I'm from Oxford. Where do you live? ⏳ Lovely! Well done!
 
 ### ⑦ Mark's British story · flat
 **[Tue-29]** In Britain, many young people live in a flat. A flat is often small. Sometimes it's above a shop, or in an old house. Many old flats have no lift, so you walk up the stairs. And British people love to say 'my flat'. 'Come to my flat for tea!' In Seoul, flats are very different. They are tall and new, with a lift. Lovely!
@@ -201,14 +201,14 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 **[Thu-07]** Number one or two? … Cup. ⏳ It's cup! … Bag. ⏳ It's bag! … Bus. ⏳ Bus! Brilliant.
 
 ### ② Sentence
-**[Thu-08]** I have a cat. ⏸ I have two dogs. ⏸
+**[Thu-08]** I have a cup. ⏸ I have a bag. ⏸
 > *(Joy: Start with 'I have ___'. One: 'a'. Two or more: number + 's'.)*
 **[Thu-10]** I have a cat. ⏸ I have two cats. ⏸
-**[Thu-11]** Slowly. I have … a cat. ⏸ Normal. I have a cat. ⏸ My speed. I have two dogs. ⏸
+**[Thu-11]** Slowly. I have … a bag. ⏸ Normal. I have a bag. ⏸ My speed. I have a bag! ⏸
 > *(Joy: In everyday British conversation, people very often say 'I've got' for 'I have'.…)*
 
 ### ③ 🇬🇧 Twist · I've got
-**[Thu-13]** I've got a cat. ⏸ I've got two dogs. ⏸
+**[Thu-13]** I've got a cup. ⏸ I've got a bag. ⏸
 
 ### ④ Swap (two rounds)
 **[Thu-15]** I've got a dog. ⏸ I've got a cat. ⏸ I've got two kids. ⏸ I've got a sister. ⏸ I've got a question! ⏸
@@ -216,23 +216,23 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 > *(Joy: 'Have you got ___?' If yes, 'I've got…'. If not, just 'No, I haven't.')*
 
 ### ⑤ Answer me
-**[Thu-19]** Have you got a pet? ⏳ … I've got two dogs!
+**[Thu-19]** Have you got a pet? ⏳ … Lovely! I love dogs.
 **[Thu-20]** Have you got brothers or sisters? ⏳ … Lovely!
 
 ### ⑥ Dialogue
 **[Thu-20a]** Have you got a pet?
 > *(Joy: I've got a dog. My dog's name is Sarang. It means 'love'! (in English))*
-**[Thu-22]** Aww! I've got two dogs!
+**[Thu-22]** Aww! I love dogs!
 > *(Joy: I've got a brother and a sister. (in English))*
 **[Thu-24]** I've got lots of lovely students!
 > *(Joy: Mark's students are you! Role-play: your story in Joy's lines.)*
-**[Thu-26]** Have you got a pet? ⏳ Oh, lovely! I've got two dogs. Have you got brothers or sisters? ⏳ I've got lots of lovely students! Well done!
+**[Thu-26]** Have you got a pet? ⏳ Oh, lovely! Have you got brothers or sisters? ⏳ I've got lots of lovely students! Well done!
 
 ### ⑦ Mark's British story · I've got
 **[Thu-28]** In Britain, you hear 'I've got' everywhere. In the morning: 'I've got a meeting at nine.' At lunch: 'I've got ten minutes.' Feeling ill? 'I've got a cold.' And with friends: 'I've got a new dog!' British people love dogs. You can see dogs in shops, on trains, even in cafés. Have you got a dog? Tell me tomorrow!
 
 ### ⑧ Build-up + homework + Friday preview
-**[Thu-30]** Listen. This is my whole week. Hello! I'm Mark, and I'm a teacher. I'm from Oxford. I live in England. I love tea and coffee. I don't like Mondays! I've got two dogs, and a cat… in my stories. Lovely to meet you!
+**[Thu-30]** Listen. This is my whole week. Hello! I'm Mark, and I'm a teacher. I'm from Oxford. I live in England. I love tea, coffee and dogs. I don't like Mondays! I've got lots of lovely students. Lovely to meet you!
 **[Thu-30a]** Now you, line by line. Hello! I'm … ⏳ I'm from … ⏳ I live in … ⏳ I love … ⏳ I don't like … ⏳ I've got … ⏳ Lovely to meet you! ⏸
 > *(Joy: Tomorrow morning: Mark's model video and a fill-in script in the cheer room. Sen…)*
 **[Thu-34]** I have ___. ⏸ I've got ___. ⏸ One more time: I've got ___. ⏸
@@ -250,7 +250,7 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 **[Fri-03]** Let's warm up. Apple. ⏸ Egg. ⏸ Fish. ⏸ Cup. ⏸ Lovely!
 
 ### ① Mark's model talk
-**[Fri-04]** Listen to me first. Hello! I'm Mark, and I'm a teacher. I'm from Oxford. I live in England. I love tea and coffee. I don't like Mondays! I've got two dogs, and a cat… in my stories. Lovely to meet you!
+**[Fri-04]** Listen to me first. Hello! I'm Mark, and I'm a teacher. I'm from Oxford. I live in England. I love tea, coffee and dogs. I don't like Mondays! I've got lots of lovely students. Lovely to meet you!
 > *(Joy: Pause here and fill in your own story. Writing the sounds in Korean is fine.)*
 
 ### ③ Practise line by line

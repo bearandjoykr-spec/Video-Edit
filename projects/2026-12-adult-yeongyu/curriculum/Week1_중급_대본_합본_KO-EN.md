@@ -170,7 +170,7 @@
 > 🖥 영어 + 한국어 자막 (한 문장씩) → 끝나면 질문과 정답 *(English + Korean subtitles, then the question and answer)*
 
 ### ⑧ 길게 말하기 + 숙제 · Long talk + homework
-[중화-30 / Int-Tue-30] **Mark** Hello, I'm Mark, and I work as a teacher. ⏸ I've been teaching for over twenty years, ⏸ and I've been drinking tea for even longer! ⏸ All together! ⏱ Now your story! ⏱⏱
+[중화-30 / Int-Tue-30] **Mark** Hello, I'm Mark, and I work as a teacher. ⏸ I've been teaching for ages, ⏸ and I've been drinking tea for even longer! ⏸ All together! ⏱ Now your story! ⏱⏱
 > 🖥 내 이야기: 어제 문장 + I've been ___ing for ___. + 한 문장 더 *(Your story: yesterday's lines + I've been ___ing for ___. + one more)*
 > 🖥 ✏️ 숙제는 밤 9시까지 내 숙제방에 · 바쁜 날은 다음 날까지 *(✏️ Homework by 9 pm in your homework room (next day is OK))*
 [중화-31 / Int-Tue-31] **Joy** 숙제 읽어 주기 *(reads the homework)*
@@ -249,7 +249,7 @@
 > 🖥 영어 + 한국어 자막 (한 문장씩) → 끝나면 질문과 정답 *(English + Korean subtitles, then the question and answer)*
 
 ### ⑧ 길게 말하기 + 숙제 · Long talk + homework
-[중수-30 / Int-Wed-30] **Mark** I've been teaching for over twenty years. ⏸ What I like most about my job is the people. ⏸ What I like most about Seoul is the food. ⏸ I'm not keen on Mondays, though. ⏸ All together! ⏱ Now your story! ⏱⏱
+[중수-30 / Int-Wed-30] **Mark** I've been teaching for ages. ⏸ What I like most about my job is the people. ⏸ What I like most about Seoul is the food. ⏸ I'm not keen on Mondays, though. ⏸ All together! ⏱ Now your story! ⏱⏱
 > 🖥 내 이야기: 어제까지 문장 + What I like most about ___ is ___. + I'm not keen on ___, though. · though = '그런데' (문장 끝에) *(Your story: everything so far + What I like most about ___ is ___. + I'm not keen on ___, though.)*
 > 🖥 ✏️ 숙제는 밤 9시까지 내 숙제방에 · 바쁜 날은 다음 날까지 *(✏️ Homework by 9 pm in your homework room (next day is OK))*
 [중수-31 / Int-Wed-31] **Joy** 숙제 읽어 주기 *(reads the homework)*
@@ -327,8 +327,8 @@
 > 🖥 영어 + 한국어 자막 (한 문장씩) → 끝나면 질문과 정답 *(English + Korean subtitles, then the question and answer)*
 
 ### ⑧ 길게 말하기 + 숙제 + 금요일 예고 · Long talk + homework + Friday preview
-[중목-27 / Int-Thu-27] **Mark** Listen. This is my whole week. Hello, I'm Mark, and I work as a teacher. I'm a bit of a tea addict. I'm from Oxford, and I live in England. I've been teaching for over twenty years, and I've been drinking tea for even longer! What I like most about my job is the people. Every class is different. What I like most about Seoul is the food. I'm not keen on Mondays, though. I'm the sort of person who needs tea first. So if I look sleepy, just bring me a cup! Lovely to meet you!
-> 🖥 한국어 자막: 안녕하세요, 저는 마크이고 선생님으로 일해요. 차를 좀 많이 좋아해요. 옥스퍼드 출신이고, 영국에 살아요. 20년 넘게 가르쳐 왔고, 차는 그보다 더 오래 마셔 왔어요! 제 일에서 제일 좋은 건 사람들이에요. 수업마다 다 다르거든요. 서울에서 제일 좋은 건 음식이에요. 월요일은 별로 안 좋아하지만요. 저는 차부터 마셔야 하는 사람이에요. 그러니 졸려 보이면 차 한 잔만 가져다주세요! 만나서 정말 반가워요! *(Korean subtitles for the line above)*
+[중목-27 / Int-Thu-27] **Mark** Listen. This is my whole week. Hello, I'm Mark, and I work as a teacher. I'm a bit of a tea addict. I'm from Oxford, and I live in England. I've been teaching for ages, and I've been drinking tea for even longer! What I like most about my job is the people. Every class is different. What I like most about Seoul is the food. I'm not keen on Mondays, though. I'm the sort of person who needs tea first. So if I look sleepy, just bring me a cup! Lovely to meet you!
+> 🖥 한국어 자막: 안녕하세요, 저는 마크이고 선생님으로 일해요. 차를 좀 많이 좋아해요. 옥스퍼드 출신이고, 영국에 살아요. 아주 오래 가르쳐 왔고, 차는 그보다 더 오래 마셔 왔어요! 제 일에서 제일 좋은 건 사람들이에요. 수업마다 다 다르거든요. 서울에서 제일 좋은 건 음식이에요. 월요일은 별로 안 좋아하지만요. 저는 차부터 마셔야 하는 사람이에요. 그러니 졸려 보이면 차 한 잔만 가져다주세요! 만나서 정말 반가워요! *(Korean subtitles for the line above)*
 [중목-28 / Int-Thu-28] **Joy** 이게 내일 할 1분 자기소개예요! 월요일부터 한 문장씩 모은 게 이만큼 됐어요. *(That's tomorrow's 1-minute intro! Look how much you've collected since Monday.)*
 [중목-29 / Int-Thu-29] **Mark** Now you. I'm …, and I work … ⏳ I've been … ⏳ What I like most … ⏳ I'm not keen on … ⏳ I'm the sort of person … who … ⏳ Lovely to meet you! ⏸
 > 🖥 ✏️ 숙제는 밤 9시까지 내 숙제방에 · 바쁜 날은 다음 날까지 *(✏️ Homework by 9 pm in your homework room (next day is OK))*
@@ -351,8 +351,8 @@
 > 🖥 이번 주 말하기: 언다이 (잇기) · 아이브빈 (연음) · MOST (강세) · who 앞 ✂️ (끊기) *(This week: linking · joined sounds · stress on MOST · pause before 'who')*
 
 ### ① 마크쌤 시범 · Mark's model talk
-[중금-04 / Int-Fri-04] **Mark** Listen to me first. Hello, I'm Mark, and I work as a teacher. I'm a bit of a tea addict. I'm from Oxford, and I live in England. I've been teaching for over twenty years, and I've been drinking tea for even longer! What I like most about my job is the people. Every class is different. What I like most about Seoul is the food. I'm not keen on Mondays, though. I'm the sort of person who needs tea first. So if I look sleepy, just bring me a cup! Lovely to meet you!
-> 🖥 한국어 자막: 안녕하세요, 저는 마크이고 선생님으로 일해요. 차를 좀 많이 좋아해요. 옥스퍼드 출신이고, 영국에 살아요. 20년 넘게 가르쳐 왔고, 차는 그보다 더 오래 마셔 왔어요! 제 일에서 제일 좋은 건 사람들이에요. 수업마다 다 다르거든요. 서울에서 제일 좋은 건 음식이에요. 월요일은 별로 안 좋아하지만요. 저는 차부터 마셔야 하는 사람이에요. 그러니 졸려 보이면 차 한 잔만 가져다주세요! 만나서 정말 반가워요! *(Korean subtitles for the line above)*
+[중금-04 / Int-Fri-04] **Mark** Listen to me first. Hello, I'm Mark, and I work as a teacher. I'm a bit of a tea addict. I'm from Oxford, and I live in England. I've been teaching for ages, and I've been drinking tea for even longer! What I like most about my job is the people. Every class is different. What I like most about Seoul is the food. I'm not keen on Mondays, though. I'm the sort of person who needs tea first. So if I look sleepy, just bring me a cup! Lovely to meet you!
+> 🖥 한국어 자막: 안녕하세요, 저는 마크이고 선생님으로 일해요. 차를 좀 많이 좋아해요. 옥스퍼드 출신이고, 영국에 살아요. 아주 오래 가르쳐 왔고, 차는 그보다 더 오래 마셔 왔어요! 제 일에서 제일 좋은 건 사람들이에요. 수업마다 다 다르거든요. 서울에서 제일 좋은 건 음식이에요. 월요일은 별로 안 좋아하지만요. 저는 차부터 마셔야 하는 사람이에요. 그러니 졸려 보이면 차 한 잔만 가져다주세요! 만나서 정말 반가워요! *(Korean subtitles for the line above)*
 > 🖥 영어 + 한국어 자막 · 이번 주 표현이 나오면 하늘색으로 *(English + Korean subtitles · this week's expressions in sky blue)*
 
 ### ② 내 대본 만들기 · Make your own script

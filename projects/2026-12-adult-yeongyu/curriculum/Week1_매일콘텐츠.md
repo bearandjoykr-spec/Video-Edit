@@ -80,7 +80,7 @@
 
 ## DAY 4 (목)
 ### ☀️ 아침 7시 등원 음성 (Mark)
-> Good morning, class! Day four. Tomorrow is our first Friday show! Today's sentence: **I have a cat. I have two dogs.** Say it with me. I have a cat. Now you: I have … Lovely! Today's sound is /ʌ/, like **cup**. Cup! See you in class!
+> Good morning, class! Day four. Tomorrow is our first Friday show! Today's sentence: **I have a cup. I have a bag.** Say it with me. I have a cup. Now you: I have … Lovely! Today's sound is /ʌ/, like **cup**. Cup! See you in class!
 ### 🗣 틈틈이 일과 영어
 **Time for bed!** 잘 시간!
 ### 🍪 12시 간식 카드

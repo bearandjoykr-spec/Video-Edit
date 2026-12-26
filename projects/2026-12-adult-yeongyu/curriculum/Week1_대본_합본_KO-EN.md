@@ -160,9 +160,9 @@
 [화-22 / Tue-22] **Joy** I'm from Seoul, and I live in Seoul.
 [화-23 / Tue-23] **Mark** Lovely! I'm from Oxford. I live in England.
 [화-24 / Tue-24] **Joy** Oh! I live in a flat.
-[화-25 / Tue-25] **Mark** Me too! I live in a small flat.
-[화-26 / Tue-26] **Joy** Me too! "나도!" 제일 쉬운 맞장구예요. 이제 역할극! 조이쌤 자리에 여러분 이야기를 넣어요. *('Me too!' is the easiest way to agree. Role-play now: put your own story in Joy's lines.)*
-[화-27 / Tue-27] **Mark** Where are you from? ⏳ Lovely! I'm from Oxford. Where do you live? ⏳ Lovely! I live in a small flat. Well done!
+[화-25 / Tue-25] **Mark** A flat? Lovely!
+[화-26 / Tue-26] **Joy** 맞장구는 Lovely! 하나면 충분해요. 이제 역할극! 조이쌤 자리에 여러분 이야기를 넣어요. *('Lovely!' is all you need to react. Role-play now: put your own story in Joy's lines.)*
+[화-27 / Tue-27] **Mark** Where are you from? ⏳ Lovely! I'm from Oxford. Where do you live? ⏳ Lovely! Well done!
 > 🖥 🔁 역할극 한 번 더! (편집: 바로 위 마크쌤 컷을 한 번 더 재생) *(🔁 Role-play once more! (editor: replay Mark's cut above))*
 
 ### ⑦ 마크쌤의 영국 이야기 · flat · Mark's British story · flat
@@ -234,7 +234,7 @@
 [수-23 / Wed-23] **Mark** I love tea.
 [수-24 / Wed-24] **Joy** Me too! And I love iced coffee!
 [수-25 / Wed-25] **Mark** Iced coffee? In winter?
-> 🖥 iced coffee 🧊 아이스커피 (ice coffee ❌) · In winter? 겨울에도요? *(iced coffee (not 'ice coffee') · In winter?)*
+> 🖥 Me too! 나도요! · iced coffee 🧊 아이스커피 (ice coffee ❌) · In winter? 겨울에도요? *(Me too! · iced coffee (not 'ice coffee') · In winter?)*
 [수-26 / Wed-26] **Joy** Yes! And I love dogs.
 [수-27 / Wed-27] **Mark** Me too!
 [수-28 / Wed-28] **Joy** 이제 역할극! 마크쌤이 물어보면 좋아하는 것 하나, 싫어하는 것 하나를 말해요. *(Role-play: Mark asks; say one thing you love and one thing you don't like.)*
@@ -279,16 +279,16 @@
 > 🖥 퀴즈: ① cup ② cap / ① bug ② bag / ① bus ② boss *(Quiz: ① cup ② cap / ① bug ② bag / ① bus ② boss)*
 
 ### ② 문장 · Sentence
-[목-08 / Thu-08] **Mark** I have a cat. ⏸ I have two dogs. ⏸
+[목-08 / Thu-08] **Mark** I have a cup. ⏸ I have a bag. ⏸
 [목-09 / Thu-09] **Joy** 가족 소개는 I have ___로 시작하면 쉬워요. 하나면 a, 둘 이상이면 숫자 + s. *(Start with 'I have ___'. One: 'a'. Two or more: number + 's'.)*
 [목-10 / Thu-10] **Mark** I have a cat. ⏸ I have two cats. ⏸
 > 🖥 I have **a** cat. / I have **two** cat**s**.
 > 🖥 🔁 쉐도잉: ① 천천히 ② 보통 ③ 마크쌤 속도 *(🔁 Shadowing: ① slow ② normal ③ Mark's speed)*
-[목-11 / Thu-11] **Mark** Slowly. I have … a cat. ⏸ Normal. I have a cat. ⏸ My speed. I have two dogs. ⏸
+[목-11 / Thu-11] **Mark** Slowly. I have … a bag. ⏸ Normal. I have a bag. ⏸ My speed. I have a bag! ⏸
 
 ### ③ 🇬🇧 한 끗 · I've got · 🇬🇧 Twist · I've got
 [목-12 / Thu-12] **Joy** 영국 사람들은 일상 대화에서 I have 대신 I've got을 정말 많이 써요. 뜻은 똑같아요. *(In everyday British conversation, people very often say 'I've got' for 'I have'. Same meaning.)*
-[목-13 / Thu-13] **Mark** I've got a cat. ⏸ I've got two dogs. ⏸
+[목-13 / Thu-13] **Mark** I've got a cup. ⏸ I've got a bag. ⏸
 > 🖥 I have도 맞아요 ⭕ 뜻은 똑같아요 *('I have' is right too ⭕ Same meaning)*
 > 🖥 📘 I have a dog. → 🇬🇧 **I've got a dog.** 🗣 아이브 갓 어 독 *(📘 I have a dog. → 🇬🇧 **I've got a dog.**)*
 
@@ -302,18 +302,18 @@
 ### ⑤ 대답해 보기 · Answer me
 [목-18 / Thu-18] **Joy** Have you got ___? 는 "___ 있어요?" 있으면 I've got, 없으면 No, I haven't 한마디면 돼요! *('Have you got ___?' If yes, 'I've got…'. If not, just 'No, I haven't.')*
 > 🖥 ⭕ I've got a dog. / ❌ No, I haven't. 🗣 노우, 아이 해븐트 *(⭕ I've got a dog. / ❌ No, I haven't.)*
-[목-19 / Thu-19] **Mark** Have you got a pet? ⏳ … I've got two dogs!
+[목-19 / Thu-19] **Mark** Have you got a pet? ⏳ … Lovely! I love dogs.
 [목-20 / Thu-20] **Mark** Have you got brothers or sisters? ⏳ … Lovely!
 
 ### ⑥ 대화 · Dialogue
 [목-20a / Thu-20a] **Mark** Have you got a pet?
 [목-21 / Thu-21] **Joy** I've got a dog. My dog's name is Sarang. It means 'love'!
-[목-22 / Thu-22] **Mark** Aww! I've got two dogs!
+[목-22 / Thu-22] **Mark** Aww! I love dogs!
 [목-23 / Thu-23] **Joy** I've got a brother and a sister.
 > 🖥 오빠 · 형 · 남동생 = brother / 언니 · 누나 · 여동생 = sister *(Korean has separate words for older and younger; English just says brother / sister)*
 [목-24 / Thu-24] **Mark** I've got lots of lovely students!
 [목-25 / Thu-25] **Joy** 마크쌤 학생이 바로 여러분이에요 😊 이제 역할극! 조이쌤 자리에 내 이야기를. *(Mark's students are you! Role-play: your story in Joy's lines.)*
-[목-26 / Thu-26] **Mark** Have you got a pet? ⏳ Oh, lovely! I've got two dogs. Have you got brothers or sisters? ⏳ I've got lots of lovely students! Well done!
+[목-26 / Thu-26] **Mark** Have you got a pet? ⏳ Oh, lovely! Have you got brothers or sisters? ⏳ I've got lots of lovely students! Well done!
 > 🖥 🔁 역할극 한 번 더! (편집: 바로 위 마크쌤 컷을 한 번 더 재생) *(🔁 Role-play once more! (editor: replay Mark's cut above))*
 
 ### ⑦ 마크쌤의 영국 이야기 · I've got · Mark's British story · I've got
@@ -322,13 +322,13 @@
 > 🖥 영어 + 한국어 자막 (한 문장씩) *(English + Korean subtitles)*
 
 ### ⑧ 이어 말하기 + 숙제 + 금요일 예고 · Build-up + homework + Friday preview
-[목-30 / Thu-30] **Mark** Listen. This is my whole week. Hello! I'm Mark, and I'm a teacher. I'm from Oxford. I live in England. I love tea and coffee. I don't like Mondays! I've got two dogs, and a cat… in my stories. Lovely to meet you!
-> 🖥 한국어 자막: 안녕하세요! 저는 마크이고, 선생님이에요. 옥스퍼드 출신이고, 영국에 살아요. 차와 커피를 정말 좋아해요. 월요일은 싫어요! 강아지가 두 마리 있고, 고양이도 있어요… 제 이야기 속에요. 만나서 정말 반가워요! *(Korean subtitles for the line above)*
+[목-30 / Thu-30] **Mark** Listen. This is my whole week. Hello! I'm Mark, and I'm a teacher. I'm from Oxford. I live in England. I love tea, coffee and dogs. I don't like Mondays! I've got lots of lovely students. Lovely to meet you!
+> 🖥 한국어 자막: 안녕하세요! 저는 마크이고, 선생님이에요. 옥스퍼드 출신이고, 영국에 살아요. 차와 커피, 강아지를 정말 좋아해요. 월요일은 싫어요! 사랑스러운 학생들이 많이 있어요. 만나서 정말 반가워요! *(Korean subtitles for the line above)*
 [목-30a / Thu-30a] **Mark** Now you, line by line. Hello! I'm … ⏳ I'm from … ⏳ I live in … ⏳ I love … ⏳ I don't like … ⏳ I've got … ⏳ Lovely to meet you! ⏸
 [목-31 / Thu-31] **Joy** 이게 바로 내일 발표예요! 이번 주에 배운 걸 다 이으면 30초 자기소개가 돼요. 숙제는 밤 9시까지! *(This is tomorrow's show! This week's lines together make a 30-second self-intro. Homework by 9 pm!)*
 [목-32 / Thu-32] **Joy** 숙제 읽어 주기 *(reads the homework)*
 1. 소리: cup, bus, sun *(Sound: cup, bus, sun)*
-2. 따라 말하기: I've got a cat. I've got two dogs. 두 번 *(Repeat: I've got a cat. I've got two dogs. (twice))*
+2. 따라 말하기: I've got a cup. I've got a bag. 두 번 *(Repeat: I've got a cup. I've got a bag. (twice))*
 3. 이어 말하기: **어제까지 문장 + I've got ___.** *(Build-up: **everything so far + I've got ___.**)*
 [목-33 / Thu-33] **Joy** 내일 아침 응원방에 마크쌤 시범 영상이랑 빈칸 대본이 올라가요. 녹음이나 영상으로 자정 전까지 보내 주세요. *(Tomorrow morning: Mark's model video and a fill-in script in the cheer room. Send yours before midnight.)*
 > 🖥 ⭐ 오늘의 한 끗 한 번 더! *(⭐ Today's twist once more!)*
@@ -349,8 +349,8 @@
 > 🖥 이번 주 소리: /æ/ apple · /e/ egg · /ɪ/ fish · /ʌ/ cup *(This week's sounds: /æ/ apple · /e/ egg · /ɪ/ fish · /ʌ/ cup)*
 
 ### ① 마크쌤 시범 · Mark's model talk
-[금-04 / Fri-04] **Mark** Listen to me first. Hello! I'm Mark, and I'm a teacher. I'm from Oxford. I live in England. I love tea and coffee. I don't like Mondays! I've got two dogs, and a cat… in my stories. Lovely to meet you!
-> 🖥 한국어 자막: 안녕하세요! 저는 마크이고, 선생님이에요. 옥스퍼드 출신이고, 영국에 살아요. 차와 커피를 정말 좋아해요. 월요일은 싫어요! 강아지가 두 마리 있고, 고양이도 있어요… 제 이야기 속에요. 만나서 정말 반가워요! *(Korean subtitles for the line above)*
+[금-04 / Fri-04] **Mark** Listen to me first. Hello! I'm Mark, and I'm a teacher. I'm from Oxford. I live in England. I love tea, coffee and dogs. I don't like Mondays! I've got lots of lovely students. Lovely to meet you!
+> 🖥 한국어 자막: 안녕하세요! 저는 마크이고, 선생님이에요. 옥스퍼드 출신이고, 영국에 살아요. 차와 커피, 강아지를 정말 좋아해요. 월요일은 싫어요! 사랑스러운 학생들이 많이 있어요. 만나서 정말 반가워요! *(Korean subtitles for the line above)*
 > 🖥 영어 + 한국어 자막 (한 문장씩) *(English + Korean subtitles, one sentence at a time)*
 
 ### ② 내 대본 만들기 · Make your own script

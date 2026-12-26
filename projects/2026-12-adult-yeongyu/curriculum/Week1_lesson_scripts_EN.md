@@ -170,9 +170,9 @@
 [Tue-22] **Joy** *I'm from Seoul, and I live in Seoul. (in English)*
 [Tue-23] **Mark** Lovely! I'm from Oxford. I live in England.
 [Tue-24] **Joy** *Oh! I live in a flat. (in English)*
-[Tue-25] **Mark** Me too! I live in a small flat.
-[Tue-26] **Joy** *'Me too!' is the easiest way to agree. Role-play now: put your own story in Joy's lines.*
-[Tue-27] **Mark** Where are you from? ⏳ Lovely! I'm from Oxford. Where do you live? ⏳ Lovely! I live in a small flat. Well done!
+[Tue-25] **Mark** A flat? Lovely!
+[Tue-26] **Joy** *'Lovely!' is all you need to react. Role-play now: put your own story in Joy's lines.*
+[Tue-27] **Mark** Where are you from? ⏳ Lovely! I'm from Oxford. Where do you live? ⏳ Lovely! Well done!
 > 🖥 🔁 Role-play once more! (editor: replay Mark's cut above)
 
 ### ⑦ Mark's British story · flat
@@ -243,7 +243,7 @@
 [Wed-23] **Mark** I love tea.
 [Wed-24] **Joy** *Me too! And I love iced coffee! (in English)*
 [Wed-25] **Mark** Iced coffee? In winter?
-> 🖥 iced coffee (not 'ice coffee') · In winter?
+> 🖥 Me too! · iced coffee (not 'ice coffee') · In winter?
 [Wed-26] **Joy** *Yes! And I love dogs. (in English)*
 [Wed-27] **Mark** Me too!
 [Wed-28] **Joy** *Role-play: Mark asks; say one thing you love and one thing you don't like.*
@@ -287,16 +287,16 @@
 > 🖥 Quiz: ① cup ② cap / ① bug ② bag / ① bus ② boss
 
 ### ② Sentence
-[Thu-08] **Mark** I have a cat. ⏸ I have two dogs. ⏸
+[Thu-08] **Mark** I have a cup. ⏸ I have a bag. ⏸
 [Thu-09] **Joy** *Start with 'I have ___'. One: 'a'. Two or more: number + 's'.*
 [Thu-10] **Mark** I have a cat. ⏸ I have two cats. ⏸
 > 🖥 I have **a** cat. / I have **two** cat**s**.
 > 🖥 🔁 Shadowing: ① slow ② normal ③ Mark's speed
-[Thu-11] **Mark** Slowly. I have … a cat. ⏸ Normal. I have a cat. ⏸ My speed. I have two dogs. ⏸
+[Thu-11] **Mark** Slowly. I have … a bag. ⏸ Normal. I have a bag. ⏸ My speed. I have a bag! ⏸
 
 ### ③ 🇬🇧 Twist · I've got
 [Thu-12] **Joy** *In everyday British conversation, people very often say 'I've got' for 'I have'. Same meaning.*
-[Thu-13] **Mark** I've got a cat. ⏸ I've got two dogs. ⏸
+[Thu-13] **Mark** I've got a cup. ⏸ I've got a bag. ⏸
 > 🖥 'I have' is right too ⭕ Same meaning
 > 🖥 📘 I have a dog. → 🇬🇧 **I've got a dog.**
 
@@ -310,18 +310,18 @@
 ### ⑤ Answer me
 [Thu-18] **Joy** *'Have you got ___?' If yes, 'I've got…'. If not, just 'No, I haven't.'*
 > 🖥 ⭕ I've got a dog. / ❌ No, I haven't.
-[Thu-19] **Mark** Have you got a pet? ⏳ … I've got two dogs!
+[Thu-19] **Mark** Have you got a pet? ⏳ … Lovely! I love dogs.
 [Thu-20] **Mark** Have you got brothers or sisters? ⏳ … Lovely!
 
 ### ⑥ Dialogue
 [Thu-20a] **Mark** Have you got a pet?
 [Thu-21] **Joy** *I've got a dog. My dog's name is Sarang. It means 'love'! (in English)*
-[Thu-22] **Mark** Aww! I've got two dogs!
+[Thu-22] **Mark** Aww! I love dogs!
 [Thu-23] **Joy** *I've got a brother and a sister. (in English)*
 > 🖥 Korean has separate words for older and younger; English just says brother / sister
 [Thu-24] **Mark** I've got lots of lovely students!
 [Thu-25] **Joy** *Mark's students are you! Role-play: your story in Joy's lines.*
-[Thu-26] **Mark** Have you got a pet? ⏳ Oh, lovely! I've got two dogs. Have you got brothers or sisters? ⏳ I've got lots of lovely students! Well done!
+[Thu-26] **Mark** Have you got a pet? ⏳ Oh, lovely! Have you got brothers or sisters? ⏳ I've got lots of lovely students! Well done!
 > 🖥 🔁 Role-play once more! (editor: replay Mark's cut above)
 
 ### ⑦ Mark's British story · I've got
@@ -330,13 +330,13 @@
 > 🖥 English + Korean subtitles
 
 ### ⑧ Build-up + homework + Friday preview
-[Thu-30] **Mark** Listen. This is my whole week. Hello! I'm Mark, and I'm a teacher. I'm from Oxford. I live in England. I love tea and coffee. I don't like Mondays! I've got two dogs, and a cat… in my stories. Lovely to meet you!
+[Thu-30] **Mark** Listen. This is my whole week. Hello! I'm Mark, and I'm a teacher. I'm from Oxford. I live in England. I love tea, coffee and dogs. I don't like Mondays! I've got lots of lovely students. Lovely to meet you!
 > 🖥 Korean subtitles for the line above
 [Thu-30a] **Mark** Now you, line by line. Hello! I'm … ⏳ I'm from … ⏳ I live in … ⏳ I love … ⏳ I don't like … ⏳ I've got … ⏳ Lovely to meet you! ⏸
 [Thu-31] **Joy** *This is tomorrow's show! This week's lines together make a 30-second self-intro. Homework by 9 pm!*
 [Thu-32] **Joy** *(reads the homework)*
 1. Sound: cup, bus, sun
-2. Repeat: I've got a cat. I've got two dogs. (twice)
+2. Repeat: I've got a cup. I've got a bag. (twice)
 3. Build-up: **everything so far + I've got ___.**
 [Thu-33] **Joy** *Tomorrow morning: Mark's model video and a fill-in script in the cheer room. Send yours before midnight.*
 > 🖥 ⭐ Today's twist once more!
@@ -356,7 +356,7 @@
 > 🖥 This week's sounds: /æ/ apple · /e/ egg · /ɪ/ fish · /ʌ/ cup
 
 ### ① Mark's model talk
-[Fri-04] **Mark** Listen to me first. Hello! I'm Mark, and I'm a teacher. I'm from Oxford. I live in England. I love tea and coffee. I don't like Mondays! I've got two dogs, and a cat… in my stories. Lovely to meet you!
+[Fri-04] **Mark** Listen to me first. Hello! I'm Mark, and I'm a teacher. I'm from Oxford. I live in England. I love tea, coffee and dogs. I don't like Mondays! I've got lots of lovely students. Lovely to meet you!
 > 🖥 Korean subtitles for the line above
 > 🖥 English + Korean subtitles, one sentence at a time
 

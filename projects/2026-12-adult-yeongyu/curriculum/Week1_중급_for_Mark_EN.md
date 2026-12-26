@@ -35,6 +35,5 @@ Students send a voice or video recording by 9 pm (the next day is OK). Joy check
 Their name → one thing they did well → one pronunciation point → one follow-up question about their story.
 > e.g. "Lovely, Jenny! You kept going for a whole minute, and I loved the part about yoga. One tip: press harder on MOST in 'What I like MOST'. And tell me, what made you start yoga?"
 
-## Please check these facts about you
-Joy confirmed: you are in the UK now, and you like both tea and coffee. From your tutor intro video: you grew up in Oxford and have two dogs.
-Please tell Joy if any of these is wrong, or no longer true: two dogs, living in a flat (beginner Tuesday only), over twenty years of teaching, being a bit of a bookworm, putting the milk in last, dipping biscuits, not liking Mondays.
+## If a line isn't true for you
+Just say what is true instead, and tell Joy.
