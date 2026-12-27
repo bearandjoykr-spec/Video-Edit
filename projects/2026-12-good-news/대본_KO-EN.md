@@ -1,29 +1,33 @@
-# 올해의 좋은 소식 (What's your good news?) — 조이 영어 릴스
+# "Not yet" — 조이 영어 릴스 (확정 대본, 조이 2026-12-27)
 
-- 출연: 조이 혼자, 영어로. 마크는 사진만 잠깐.
-- 길이: 약 50초. 12월 31일 전에 올리기.
-- 방향 (조이, 2026-12-27): 부모님만이 아니라 **모두를 위한 브랜드**. 부모님의 고민은 시작점으로만.
-- 형식 참고: "Tell us your good news" 거리 인터뷰. 질문 형식만 빌리고 영상은 쓰지 않기.
+- 출연: 조이 혼자, 영어로. 2번에서 마크 사진과 이름표만 잠깐.
+- 길이: 약 55초. 1월 4일 개강 전에 올리기.
+- 방향: 영어를 하고 싶은데 망설이는 **모두**에게 "함께 해요". 공감이 먼저.
+- 쓰지 않기 (조이): "친구에게 보내세요" 같은 공유 부탁, "'아직은' 대신 이렇게 말해요. '한번 해 볼게요!'" 자막.
 - 상태: 영어는 마크 확인 전. 촬영 전, 스토리보드 전.
 
 | | English | 자막 |
 |---|---|---|
-| 1 훅 | My good news this year? I went to the UK, and I came back with a dream. | 올해 제 좋은 소식이요? 영국에 갔다가, 꿈을 안고 돌아왔어요. |
-| 2 시작점 | It started with parents wondering, "How do I start English at home?" | 시작은 "집에서 영어, 어떻게 시작하지?" 하는 부모님들의 고민이었어요. |
-| 3 넓어짐 | But then I saw it wasn't just parents. It was all of us. | 그런데 부모님만의 고민이 아니었어요. 우리 모두의 고민이었죠. |
-| 4 꿈 | That dream is Bear and Joy. English for everyone. | 그 꿈이 바로 베어앤조이예요. 모두를 위한 영어요. |
-| 5 배운 것 | Children or grown-ups, the answer is the same. Enjoy it first. | 아이도 어른도 답은 같아요. 먼저 즐기는 것. |
-| 6 내 이야기 | I was shy too. Mark's British, so I let him do the talking! | 사실 저도 쑥스러웠어요. 영국인 마크쌤이 있으니 말은 맡겨 뒀거든요 😅 |
-| 7 응원 | But look, I'm doing it. You can do it too. Believe in yourself. | 그런데 보세요, 저도 하고 있잖아요. 여러분도 할 수 있어요. 자신을 믿으세요. |
-| 8 질문 | So, what's your good news? Tell me in the comments! | 여러분의 좋은 소식은요? 댓글로 알려주세요! |
+| 1 | Do you want to speak English, but keep saying, "Not yet"? | 영어 하고 싶은데, "아직은…" 하고 계속 미루고 있나요? |
+| 2 | Me too. I work with Mark, a British teacher. So I let him do the talking. | 저도요. 영국인 선생님 마크와 함께 일하거든요. 그래서 영어는 늘 마크쌤 몫이었죠. |
+| 3 | But this year, I met parents who wanted to speak English. So I went to the UK, made a book, and came back with a dream. | 그런데 올해, 영어를 하고 싶어 하는 부모님들을 만났어요. 그래서 영국에 가서 책을 만들고, 꿈을 안고 돌아왔어요. |
+| 4 | That dream is Bear and Joy. Then your messages came. And because of you, I'm here, making videos. | 그 꿈이 베어앤조이예요. 그리고 여러분의 메시지가 왔고, 덕분에 이렇게 영상을 찍고 있어요. |
+| 5 | And now, my good news! In January, we're opening an English kindergarten for grown-ups. I can't wait! | 그리고 좋은 소식! 1월에 어른들을 위한 영어유치원, 성인 영유를 열어요. 너무 기대돼요! |
+| 6 | I'm still shy. But look, I'm doing it. You can do it too. | 아직도 쑥스러워요. 그런데 보세요, 하고 있잖아요. 여러분도 할 수 있어요. |
+| 7 | Believe in yourself. No more "not yet". Say, "I'll give it a go!" Let's do it together. | 자신을 믿으세요. "아직은…"은 이제 그만. 일단 해 보는 거예요! 우리 함께 해요. |
 
-## 마지막 화면 (댓글용 문장틀)
-- I finally ______. (드디어 ~했어요)
-- I started ______. (~을 시작했어요)
+## 영국 발음 (굵게 = 힘주기, / = 살짝 쉬기, - = 길게)
+1. 두 유 **원** 투 스피-크 **잉글리쉬**, / 벗 **키-프** 세잉, / "낫 **옛**"?
+2. 미 **투-**. / 아이 **워-크** 윋 **마-크**, / 어 **브리**티쉬 **티-처**. / 서우 아이 렛 **힘** 두 더 **토-킹**.
+3. 벗 **디스** 이어, / 아이 멧 **페어런츠** / 후 원티드 투 스피-크 **잉글리쉬**. / 서우 아이 웬 투 더 유-**케이**, / 메이드 어 **북**, / 언 케임 **백** 위더 **쥬림-**.
+4. 댓 **쥬림-** / 이즈 **베어**런 **조이**. / 덴 요- **메**시지즈 **케임**. / 언 비**코**즈 어브 **유-**, / 아임 **히어**, / 메이킹 **비**디어우즈.
+5. 언 **나우**, / 마이 **굿 뉴-즈**! / 인 **재**뉴어리, / 위어 **어우**프닝 / 언 **잉글리쉬 킨**더가-튼 / 퍼 **그러운**업스. / 아이 **칸-** 웨잇!
+6. 아임 **스틸 샤이**. / 벗 **룩**, / 아임 **두-잉** 잇. / **유-** 컨 두 잇 **투-**.
+7. 빌**리-** 빈 요-**셀프**. / 너우 **모-** "낫 **옛**". / 세이, / "아일 **기**비 터 **거우**!" / 렛츠 **두-** 잇 투**게**더.
 
 ## 촬영 메모
-- 손글씨 종이 "What's your good news?"를 들고 시작.
 - 한 줄씩 끊어 찍기. 살짝 더듬어도 자연스러우면 살리기.
-- 7번 "Believe in yourself" 앞에서 1초 쉬고 카메라 보기.
-- 필요한 자료: 영국에서 찍은 사진이나 영상 3~5개 (1번, 4번에 사용).
+- 1번 "Not yet"은 작고 망설이듯, 7번 "I'll give it a go!"는 밝게.
+- 이름표: "Mark 마크쌤 · 영국인 선생님 · 베어앤조이 공동 창업자"
+- 필요한 자료: 영국에서 찍은 사진이나 영상 3~5개, 책 사진 (3번에 사용).
 - 편집: 성인 영유 릴스 스타일 (BRAND.md "★ Proven style").
