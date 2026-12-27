@@ -1,6 +1,6 @@
 """성인 영유 1기 · 일주일 예습 키트 (Joy, 27 Dec 2026: 2주가 아니라 일주일 남았어, 초급·중급 버전). 22 cards per class (Joy: 22장으로), 3-4 a day,
 28 Dec - 3 Jan (1 Jan off): week 1 first, then a taste of weeks 2-4. No first recording, no English-name task (Joy). Replaces the 22-card, two-week kit. Same look (cream, Jua + Pretendard). No Korean
-pronunciation: sounds come from Mark. Usage: python3 make_prep_week.py <out folder>  -> <out>/예습키트_일주일_초급반, _중급반"""
+pronunciation: sounds come from Mark. Usage: python3 make_prep_week.py <out folder>  -> <out>/예습키트_Beginner, 예습키트_Intermediate"""
 import os, re, sys, subprocess, tempfile
 from concurrent.futures import ThreadPoolExecutor
 R = os.path.abspath(os.path.join(os.path.dirname(__file__), "../..")); OUT = sys.argv[1]
@@ -17,10 +17,10 @@ h1,h2{{font-family:Jua,'Apple Color Emoji';font-weight:400;margin:0;line-height:
 .num{{width:62px;height:62px;border-radius:18px;color:#fff;font-family:Jua;font-weight:400;font-size:36px;display:flex;align-items:center;justify-content:center;flex:none}}.row{{flex-direction:row;align-items:center;justify-content:flex-start;gap:24px}}
 .dark{{background:#2F3B2E;color:#FBF7EE;border-radius:28px;padding:30px 38px;font-family:Jua;font-weight:400;font-size:42px;line-height:1.4}}mark{{background:#FCE6AE;border-radius:12px;padding:0 14px;color:inherit}}"""
 
-DAY = {"mon": ("12/28 월", "#F9D3D6"), "tue": ("12/29 화", "#FCE6AE"), "wed": ("12/30 수", "#CFEFCB"), "thu": ("12/31 목", "#D6E4FB"), "sat": ("1/2 토", "#E3DAFA"), "sun": ("1/3 일", "#F9D3D6")}
+DAY = {"mon": ("12/28 월 Mon", "#F9D3D6"), "tue": ("12/29 화 Tue", "#FCE6AE"), "wed": ("12/30 수 Wed", "#CFEFCB"), "thu": ("12/31 목 Thu", "#D6E4FB"), "sat": ("1/2 토 Sat", "#E3DAFA"), "sun": ("1/3 일 Sun", "#F9D3D6")}
 def top(L, i, d=None, wk=None):
     tag = f'<span class="day" style="background:{DAY[d][1]}">{DAY[d][0]}</span>' if d else ""
-    if wk: tag += f'<span class="day" style="background:#fff">{wk}주차에 배워요</span>'
+    if wk: tag += f'<span class="day" style="background:#fff">{wk}주차에 배워요 · Week {wk}</span>'
     return f'<div class="top"><div><span class="pill">{L["name"]} 예습</span>{tag}</div><span>{i:02d} / {N:02d}</span></div>'
 def cover(L):
     bl = "".join(f'<div style="width:96px;height:96px;border-radius:24px;background:{c};color:#fff;font:400 62px Jua;display:flex;align-items:center;justify-content:center;transform:rotate({r}deg)">{t}</div>' for t, c, r in zip("어른이영유", C5, (-5, 4, -3, 5, -4)))
@@ -32,7 +32,7 @@ def cover(L):
 def plan(L):
     rows = L["plan"]
     cs = [C5[0], C5[1], C5[2], C5[3], "#C9CFC4", C5[4], C5[0]]
-    b = "".join(f'<div class="ln row"><span style="background:{c};color:#fff;border-radius:14px;padding:8px 0;width:164px;text-align:center;font-size:27px;flex:none">{d}</span><span style="font-size:29px;line-height:1.35">{t}</span></div>' for (d, t), c in zip(rows, cs))
+    b = "".join(f'<div class="ln row"><span style="background:{c};color:#fff;border-radius:14px;padding:8px 0;width:214px;text-align:center;font-size:27px;flex:none">{d}</span><span style="font-size:29px;line-height:1.35">{t}</span></div>' for (d, t), c in zip(rows, cs))
     return top(L, 2) + f'<div><h2>일주일, 이렇게 해요</h2><div class="sub g">① 한국어만 보고 먼저 말해 보기 ② 영어로 소리 내서 세 번<br>③ 내 이야기로 바꿔 말하기</div></div><div class="box">{b}</div><div class="dark">1월 4일 월요일, 첫 등원! 🐻<br>못 한 날은 넘어가도 괜찮아요.</div>'
 def pat(L, i, d, p):
     b = "".join(f'<div class="ln"><div class="ko">{k}</div><div class="en">{e}</div></div>' for k, e in p["l"])
@@ -62,7 +62,7 @@ def talk(L, i, d, p):
     b = "".join(f'<div style="align-self:flex-start;background:#fff;border-radius:8px 28px 28px 28px;padding:15px 28px;max-width:88%"><div style="font-size:22px;color:#2F7D47">마크쌤</div><div style="font-size:32px;line-height:1.3">{q}</div></div><div style="align-self:flex-end;background:#CFEFCB;border-radius:28px 8px 28px 28px;padding:15px 28px;max-width:88%"><div style="font-size:22px;color:#2F7D47">나</div><div style="font-size:32px;line-height:1.3">{a}</div></div>' for q, a in p["l"])
     return top(L, i, d) + head(p["t"], p["sub"]) + f'<div style="flex:1;display:flex;flex-direction:column;justify-content:space-between">{b}</div>' + dark(p["end"])
 
-BEG = dict(name="초급반", c="#A3B88C", title="첫 등원까지<br>일주일,<br>입부터 풀어요", lead="하루 서너 장, 소리 내서 세 번.<br>1월에 배울 문장을 미리 만나요.", pat=[
+BEG = dict(name="Beginner", c="#A3B88C", title="첫 등원까지<br>일주일,<br>입부터 풀어요", lead="하루 서너 장, 소리 내서 세 번.<br>1월에 배울 문장을 미리 만나요.", pat=[
   dict(wk=1, t="I’m ___.", ko="저는 ~예요", l=[("저는 제니예요.", "I’m Jenny."), ("저는 엄마예요.", "I’m a mum."), ("저는 회사원이에요.", "I’m an office worker."), ("저는 커피를 정말 좋아해요.", "I’m a coffee lover."), ("저 피곤해요.", "I’m tired.")],
        tip="직업을 말할 때는 앞에 a나 an을 붙여요.", me="I’m ______.", hint="내 영어 이름을 넣어 보세요."),
   dict(wk=1, t="I’m from ___.<br>I live in ___.", ko="저는 ~ 출신이에요 / ~에 살아요", s=64, l=[("저는 부산 출신이에요.", "I’m from Busan."), ("저는 한국에서 왔어요.", "I’m from Korea."), ("저는 서울에 살아요.", "I live in Seoul."), ("저는 아파트에 살아요.", "I live in a flat.")],
@@ -74,7 +74,7 @@ BEG = dict(name="초급반", c="#A3B88C", title="첫 등원까지<br>일주일,<
   help=dict(t="막힐 때 살려 주는 말 6개", sub="모르는 게 당연해요. 이 말만 있으면 대화가 안 끊겨요.", l=[("Sorry?", "네? (잘 못 들었을 때)"), ("Can you say that again?", "다시 말해 줄래요?"), ("Slowly, please.", "천천히 말해 주세요."), ("I don’t understand.", "이해가 안 돼요."), ("I don’t know.", "잘 모르겠어요."), ("How do you say ___ in English?", "___를 영어로 뭐라고 해요?")], end="마크쌤한테도 써 보세요.<br>“Slowly, please!”"),
   fsub="이번 주에 배운 문장을 이어 붙이면 끝이에요.", frame=["Hello! I’m <mark>영어 이름</mark>.", "I’m from <mark>태어난 곳</mark>.", "I live in <mark>사는 곳</mark>.", "I like <mark>좋아하는 것</mark>.", "I have <mark>가족·반려동물</mark>.", "Nice to meet you!"],
   ex="Hello! I’m Jenny. I’m from Busan. I live in Seoul. I like coffee. I have two kids. Nice to meet you!")
-MID = dict(name="중급반", c="#AECCE6", title="첫 등원까지<br>일주일,<br>한 문장 더!", lead="짧은 대답에서 멈추지 않는 연습.<br>1월에 배울 표현을 미리 만나요.", pat=[
+MID = dict(name="Intermediate", c="#AECCE6", title="첫 등원까지<br>일주일,<br>한 문장 더!", lead="짧은 대답에서 멈추지 않는 연습.<br>1월에 배울 표현을 미리 만나요.", pat=[
   dict(wk=1, t="I’m ___, and I work ___.", ko="저는 ~이고, ~ 일을 해요", s=66, l=[("저는 제니이고, 간호사로 일해요.", "I’m Jenny, and I work as a nurse."), ("저는 톰이고, 마케팅 일을 해요.", "I’m Tom, and I work in marketing."), ("저는 미나이고, 은행에서 일해요.", "I’m Mina, and I work for a bank."), ("저는 회사원이에요.", "I work in an office."), ("저는 전업맘이에요.", "I’m a full-time mum.")],
        tip="as + 직업 · in + 분야 · for + 회사", me="I’m ____, and I work ____.", hint="한 문장 더! 그 일이 어떤지도 말해 보세요. (예: It’s busy, but I like it.)"),
   dict(wk=1, t="I’ve been ___ing for ___.", ko="~한 지 ~ 됐어요", s=66, l=[("서울에 산 지 10년 됐어요.", "I’ve been living in Seoul for ten years."), ("여기서 일한 지 2년 됐어요.", "I’ve been working here for two years."), ("영어를 배운 지 1년 됐어요.", "I’ve been learning English for a year."), ("지난여름부터 요가를 하고 있어요.", "I’ve been doing yoga since last summer.")],
@@ -83,12 +83,12 @@ MID = dict(name="중급반", c="#AECCE6", title="첫 등원까지<br>일주일,<
        tip="답이 행동이면 -ing를 붙여요. (skiing)", me="What I like most about<br>____ is ____.", hint="한 문장 더! 왜 좋은지도 말해 보세요."),
   dict(wk=1, t="I’m the kind of person<br>who ___.", ko="저는 ~하는 사람이에요", s=64, l=[("저는 뭐든지 계획하는 사람이에요.", "I’m the kind of person who plans everything."), ("저는 포기하지 않는 사람이에요.", "I’m the kind of person who doesn’t give up."), ("저는 커피부터 마셔야 하는 사람이에요.", "I’m the kind of person who needs coffee first."), ("저는 영화 보면서 우는 사람이에요.", "I’m the kind of person who cries at films.")],
        tip="who 뒤에 오는 동사에는 s를 붙여요. (plans, needs, cries)", me="I’m the kind of person<br>who ____.", hint="한 문장 더! 예를 하나 들어 보세요.")],
-  help=dict(t="생각할 시간을 버는 말 6개", sub="말이 막혀도 조용해지지 마세요. 이 말로 이어 가면 돼요.", l=[("Let me think.", "잠깐 생각해 볼게요."), ("How can I put it?", "뭐라고 말하면 좋을까요?"), ("What I mean is …", "제 말은요…"), ("It’s on the tip of my tongue.", "입안에서 맴도는데 생각이 안 나요."), ("Sorry, could you say that again?", "죄송하지만 다시 말씀해 주시겠어요?"), ("What does ___ mean?", "___가 무슨 뜻이에요?")], end="중급반 약속은 하나예요.<br>대답하고, 한 문장 더!"),
+  help=dict(t="생각할 시간을 버는 말 6개", sub="말이 막혀도 조용해지지 마세요. 이 말로 이어 가면 돼요.", l=[("Let me think.", "잠깐 생각해 볼게요."), ("How can I put it?", "뭐라고 말하면 좋을까요?"), ("What I mean is …", "제 말은요…"), ("It’s on the tip of my tongue.", "입안에서 맴도는데 생각이 안 나요."), ("Sorry, could you say that again?", "죄송하지만 다시 말씀해 주시겠어요?"), ("What does ___ mean?", "___가 무슨 뜻이에요?")], end="Intermediate 약속은 하나예요.<br>대답하고, 한 문장 더!"),
   fsub="문장마다 한마디씩 더 붙이면 30초가 금방 채워져요.", frame=["Hello, I’m <mark>이름</mark>, and I work <mark>하는 일</mark>.", "I’ve been <mark>꾸준히 하는 일 -ing</mark> for <mark>기간</mark>.", "What I like most about<br><mark>내 일·동네</mark> is <mark>제일 좋은 것</mark>.", "I’m the kind of person<br>who <mark>나는 이런 사람</mark>.", "Nice to meet you!"],
   ex="Hello, I’m Jenny, and I work in marketing. It’s busy, but I like it. I’ve been doing yoga for two years. It helps me sleep. What I like most about my job is the people. I’m the kind of person who needs coffee first. Nice to meet you!")
 
 X = lambda wk, t, ko, l, tip, me, hint, **k: dict(wk=wk, t=t, ko=ko, l=l, tip=tip, me=me, hint=hint, **k)
-BEG["plan"] = [("12/28 월", "내 소개 시작 · I’m / I’m from / I live in"), ("12/29 화", "좋아하는 것, 우리 가족 · I like / I have"), ("12/30 수", "나의 하루 · I wake up / I don’t / I’m ___ing"), ("12/31 목", "하고 싶은 말 · Let’s / I need to / I want to"), ("1/1 금", "🎉 새해 첫날, 쉬어 가요"), ("1/2 토", "묻고 부탁하기 · Do you / Can I have"), ("1/3 일", "마크쌤과 첫 대화 + 자기소개 이어 말하기")]
+BEG["plan"] = [("12/28 월 Mon", "내 소개 시작 · I’m / I’m from / I live in"), ("12/29 화 Tue", "좋아하는 것, 우리 가족 · I like / I have"), ("12/30 수 Wed", "나의 하루 · I wake up / I don’t / I’m ___ing"), ("12/31 목 Thu", "하고 싶은 말 · Let’s / I need to / I want to"), ("1/1 금 Fri", "🎉 새해 첫날, 쉬어 가요 · Day off"), ("1/2 토 Sat", "묻고 부탁하기 · Do you / Can I have"), ("1/3 일 Sun", "마크쌤과 첫 대화, 자기소개 · First chat, intro")]
 B = BEG["pat"]
 BEG["cards"] = [
  (frame, "mon", dict(t="단어보다 ‘틀’부터", sub="틀 하나에 단어만 바꾸면 문장이 계속 생겨요.", l=[("I like", "coffee."), ("I like", "cats."), ("I like", "London."), ("I like", "K-dramas."), ("I like", "my job.")], end="이 키트에는 1월에 배울 틀<br>12가지를 미리 담았어요.")),
@@ -109,7 +109,7 @@ BEG["cards"] = [
  (talk, "sun", dict(t="마크쌤과 첫 대화", sub="대답을 내 이야기로 바꿔서 소리 내어 말해 보세요.", l=[("Hello! I’m Mark. What’s your name?", "Hi, Mark! I’m <mark>Jenny</mark>."), ("Where are you from?", "I’m from <mark>Busan</mark>."), ("Do you like coffee?", "Yes, I do. I like <mark>lattes</mark>."), ("Lovely to meet you!", "Lovely to meet you, too!")], end="지금까지 배운 말로 대화가 돼요!")),
  (intro, "sun", 0)]
 
-MID["plan"] = [("12/28 월", "한 문장 더 · 하는 일과 꾸준히 해 온 일"), ("12/29 화", "좋아하는 이유 · 나는 이런 사람"), ("12/30 수", "있었던 일 말하기 · The other day / At first"), ("12/31 목", "내 생각 말하기 · I think / To be honest"), ("1/1 금", "🎉 새해 첫날, 쉬어 가요"), ("1/2 토", "예전과 지금, 기대되는 일 + 되묻기"), ("1/3 일", "마크쌤과 첫 대화 + 30초 자기소개")]
+MID["plan"] = [("12/28 월 Mon", "하는 일, 해 온 일 · I work / I’ve been ___ing"), ("12/29 화 Tue", "나를 더 말하기 · What I like most about ___"), ("12/30 수 Wed", "있었던 일 말하기 · The other day / At first"), ("12/31 목 Thu", "내 생각 말하기 · I think / To be honest"), ("1/1 금 Fri", "🎉 새해 첫날, 쉬어 가요 · Day off"), ("1/2 토 Sat", "예전, 기대 · I used to / looking forward to"), ("1/3 일 Sun", "마크쌤과 첫 대화, 자기소개 · First chat, intro")]
 M = MID["pat"]
 MID["cards"] = [
  (frame, "mon", dict(t="대답하고, 한 문장 더", sub="Do you like coffee? 에 어디까지 말할 수 있나요?", s=36, l=[("①", "Yes, I do."), ("② 이유", "It helps me wake up."), ("③ 예시", "I have two cups a day."), ("④ 속마음", "Actually, I can’t start without it."), ("⑤ 되묻기", "How about you?")], end="①에서 멈추지 않고<br>하나만 더 말하면 대화가 돼요.")),
@@ -131,6 +131,10 @@ MID["cards"] = [
  (talk, "sun", dict(t="마크쌤과 첫 대화", sub="대답하고 한 문장 더! 내 이야기로 바꿔 말해 보세요.", l=[("Hello, I’m Mark. What do you do?", "I work <mark>in marketing</mark>. It’s <mark>busy, but I like it</mark>."), ("How long have you been learning English?", "<mark>For about a year</mark>. I want to <mark>travel more</mark>."), ("What do you like most about your city?", "What I like most is <mark>the food</mark>. How about you?")], end="마지막에 되묻기까지 하면 완벽해요!")),
  (intro, "sun", 0)]
 
+EN = {'일주일, 이렇게 해요': 'Your week: say it from the Korean, say it 3 times, make it yours', '단어보다 ‘틀’부터': 'Sentence patterns before words', '우리 가족, 영어로': 'My family', '내 하루를 말하는 동사': 'Verbs for my day', '질문은 이 6개로 시작해요': '6 question words', '1주차에 만날 소리 4개': '4 sounds in Week 1', '막힐 때 살려 주는 말 6개': '6 phrases for when you’re stuck', '마크쌤과 첫 대화': 'First chat with Mark', '내 자기소개 만들기': 'Build your introduction', '대답하고, 한 문장 더': 'Answer, then add one more sentence', '내 일을 말하는 표현': 'Talking about your work', '문장을 이어 주는 말 6개': '6 linking words', '대화를 이어 주는 되묻기': 'Follow-up questions', '1주차에 배울 말하기 습관': 'Speaking habits in Week 1: linking, stress, pausing', '생각할 시간을 버는 말 6개': '6 phrases that buy you time'}
+def bilingual(h):  # short English line under Korean headings, so Mark can follow (Joy)
+    for k, v in EN.items(): h = h.replace(k + "</h2>", f'{k}</h2><div style="font-size:27px;color:#2F7D47;margin-top:4px">{v}</div>')
+    return h.replace("내 차례! 내 이야기로 바꿔 말해 보세요", "내 차례! 내 이야기로 바꿔 말해 보세요 · Your turn")
 def shot(a):
     html, png = a
     with tempfile.TemporaryDirectory() as t:
@@ -138,8 +142,8 @@ def shot(a):
         subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--allow-file-access-from-files", f"--user-data-dir={t}/u", "--window-size=1080,1350", f"--screenshot={png}", "file://" + p], check=True, capture_output=True, timeout=60)
 jobs = []
 for L in (BEG, MID):
-    d = f'{OUT}/예습키트_일주일_{L["name"]}'; os.makedirs(d, exist_ok=True)
+    d = f'{OUT}/예습키트_{L["name"]}'; os.makedirs(d, exist_ok=True)
     P = [cover(L), plan(L)] + [f(L, i, d, x) for i, (f, d, x) in enumerate(L["cards"], 3)]; assert len(P) == N, len(P)
-    jobs += [(h, f'{d}/예습_{L["name"]}_{i:02d}.png') for i, h in enumerate(P, 1)]
+    jobs += [(bilingual(h), f'{d}/{L["name"]}_{i:02d}.png') for i, h in enumerate(P, 1)]
 with ThreadPoolExecutor(4) as ex: list(ex.map(shot, jobs))
 print(len(jobs), "cards")
