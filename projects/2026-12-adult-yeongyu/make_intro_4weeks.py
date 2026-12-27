@@ -29,6 +29,9 @@ def why(L, i):
 def topics(L, i):
     b = "".join(f'<div class="c" style="background:{SOFT[n]}"><div style="font:400 50px Jua">{k}</div><div style="font-size:30px;color:#2F7D47;margin-top:4px">{e}</div></div>' for n, (k, e) in enumerate(L["topics"]))
     return top(L, i) + head("이런 이야기를 하게 돼요", "What we’ll talk about") + f'<div class="b">{b}</div>' + use("전부 나에 대한 이야기예요.")
+def yours(L, i):  # levels differ: Mark's voice feedback is fitted to each person (Joy)
+    c = lambda bg, h, x: f'<div class="c" style="background:{bg}"><div style="font:400 46px Jua">{h}</div><div style="font-size:34px;line-height:1.5;margin-top:10px">{x}</div></div>'
+    return top(L, i) + head("쉬워도, 어려워도 괜찮아요", "Feedback that fits you") + f'<div class="b">{c("#FCE6AE", "쉽게 느껴진다면", "마크쌤이 한 걸음 더 나아간<br>자연스러운 표현을 알려 드려요.")}{c("#F9D3D6", "어렵게 느껴진다면", "지금 할 수 있는 만큼만 말해도<br>마크쌤이 거기서부터 도와 드려요.")}{c("#D6E4FB", "마크쌤 음성 피드백 🎧", "사람마다 영어가 다 달라요.<br>마크쌤이 내 말을 듣고, 나에게 맞춰 답해 드려요.")}</div>' + use("제일 중요한 건<br>영어로 말하는 걸 즐기는 거예요.")
 def say(p, k):
     t, e, l, u = p
     def f(L, i):
@@ -49,8 +52,8 @@ def talk(l):
 def me(L, i):
     return top(L, i) + head("이렇게 나를 소개하게 돼요", "Introducing yourself") + f'<div class="c" style="background:#fff"><div style="font-size:{L["fs"]}px;line-height:1.6">{L["me"]}</div></div>' + use("4주 동안 나온 말들이 모이면<br>내 이야기가 돼요.")
 def end(L, i):
-    return (top(L, i) + '<div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:34px"><h1 style="font-size:100px">외우지 말고,<br>같이 써요!</h1><div class="e" style="font-size:36px;margin:0">Don’t memorise it. Just use it.</div>'
-            '<div style="font-size:39px;line-height:1.65">여기 있는 말을 다 몰라도 괜찮아요.<br>틀려도 괜찮아요.<br>같이 쓰다 보면 어느새 내 말이 돼요.</div></div>' + use("1월 4일, 첫 등원에서 만나요! 🐻<br>조이쌤 · 마크쌤"))
+    return (top(L, i) + '<div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:34px"><h1 style="font-size:100px">영어로 말하는 걸<br>즐겨요!</h1><div class="e" style="font-size:36px;margin:0">Enjoy speaking English.</div>'
+            '<div style="font-size:39px;line-height:1.65">외우지 않아도 괜찮아요.<br>틀려도 괜찮아요.<br>즐겁게 말하다 보면 어느새 내 말이 돼요.</div></div>' + use("1월 4일, 첫 등원에서 만나요! 🐻<br>조이쌤 · 마크쌤"))
 
 BEG = dict(n="Beginner", c="#A3B88C", fs=46, topics=[("나는 이런 사람이에요", "Me, my family, things I like"), ("나의 하루는 이래요", "My day"), ("묻고, 부탁하고, 주문해요", "Asking and ordering"), ("하고 싶은 게 있어요", "What I want to do")],
   me="Hello! I’m Jenny.<br>I’m from Busan. I live in Seoul.<br>I like coffee. I have two kids.<br>I want to go to London.<br>Lovely to meet you!")
@@ -69,7 +72,6 @@ BEG["cards"] = [
  ("하고 싶은 게 있을 때", "I want to …", [("런던에 가고 싶어요.", "I want to go to London."), ("새 친구를 사귀고 싶어요.", "I want to make new friends."), ("일찍 자고 싶어요.", "I want to go to bed early.")], "내 마음을<br>영어로 꺼내 보는 순간!"),
  grid("영국에선 이렇게 말해요", "British English", "", [("mum", "엄마"), ("flat", "아파트"), ("toilet", "화장실"), ("chips", "감자튀김"), ("biscuits", "비스킷, 쿠키"), ("queue", "줄, 줄 서다"), ("Lovely!", "좋아요!"), ("Cheers!", "고마워요!")], "영국 사람들이 진짜 쓰는 말을<br>마크쌤이 들려드려요.", 44),
  culture,
- grid("이런 질문을 주고받아요", "Questions we’ll ask", "", [("What’s your name?", "이름이 뭐예요?"), ("Where are you from?", "어디에서 오셨어요?"), ("When’s your birthday?", "생일이 언제예요?"), ("Where’s the toilet?", "화장실 어디예요?"), ("How much is it?", "얼마예요?"), ("How are you?", "잘 지내요?")], "대답은 짧아도 괜찮아요."),
  grid("말이 막혀도 괜찮아요", "When you’re stuck", "", [("Sorry?", "네? (못 들었을 때)"), ("Slowly, please.", "천천히 말해 주세요."), ("Can you say<br>that again?", "다시 말해 줄래요?"), ("I don’t understand.", "이해가 안 돼요."), ("I don’t know.", "잘 모르겠어요."), ("How do you say it<br>in English?", "영어로 뭐라고 해요?")], "막히는 순간도 대화예요.<br>천천히 말해도 괜찮아요."),
  talk([("Hello! I’m Mark. What’s your name?", "Hi, Mark! I’m Jenny."), ("Where are you from?", "I’m from Busan."), ("Do you like coffee?", "Yes, I do. I like lattes.")]), me, end]
 
@@ -82,7 +84,6 @@ MID["cards"] = [
  ("나는 이런 사람이라고 할 때", "I’m the kind of person who …", [("저는 뭐든지 계획하는 사람이에요.", "I’m the kind of person who plans everything."), ("저는 커피부터 마셔야 하는 사람이에요.", "I’m the kind of person who needs coffee first."), ("저는 영화 보면서 우는 사람이에요.", "I’m the kind of person who cries at films.")], "MBTI 이야기할 때도<br>딱 좋은 말이에요."),
  ("며칠 전 일을 꺼낼 때", "The other day, I …", [("며칠 전에 옛 친구를 만났어요.", "The other day, I met an old friend."), ("며칠 전에 새 카페에 가 봤어요.", "The other day, I tried a new café."), ("며칠 전에 정말 좋은 영화를 봤어요.", "The other day, I saw a really good film.")], "수다는 보통<br>이렇게 시작돼요."),
  ("반전이 있는 이야기를 할 때", "At first, … But then …", [("처음엔 떨렸는데, 그러다 편해졌어요.", "At first, I was nervous. But then I relaxed."), ("처음엔 별로였는데, 그러다 푹 빠졌어요.", "At first, I didn’t like it. But then I loved it."), ("처음엔 길을 잃었는데, 그러다 찾았어요.", "At first, I got lost. But then I found it.")], "두 문장이면<br>이야기가 재미있어져요."),
- ("알고 보니 그랬을 때", "It turned out …", [("알고 보니 문이 닫혀 있었어요.", "It turned out it was closed."), ("알고 보니 우리는 이웃이었어요.", "It turned out we were neighbours."), ("결국 아주 잘됐어요.", "It turned out great.")], "이야기의 끝을<br>맛있게 만들어 줘요."),
  ("내 생각을 말할 때", "I think … because …", [("겨울이 좋아요. 아늑하니까요.", "I think winter is nice because it’s cosy."), ("걷기가 최고예요. 공짜니까요.", "I think walking is best because it’s free."), ("기차가 좋아요. 편하니까요.", "I think trains are great because they’re easy.")], "정답은 없어요.<br>내 생각이면 충분해요."),
  ("솔직하게 말할 때", "To be honest, …", [("솔직히 저 좀 피곤해요.", "To be honest, I’m a bit tired."), ("솔직히 깜빡했어요.", "To be honest, I forgot."), ("솔직히 집에 있는 게 더 좋아요.", "To be honest, I’d rather stay in.")], "솔직한 한마디에<br>사이가 가까워져요."),
  ("그때그때 다를 때", "It depends on …", [("날씨에 따라 달라요.", "It depends on the weather."), ("제 기분에 따라 달라요.", "It depends on my mood."), ("누구와 있는지에 따라 달라요.", "It depends on who I’m with.")], "네, 아니요로 답하기<br>어려울 때 꺼내요."),
@@ -102,7 +103,7 @@ def shot(a):
 jobs = []
 for L in (BEG, MID):
     d = f'{OUT}/4주소개_{L["n"]}'; os.makedirs(d, exist_ok=True)
-    P = [cover, why, topics] + [c if callable(c) else say(c, k) for k, c in enumerate(L["cards"])]; assert len(P) == N, len(P)
+    P = [cover, why, topics, yours] + [c if callable(c) else say(c, k) for k, c in enumerate(L["cards"])]; assert len(P) == N, len(P)
     jobs += [(f(L, i), f'{d}/{L["n"]}_{i:02d}.png') for i, f in enumerate(P, 1)]
 with ThreadPoolExecutor(6) as ex: list(ex.map(shot, jobs))
 print(len(jobs), "cards")
