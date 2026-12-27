@@ -25,7 +25,7 @@ def cover(L, i):
             f'<h1 style="font-size:104px">공부하는 영어 말고,<br>쓰는 영어</h1><div class="e" style="font-size:36px;margin:0">English is for using, not studying.</div><div style="font-size:37px;line-height:1.6;margin-top:16px">4주 동안 우리가 쓰게 될 말들을 소개할게요.<br>외우지 않아도 돼요. 편하게 구경하세요 🐻</div>')
 def why(L, i):
     col = lambda t, bg, X, m: f'<div class="c" style="background:{bg};gap:16px"><div style="font:400 44px Jua">{t}</div>' + "".join(f'<div style="font-size:36px">{m} {x}</div>' for x in X) + "</div>"
-    return top(L, i) + head("영어는 쓰면서 늘어요", "You get better by using it") + f'<div class="b">{col("걱정하지 마세요", "#fff", ["단어 시험 없어요", "문법 문제 안 풀어요", "완벽한 문장 필요 없어요"], "🙅")}{col("우리는 이렇게 해요", "#CFEFCB", ["마크쌤 말을 듣고", "내 이야기로 말하고", "틀려도 계속 이야기해요"], "💬")}</div>' + use("아는 영어를 꺼내 쓰는 4주,<br>조이쌤과 마크쌤이 함께해요.")
+    return top(L, i) + head("영어는 쓰면서 늘어요", "You get better by using it") + f'<div class="b">{col("걱정하지 마세요", "#fff", ["단어 시험 없어요", "문법 문제 안 풀어요", "완벽한 문장 필요 없어요"], "🙅")}{col("우리는 이렇게 해요", "#CFEFCB", ["마크쌤 말을 듣고", "내 이야기로 말하고", "틀려도 계속 이야기해요", "하루 한 번, 내 이야기를 짧게 녹음해요"], "💬")}</div>' + use("아는 영어를 꺼내 쓰는 4주,<br>조이쌤과 마크쌤이 함께해요.")
 def topics(L, i):
     b = "".join(f'<div class="c" style="background:{SOFT[n]}"><div style="font:400 50px Jua">{k}</div><div style="font-size:30px;color:#2F7D47;margin-top:4px">{e}</div></div>' for n, (k, e) in enumerate(L["topics"]))
     return top(L, i) + head("이런 이야기를 하게 돼요", "What we’ll talk about") + f'<div class="b">{b}</div>' + use("전부 나에 대한 이야기예요.")
@@ -70,7 +70,7 @@ BEG["cards"] = [
  grid("영국에선 이렇게 말해요", "British English", "", [("mum", "엄마"), ("flat", "아파트"), ("toilet", "화장실"), ("chips", "감자튀김"), ("biscuits", "비스킷, 쿠키"), ("queue", "줄, 줄 서다"), ("Lovely!", "좋아요!"), ("Cheers!", "고마워요!")], "영국 사람들이 진짜 쓰는 말을<br>마크쌤이 들려드려요.", 44),
  culture,
  grid("이런 질문을 주고받아요", "Questions we’ll ask", "", [("What’s your name?", "이름이 뭐예요?"), ("Where are you from?", "어디에서 오셨어요?"), ("When’s your birthday?", "생일이 언제예요?"), ("Where’s the toilet?", "화장실 어디예요?"), ("How much is it?", "얼마예요?"), ("How are you?", "잘 지내요?")], "대답은 짧아도 괜찮아요."),
- grid("말이 막혀도 괜찮아요", "When you’re stuck", "", [("Sorry?", "네? (못 들었을 때)"), ("Slowly, please.", "천천히 말해 주세요."), ("Can you say<br>that again?", "다시 말해 줄래요?"), ("I don’t understand.", "이해가 안 돼요."), ("I don’t know.", "잘 모르겠어요."), ("How do you say it<br>in English?", "영어로 뭐라고 해요?")], "막히는 순간도 대화예요.<br>마크쌤이 기다려 줄 거예요."),
+ grid("말이 막혀도 괜찮아요", "When you’re stuck", "", [("Sorry?", "네? (못 들었을 때)"), ("Slowly, please.", "천천히 말해 주세요."), ("Can you say<br>that again?", "다시 말해 줄래요?"), ("I don’t understand.", "이해가 안 돼요."), ("I don’t know.", "잘 모르겠어요."), ("How do you say it<br>in English?", "영어로 뭐라고 해요?")], "막히는 순간도 대화예요.<br>천천히 말해도 괜찮아요."),
  talk([("Hello! I’m Mark. What’s your name?", "Hi, Mark! I’m Jenny."), ("Where are you from?", "I’m from Busan."), ("Do you like coffee?", "Yes, I do. I like lattes.")]), me, end]
 
 MID = dict(n="Intermediate", c="#AECCE6", fs=39, topics=[("나를 조금 더 길게 말해요", "Saying more about me"), ("있었던 일을 들려줘요", "Telling a story"), ("내 생각을 말해요", "Sharing my opinion"), ("계획과 꿈을 나눠요", "Plans and dreams")],
@@ -91,7 +91,7 @@ MID["cards"] = [
  grid("영국에선 이렇게 말해요", "British English", "", [("I’m knackered.", "저 완전 지쳤어요."), ("I’m chuffed!", "저 정말 기뻐요!"), ("I’m gutted.", "저 너무 속상해요."), ("It’s so cosy.", "정말 아늑해요."), ("Fancy a cuppa?", "차 한잔할래요?"), ("Shall we say half six?", "6시 반 어때요?"), ("Lovely!", "좋아요!"), ("Cheers!", "고마워요!")], "영국 사람들이 진짜 쓰는 말을<br>마크쌤이 들려드려요.", 38),
  culture,
  grid("이런 말로 대화를 이어 가요", "Keeping it going", "", [("How about you?", "당신은요?"), ("What’s it like?", "그건 어때요?"), ("What made you start?", "어떻게 시작했어요?"), ("How did it go?", "어떻게 됐어요?"), ("Really? How come?", "정말요? 어쩌다가요?"), ("Tell me more!", "더 얘기해 주세요!")], "잘 말하는 것만큼<br>잘 물어보는 것도 대화예요."),
- grid("말이 막혀도 괜찮아요", "When you need a moment", "", [("Let me think.", "잠깐 생각해 볼게요."), ("How can I put it?", "뭐라고 말하면 좋을까요?"), ("What I mean is …", "제 말은요…"), ("It’s on the tip<br>of my tongue.", "생각이 날 듯 말 듯해요."), ("Could you say<br>that again?", "다시 말씀해 주시겠어요?"), ("What does that mean?", "그게 무슨 뜻이에요?")], "막히는 순간도 대화예요.<br>마크쌤이 기다려 줄 거예요."),
+ grid("말이 막혀도 괜찮아요", "When you need a moment", "", [("Let me think.", "잠깐 생각해 볼게요."), ("How can I put it?", "뭐라고 말하면 좋을까요?"), ("What I mean is …", "제 말은요…"), ("It’s on the tip<br>of my tongue.", "생각이 날 듯 말 듯해요."), ("Could you say<br>that again?", "다시 말씀해 주시겠어요?"), ("What does that mean?", "그게 무슨 뜻이에요?")], "막히는 순간도 대화예요.<br>천천히 말해도 괜찮아요."),
  talk([("Hello, I’m Mark. What do you do?", "I work in marketing. It’s busy, but I like it."), ("What do you like most about your city?", "What I like most is the food."), ("What’s your favourite dish?", "It depends on the weather. How about you?")]), me, end]
 
 def shot(a):
