@@ -15,7 +15,7 @@
 | 5 배운 것 | Children or grown-ups, the answer is the same. Enjoy it first. | 아이도 어른도 답은 같아요. 먼저 즐기는 것. |
 | 6 내 이야기 | I was shy too. Mark's British, so I let him do the talking! | 사실 저도 쑥스러웠어요. 영국인 마크쌤이 있으니 말은 맡겨 뒀거든요 😅 |
 | 7 응원 | But look, I'm doing it. You can do it too. Believe in yourself. | 그런데 보세요, 저도 하고 있잖아요. 여러분도 할 수 있어요. 자신을 믿으세요. |
-| 8 질문 | So, what's your good news? Tell me in English! | 여러분의 좋은 소식은요? 영어로 들려주세요! |
+| 8 질문 | So, what's your good news? Tell me in the comments! | 여러분의 좋은 소식은요? 댓글로 알려주세요! |
 
 ## 마지막 화면 (댓글용 문장틀)
 - I finally ______. (드디어 ~했어요)
