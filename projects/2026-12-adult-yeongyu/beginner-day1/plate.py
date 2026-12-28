@@ -31,6 +31,7 @@ def comp(w, o, m, wall, hands=True):
         g = cv2.dilate(cv2.morphologyEx(g, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8)), np.ones((3, 3), np.uint8)).astype(np.float32)
         a[y0:y1, x0:x1] *= 1 - cv2.GaussianBlur(g, (5, 5), 0)
     else:   # drop loose specks (his door handle)
+        a = np.clip((a - .1) / .9, 0, 1)
         n, lb, st, _ = cv2.connectedComponentsWithStats((a > .06).astype(np.uint8))
         for i in range(1, n):
             if st[i, 4] < 7000 or (st[i, 4] < 60000 and a[lb == i].mean() < .45): a[lb == i] = 0
