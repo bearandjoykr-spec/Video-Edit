@@ -63,13 +63,13 @@ def local_wall(n): return measure([n], 8)
 def wall():
     for w in CH: np.save(f'{W0}/wall_{w}.npy', measure([c[2] for c in CH[w]], 30)); print(w, 'wall')
 def enc(f): return subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', '30', '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv', '-c:v', 'h264_videotoolbox', '-b:v', '26M', '-g', '30', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', f], stdin=subprocess.PIPE)
-def scene(sc):
+def scene(sc):   # Mark's clips sit one frame behind his sound (measured against the original), hence the + 1
     e = enc(f"{W0}/plate/{sc['id']}.mp4"); last = None; prev_end = None
     for q in sc['pieces']:
         if sc['who'] is None:
             for _ in range(q['n']): e.stdin.write(np.broadcast_to(CREAM.astype(np.uint8), (H, W, 3)).tobytes())
             continue
-        f0 = round(q['a'] * 30); L = q['b'] * 30 - q['a'] * 30; g = stream(sc['who'], f0, sc['who'] == 'J' or sc['id'] in WAVES); fi, fr = next(g); cut = prev_end is not None and abs(prev_end - q['a']) > .02; held = last
+        f0 = round(q['a'] * 30) + (sc['who'] == 'M'); L = q['b'] * 30 - q['a'] * 30; g = stream(sc['who'], f0, sc['who'] == 'J' or sc['id'] in WAVES); fi, fr = next(g); cut = prev_end is not None and abs(prev_end - q['a']) > .02; held = last
         for i in range(q['n']):
             want = f0 + int(i * L / q['n'] + .001)
             while fi < want:

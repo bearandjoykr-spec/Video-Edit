@@ -1,12 +1,13 @@
 """Voices only, cut by edl.py: each scene levelled to the same loudness, silence in the pauses. fx-venv python mix.py workdir out.wav"""
 import subprocess, sys, re, numpy as np, soundfile as sf
-from edl import layout
+from edl import layout, MARK_SHIFT
 W, out = sys.argv[1:3]; SR = 48000; L, n = layout()
 def lufs(x):
     r = subprocess.run(['ffmpeg', '-hide_banner', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', 'ebur128', '-f', 'null', '-'], input=x.astype(np.float32).tobytes(), capture_output=True).stderr.decode()
     return float(re.findall(r'I:\s+(-?[\d.]+) LUFS', r)[-1])
 def load(f, filt): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-vn', '-ac', '1', '-ar', str(SR), '-af', filt, '-f', 'f32le', '-'], capture_output=True).stdout, np.float32)
-src = {'M': load(f'{W}/m.mp4', 'highpass=f=75,equalizer=f=250:t=q:w=1:g=-2,equalizer=f=3500:t=q:w=0.9:g=2.5'), 'J': load(f'{W}/joy/j.mp4', 'highpass=f=90')}
+src = {'M': load(f'{W}/n.mp4', 'highpass=f=75,equalizer=f=250:t=q:w=1:g=-2,equalizer=f=3500:t=q:w=0.9:g=2.5'), 'J': load(f'{W}/joy/j.mp4', 'highpass=f=90')}
+src['M'] = np.concatenate([np.zeros(round(MARK_SHIFT * SR), np.float32), src['M']])
 y = np.zeros(int(n / 30 * SR) + SR, np.float32); fade = int(.03 * SR)
 for sc in L:
     if not sc['who']: continue

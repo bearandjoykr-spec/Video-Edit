@@ -2,6 +2,7 @@
 Each scene = (id, 'M'|'J', pieces). ('s', a, b) plays source seconds a-b with sound; ('p', a, b, d) is a silent pause, b-a stretched to d.
 Pieces that don't touch in the source are joined with a short dissolve. Title = no footage."""
 import json, sys
+MARK_SHIFT = 17.357   # Joy's retouched copy of Mark's file starts this much later; Mark's times below stay on the original's clock
 s = lambda a, b: ('s', a, b)
 p = lambda a, b, d=None: ('p', a, b, d or b - a)
 Q = [s(30.2, 34.1), p(34.1, 42.9, 8.8)]
@@ -37,7 +38,7 @@ SCENES = [
  ('04b', 'M', Q),
  ('26', 'J', [s(237.8, 248.2)]),
  ('27', 'J', [s(251.25, 275.7)]),
- ('28', 'M', [s(535.9, 544.4)]),
+ ('28', 'M', [s(535.9, 544.0)]),
 ]
 F = lambda t: round(t * 30)
 def layout():
@@ -53,7 +54,7 @@ def ranges():
     r = {'M': [], 'J': []}
     for _, w, ps in SCENES:
         for q in ps:
-            if w: r[w].append((q[1] - .25, q[2] + .25))
+            if w: r[w].append((max(q[1] - .25, MARK_SHIFT if w == 'M' else 0), min(q[2] + .25, 544.03 if w == 'M' else 999)))
     for w in r:
         m = []
         for a, b in sorted(set(r[w])):
