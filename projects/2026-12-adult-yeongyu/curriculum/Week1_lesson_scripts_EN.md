@@ -24,15 +24,15 @@
 ## Every lesson runs the same way (Mon–Thu)
 | Step | Time | What |
 |---|---|---|
-| 0 Today's question | 0:00–0:44 | Students answer Mark cold (their 'before') + review of yesterday |
-| ① Sound | 0:44–1:50 | Listen to Mark and copy + sound quiz |
-| ② Sentence | 1:50–2:58 | Today's sentence + shadowing at 3 speeds |
-| ③ 🇬🇧 Twist | 2:58–3:36 | Textbook English → what Mark really says. Just one |
-| ④ Swap | 3:36–4:51 | Repeat → see the Korean and say it first |
-| ⑤ Talk with Mark | 4:51–6:00 | One-to-one chat with a British person: once with hints, once without |
-| ⑥ Britain × Korea | 6:00–6:48 | Mark's British story + Joy links it to Korean life |
-| ⑦ The question again | 6:48–7:36 | Same question as the start: students hear how much they've grown |
-| ⑧ Homework | 7:36–7:56 | Record that answer as their own story |
+| 0 Today's question | 0:00–0:50 | Students answer Mark cold (their 'before') + review of yesterday |
+| ① Sound | 0:50–1:56 | Listen to Mark and copy + sound quiz |
+| ② Sentence | 1:56–3:10 | Today's sentence + shadowing at 3 speeds |
+| ③ 🇬🇧 Twist | 3:10–3:50 | Textbook English → what Mark really says. Just one |
+| ④ Swap | 3:50–5:15 | Repeat → see the Korean and say it first |
+| ⑤ Talk with Mark | 5:15–6:27 | One-to-one chat with a British person: once with hints, once without |
+| ⑥ Britain × Korea | 6:27–7:16 | Mark's British story + Joy links it to Korean life |
+| ⑦ The question again | 7:16–8:08 | Same question as the start: students hear how much they've grown |
+| ⑧ Homework | 8:08–8:29 | Record that answer as their own story |
 
 ---
 
