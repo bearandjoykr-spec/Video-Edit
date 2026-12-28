@@ -13,7 +13,7 @@ STEPS_KO = [("0 오늘의 질문", "", "마크 티쳐 질문에 먼저 대답해
             ("② 문장", "", "오늘의 문장 + 세 가지 속도로 쉐도잉"),
             ("③ 🇬🇧 한 끗", "", "교과서 영어 → 마크 티쳐 영어, 딱 하나"),
             ("④ 바꿔 말하기", "", "따라 하기 → 한국어 보고 내가 먼저 말하기"),
-            ("⑤ 마크 티쳐와 대화", "", "영국 사람과 1:1 대화. 힌트 보고 한 번, 힌트 없이 한 번"),
+            ("⑤ 대화 연습", "", "화면 속 마크 티쳐 질문에 소리 내어 대답하기. 힌트 보고 한 번, 힌트 없이 한 번"),
             ("⑥ 영국 × 한국", "", "마크 티쳐의 영국 이야기 + 조이쌤이 이어 주는 한국 이야기"),
             ("⑦ 오늘의 질문, 다시", "", "처음 질문에 다시 대답하고 달라진 나를 확인하기"),
             ("⑧ 숙제", "", "방금 한 대답을 내 이야기로 녹음하기")]
@@ -22,14 +22,14 @@ STEPS_EN = [("0 Today's question", "", "Students answer Mark cold (their 'before
             ("② Sentence", "", "Today's sentence + shadowing at 3 speeds"),
             ("③ 🇬🇧 Twist", "", "Textbook English → what Mark really says. Just one"),
             ("④ Swap", "", "Repeat → see the Korean and say it first"),
-            ("⑤ Talk with Mark", "", "One-to-one chat with a British person: once with hints, once without"),
+            ("⑤ Conversation practice", "", "Answer Mark's on-screen questions out loud: once with hints, once without"),
             ("⑥ Britain × Korea", "", "Mark's British story + Joy links it to Korean life"),
             ("⑦ The question again", "", "Same question as the start: students hear how much they've grown"),
             ("⑧ Homework", "", "Record that answer as their own story")]
 
 S0 = ("0 · 오늘의 질문", "0 · Today's question")
 S1 = lambda k, e: (f"① 소리 · {k}", f"① Sound · {e}")
-S5 = lambda k, e: (f"⑤ 마크 티쳐와 대화 · {k}", f"⑤ Talk with Mark · {e}")
+S5 = lambda k, e: (f"⑤ 대화 연습 · {k}", f"⑤ Conversation practice · {e}")
 S7 = ("⑦ 오늘의 질문, 다시", "⑦ The question again")
 S8 = ("⑧ 숙제", "⑧ Homework")
 QUIZ = "🎧 소리 퀴즈: 마크 티쳐가 말한 건 몇 번일까요? "
@@ -40,7 +40,7 @@ ROUND2 = ("C", "💡 2바퀴: 한국어를 보고 내가 먼저! (5초 뒤 마�
 AGAIN = ("C", "🔁 이번에는 힌트 없이! (편집: 바로 위 마크 티쳐 컷을 힌트 카드 없이 한 번 더 재생)", "🔁 Now without hints! (editor: replay Mark's cut above with no hint card)")
 ASKAGAIN = ("C", "🔁 오늘의 질문, 다시! (편집: 맨 처음 질문 컷을 그대로 다시 재생)", "🔁 Today's question again! (editor: replay the question cut from the start)")
 SUBS = ("C", "영어 + 한국어 자막 (한 문장씩)", "English + Korean subtitles, line by line")
-EMOJI = ("C", "👍 다 봤으면 응원방에 이모티콘 꾹!", "👍 Finished? Tap an emoji in the cheer room!")
+EMOJI = ("C", "👍 오늘 수업 끝! 정말 잘하셨어요", "👍 That's today's lesson done. Well done!")
 
 DAYS = []
 # ---------------------------------------------------------------- MON
@@ -91,8 +91,8 @@ DAYS.append(dict(ko="DAY 1 (월) · Hello! I'm ___. · 🇬🇧 Lovely to meet y
    ("M", "Ready? ⏳ I'm a teacher. ⏳ I'm a student. ⏳ I'm a coffee lover. ⏳ Lovely to meet you! Brilliant!"),
    ("C", "한국어: ① 저는 선생님이에요. ② 저는 학생이에요. ③ 저는 커피를 정말 좋아해요. ④ 만나서 정말 반가워요!", "Korean prompts, in the same order")]),
   (S5("처음 만난 날", "Meeting for the first time"), [
-   ("J", "드디어 마크 티쳐랑 직접 얘기해 볼 시간이에요! 떨리시죠? 처음엔 화면에 힌트가 나오니까 그거 보면서 하시면 되고요, 두 번째는 힌트 없이 해 볼 거예요. 좀 틀려도 마크 티쳐가 다 알아들으니까 그냥 편하게 말해 보세요.",
-         "Now it's time to talk with Mark yourself. First with the hints on the screen, then without. Mark will understand even if you slip, so relax and talk."),
+   ("J", "이번에는 대화 연습을 해 볼게요. 화면에서 마크 티쳐가 질문을 하고 잠깐 기다려 줄 거예요. 그때 진짜 대답하는 것처럼 소리 내서 말해 보세요. 처음엔 힌트가 나오니까 그거 보면서 하시면 되고요, 두 번째는 힌트 없이 해 볼 거예요. 좀 틀려도 괜찮으니까 편하게 해 보세요!",
+         "Now let's practise a conversation. On screen, Mark asks a question and leaves you a moment. Answer out loud, as if it were real. First with the hints, then without. It's fine to slip, so relax."),
    ("M", "Hello! I'm Mark. What's your name? ⏳ Lovely to meet you! ⏳ I'm a teacher. And you? ⏳ Oh, lovely! Well done!"),
    ("C", "💬 힌트: Hello! I'm ___. → Lovely to meet you, too! → I'm a ___.", "💬 Hints: Hello! I'm ___. → Lovely to meet you, too! → I'm a ___."),
    AGAIN]),
@@ -109,13 +109,13 @@ DAYS.append(dict(ko="DAY 1 (월) · Hello! I'm ___. · 🇬🇧 Lovely to meet y
          "Remember the very first question? This time, don't stop at your name. Add everything you learned today."),
    ASKAGAIN,
    ("C", "📈 수업 전: 내 이름 → 지금: **Hello! I'm ___, and I'm a ___. Lovely to meet you!** · 오늘 영어로 {N}번 말했어요!", "📈 Before: just my name → Now: **Hello! I'm ___, and I'm a ___. Lovely to meet you!** · You spoke English {N} times today!"),
-   ("J", "어떠세요? 아까는 이름만 말하고 끝났는데, 지금은 이만큼이나 말하셨잖아요. 이거 오늘 하루 만에 하신 거예요. 진짜 잘하셨어요!",
+   ("J", "어떠세요? 아까는 이름만 말하고 끝났는데, 지금은 이만큼이나 말씀하셨잖아요. 이거 오늘 하루 만에 하신 거예요. 진짜 잘하셨어요!",
          "Compare it with your first answer. One word, your name, has grown this long. That's how much you've improved today.")]),
   (S8, [
-   ("J", "오늘 숙제는요, 방금 말한 거 그대로 녹음하시면 돼요. 먼저 마크 티쳐 목소리 들으면서 두 번만 따라 해 보시고요, 그다음에 내 이야기로 바꿔서 숙제방에 올려 주세요. 아, 그리고 이 녹음은 절대 지우시면 안 돼요! 금요일에 다시 꺼내서 들어 볼 거거든요.",
-         "Today's homework is to record that answer. First copy Mark's voice twice, then change it to your own story and post it in your homework room. And don't delete it. We'll listen to it again on Friday."),
-   ("C", "✏️ 오늘의 숙제 ① 마크 티쳐 목소리 듣고 두 번 따라 하기: apple, cat, bag / Hello! I'm Mark. Lovely to meet you! ② 내 이야기 녹음: **Hello! I'm ___, and I'm a ___. Lovely to meet you!** · 밤 9시까지, 바쁜 날은 다음 날까지 · 💾 입학 녹음이에요. 금요일과 졸업하는 날 다시 들어요!",
-         "✏️ Homework ① Copy Mark's voice twice: apple, cat, bag / Hello! I'm Mark. Lovely to meet you! ② Record your story: **Hello! I'm ___, and I'm a ___. Lovely to meet you!** · By 9 pm (next day is OK) · 💾 This is your day-one recording. We'll play it again on Friday and at graduation!"),
+   ("J", "오늘 숙제는요, 방금 말한 거 그대로 녹음하시면 돼요. 먼저 마크 티쳐 목소리 들으면서 두 번만 따라 해 보시고요, 그다음에 내 이야기로 바꿔서 녹음해 주세요. 아, 그리고 이 녹음은 절대 지우시면 안 돼요! 금요일에 다시 꺼내서 들어 볼 거거든요.",
+         "Today's homework is to record that answer. First copy Mark's voice twice, then change it to your own story and record it. And don't delete it! We'll listen to it again on Friday."),
+   ("C", "✏️ 오늘의 숙제 ① 마크 티쳐 목소리 듣고 두 번 따라 하기: apple, cat, bag / Hello! I'm Mark. Lovely to meet you! ② 내 이야기 녹음: **Hello! I'm ___, and I'm a ___. Lovely to meet you!** · 올리는 곳과 시간은 수업 안내를 봐 주세요 · 💾 입학 녹음이에요. 금요일과 졸업하는 날 다시 들어요!",
+         "✏️ Homework ① Copy Mark's voice twice: apple, cat, bag / Hello! I'm Mark. Lovely to meet you! ② Record your story: **Hello! I'm ___, and I'm a ___. Lovely to meet you!** · See the class notice for where and when to post · 💾 This is your day-one recording. We'll play it again on Friday and at graduation!"),
    ("M", "Well done, everyone. See you tomorrow!"),
    EMOJI])]))
 
@@ -156,8 +156,8 @@ DAYS.append(dict(ko="DAY 2 (화) · I'm from ___. I live in ___. · 🇬🇧 fla
    ("M", "Your turn first. Ready? ⏳ I'm from Busan. ⏳ I live in Seoul. ⏳ I live in a flat. ⏳ I live in a flat in Seoul. Lovely!"),
    ("C", "한국어: ① 저는 부산 출신이에요. ② 저는 서울에 살아요. ③ 저는 아파트에 살아요. ④ 저는 서울에 있는 아파트에 살아요.", "Korean prompts, in the same order")]),
   (S5("어디서 왔어요?", "Where are you from?"), [
-   ("J", "오늘은 대답만 하지 말고, 마크 티쳐한테도 한번 물어볼게요. 계속 대답만 하면 면접 보는 것 같잖아요. 화면에 있는 짧은 말 하나만 붙이면 진짜 대화하는 것처럼 돼요.",
-         "Today, don't only answer: ask Mark back too. Add the two little words on the screen and it stops feeling like a test and becomes a real conversation."),
+   ("J", "오늘은 대답만 하지 말고, 되물어보는 것도 같이 연습해 볼게요. 계속 대답만 하면 면접 보는 것 같잖아요. 화면에 있는 짧은 말 하나만 붙여도 훨씬 대화하는 것 같아져요.",
+         "Today, let's not only answer; let's practise asking back, too. If you only answer, it feels like a job interview. Add the short phrase on the screen and it sounds much more like a conversation."),
    ("M", "And you? ⏸ And you? ⏸ OK, let's talk! Where are you from? ⏳ Me? I'm from Oxford. Where do you live? ⏳ I live in England. Do you live in a flat? ⏳ Oh, lovely! Well done!"),
    ("C", "💬 힌트: I'm from ___. **And you?** → I live in ___. **And you?** → Yes, I live in a flat. / No, I live in a house.", "💬 Hints: I'm from ___. **And you?** → I live in ___. **And you?** → Yes, I live in a flat. / No, I live in a house."),
    AGAIN]),
@@ -174,8 +174,8 @@ DAYS.append(dict(ko="DAY 2 (화) · I'm from ___. I live in ___. · 🇬🇧 fla
   (S8, [
    ("J", "오늘 숙제는요, 어제 녹음했던 거 있잖아요. 거기에 고향이랑 지금 사는 데만 붙여서 다시 녹음해 주시면 돼요. 딱 두 문장 늘어나는 거예요. 마크 티쳐 목소리 먼저 두 번 따라 하고 녹음하면 훨씬 편하니까, 꼭 듣고 하세요!",
          "Today, add your home town and where you live to what you recorded yesterday. It'll be two sentences longer. It's much easier if you copy Mark's voice twice first."),
-   ("C", "✏️ 오늘의 숙제 ① 마크 티쳐 목소리 듣고 두 번 따라 하기: egg, bed, pen / I'm from Oxford. I live in England. ② 내 이야기 녹음: **Hello! I'm ___, and I'm a ___. I'm from ___. I live in ___. Lovely to meet you!** · 밤 9시까지, 바쁜 날은 다음 날까지",
-         "✏️ Homework ① Copy Mark's voice twice: egg, bed, pen / I'm from Oxford. I live in England. ② Record your story: **Hello! I'm ___, and I'm a ___. I'm from ___. I live in ___. Lovely to meet you!** · By 9 pm (next day is OK)"),
+   ("C", "✏️ 오늘의 숙제 ① 마크 티쳐 목소리 듣고 두 번 따라 하기: egg, bed, pen / I'm from Oxford. I live in England. ② 내 이야기 녹음: **Hello! I'm ___, and I'm a ___. I'm from ___. I live in ___. Lovely to meet you!** · 올리는 곳과 시간은 수업 안내를 봐 주세요",
+         "✏️ Homework ① Copy Mark's voice twice: egg, bed, pen / I'm from Oxford. I live in England. ② Record your story: **Hello! I'm ___, and I'm a ___. I'm from ___. I live in ___. Lovely to meet you!** · See the class notice for where and when to post"),
    ("M", "Two days done. Lovely work! See you tomorrow!"),
    EMOJI])]))
 
@@ -198,7 +198,7 @@ DAYS.append(dict(ko="DAY 3 (수) · I like ___. / I don't like ___. · 🇬🇧 
   (("② 문장 · I like ___. / I don't like ___.", "② Sentence · I like ___. / I don't like ___."), [
    ("M", "I like tea. ⏸ I like coffee, too. ⏸ But I don't like Mondays. ⏸"),
    ("M", "I like dogs. ⏸ I like cats. ⏸ I like coffee. ⏸"),
-   ("J", "우리는 그냥 '강아지 좋아해요' 하잖아요. 근데 영어로는 강아지'들'을 좋아한다고 말해요. 한 마리만 좋아하는 게 아니니까요. 그래서 끝에 작은 소리가 하나 더 붙어요. 커피처럼 하나, 둘 세지 않는 건 안 붙이고 그냥 말하시면 되고요.",
+   ("J", "우리는 그냥 '강아지 좋아해요' 하잖아요. 근데 영어로는 강아지'들'을 좋아한다고 말해요. 한 마리만 좋아하는 게 아니니까요. 그래서 끝에 작은 소리가 하나 더 붙어요. 커피처럼 하나, 둘 세지 않는 건 안 붙이고 그냥 말하면 되고요.",
          "To say you like dogs, English uses 'dogs', not one dog. So there's one more little sound at the end. Things you don't count, like coffee, stay the same."),
    ("C", "I like dog**s**. I like cat**s**. (하나, 둘 세는 것) / I like coffee. I like tea. (세지 않는 것)", "I like dog**s**. I like cat**s**. (things you count) / I like coffee. I like tea. (things you don't)"),
    ("M", "Slowly. I like tea. I don't like Mondays. ⏸ A bit faster. I like tea. I don't like Mondays. ⏸ And my normal speed. I like tea. I don't like Mondays! ⏸ Great!"),
@@ -231,10 +231,10 @@ DAYS.append(dict(ko="DAY 3 (수) · I like ___. / I don't like ___. · 🇬🇧 
    ASKAGAIN,
    ("C", "📈 수업 전 → 지금: **I LOVE ___! I like ___, too. But I don't like ___. And you?** · 오늘 영어로 {N}번 말했어요!", "📈 Before → Now: **I LOVE ___! I like ___, too. But I don't like ___. And you?** · You spoke English {N} times today!")]),
   (S8, [
-   ("J", "오늘은 어제까지 만든 자기소개에 좋아하는 거 하나, 안 좋아하는 거 하나만 더 붙여서 녹음해 주세요. 그리고 월요일에 올린 녹음이랑 길이를 한번 비교해 보세요. 벌써 꽤 길어져서 깜짝 놀라실걸요?",
+   ("J", "오늘은 어제까지 만든 자기소개에 좋아하는 거 하나, 안 좋아하는 거 하나만 더 붙여서 녹음해 주세요. 그리고 월요일에 녹음한 거랑 길이를 한번 비교해 보세요. 벌써 꽤 길어져서 깜짝 놀라실걸요?",
          "Today, add one thing you love and one thing you don't like to your self-introduction, and record it. Compare the length with Monday's recording. It should already be quite a bit longer."),
-   ("C", "✏️ 오늘의 숙제 ① 마크 티쳐 목소리 듣고 두 번 따라 하기: sit, big, fish / I love tea. I don't like Mondays. ② 내 이야기 녹음: **어제까지 문장 + I love ___. I don't like ___. + Lovely to meet you!** · 밤 9시까지, 바쁜 날은 다음 날까지",
-         "✏️ Homework ① Copy Mark's voice twice: sit, big, fish / I love tea. I don't like Mondays. ② Record your story: **everything so far + I love ___. I don't like ___. + Lovely to meet you!** · By 9 pm (next day is OK)"),
+   ("C", "✏️ 오늘의 숙제 ① 마크 티쳐 목소리 듣고 두 번 따라 하기: sit, big, fish / I love tea. I don't like Mondays. ② 내 이야기 녹음: **어제까지 문장 + I love ___. I don't like ___. + Lovely to meet you!** · 올리는 곳과 시간은 수업 안내를 봐 주세요",
+         "✏️ Homework ① Copy Mark's voice twice: sit, big, fish / I love tea. I don't like Mondays. ② Record your story: **everything so far + I love ___. I don't like ___. + Lovely to meet you!** · See the class notice for where and when to post"),
    ("M", "Three days done! See you tomorrow!"),
    EMOJI])]))
 
@@ -248,7 +248,7 @@ DAYS.append(dict(ko="DAY 4 (목) · I have ___. · 🇬🇧 I've got ___", en="D
   (S0, [
    ("M", "Hello, everyone! Day four. Let's warm up. What do you love? ⏳ And what don't you like? ⏳ Brilliant!"),
    ("C", "🔙 어제 배운 말로 대답하기", "🔙 Answer with yesterday's lines"),
-   ("J", "벌써 목요일이에요, 여러분! 오늘은 가족 얘기를 해 볼 거예요. 강아지나 고양이 키우시는 분들은 우리 애기들 얘기도 하고요. 이것까지 하면 내일 발표할 자기소개가 다 완성돼요.",
+   ("J", "벌써 목요일이에요, 여러분! 오늘은 가족 얘기를 해 볼 거예요. 강아지나 고양이 키우시는 분들은 우리 집 막내 얘기도 하고요. 이것까지 하면 내일 발표할 자기소개가 다 완성돼요.",
          "Today we'll talk about family and pets. Once we've learned this, tomorrow's self-introduction is complete."),
    ("M", "Here's today's question. Have you got a pet? Have you got brothers or sisters? ⏱"),
    ("C", "⭐ 오늘의 질문 · 수업 전: 반려동물이 있어요? 형제자매가 있어요?", "⭐ Today's question · Before the lesson")]),
@@ -295,13 +295,13 @@ DAYS.append(dict(ko="DAY 4 (목) · I have ___. · 🇬🇧 I've got ___", en="D
    ("C", TALK_KO, "Korean subtitles for the line above"),
    ("M", "And now, it's your turn. " + LINES + " Brilliant!"),
    ("C", "📈 월요일: 내 이름 한마디 → 오늘: **일곱 문장으로 나를 소개해요!** · 오늘 영어로 {N}번 말했어요!", "📈 Monday: just my name → Today: **I can introduce myself in seven sentences!** · You spoke English {N} times today!"),
-   ("J", "여러분, 월요일에는 이름만 말하고 끝났던 거 기억나세요? 근데 오늘은 일곱 문장이나 말하셨어요. 나흘 만에요! 진짜 너무 잘하셨어요!",
+   ("J", "여러분, 월요일에는 이름만 말하고 끝났던 거 기억나세요? 근데 오늘은 일곱 문장이나 말씀하셨어요. 나흘 만에요! 진짜 너무 잘하셨어요!",
          "On Monday you only said your name. Today you introduced yourself in seven sentences. You got here in four days. Really well done!")]),
   (S8, [
-   ("J", "오늘 숙제는 이 일곱 문장을 쭉 이어서 녹음하는 거예요. 내일 발표회 연습한다고 생각하고 편하게 하세요. 발표회 영상이랑 빈칸 대본은 내일 아침에 응원방에 올려 드릴게요.",
-         "Today, record these seven sentences in a row. Think of it as practice for tomorrow's show. Tomorrow morning I'll post the show video and the fill-in script in the cheer room."),
-   ("C", "✏️ 오늘의 숙제 ① 마크 티쳐 목소리 듣고 두 번 따라 하기: cup, bus, sun / I've got a cup. I've got a bag. ② 내 이야기 녹음: **" + FRAME + "** · 밤 9시까지, 바쁜 날은 다음 날까지",
-         "✏️ Homework ① Copy Mark's voice twice: cup, bus, sun / I've got a cup. I've got a bag. ② Record your story: **" + FRAME + "** · By 9 pm (next day is OK)"),
+   ("J", "오늘 숙제는 이 일곱 문장을 쭉 이어서 녹음하는 거예요. 내일 발표회 연습한다고 생각하고 편하게 하세요. 내일은 빈칸 대본도 화면에 띄워 드릴 거니까, 못 외우셔도 괜찮아요!",
+         "Today, record these seven sentences in a row. Think of it as practice for tomorrow's show. Tomorrow there'll be a fill-in script on the screen, so you don't need to memorise it."),
+   ("C", "✏️ 오늘의 숙제 ① 마크 티쳐 목소리 듣고 두 번 따라 하기: cup, bus, sun / I've got a cup. I've got a bag. ② 내 이야기 녹음: **" + FRAME + "** · 올리는 곳과 시간은 수업 안내를 봐 주세요",
+         "✏️ Homework ① Copy Mark's voice twice: cup, bus, sun / I've got a cup. I've got a bag. ② Record your story: **" + FRAME + "** · See the class notice for where and when to post"),
    ("M", "Tomorrow is our first Friday show. I can't wait to hear you!"),
    EMOJI])]))
 
@@ -310,8 +310,8 @@ DAYS.append(dict(ko="DAY 5 (금) · 첫 발표회 · 30초 자기소개", en="DA
  tag=("금", "Fri"), sub=("새 문장 없음 · no new sentences", "월요일의 나 vs 오늘의 나"), sections=[
   (("0 · 월요일의 나 듣기", "0 · Listen to Monday's you"), [
    ("M", "Good morning, everyone! It's Friday. It's show day!"),
-   ("J", "여러분, 드디어 첫 발표회 날이에요! 시작하기 전에 꼭 하셔야 할 게 하나 있어요. 숙제방에 가셔서 월요일에 올린 내 녹음을 한번 들어 보세요. 그거 듣고 나서 오늘 발표를 녹음하시면, '어, 나 진짜 늘었네?' 하고 바로 느껴지실 거예요.",
-         "It's our first show! There's one thing to do first. Listen to your Monday recording in your homework room. Then when you do today's show, you'll hear for yourself how much you've improved in a week."),
+   ("J", "여러분, 드디어 첫 발표회 날이에요! 시작하기 전에 꼭 하셔야 할 게 하나 있어요. 월요일에 녹음한 거, 제가 지우지 말라고 했던 거 있죠? 그거 꺼내서 한번 들어 보세요. 듣고 나서 오늘 발표를 녹음하시면, '어, 나 진짜 늘었네?' 하고 바로 느껴지실 거예요.",
+         "It's our first show! There's one thing to do first. Remember the Monday recording I told you not to delete? Listen to it now. Then when you do today's show, you'll hear for yourself how much you've improved."),
    ("C", "⏯ 영상을 멈추고, 월요일 녹음 듣고 오기!", "⏯ Pause the video and listen to your Monday recording!")]),
   (("① 마크 티쳐 시범", "① Mark goes first"), [
    ("M", "Let's warm up. Apple. ⏸ Egg. ⏸ Fish. ⏸ Cup. ⏸ Lovely! Now, I'll go first. " + TALK),
@@ -320,12 +320,12 @@ DAYS.append(dict(ko="DAY 5 (금) · 첫 발표회 · 30초 자기소개", en="DA
    ("J", "자, 이제 여러분 차례예요! 여기서 영상을 잠깐 멈추시고요, 화면에 있는 빈칸에 내 이야기를 한번 적어 보세요. 영어로 쓰기 어려우면 한글로 적으셔도 돼요. 진짜 괜찮아요.",
          "Now it's your turn. Pause the video here and fill in the blanks with your own story. If writing in English is hard, Korean letters are fine."),
    ("C", "📝 빈칸 대본: " + FRAME, "📝 Script frame: " + FRAME)]),
-  (("③ 마크 티쳐와 한 줄씩 연습", "③ Practise line by line with Mark"), [
+  (("③ 한 줄씩 따라 연습", "③ Practise line by line"), [
    ("M", "Let's practise together. I start, you finish. " + LINES + " Brilliant!"),
    ("C", "🔁 한 번 더, 이번에는 대본을 안 보고! (편집: 바로 위 마크 티쳐 컷을 한 번 더 재생)", "🔁 Once more, without looking at your script! (editor: replay Mark's cut above)")]),
   (("④ 발표 보내기", "④ Send your show"), [
-   ("J", "다 되셨으면 녹음도 좋고 영상도 좋으니까, 편한 걸로 오늘 밤 열두 시 전까지 숙제방에 올려 주세요. 얼굴 안 나와도 되고, 보고 읽으셔도 돼요. 그럼 내일 마크 티쳐가 한 분 한 분 다 듣고, 직접 목소리로 답장을 보내 드릴 거예요. 기대되시죠?",
-         "When you're ready, post a voice recording or a video in your homework room before midnight. No face needed, and you can read from your script. Tomorrow Mark listens to every single one and replies with a voice message."),
+   ("J", "다 되셨으면 이제 진짜 발표예요! 녹음도 좋고 영상도 좋으니까, 편한 걸로 해 주세요. 얼굴 안 나와도 되고, 보고 읽으셔도 돼요. 다 하시면 월요일 녹음이랑 이어서 한번 들어 보세요. 일주일 동안 이만큼이나 오신 거예요. 진짜 고생 많으셨어요!",
+         "When you're ready, it's show time! A voice recording or a video, whichever is easier. No face needed, and you can read from your script. When you're done, play it right after your Monday recording. That's how far you've come in one week. Well done!"),
    ("C", "📈 월요일: 내 이름 한마디 → 금요일: **30초 동안 영어로 내 이야기!** · 이번 주 영어로 말한 횟수 {W}번", "📈 Monday: just my name → Friday: **30 seconds of my own story in English!** · Times you spoke English this week: {W}"),
    ("M", "Take a breath, smile, and go. I can't wait to hear you!")])]))
 

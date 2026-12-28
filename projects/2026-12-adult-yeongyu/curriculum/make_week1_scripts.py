@@ -25,12 +25,12 @@ GOAL = ("1분", "one minute") if MID else ("30초", "30 seconds")
 IDEA_KO = [f"1. **느는 게 느껴지게:** 매일 같은 질문을 수업 처음과 끝에 두 번 받아요. 금요일에는 월요일 녹음을 듣고 {GOAL[0]} 발표를 해요.",
            "2. **영국 사람 마크 티쳐 × 한국 사람 조이쌤:** 마크 티쳐는 진짜 영국 영어를, 조이쌤은 한국 사람이 막히는 이유와 두 나라 이야기를 맡아요.",
            "3. **영어 소리는 전부 마크 티쳐:** 조이쌤은 발음을 가르치지 않고, 영어를 말하지 않아요. 필요한 영어는 화면 카드에 나와요.",
-           "4. **구경하는 대화는 없어요:** 학생이 마크 티쳐와 직접 대화해요. 힌트를 보고 한 번, 힌트 없이 한 번.",
+           "4. **대화 연습은 소리 내서:** 학생이 화면 속 질문에 소리 내어 대답해요. 힌트를 보고 한 번, 힌트 없이 한 번. 녹화 영상이니 '마크 티쳐와 직접 대화한다'고 말하지 않아요.",
            "5. **🇬🇧 영국식 한 끗은 하루 딱 1개.** 조이쌤 말은 꼭 필요한 곳에만 있어요."]
 IDEA_EN = [f"1. **Students feel they're improving.** They get the same question at the start and end of every lesson. On Friday they listen to Monday's recording, then speak for {GOAL[1]}.",
            "2. **British Mark × Korean Joy.** You bring real British English; Joy explains why Koreans get stuck and links British life to Korean life.",
            "3. **All the English is in your voice.** Joy doesn't teach pronunciation or speak English on camera, so speak clearly and warmly.",
-           "4. **No dialogues to just watch.** Students talk to you directly: once with hints, once without.",
+           "4. **Conversation practice, out loud.** Students answer your on-screen questions aloud: once with hints, once without. It's a recording, so we never say they are talking to you live.",
            "5. **🇬🇧 One British twist a day.** Change any detail that isn't true for you, and tell Joy."]
 
 # timing, speaking count and card placeholders

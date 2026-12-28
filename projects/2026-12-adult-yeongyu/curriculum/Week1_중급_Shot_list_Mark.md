@@ -46,9 +46,9 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 **[Int-Mon-18]** I'm Jenny, and I work as a designer. ⏸ I'm Tom, and I work in sales. ⏸ I'm a full-time mum, and I'm a bit of a foodie. ⏸ I'm a student, and I'm a bit of a night owl. ⏸
 > *(Joy: Let's switch. When you see the Korean, you say it in English first. Mark gives t…)*
 **[Int-Mon-20]** Ready? ⏳ I'm Jenny, and I work as a designer. ⏳ I'm Tom, and I work in sales. ⏳ I'm a full-time mum, and I'm a bit of a foodie. ⏳ I'm a student, and I'm a bit of a night owl. Brilliant!
-> *(Joy: Now it's time to talk with Mark yourself. At an event, Mark comes up and says, '…)*
+> *(Joy: Now let's practise a conversation. Imagine you're at an event, and Mark comes up…)*
 
-### ⑤ Talk with Mark · Meeting at an event
+### ⑤ Conversation practice · Meeting at an event
 **[Int-Mon-22]** Hi, I don't think we've met. I'm Mark. ⏳ Lovely to meet you! So, what do you do? ⏱ Oh, that sounds interesting! And what do you do for fun? ⏱ Ha! Lovely. Me? I'm a bit of a tea addict. Well done!
 
 ### ⑥ Britain × Korea · Small talk
@@ -91,9 +91,9 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 **[Int-Tue-11]** I've been working here for two years. ⏸ I've been living in Seoul for ten years. ⏸ I've been doing yoga since last summer. ⏸ I've been watching this drama for ages. ⏸
 **[Int-Tue-12]** Your turn first. Ready? ⏳ I've been working here for two years. ⏳ I've been living in Seoul for ten years. ⏳ I've been doing yoga since last summer. ⏳ I've been watching this drama for ages. Brilliant!
 **[Int-Tue-13]** Now let's make it longer. I've been doing yoga. ⏸ I've been doing yoga for two years. ⏸ I've been doing yoga for two years, and it helps me sleep. ⏸ Now you. I've been … ⏱ Lovely!
-> *(Joy: This time, you're on a trip to London. The bus isn't coming, and the British per…)*
+> *(Joy: Today's conversation practice is at a London bus stop. You're on a trip, the bus…)*
 
-### ⑤ Talk with Mark · A London bus stop
+### ⑤ Conversation practice · A London bus stop
 **[Int-Tue-15]** Excuse me, have you been waiting long? ⏳ Oh dear. Are you here on holiday? ⏱ Lovely! And how long have you been learning English? ⏱ Well, you're doing really well! Oh, look! Here's the bus!
 
 ### ⑥ Britain × Korea · Queuing
@@ -138,7 +138,7 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 **[Int-Wed-13]** Now let's make it longer. What I like most about my town is the river. ⏸ What I like most about my town is the river, because it's quiet. ⏸ I walk there every evening. ⏸ Now you. What I like most about my town is … ⏱ Lovely!
 > *(Joy: You'll hear a phrase British people use to ask 'How's it going there?'. Word for…)*
 
-### ⑤ Talk with Mark · Talking about your town
+### ⑤ Conversation practice · Talking about your town
 **[Int-Wed-15]** So, how are you finding life in your town? ⏱ Lovely! What do you like most about it? ⏱ And is there anything you're not keen on? ⏱ Ha! Fair enough. Well done!
 
 ### ⑥ Britain × Korea · Reading between the lines
@@ -179,9 +179,9 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 ### ④ Swap
 **[Int-Thu-10]** I'm the kind of person who's always early. ⏸ I'm the kind of person who doesn't give up. ⏸ I'm the sort of person who cries at films. ⏸ I'm the sort of person who tries everything once. ⏸
 **[Int-Thu-11]** Your turn first. Ready? ⏳ I'm the kind of person who's always early. ⏳ I'm the kind of person who doesn't give up. ⏳ I'm the sort of person who cries at films. ⏳ I'm the sort of person who tries everything once. Brilliant!
-> *(Joy: Imagine Mark has come to visit Korea. This time, you're the one showing Korea ar…)*
+> *(Joy: For this conversation practice, imagine Mark is visiting Korea and you're the gu…)*
 
-### ⑤ Talk with Mark · If Mark came to Korea
+### ⑤ Conversation practice · If Mark came to Korea
 **[Int-Thu-13]** Shall we go to Busan this weekend? ⏳ Lovely! So, are you a planner? ⏱ Ha! I'm the sort of person who just turns up. And what's good to eat in Busan? ⏱ Ooh, that sounds delicious. Let's go!
 
 ### ⑥ Britain × Korea · Milk first? Sauce first?
@@ -207,15 +207,15 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 
 ### 0 · Listen to Monday's you
 **[Int-Fri-01]** Good morning, everyone! It's Friday. It's show day!
-> *(Joy: It's our first show! There's one thing to do first. Listen to your Monday record…)*
+> *(Joy: It's our first show! There's one thing to do first. Remember the Monday recordin…)*
 
 ### ① Mark goes first
 **[Int-Fri-03]** Let's warm up. And I work as a teacher. ⏸ I've been learning English for ages. ⏸ What I like most is the people. ⏸ Lovely! Now, I'll go first. Hello, I'm Mark, and I work as a teacher. I'm a bit of a tea addict. I'm from Oxford, and I live in England. I've been teaching for ages, and I've been drinking tea for even longer! What I like most about my job is the people. Every class is different, and I learn something new every day. I'm not keen on Mondays, though. I'm the sort of person who needs tea first. So if I look sleepy, just bring me a cup! Lovely to meet you!
 > *(Joy: Now it's your turn. Put your own story into the frame on the screen. Don't write…)*
 
-### ③ Practise line by line with Mark
+### ③ Practise line by line
 **[Int-Fri-05]** Let's practise together. I start, you finish. Hello, I'm … and I work … ⏱ I'm from … ⏳ I've been … ⏱ What I like most … ⏱ I'm not keen on … ⏳ I'm the sort of person who … ⏱ Lovely to meet you! ⏸ Brilliant!
-> *(Joy: When you're ready, post a voice recording or a video in your homework room befor…)*
+> *(Joy: When you're ready, it's show time! A voice recording or a video, whichever is ea…)*
 
 ### ④ Send your show
 **[Int-Fri-07]** Take a breath, smile, and tell me about you. I can't wait!

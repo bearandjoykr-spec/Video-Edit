@@ -39,7 +39,7 @@ The reaction cuts are the same as the beginner class. Film them once and use the
 | ② Sound natural | Mark's voice: linking, stress or pausing + shadowing |
 | ③ 🇬🇧 Twist | Textbook English → what Mark really says. Just one |
 | ④ Swap | Repeat → see the Korean and say it first |
-| ⑤ Talk with Mark | One-to-one chat with a British person: once with hints, once without |
+| ⑤ Conversation practice | Students answer your on-screen questions out loud: once with hints, once without |
 | ⑥ Britain × Korea | Hear a question, find the answer in Mark's story + Joy's Korean side |
 | ⑦ The question again | Same question, longer answer: students hear how much they've grown |
 | ⑧ Homework | Record that answer as their own story |

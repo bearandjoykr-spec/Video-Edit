@@ -6,7 +6,7 @@
 1. **Students feel they're improving.** They get the same question at the start and end of every lesson. On Friday they listen to Monday's recording, then speak for 30 seconds.
 2. **British Mark × Korean Joy.** You bring real British English; Joy explains why Koreans get stuck and links British life to Korean life.
 3. **All the English is in your voice.** Joy doesn't teach pronunciation or speak English on camera, so speak clearly and warmly.
-4. **No dialogues to just watch.** Students talk to you directly: once with hints, once without.
+4. **Conversation practice, out loud.** Students answer your on-screen questions aloud: once with hints, once without. It's a recording, so we never say they are talking to you live.
 5. **🇬🇧 One British twist a day.** Change any detail that isn't true for you, and tell Joy.
 
 **Build-up → Friday's 30-second self-intro**
@@ -29,10 +29,10 @@
 | ② Sentence | 1:56–3:11 | Today's sentence + shadowing at 3 speeds |
 | ③ 🇬🇧 Twist | 3:11–3:51 | Textbook English → what Mark really says. Just one |
 | ④ Swap | 3:51–5:16 | Repeat → see the Korean and say it first |
-| ⑤ Talk with Mark | 5:16–6:28 | One-to-one chat with a British person: once with hints, once without |
-| ⑥ Britain × Korea | 6:28–7:18 | Mark's British story + Joy links it to Korean life |
-| ⑦ The question again | 7:18–8:10 | Same question as the start: students hear how much they've grown |
-| ⑧ Homework | 8:10–8:32 | Record that answer as their own story |
+| ⑤ Conversation practice | 5:16–6:32 | Answer Mark's on-screen questions out loud: once with hints, once without |
+| ⑥ Britain × Korea | 6:32–7:21 | Mark's British story + Joy links it to Korean life |
+| ⑦ The question again | 7:21–8:14 | Same question as the start: students hear how much they've grown |
+| ⑧ Homework | 8:14–8:35 | Record that answer as their own story |
 
 ---
 
@@ -79,8 +79,8 @@
 [Mon-19] **Mark** Ready? ⏳ I'm a teacher. ⏳ I'm a student. ⏳ I'm a coffee lover. ⏳ Lovely to meet you! Brilliant!
 > 🖥 Korean prompts, in the same order
 
-### ⑤ Talk with Mark · Meeting for the first time
-[Mon-20] **Joy** *Now it's time to talk with Mark yourself. First with the hints on the screen, then without. Mark will understand even if you slip, so relax and talk.*
+### ⑤ Conversation practice · Meeting for the first time
+[Mon-20] **Joy** *Now let's practise a conversation. On screen, Mark asks a question and leaves you a moment. Answer out loud, as if it were real. First with the hints, then without. It's fine to slip, so relax.*
 [Mon-21] **Mark** Hello! I'm Mark. What's your name? ⏳ Lovely to meet you! ⏳ I'm a teacher. And you? ⏳ Oh, lovely! Well done!
 > 🖥 💬 Hints: Hello! I'm ___. → Lovely to meet you, too! → I'm a ___.
 > 🖥 🔁 Now without hints! (editor: replay Mark's cut above with no hint card)
@@ -100,10 +100,10 @@
 [Mon-26] **Joy** *Compare it with your first answer. One word, your name, has grown this long. That's how much you've improved today.*
 
 ### ⑧ Homework
-[Mon-27] **Joy** *Today's homework is to record that answer. First copy Mark's voice twice, then change it to your own story and post it in your homework room. And don't delete it. We'll listen to it again on Friday.*
-> 🖥 ✏️ Homework ① Copy Mark's voice twice: apple, cat, bag / Hello! I'm Mark. Lovely to meet you! ② Record your story: **Hello! I'm ___, and I'm a ___. Lovely to meet you!** · By 9 pm (next day is OK) · 💾 This is your day-one recording. We'll play it again on Friday and at graduation!
+[Mon-27] **Joy** *Today's homework is to record that answer. First copy Mark's voice twice, then change it to your own story and record it. And don't delete it! We'll listen to it again on Friday.*
+> 🖥 ✏️ Homework ① Copy Mark's voice twice: apple, cat, bag / Hello! I'm Mark. Lovely to meet you! ② Record your story: **Hello! I'm ___, and I'm a ___. Lovely to meet you!** · See the class notice for where and when to post · 💾 This is your day-one recording. We'll play it again on Friday and at graduation!
 [Mon-28] **Mark** Well done, everyone. See you tomorrow!
-> 🖥 👍 Finished? Tap an emoji in the cheer room!
+> 🖥 👍 That's today's lesson done. Well done!
 
 ---
 
@@ -144,8 +144,8 @@
 [Tue-14] **Mark** Your turn first. Ready? ⏳ I'm from Busan. ⏳ I live in Seoul. ⏳ I live in a flat. ⏳ I live in a flat in Seoul. Lovely!
 > 🖥 Korean prompts, in the same order
 
-### ⑤ Talk with Mark · Where are you from?
-[Tue-15] **Joy** *Today, don't only answer: ask Mark back too. Add the two little words on the screen and it stops feeling like a test and becomes a real conversation.*
+### ⑤ Conversation practice · Where are you from?
+[Tue-15] **Joy** *Today, let's not only answer; let's practise asking back, too. If you only answer, it feels like a job interview. Add the short phrase on the screen and it sounds much more like a conversation.*
 [Tue-16] **Mark** And you? ⏸ And you? ⏸ OK, let's talk! Where are you from? ⏳ Me? I'm from Oxford. Where do you live? ⏳ I live in England. Do you live in a flat? ⏳ Oh, lovely! Well done!
 > 🖥 💬 Hints: I'm from ___. **And you?** → I live in ___. **And you?** → Yes, I live in a flat. / No, I live in a house.
 > 🖥 🔁 Now without hints! (editor: replay Mark's cut above with no hint card)
@@ -163,9 +163,9 @@
 
 ### ⑧ Homework
 [Tue-20] **Joy** *Today, add your home town and where you live to what you recorded yesterday. It'll be two sentences longer. It's much easier if you copy Mark's voice twice first.*
-> 🖥 ✏️ Homework ① Copy Mark's voice twice: egg, bed, pen / I'm from Oxford. I live in England. ② Record your story: **Hello! I'm ___, and I'm a ___. I'm from ___. I live in ___. Lovely to meet you!** · By 9 pm (next day is OK)
+> 🖥 ✏️ Homework ① Copy Mark's voice twice: egg, bed, pen / I'm from Oxford. I live in England. ② Record your story: **Hello! I'm ___, and I'm a ___. I'm from ___. I live in ___. Lovely to meet you!** · See the class notice for where and when to post
 [Tue-21] **Mark** Two days done. Lovely work! See you tomorrow!
-> 🖥 👍 Finished? Tap an emoji in the cheer room!
+> 🖥 👍 That's today's lesson done. Well done!
 
 ---
 
@@ -206,7 +206,7 @@
 [Wed-15] **Mark** Your turn first. Ready? ⏳ I love K-dramas. ⏳ I like coffee. ⏳ I don't like cucumbers. ⏳ I don't like Mondays. Brilliant!
 > 🖥 Korean prompts, in the same order
 
-### ⑤ Talk with Mark · Things we like
+### ⑤ Conversation practice · Things we like
 [Wed-16] **Mark** Let's talk! I love tea. What do you love? ⏳ Oh, lovely! Do you like coffee? ⏳ I like coffee, too. And what don't you like? ⏳ Ha! I don't like Mondays. Well done!
 > 🖥 💬 Hints: I love ___. → Yes, I love coffee! / No, I don't like coffee. → I don't like ___. And you?
 > 🖥 🔁 Now without hints! (editor: replay Mark's cut above with no hint card)
@@ -225,9 +225,9 @@
 
 ### ⑧ Homework
 [Wed-20] **Joy** *Today, add one thing you love and one thing you don't like to your self-introduction, and record it. Compare the length with Monday's recording. It should already be quite a bit longer.*
-> 🖥 ✏️ Homework ① Copy Mark's voice twice: sit, big, fish / I love tea. I don't like Mondays. ② Record your story: **everything so far + I love ___. I don't like ___. + Lovely to meet you!** · By 9 pm (next day is OK)
+> 🖥 ✏️ Homework ① Copy Mark's voice twice: sit, big, fish / I love tea. I don't like Mondays. ② Record your story: **everything so far + I love ___. I don't like ___. + Lovely to meet you!** · See the class notice for where and when to post
 [Wed-21] **Mark** Three days done! See you tomorrow!
-> 🖥 👍 Finished? Tap an emoji in the cheer room!
+> 🖥 👍 That's today's lesson done. Well done!
 
 ---
 
@@ -267,7 +267,7 @@
 [Thu-13] **Mark** Your turn first. Ready? ⏳ I've got a dog. ⏳ I've got two kids. ⏳ I've got a sister. ⏳ I've got a question! Brilliant!
 > 🖥 Korean prompts, in the same order
 
-### ⑤ Talk with Mark · Family and pets
+### ⑤ Conversation practice · Family and pets
 [Thu-14] **Mark** If you haven't got one, just say: No, I haven't. ⏸ No, I haven't. ⏸
 > 🖥 If not: **No, I haven't.**
 [Thu-15] **Mark** OK, let's talk! Have you got a pet? ⏳ Ah, I see! I love dogs. Have you got brothers or sisters? ⏳ Ah, lovely! Me? I've got lots of lovely students. Well done!
@@ -289,10 +289,10 @@
 [Thu-21] **Joy** *On Monday you only said your name. Today you introduced yourself in seven sentences. You got here in four days. Really well done!*
 
 ### ⑧ Homework
-[Thu-22] **Joy** *Today, record these seven sentences in a row. Think of it as practice for tomorrow's show. Tomorrow morning I'll post the show video and the fill-in script in the cheer room.*
-> 🖥 ✏️ Homework ① Copy Mark's voice twice: cup, bus, sun / I've got a cup. I've got a bag. ② Record your story: **Hello! I'm ___, and I'm a ___. / I'm from ___. / I live in ___. / I love ___. / I don't like ___. / I've got ___. / Lovely to meet you!** · By 9 pm (next day is OK)
+[Thu-22] **Joy** *Today, record these seven sentences in a row. Think of it as practice for tomorrow's show. Tomorrow there'll be a fill-in script on the screen, so you don't need to memorise it.*
+> 🖥 ✏️ Homework ① Copy Mark's voice twice: cup, bus, sun / I've got a cup. I've got a bag. ② Record your story: **Hello! I'm ___, and I'm a ___. / I'm from ___. / I live in ___. / I love ___. / I don't like ___. / I've got ___. / Lovely to meet you!** · See the class notice for where and when to post
 [Thu-23] **Mark** Tomorrow is our first Friday show. I can't wait to hear you!
-> 🖥 👍 Finished? Tap an emoji in the cheer room!
+> 🖥 👍 That's today's lesson done. Well done!
 
 ---
 
@@ -300,7 +300,7 @@
 
 ### 0 · Listen to Monday's you
 [Fri-01] **Mark** Good morning, everyone! It's Friday. It's show day!
-[Fri-02] **Joy** *It's our first show! There's one thing to do first. Listen to your Monday recording in your homework room. Then when you do today's show, you'll hear for yourself how much you've improved in a week.*
+[Fri-02] **Joy** *It's our first show! There's one thing to do first. Remember the Monday recording I told you not to delete? Listen to it now. Then when you do today's show, you'll hear for yourself how much you've improved.*
 > 🖥 ⏯ Pause the video and listen to your Monday recording!
 
 ### ① Mark goes first
@@ -312,12 +312,12 @@
 [Fri-04] **Joy** *Now it's your turn. Pause the video here and fill in the blanks with your own story. If writing in English is hard, Korean letters are fine.*
 > 🖥 📝 Script frame: Hello! I'm ___, and I'm a ___. / I'm from ___. / I live in ___. / I love ___. / I don't like ___. / I've got ___. / Lovely to meet you!
 
-### ③ Practise line by line with Mark
+### ③ Practise line by line
 [Fri-05] **Mark** Let's practise together. I start, you finish. Hello! I'm … ⏳ I'm from … ⏳ I live in … ⏳ I love … ⏳ I don't like … ⏳ I've got … ⏳ Lovely to meet you! ⏸ Brilliant!
 > 🖥 🔁 Once more, without looking at your script! (editor: replay Mark's cut above)
 
 ### ④ Send your show
-[Fri-06] **Joy** *When you're ready, post a voice recording or a video in your homework room before midnight. No face needed, and you can read from your script. Tomorrow Mark listens to every single one and replies with a voice message.*
+[Fri-06] **Joy** *When you're ready, it's show time! A voice recording or a video, whichever is easier. No face needed, and you can read from your script. When you're done, play it right after your Monday recording. That's how far you've come in one week. Well done!*
 > 🖥 📈 Monday: just my name → Friday: **30 seconds of my own story in English!** · Times you spoke English this week: 195
 [Fri-07] **Mark** Take a breath, smile, and go. I can't wait to hear you!
 

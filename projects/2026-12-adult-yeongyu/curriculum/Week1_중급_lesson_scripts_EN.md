@@ -6,7 +6,7 @@
 1. **Students feel they're improving.** They get the same question at the start and end of every lesson. On Friday they listen to Monday's recording, then speak for one minute.
 2. **British Mark × Korean Joy.** You bring real British English; Joy explains why Koreans get stuck and links British life to Korean life.
 3. **All the English is in your voice.** Joy doesn't teach pronunciation or speak English on camera, so speak clearly and warmly.
-4. **No dialogues to just watch.** Students talk to you directly: once with hints, once without.
+4. **Conversation practice, out loud.** Students answer your on-screen questions aloud: once with hints, once without. It's a recording, so we never say they are talking to you live.
 5. **🇬🇧 One British twist a day.** Change any detail that isn't true for you, and tell Joy.
 
 **Build-up → Friday's 1-minute self-intro**
@@ -29,10 +29,10 @@
 | ② Sound natural | 2:16–3:16 | Mark's voice: linking, stress or pausing + shadowing |
 | ③ 🇬🇧 Twist | 3:16–4:03 | Textbook English → what Mark really says. Just one |
 | ④ Swap | 4:03–5:28 | Repeat → see the Korean and say it first |
-| ⑤ Talk with Mark | 5:28–7:15 | One-to-one chat with a British person: once with hints, once without |
-| ⑥ Britain × Korea | 7:15–8:13 | Hear a question, find the answer in Mark's story + Joy's Korean side |
-| ⑦ The question again | 8:13–9:24 | Same question, longer answer: students hear how much they've grown |
-| ⑧ Homework | 9:24–9:47 | Record that answer as their own story |
+| ⑤ Conversation practice | 5:28–7:18 | Answer Mark's on-screen questions out loud: once with hints, once without |
+| ⑥ Britain × Korea | 7:18–8:16 | Hear a question, find the answer in Mark's story + Joy's Korean side |
+| ⑦ The question again | 8:16–9:28 | Same question, longer answer: students hear how much they've grown |
+| ⑧ Homework | 9:28–9:51 | Record that answer as their own story |
 
 ---
 
@@ -77,8 +77,8 @@
 [Int-Mon-20] **Mark** Ready? ⏳ I'm Jenny, and I work as a designer. ⏳ I'm Tom, and I work in sales. ⏳ I'm a full-time mum, and I'm a bit of a foodie. ⏳ I'm a student, and I'm a bit of a night owl. Brilliant!
 > 🖥 Korean prompts, in the same order
 
-### ⑤ Talk with Mark · Meeting at an event
-[Int-Mon-21] **Joy** *Now it's time to talk with Mark yourself. At an event, Mark comes up and says, 'I don't think we've met'. First with the hints, then without.*
+### ⑤ Conversation practice · Meeting at an event
+[Int-Mon-21] **Joy** *Now let's practise a conversation. Imagine you're at an event, and Mark comes up and says, 'I don't think we've met'. Answer out loud, as if it were real. First with the hints, then without.*
 [Int-Mon-22] **Mark** Hi, I don't think we've met. I'm Mark. ⏳ Lovely to meet you! So, what do you do? ⏱ Oh, that sounds interesting! And what do you do for fun? ⏱ Ha! Lovely. Me? I'm a bit of a tea addict. Well done!
 > 🖥 💬 Hints: Hi, Mark! I'm ___. → I work as / in / for ___. **+ one more** → I like ___. I'm a bit of a ___.
 > 🖥 🔁 Now without hints! (editor: replay Mark's cut above with no hint card)
@@ -100,9 +100,9 @@
 
 ### ⑧ Homework
 [Int-Mon-29] **Joy** *Today's homework is to record that answer. Copy Mark's voice twice first, then tell your own story for about 30 seconds. If you get stuck, answer the questions on the screen one by one. And don't delete it. We'll listen to it again on Friday.*
-> 🖥 ✏️ Homework ① Copy Mark's voice twice: I'm Mark, and I work as a teacher. ② Record your story (30 s): **I'm ___, and I work ___. I'm from ___. I'm a bit of a ___.** + one more sentence ③ Stuck? What's your job like? · What do you do on days off? · What are you into lately? · By 9 pm (next day is OK) · 💾 This is your day-one recording. We'll play it again on Friday and at graduation!
+> 🖥 ✏️ Homework ① Copy Mark's voice twice: I'm Mark, and I work as a teacher. ② Record your story (30 s): **I'm ___, and I work ___. I'm from ___. I'm a bit of a ___.** + one more sentence ③ Stuck? What's your job like? · What do you do on days off? · What are you into lately? · See the class notice for where and when to post · 💾 This is your day-one recording. We'll play it again on Friday and at graduation!
 [Int-Mon-30] **Mark** Well done, everyone. See you tomorrow!
-> 🖥 👍 Finished? Tap an emoji in the cheer room!
+> 🖥 👍 That's today's lesson done. Well done!
 
 ---
 
@@ -142,8 +142,8 @@
 [Int-Tue-13] **Mark** Now let's make it longer. I've been doing yoga. ⏸ I've been doing yoga for two years. ⏸ I've been doing yoga for two years, and it helps me sleep. ⏸ Now you. I've been … ⏱ Lovely!
 > 🖥 🌱 Grow the sentence: short → longer → your own
 
-### ⑤ Talk with Mark · A London bus stop
-[Int-Tue-14] **Joy** *This time, you're on a trip to London. The bus isn't coming, and the British person next to you starts to chat. In Korea we'd look at our phones, but today let's have a conversation with Mark.*
+### ⑤ Conversation practice · A London bus stop
+[Int-Tue-14] **Joy** *Today's conversation practice is at a London bus stop. You're on a trip, the bus isn't coming, and the British person next to you starts to chat. Mark plays that person. In Korea we'd just look at our phones, but today let's put them away and answer.*
 [Int-Tue-15] **Mark** Excuse me, have you been waiting long? ⏳ Oh dear. Are you here on holiday? ⏱ Lovely! And how long have you been learning English? ⏱ Well, you're doing really well! Oh, look! Here's the bus!
 > 🖥 💬 Hints: Yes, I've been waiting for ages! → Yes, I'm from Korea. **+ one more** → I've been learning English for / since ___. **+ one more**
 > 🖥 🔁 Now without hints! (editor: replay Mark's cut above with no hint card)
@@ -163,9 +163,9 @@
 
 ### ⑧ Homework
 [Int-Tue-20] **Joy** *Today, add something you've been doing for a while to yesterday's story, and talk for about 40 seconds. Exercise is good, watching dramas is good too. Say why you started, and the time will fill up quickly.*
-> 🖥 ✏️ Homework ① Copy Mark's voice twice: I've been learning English for ages. ② Record your story (40 s): **yesterday's story + I've been ___ing for ___.** + one more sentence ③ Stuck? How long have you had your job? · What do you do regularly? · Why did you start? · By 9 pm (next day is OK)
+> 🖥 ✏️ Homework ① Copy Mark's voice twice: I've been learning English for ages. ② Record your story (40 s): **yesterday's story + I've been ___ing for ___.** + one more sentence ③ Stuck? How long have you had your job? · What do you do regularly? · Why did you start? · See the class notice for where and when to post
 [Int-Tue-21] **Mark** Two days done. Lovely work. See you tomorrow!
-> 🖥 👍 Finished? Tap an emoji in the cheer room!
+> 🖥 👍 That's today's lesson done. Well done!
 
 ---
 
@@ -204,7 +204,7 @@
 [Int-Wed-13] **Mark** Now let's make it longer. What I like most about my town is the river. ⏸ What I like most about my town is the river, because it's quiet. ⏸ I walk there every evening. ⏸ Now you. What I like most about my town is … ⏱ Lovely!
 > 🖥 🌱 Grow the sentence: short → longer → your own
 
-### ⑤ Talk with Mark · Talking about your town
+### ⑤ Conversation practice · Talking about your town
 [Int-Wed-14] **Joy** *You'll hear a phrase British people use to ask 'How's it going there?'. Word for word it sounds like 'What did you find?', so it confuses many of us. Now you know, so relax and show off your town.*
 [Int-Wed-15] **Mark** So, how are you finding life in your town? ⏱ Lovely! What do you like most about it? ⏱ And is there anything you're not keen on? ⏱ Ha! Fair enough. Well done!
 > 🖥 💬 Hints: I love it. I've been living here for ___. → What I like most about it is ___. → I'm not very keen on ___. / How are you finding ___? · Fair enough.
@@ -226,9 +226,9 @@
 
 ### ⑧ Homework
 [Int-Wed-20] **Joy** *Today, add one thing you like most and one thing you're not keen on, and talk for about 50 seconds. Be sure to add a sentence saying why. That one sentence is what turns it into real conversation.*
-> 🖥 ✏️ Homework ① Copy Mark's voice twice: What I like MOST about my job is the PEOPLE. ② Record your story (50 s): **everything so far + What I like most about ___ is ___. I'm not keen on ___, though.** + one sentence saying why ③ Stuck? Best thing about your job? · Your town? · Why? · By 9 pm (next day is OK)
+> 🖥 ✏️ Homework ① Copy Mark's voice twice: What I like MOST about my job is the PEOPLE. ② Record your story (50 s): **everything so far + What I like most about ___ is ___. I'm not keen on ___, though.** + one sentence saying why ③ Stuck? Best thing about your job? · Your town? · Why? · See the class notice for where and when to post
 [Int-Wed-21] **Mark** Three days done! You're doing so well. See you tomorrow!
-> 🖥 👍 Finished? Tap an emoji in the cheer room!
+> 🖥 👍 That's today's lesson done. Well done!
 
 ---
 
@@ -264,8 +264,8 @@
 [Int-Thu-11] **Mark** Your turn first. Ready? ⏳ I'm the kind of person who's always early. ⏳ I'm the kind of person who doesn't give up. ⏳ I'm the sort of person who cries at films. ⏳ I'm the sort of person who tries everything once. Brilliant!
 > 🖥 Korean prompts, in the same order
 
-### ⑤ Talk with Mark · If Mark came to Korea
-[Int-Thu-12] **Joy** *Imagine Mark has come to visit Korea. This time, you're the one showing Korea around. Mark wants to go to Busan. Say what you're like when you travel.*
+### ⑤ Conversation practice · If Mark came to Korea
+[Int-Thu-12] **Joy** *For this conversation practice, imagine Mark is visiting Korea and you're the guide. Mark suggests going to Busan! What kind of traveller are you? Answer out loud.*
 [Int-Thu-13] **Mark** Shall we go to Busan this weekend? ⏳ Lovely! So, are you a planner? ⏱ Ha! I'm the sort of person who just turns up. And what's good to eat in Busan? ⏱ Ooh, that sounds delicious. Let's go!
 > 🖥 💬 Hints: Yes, let's go! → I'm the sort of person who ___. **+ one more** → You should try ___. It's ___. / planner · just turn up
 > 🖥 🔁 Now without hints! (editor: replay Mark's cut above with no hint card)
@@ -289,10 +289,10 @@
 [Int-Thu-21] **Joy** *On Monday you stopped at your name and job, and today you kept going all this way. You've come so far. Tomorrow, just share this at the show.*
 
 ### ⑧ Homework
-[Int-Thu-22] **Joy** *Today, tell the whole story from start to finish for one minute. After you say what sort of person you are, give an example; it makes it much more fun. Tomorrow morning I'll post the show video and the script frame in the cheer room.*
-> 🖥 ✏️ Homework ① Copy Mark's voice twice: I'm the sort of person ✂️ who needs tea first. ② Record your story (1 min): **everything so far + I'm the sort of person who ___.** + one example ③ Stuck? In the morning? · On holiday? · What do your friends say? · By 9 pm (next day is OK)
+[Int-Thu-22] **Joy** *Today, tell the whole story from start to finish for one minute. After you say what sort of person you are, give an example; it makes it much more fun. Tomorrow there'll be a script frame on the screen, so you don't need to memorise it.*
+> 🖥 ✏️ Homework ① Copy Mark's voice twice: I'm the sort of person ✂️ who needs tea first. ② Record your story (1 min): **everything so far + I'm the sort of person who ___.** + one example ③ Stuck? In the morning? · On holiday? · What do your friends say? · See the class notice for where and when to post
 [Int-Thu-23] **Mark** Tomorrow is our first Friday show. I can't wait to hear you!
-> 🖥 👍 Finished? Tap an emoji in the cheer room!
+> 🖥 👍 That's today's lesson done. Well done!
 
 ---
 
@@ -300,7 +300,7 @@
 
 ### 0 · Listen to Monday's you
 [Int-Fri-01] **Mark** Good morning, everyone! It's Friday. It's show day!
-[Int-Fri-02] **Joy** *It's our first show! There's one thing to do first. Listen to your Monday recording in your homework room. Then when you do today's show, you'll hear for yourself how much you've improved in a week.*
+[Int-Fri-02] **Joy** *It's our first show! There's one thing to do first. Remember the Monday recording I told you not to delete? Listen to it now. Then when you do today's show, you'll hear for yourself how much you've improved.*
 > 🖥 ⏯ Pause the video and listen to your Monday recording!
 
 ### ① Mark goes first
@@ -313,11 +313,11 @@
 > 🖥 📝 Script frame: Hello, I'm ___, and I work as / in / for ___. I'm a bit of a ___. / I'm from ___, and I live in ___. / I've been ___ing for ___. (+ why) / What I like most about ___ is ___. (+ reason) / I'm not keen on ___, though. / I'm the sort of person who ___. (+ example) / Lovely to meet you!
 > 🖥 ⏯ Pause the video and note your key words!
 
-### ③ Practise line by line with Mark
+### ③ Practise line by line
 [Int-Fri-05] **Mark** Let's practise together. I start, you finish. Hello, I'm … and I work … ⏱ I'm from … ⏳ I've been … ⏱ What I like most … ⏱ I'm not keen on … ⏳ I'm the sort of person who … ⏱ Lovely to meet you! ⏸ Brilliant!
 
 ### ④ Send your show
-[Int-Fri-06] **Joy** *When you're ready, post a voice recording or a video in your homework room before midnight. A little under a minute is fine, and so is getting stuck. Tomorrow Mark listens to every single one and replies with a voice message.*
+[Int-Fri-06] **Joy** *When you're ready, it's show time! A voice recording or a video, whichever is easier. A little under a minute is fine, and so is getting stuck. When you're done, play it right after your Monday recording. That's how far you've come in one week. Well done!*
 > 🖥 📈 Monday: name + job → Friday: **one minute of my own story in English!** · Times you spoke English this week: 169
 [Int-Fri-07] **Mark** Take a breath, smile, and tell me about you. I can't wait!
 

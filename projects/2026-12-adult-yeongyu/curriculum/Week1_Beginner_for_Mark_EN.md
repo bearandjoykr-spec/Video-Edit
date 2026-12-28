@@ -49,7 +49,7 @@ Please record all of Week 1 **before 4 Jan**.
 | ② Sentence | Today's sentence + shadowing at 3 speeds |
 | ③ 🇬🇧 Twist | Textbook English → what Mark really says. Just one |
 | ④ Swap | Repeat → see the Korean and say it first |
-| ⑤ Talk with Mark | One-to-one chat with a British person: once with hints, once without |
+| ⑤ Conversation practice | Students answer your on-screen questions out loud: once with hints, once without |
 | ⑥ Britain × Korea | Mark's British story + Joy links it to Korean life |
 | ⑦ The question again | Same question as the start: students hear how much they've grown |
 | ⑧ Homework | Record that answer as their own story |

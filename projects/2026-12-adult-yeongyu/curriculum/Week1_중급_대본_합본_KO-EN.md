@@ -17,10 +17,10 @@
 | ② 자연스럽게 말하기 · Sound natural | 2:16–3:16 | 마크 티쳐 소리로 잇기·강세·끊기 중 하나 + 쉐도잉 · Mark's voice: linking, stress or pausing + shadowing |
 | ③ 🇬🇧 한 끗 · 🇬🇧 Twist | 3:16–4:03 | 교과서 영어 → 마크 티쳐 영어, 딱 하나 · Textbook English → what Mark really says. Just one |
 | ④ 바꿔 말하기 · Swap | 4:03–5:28 | 따라 하기 → 한국어 보고 내가 먼저 말하기 · Repeat → see the Korean and say it first |
-| ⑤ 마크 티쳐와 대화 · Talk with Mark | 5:28–7:15 | 영국 사람과 1:1 대화. 힌트 보고 한 번, 힌트 없이 한 번 · One-to-one chat with a British person: once with hints, once without |
-| ⑥ 영국 × 한국 · Britain × Korea | 7:15–8:13 | 질문을 먼저 듣고 영국 이야기에서 답 찾기 + 한국 이야기 · Hear a question, find the answer in Mark's story + Joy's Korean side |
-| ⑦ 오늘의 질문, 다시 · The question again | 8:13–9:24 | 처음 질문에 더 길게 대답하고 달라진 나를 확인하기 · Same question, longer answer: students hear how much they've grown |
-| ⑧ 숙제 · Homework | 9:24–9:47 | 방금 한 대답을 내 이야기로 녹음하기 · Record that answer as their own story |
+| ⑤ 대화 연습 · Conversation practice | 5:28–7:18 | 화면 속 마크 티쳐 질문에 소리 내어 대답하기. 힌트 보고 한 번, 힌트 없이 한 번 · Answer Mark's on-screen questions out loud: once with hints, once without |
+| ⑥ 영국 × 한국 · Britain × Korea | 7:18–8:16 | 질문을 먼저 듣고 영국 이야기에서 답 찾기 + 한국 이야기 · Hear a question, find the answer in Mark's story + Joy's Korean side |
+| ⑦ 오늘의 질문, 다시 · The question again | 8:16–9:28 | 처음 질문에 더 길게 대답하고 달라진 나를 확인하기 · Same question, longer answer: students hear how much they've grown |
+| ⑧ 숙제 · Homework | 9:28–9:51 | 방금 한 대답을 내 이야기로 녹음하기 · Record that answer as their own story |
 
 ---
 
@@ -43,12 +43,12 @@
 > 🖥 work **as** a nurse 직업 / work **in** marketing 분야 / work **for** a bank 회사 *(work **as** a nurse (job) / work **in** marketing (field) / work **for** a bank (employer))*
 [중월-10 / Int-Mon-10] **Joy** 그리고 이거 진짜 많이들 하시는데요. '저 회사원이에요'를 영어로 그대로 옮기면, 영국 사람한테는 좀 어색하게 들려요. 마크 티쳐는 뭐라고 하는지 들어 볼까요? *(And if you translate 'I'm a company worker' straight into English, it sounds a little odd to a British person. This is how Mark would say it.)*
 [중월-11 / Int-Mon-11] **Mark** I work in an office. ⏸ I'm a full-time mum. ⏸ I'm a full-time dad. ⏸ I'm retired. ⏸
-> 🖥 😐 ~~I work as an office worker.~~ → 😊 **I work in an office.** 회사원이에요 · a full-time mum / dad 전업주부 · retired 은퇴했어요 · between jobs 쉬고 있어요 *(😐 ~~I work as an office worker.~~ → 😊 **I work in an office.** · a full-time mum / dad · retired · between jobs)*
+> 🖥 😐 ~~I work as an office worker.~~ → 😊 **I work in an office.** 회사원이에요 · a full-time mum / dad 전업주부 · retired 은퇴했어요 · between jobs 새 일을 찾고 있어요 *(😐 ~~I work as an office worker.~~ → 😊 **I work in an office.** · a full-time mum / dad · retired · between jobs)*
 
 ### ② 자연스럽게 말하기 · 이어 말하기 · Sound natural · Linking
 [중월-12 / Int-Mon-12] **Mark** Listen to this. And … I. That's two words. But when I speak, it's: and I. ⏸ And I work. ⏸ And I work as a teacher. ⏸
 > 🖥 🎧 두 단어가 하나처럼 붙어요: **and‿I** · work‿as‿a *(🎧 The words join up: **and‿I** · work‿as‿a)*
-[중월-13 / Int-Mon-13] **Joy** 이번엔 마크 티쳐가 같은 문장을 세 번 말해 줄 건데요, 점점 빨라져요. 그림자처럼 바로 뒤에 딱 붙어서 따라 해 보세요. 마지막은 마크 티쳐가 평소에 말하는 속도예요. 좀 빠르죠? 놓쳐도 괜찮으니까 편하게 따라오세요! *(Now Mark will say the same sentence at three speeds. Follow right behind, like a shadow. The last one is Mark's everyday speed.)*
+[중월-13 / Int-Mon-13] **Joy** 이번엔 마크 티쳐가 같은 문장을 세 번 말해 줄 건데요, 점점 빨라져요. 그림자처럼 바로 뒤에 딱 붙어서 따라 해 보세요. 마지막은 마크 티쳐가 평소에 말하는 속도라서 좀 빨라요. 놓쳐도 괜찮으니까 편하게 따라오세요! *(Now Mark will say the same sentence at three speeds. Follow right behind, like a shadow. The last one is Mark's everyday speed.)*
 [중월-14 / Int-Mon-14] **Mark** Slowly. I'm Mark, and I work as a teacher. ⏸ A bit faster. I'm Mark, and I work as a teacher. ⏸ And my normal speed. I'm Mark, and I work as a teacher! ⏸ Lovely!
 > 🖥 🗣 쉐도잉: ① 천천히 ② 조금 빠르게 ③ 마크 티쳐 속도 *(🗣 Shadowing: ① slowly ② a bit faster ③ Mark's speed)*
 
@@ -66,8 +66,8 @@
 [중월-20 / Int-Mon-20] **Mark** Ready? ⏳ I'm Jenny, and I work as a designer. ⏳ I'm Tom, and I work in sales. ⏳ I'm a full-time mum, and I'm a bit of a foodie. ⏳ I'm a student, and I'm a bit of a night owl. Brilliant!
 > 🖥 한국어: ① 저는 제니이고, 디자이너로 일해요. ② 저는 톰이고, 영업 일을 해요. ③ 저는 전업맘이고, 제가 좀 미식가예요. ④ 저는 학생이고, 제가 좀 올빼미형이에요. *(Korean prompts, in the same order)*
 
-### ⑤ 마크 티쳐와 대화 · 모임에서 처음 만난 날 · Talk with Mark · Meeting at an event
-[중월-21 / Int-Mon-21] **Joy** 이제 마크 티쳐랑 직접 얘기해 볼 시간이에요! 여러분이 어떤 모임에 갔는데, 마크 티쳐가 '어, 저희 처음 뵙는 것 같은데요?' 하고 먼저 말을 걸어요. 처음엔 화면에 있는 힌트 보면서 하시고요, 두 번째는 힌트 없이 해 볼게요. *(Now it's time to talk with Mark yourself. At an event, Mark comes up and says, 'I don't think we've met'. First with the hints, then without.)*
+### ⑤ 대화 연습 · 모임에서 처음 만난 날 · Conversation practice · Meeting at an event
+[중월-21 / Int-Mon-21] **Joy** 이번에는 대화 연습을 해 볼게요. 여러분이 어떤 모임에 갔다고 상상해 보세요. 마크 티쳐가 '어, 저희 처음 뵙는 것 같은데요?' 하고 말을 거는 장면이에요. 질문이 나오면 진짜 대답하는 것처럼 소리 내서 말해 보세요. 처음엔 힌트 보면서 하시고요, 두 번째는 힌트 없이 해 볼게요. *(Now let's practise a conversation. Imagine you're at an event, and Mark comes up and says, 'I don't think we've met'. Answer out loud, as if it were real. First with the hints, then without.)*
 [중월-22 / Int-Mon-22] **Mark** Hi, I don't think we've met. I'm Mark. ⏳ Lovely to meet you! So, what do you do? ⏱ Oh, that sounds interesting! And what do you do for fun? ⏱ Ha! Lovely. Me? I'm a bit of a tea addict. Well done!
 > 🖥 💬 힌트: Hi, Mark! I'm ___. → I work as / in / for ___. **+ 한 문장 더** → I like ___. I'm a bit of a ___. *(💬 Hints: Hi, Mark! I'm ___. → I work as / in / for ___. **+ one more** → I like ___. I'm a bit of a ___.)*
 > 🖥 🔁 이번에는 힌트 없이! (편집: 바로 위 마크 티쳐 컷을 힌트 카드 없이 한 번 더 재생) *(🔁 Now without hints! (editor: replay Mark's cut above with no hint card))*
@@ -85,13 +85,13 @@
 [중월-27 / Int-Mon-27] **Joy** 자, 맨 처음에 했던 질문, 다시 해 볼게요! 이번에는 20초 드릴게요. 무슨 일 하는지 말하고, 거기서 끝내지 말고 내가 좀 어떤 사람인지까지 쭉 이어서 말해 보세요. *(Here's the very first question again. This time you've got 20 seconds. Say what you do, then keep going: what are you 'a bit of'?)*
 > 🖥 🔁 오늘의 질문, 다시! 이번에는 길게 (편집: 맨 처음 질문 컷을 다시 재생, 대답 시간은 20초) *(🔁 Today's question again! Longer this time (editor: replay the question cut from the start, 20 s to answer))*
 > 🖥 📈 수업 전: 이름 + 직업 → 지금: **I'm ___, and I work ___. I'm from ___. I'm a bit of a ___.** + 한 문장 더 · 오늘 영어로 39번 말했어요! *(📈 Before: name + job → Now: **I'm ___, and I work ___. I'm from ___. I'm a bit of a ___.** + one more · You spoke English 39 times today!)*
-[중월-28 / Int-Mon-28] **Joy** 어떠세요, 아까보다 훨씬 길어졌죠? 처음에는 이름이랑 직업 말하고 멈췄는데, 지금은 이만큼이나 이어서 말하셨어요. 금요일에는 이걸로 1분을 말하실 거예요. 진짜로요! *(Compare it with your first answer. It used to stop at your name and job, and now it keeps going. On Friday it'll be a full minute.)*
+[중월-28 / Int-Mon-28] **Joy** 어떠세요, 아까보다 훨씬 길어졌죠? 처음에는 이름이랑 직업 말하고 멈췄는데, 지금은 이만큼이나 이어서 말씀하셨어요. 금요일에는 이걸로 1분을 말씀하실 거예요. 진짜로요! *(Compare it with your first answer. It used to stop at your name and job, and now it keeps going. On Friday it'll be a full minute.)*
 
 ### ⑧ 숙제 · Homework
 [중월-29 / Int-Mon-29] **Joy** 오늘 숙제는요, 방금 말한 거 녹음하시면 돼요. 마크 티쳐 목소리 먼저 두 번 따라 하시고, 그다음에 내 이야기로 30초쯤 말해 보세요. 하다가 막히면 화면에 있는 질문에 하나씩 대답하시면 돼요. 아, 그리고 이 녹음은 절대 지우시면 안 돼요! 금요일에 다시 꺼내서 들어 볼 거거든요. *(Today's homework is to record that answer. Copy Mark's voice twice first, then tell your own story for about 30 seconds. If you get stuck, answer the questions on the screen one by one. And don't delete it. We'll listen to it again on Friday.)*
-> 🖥 ✏️ 오늘의 숙제 ① 마크 티쳐 목소리 듣고 두 번 따라 하기: I'm Mark, and I work as a teacher. ② 내 이야기 녹음 (30초): **I'm ___, and I work ___. I'm from ___. I'm a bit of a ___.** + 한 문장 더 ③ 막히면: 어떤 일을 해요? · 쉬는 날엔 뭘 해요? · 요즘 뭐에 빠졌어요? · 밤 9시까지, 바쁜 날은 다음 날까지 · 💾 입학 녹음이에요. 금요일과 졸업하는 날 다시 들어요! *(✏️ Homework ① Copy Mark's voice twice: I'm Mark, and I work as a teacher. ② Record your story (30 s): **I'm ___, and I work ___. I'm from ___. I'm a bit of a ___.** + one more sentence ③ Stuck? What's your job like? · What do you do on days off? · What are you into lately? · By 9 pm (next day is OK) · 💾 This is your day-one recording. We'll play it again on Friday and at graduation!)*
+> 🖥 ✏️ 오늘의 숙제 ① 마크 티쳐 목소리 듣고 두 번 따라 하기: I'm Mark, and I work as a teacher. ② 내 이야기 녹음 (30초): **I'm ___, and I work ___. I'm from ___. I'm a bit of a ___.** + 한 문장 더 ③ 막히면: 어떤 일을 해요? · 쉬는 날엔 뭘 해요? · 요즘 뭐에 빠졌어요? · 올리는 곳과 시간은 수업 안내를 봐 주세요 · 💾 입학 녹음이에요. 금요일과 졸업하는 날 다시 들어요! *(✏️ Homework ① Copy Mark's voice twice: I'm Mark, and I work as a teacher. ② Record your story (30 s): **I'm ___, and I work ___. I'm from ___. I'm a bit of a ___.** + one more sentence ③ Stuck? What's your job like? · What do you do on days off? · What are you into lately? · See the class notice for where and when to post · 💾 This is your day-one recording. We'll play it again on Friday and at graduation!)*
 [중월-30 / Int-Mon-30] **Mark** Well done, everyone. See you tomorrow!
-> 🖥 👍 다 봤으면 응원방에 이모티콘 꾹! *(👍 Finished? Tap an emoji in the cheer room!)*
+> 🖥 👍 오늘 수업 끝! 정말 잘하셨어요 *(👍 That's today's lesson done. Well done!)*
 
 ---
 
@@ -105,7 +105,7 @@
 > 🖥 ⭐ 오늘의 질문 · 수업 전: 영어를 배운 지 얼마나 됐어요? *(⭐ Today's question · Before the lesson)*
 
 ### ① 오늘의 표현 · I've been ___ing for ___. · Expression · I've been ___ing for ___.
-[중화-03 / Int-Tue-03] **Joy** 혹시 그냥 숫자만 말하셨어요? 괜찮아요! '영어 배운 지 3년 됐어요', 이게 우리가 진짜 많이 막히는 말이거든요. 우리말에는 없는 시제를 써야 해서 그래요. 예전에 시작해서 지금도 계속하고 있는 건, 영어로 이렇게 말해요. *(It's fine if you only said a number. 'I've been learning English for three years' is a sentence Koreans really get stuck on, because it needs a tense Korean doesn't have. Something you started before and still do now is said like this.)*
+[중화-03 / Int-Tue-03] **Joy** 혹시 그냥 숫자만 말씀하셨어요? 괜찮아요! '영어 배운 지 3년 됐어요', 이게 우리가 진짜 많이 막히는 말이거든요. 우리말에는 없는 시제를 써야 해서 그래요. 예전에 시작해서 지금도 계속하고 있는 건, 영어로 이렇게 말해요. *(It's fine if you only said a number. 'I've been learning English for three years' is a sentence Koreans really get stuck on, because it needs a tense Korean doesn't have. Something you started before and still do now is said like this.)*
 [중화-04 / Int-Tue-04] **Mark** I've been learning English for three years. ⏸ I've been learning English for three years. ⏸
 > 🖥 😐 ~~I'm learning English for three years.~~ → 😊 **I've been learning English for three years.** 3년째 영어를 배우고 있어요 *(😐 ~~I'm learning English for three years.~~ → 😊 **I've been learning English for three years.**)*
 [중화-05 / Int-Tue-05] **Mark** For three years. ⏸ For six months. ⏸ Since last summer. ⏸ Since I was twenty. ⏸
@@ -132,8 +132,8 @@
 [중화-13 / Int-Tue-13] **Mark** Now let's make it longer. I've been doing yoga. ⏸ I've been doing yoga for two years. ⏸ I've been doing yoga for two years, and it helps me sleep. ⏸ Now you. I've been … ⏱ Lovely!
 > 🖥 🌱 문장 늘리기: 짧게 → 길게 → 내 이야기로 *(🌱 Grow the sentence: short → longer → your own)*
 
-### ⑤ 마크 티쳐와 대화 · 런던 버스 정류장 · Talk with Mark · A London bus stop
-[중화-14 / Int-Tue-14] **Joy** 이번에는 여러분이 런던에 여행을 간 거예요. 버스는 안 오고, 옆에 서 있던 영국 사람이 갑자기 말을 걸어요. 우리 같으면 이럴 때 그냥 휴대폰 보잖아요. 오늘은 휴대폰 넣어 두고, 마크 티쳐랑 얘기 좀 해 볼게요. *(This time, you're on a trip to London. The bus isn't coming, and the British person next to you starts to chat. In Korea we'd look at our phones, but today let's have a conversation with Mark.)*
+### ⑤ 대화 연습 · 런던 버스 정류장 · Conversation practice · A London bus stop
+[중화-14 / Int-Tue-14] **Joy** 오늘 대화 연습은 런던 버스 정류장이에요. 여러분이 런던에 여행을 갔는데, 버스는 안 오고 옆에 서 있던 영국 사람이 갑자기 말을 걸어요. 마크 티쳐가 그 영국 사람이에요. 우리 같으면 그냥 휴대폰 보잖아요. 오늘은 휴대폰 넣어 두고, 한번 대답해 보는 거예요! *(Today's conversation practice is at a London bus stop. You're on a trip, the bus isn't coming, and the British person next to you starts to chat. Mark plays that person. In Korea we'd just look at our phones, but today let's put them away and answer.)*
 [중화-15 / Int-Tue-15] **Mark** Excuse me, have you been waiting long? ⏳ Oh dear. Are you here on holiday? ⏱ Lovely! And how long have you been learning English? ⏱ Well, you're doing really well! Oh, look! Here's the bus!
 > 🖥 💬 힌트: Yes, I've been waiting for ages! → Yes, I'm from Korea. **+ 한 문장 더** → I've been learning English for / since ___. **+ 한 문장 더** *(💬 Hints: Yes, I've been waiting for ages! → Yes, I'm from Korea. **+ one more** → I've been learning English for / since ___. **+ one more**)*
 > 🖥 🔁 이번에는 힌트 없이! (편집: 바로 위 마크 티쳐 컷을 힌트 카드 없이 한 번 더 재생) *(🔁 Now without hints! (editor: replay Mark's cut above with no hint card))*
@@ -153,9 +153,9 @@
 
 ### ⑧ 숙제 · Homework
 [중화-20 / Int-Tue-20] **Joy** 오늘은 어제 녹음한 거에다가, 내가 꾸준히 해 온 거 하나만 더 붙여서 40초쯤 말해 보세요. 운동도 좋고요, 드라마 보는 것도 좋아요. 그걸 왜 시작했는지까지 얘기하면 40초는 금방 가요. *(Today, add something you've been doing for a while to yesterday's story, and talk for about 40 seconds. Exercise is good, watching dramas is good too. Say why you started, and the time will fill up quickly.)*
-> 🖥 ✏️ 오늘의 숙제 ① 마크 티쳐 목소리 듣고 두 번 따라 하기: I've been learning English for ages. ② 내 이야기 녹음 (40초): **어제 이야기 + I've been ___ing for ___.** + 한 문장 더 ③ 막히면: 지금 일은 얼마나 했어요? · 꾸준히 하는 건요? · 왜 시작했어요? · 밤 9시까지, 바쁜 날은 다음 날까지 *(✏️ Homework ① Copy Mark's voice twice: I've been learning English for ages. ② Record your story (40 s): **yesterday's story + I've been ___ing for ___.** + one more sentence ③ Stuck? How long have you had your job? · What do you do regularly? · Why did you start? · By 9 pm (next day is OK))*
+> 🖥 ✏️ 오늘의 숙제 ① 마크 티쳐 목소리 듣고 두 번 따라 하기: I've been learning English for ages. ② 내 이야기 녹음 (40초): **어제 이야기 + I've been ___ing for ___.** + 한 문장 더 ③ 막히면: 지금 일은 얼마나 했어요? · 꾸준히 하는 건요? · 왜 시작했어요? · 올리는 곳과 시간은 수업 안내를 봐 주세요 *(✏️ Homework ① Copy Mark's voice twice: I've been learning English for ages. ② Record your story (40 s): **yesterday's story + I've been ___ing for ___.** + one more sentence ③ Stuck? How long have you had your job? · What do you do regularly? · Why did you start? · See the class notice for where and when to post)*
 [중화-21 / Int-Tue-21] **Mark** Two days done. Lovely work. See you tomorrow!
-> 🖥 👍 다 봤으면 응원방에 이모티콘 꾹! *(👍 Finished? Tap an emoji in the cheer room!)*
+> 🖥 👍 오늘 수업 끝! 정말 잘하셨어요 *(👍 That's today's lesson done. Well done!)*
 
 ---
 
@@ -195,8 +195,8 @@
 [중수-13 / Int-Wed-13] **Mark** Now let's make it longer. What I like most about my town is the river. ⏸ What I like most about my town is the river, because it's quiet. ⏸ I walk there every evening. ⏸ Now you. What I like most about my town is … ⏱ Lovely!
 > 🖥 🌱 문장 늘리기: 짧게 → 길게 → 내 이야기로 *(🌱 Grow the sentence: short → longer → your own)*
 
-### ⑤ 마크 티쳐와 대화 · 우리 동네 이야기 · Talk with Mark · Talking about your town
-[중수-14 / Int-Wed-14] **Joy** 이번 대화에는요, 영국 사람들이 '지내 보니까 어때요?' 하고 물을 때 쓰는 말이 하나 나와요. 단어만 들으면 '뭘 찾았냐는 건가?' 싶어서 당황하기 쉬워요. 이제 여러분은 아시니까, 당황하지 말고 우리 동네 자랑 실컷 해 보세요! *(You'll hear a phrase British people use to ask 'How's it going there?'. Word for word it sounds like 'What did you find?', so it confuses many of us. Now you know, so relax and show off your town.)*
+### ⑤ 대화 연습 · 우리 동네 이야기 · Conversation practice · Talking about your town
+[중수-14 / Int-Wed-14] **Joy** 이번 대화 연습에는요, 영국 사람들이 '지내 보니까 어때요?' 하고 물을 때 쓰는 말이 하나 나와요. 단어만 들으면 '뭘 찾았냐는 건가?' 싶어서 당황하기 쉬워요. 이제 여러분은 아시니까, 당황하지 말고 우리 동네 자랑 실컷 해 보세요! *(You'll hear a phrase British people use to ask 'How's it going there?'. Word for word it sounds like 'What did you find?', so it confuses many of us. Now you know, so relax and show off your town.)*
 [중수-15 / Int-Wed-15] **Mark** So, how are you finding life in your town? ⏱ Lovely! What do you like most about it? ⏱ And is there anything you're not keen on? ⏱ Ha! Fair enough. Well done!
 > 🖥 💬 힌트: I love it. I've been living here for ___. → What I like most about it is ___. → I'm not very keen on ___. / How are you finding ___? 지내 보니 어때요? · Fair enough. 그럴 수 있죠. *(💬 Hints: I love it. I've been living here for ___. → What I like most about it is ___. → I'm not very keen on ___. / How are you finding ___? · Fair enough.)*
 > 🖥 🔁 이번에는 힌트 없이! (편집: 바로 위 마크 티쳐 컷을 힌트 카드 없이 한 번 더 재생) *(🔁 Now without hints! (editor: replay Mark's cut above with no hint card))*
@@ -217,9 +217,9 @@
 
 ### ⑧ 숙제 · Homework
 [중수-20 / Int-Wed-20] **Joy** 오늘은 어제까지 만든 이야기에, 제일 좋은 거 하나랑 좀 별로인 거 하나를 붙여서 50초쯤 말해 보세요. 그리고 왜 그런지도 한 문장만 꼭 얘기해 주세요. 이유가 들어가야 듣는 사람도 '아, 그래요?' 하고 더 물어보고 싶어지거든요. *(Today, add one thing you like most and one thing you're not keen on, and talk for about 50 seconds. Be sure to add a sentence saying why. That one sentence is what turns it into real conversation.)*
-> 🖥 ✏️ 오늘의 숙제 ① 마크 티쳐 목소리 듣고 두 번 따라 하기: What I like MOST about my job is the PEOPLE. ② 내 이야기 녹음 (50초): **어제까지 이야기 + What I like most about ___ is ___. I'm not keen on ___, though.** + 이유 한 문장 ③ 막히면: 내 일에서 제일 좋은 건? · 우리 동네에서는요? · 왜 좋아요? · 밤 9시까지, 바쁜 날은 다음 날까지 *(✏️ Homework ① Copy Mark's voice twice: What I like MOST about my job is the PEOPLE. ② Record your story (50 s): **everything so far + What I like most about ___ is ___. I'm not keen on ___, though.** + one sentence saying why ③ Stuck? Best thing about your job? · Your town? · Why? · By 9 pm (next day is OK))*
+> 🖥 ✏️ 오늘의 숙제 ① 마크 티쳐 목소리 듣고 두 번 따라 하기: What I like MOST about my job is the PEOPLE. ② 내 이야기 녹음 (50초): **어제까지 이야기 + What I like most about ___ is ___. I'm not keen on ___, though.** + 이유 한 문장 ③ 막히면: 내 일에서 제일 좋은 건? · 우리 동네에서는요? · 왜 좋아요? · 올리는 곳과 시간은 수업 안내를 봐 주세요 *(✏️ Homework ① Copy Mark's voice twice: What I like MOST about my job is the PEOPLE. ② Record your story (50 s): **everything so far + What I like most about ___ is ___. I'm not keen on ___, though.** + one sentence saying why ③ Stuck? Best thing about your job? · Your town? · Why? · See the class notice for where and when to post)*
 [중수-21 / Int-Wed-21] **Mark** Three days done! You're doing so well. See you tomorrow!
-> 🖥 👍 다 봤으면 응원방에 이모티콘 꾹! *(👍 Finished? Tap an emoji in the cheer room!)*
+> 🖥 👍 오늘 수업 끝! 정말 잘하셨어요 *(👍 That's today's lesson done. Well done!)*
 
 ---
 
@@ -256,8 +256,8 @@
 [중목-11 / Int-Thu-11] **Mark** Your turn first. Ready? ⏳ I'm the kind of person who's always early. ⏳ I'm the kind of person who doesn't give up. ⏳ I'm the sort of person who cries at films. ⏳ I'm the sort of person who tries everything once. Brilliant!
 > 🖥 한국어: ① 저는 늘 일찍 오는 사람이에요. ② 저는 포기하지 않는 사람이에요. ③ 저는 영화 보면서 우는 사람이에요. ④ 저는 뭐든 한 번은 해 보는 사람이에요. *(Korean prompts, in the same order)*
 
-### ⑤ 마크 티쳐와 대화 · 마크 티쳐가 한국에 온다면 · Talk with Mark · If Mark came to Korea
-[중목-12 / Int-Thu-12] **Joy** 마크 티쳐가 한국에 놀러 왔다고 한번 상상해 보세요. 이번에는 여러분이 한국을 안내해 주는 거예요. 근데 마크 티쳐가 부산에 가고 싶대요! 여러분은 여행 갈 때 어떤 사람인지, 마크 티쳐한테 얘기해 주세요. *(Imagine Mark has come to visit Korea. This time, you're the one showing Korea around. Mark wants to go to Busan. Say what you're like when you travel.)*
+### ⑤ 대화 연습 · 마크 티쳐가 한국에 온다면 · Conversation practice · If Mark came to Korea
+[중목-12 / Int-Thu-12] **Joy** 이번 대화 연습은요, 마크 티쳐가 한국에 놀러 왔다고 상상해 보는 거예요. 여러분이 한국을 안내해 주는 역할이고요. 근데 마크 티쳐가 부산에 가자고 하네요! 나는 여행 갈 때 어떤 사람인지, 소리 내서 한번 대답해 보세요. *(For this conversation practice, imagine Mark is visiting Korea and you're the guide. Mark suggests going to Busan! What kind of traveller are you? Answer out loud.)*
 [중목-13 / Int-Thu-13] **Mark** Shall we go to Busan this weekend? ⏳ Lovely! So, are you a planner? ⏱ Ha! I'm the sort of person who just turns up. And what's good to eat in Busan? ⏱ Ooh, that sounds delicious. Let's go!
 > 🖥 💬 힌트: Yes, let's go! → I'm the sort of person who ___. **+ 한 문장 더** → You should try ___. It's ___. / planner 계획형 · just turn up 계획 없이 그냥 가다 *(💬 Hints: Yes, let's go! → I'm the sort of person who ___. **+ one more** → You should try ___. It's ___. / planner · just turn up)*
 > 🖥 🔁 이번에는 힌트 없이! (편집: 바로 위 마크 티쳐 컷을 힌트 카드 없이 한 번 더 재생) *(🔁 Now without hints! (editor: replay Mark's cut above with no hint card))*
@@ -278,13 +278,13 @@
 > 🖥 한국어 자막: 안녕하세요, 저는 마크이고 선생님으로 일해요. 제가 차를 좀 좋아해요. 옥스퍼드 출신이고, 영국에 살아요. 아주 오래 가르쳐 왔고, 차는 그보다 더 오래 마셔 왔어요! 제 일에서 제일 좋은 건 사람들이에요. 수업마다 다르고, 저도 매일 새로운 걸 배워요. 월요일은 별로지만요. 저는 차부터 마셔야 하는 사람이에요. 그러니 졸려 보이면 차 한 잔만 가져다주세요! 만나서 정말 반가워요! *(Korean subtitles for the line above)*
 [중목-20 / Int-Thu-20] **Mark** And now, it's your turn. Hello, I'm … and I work … ⏱ I'm from … ⏳ I've been … ⏱ What I like most … ⏱ I'm not keen on … ⏳ I'm the sort of person who … ⏱ Lovely to meet you! ⏸ Brilliant!
 > 🖥 📈 월요일: 이름 + 직업 → 오늘: **1분 동안 이어지는 내 이야기!** · 오늘 영어로 40번 말했어요! *(📈 Monday: name + job → Today: **a whole minute of my own story!** · You spoke English 40 times today!)*
-[중목-21 / Int-Thu-21] **Joy** 여러분, 월요일에는 이름이랑 직업 말하고 딱 멈췄었잖아요. 근데 오늘은 여기까지 쭉 이어서 말하셨어요. 나흘 만에 진짜 많이 느셨어요! 내일 발표회에서 이거 그대로 들려주시면 돼요. *(On Monday you stopped at your name and job, and today you kept going all this way. You've come so far. Tomorrow, just share this at the show.)*
+[중목-21 / Int-Thu-21] **Joy** 여러분, 월요일에는 이름이랑 직업 말하고 딱 멈췄었잖아요. 근데 오늘은 여기까지 쭉 이어서 말씀하셨어요. 나흘 만에 진짜 많이 느셨어요! 내일 발표회에서 이거 그대로 들려주시면 돼요. *(On Monday you stopped at your name and job, and today you kept going all this way. You've come so far. Tomorrow, just share this at the show.)*
 
 ### ⑧ 숙제 · Homework
-[중목-22 / Int-Thu-22] **Joy** 오늘 숙제는 지금까지 만든 이야기를 처음부터 끝까지 쭉 이어서, 1분 동안 말해 보는 거예요. 내가 어떤 사람인지 말하고 나서 예를 하나만 들어 주면 훨씬 재미있어요. 발표회 영상이랑 대본 틀은 내일 아침에 응원방에 올려 드릴게요. *(Today, tell the whole story from start to finish for one minute. After you say what sort of person you are, give an example; it makes it much more fun. Tomorrow morning I'll post the show video and the script frame in the cheer room.)*
-> 🖥 ✏️ 오늘의 숙제 ① 마크 티쳐 목소리 듣고 두 번 따라 하기: I'm the sort of person ✂️ who needs tea first. ② 내 이야기 녹음 (1분): **어제까지 이야기 + I'm the sort of person who ___.** + 예 한 문장 ③ 막히면: 아침에 나는? · 여행 갈 때 나는? · 친구들이 뭐라고 해요? · 밤 9시까지, 바쁜 날은 다음 날까지 *(✏️ Homework ① Copy Mark's voice twice: I'm the sort of person ✂️ who needs tea first. ② Record your story (1 min): **everything so far + I'm the sort of person who ___.** + one example ③ Stuck? In the morning? · On holiday? · What do your friends say? · By 9 pm (next day is OK))*
+[중목-22 / Int-Thu-22] **Joy** 오늘 숙제는 지금까지 만든 이야기를 처음부터 끝까지 쭉 이어서, 1분 동안 말해 보는 거예요. 내가 어떤 사람인지 말하고 나서 예를 하나만 들어 주면 훨씬 재미있어요. 내일은 대본 틀도 화면에 띄워 드릴 거니까, 못 외우셔도 괜찮아요! *(Today, tell the whole story from start to finish for one minute. After you say what sort of person you are, give an example; it makes it much more fun. Tomorrow there'll be a script frame on the screen, so you don't need to memorise it.)*
+> 🖥 ✏️ 오늘의 숙제 ① 마크 티쳐 목소리 듣고 두 번 따라 하기: I'm the sort of person ✂️ who needs tea first. ② 내 이야기 녹음 (1분): **어제까지 이야기 + I'm the sort of person who ___.** + 예 한 문장 ③ 막히면: 아침에 나는? · 여행 갈 때 나는? · 친구들이 뭐라고 해요? · 올리는 곳과 시간은 수업 안내를 봐 주세요 *(✏️ Homework ① Copy Mark's voice twice: I'm the sort of person ✂️ who needs tea first. ② Record your story (1 min): **everything so far + I'm the sort of person who ___.** + one example ③ Stuck? In the morning? · On holiday? · What do your friends say? · See the class notice for where and when to post)*
 [중목-23 / Int-Thu-23] **Mark** Tomorrow is our first Friday show. I can't wait to hear you!
-> 🖥 👍 다 봤으면 응원방에 이모티콘 꾹! *(👍 Finished? Tap an emoji in the cheer room!)*
+> 🖥 👍 오늘 수업 끝! 정말 잘하셨어요 *(👍 That's today's lesson done. Well done!)*
 
 ---
 
@@ -293,7 +293,7 @@
 
 ### 0 · 월요일의 나 듣기 · Listen to Monday's you
 [중금-01 / Int-Fri-01] **Mark** Good morning, everyone! It's Friday. It's show day!
-[중금-02 / Int-Fri-02] **Joy** 여러분, 드디어 첫 발표회 날이에요! 시작하기 전에 꼭 하셔야 할 게 하나 있어요. 숙제방에 가셔서 월요일에 올린 내 녹음을 한번 들어 보세요. 그거 듣고 나서 오늘 발표를 녹음하시면, '어, 나 진짜 늘었네?' 하고 바로 느껴지실 거예요. *(It's our first show! There's one thing to do first. Listen to your Monday recording in your homework room. Then when you do today's show, you'll hear for yourself how much you've improved in a week.)*
+[중금-02 / Int-Fri-02] **Joy** 여러분, 드디어 첫 발표회 날이에요! 시작하기 전에 꼭 하셔야 할 게 하나 있어요. 월요일에 녹음한 거, 제가 지우지 말라고 했던 거 있죠? 그거 꺼내서 한번 들어 보세요. 듣고 나서 오늘 발표를 녹음하시면, '어, 나 진짜 늘었네?' 하고 바로 느껴지실 거예요. *(It's our first show! There's one thing to do first. Remember the Monday recording I told you not to delete? Listen to it now. Then when you do today's show, you'll hear for yourself how much you've improved.)*
 > 🖥 ⏯ 영상을 멈추고, 월요일 녹음 듣고 오기! *(⏯ Pause the video and listen to your Monday recording!)*
 
 ### ① 마크 티쳐 시범 · Mark goes first
@@ -306,11 +306,11 @@
 > 🖥 📝 대본 틀: Hello, I'm ___, and I work as / in / for ___. I'm a bit of a ___. / I'm from ___, and I live in ___. / I've been ___ing for ___. (+ 왜) / What I like most about ___ is ___. (+ 이유) / I'm not keen on ___, though. / I'm the sort of person who ___. (+ 예) / Lovely to meet you! *(📝 Script frame: Hello, I'm ___, and I work as / in / for ___. I'm a bit of a ___. / I'm from ___, and I live in ___. / I've been ___ing for ___. (+ why) / What I like most about ___ is ___. (+ reason) / I'm not keen on ___, though. / I'm the sort of person who ___. (+ example) / Lovely to meet you!)*
 > 🖥 ⏯ 영상을 멈추고, 중요한 단어만 메모하기! *(⏯ Pause the video and note your key words!)*
 
-### ③ 마크 티쳐와 한 줄씩 연습 · Practise line by line with Mark
+### ③ 한 줄씩 따라 연습 · Practise line by line
 [중금-05 / Int-Fri-05] **Mark** Let's practise together. I start, you finish. Hello, I'm … and I work … ⏱ I'm from … ⏳ I've been … ⏱ What I like most … ⏱ I'm not keen on … ⏳ I'm the sort of person who … ⏱ Lovely to meet you! ⏸ Brilliant!
 
 ### ④ 발표 보내기 · Send your show
-[중금-06 / Int-Fri-06] **Joy** 다 되셨으면 녹음도 좋고 영상도 좋으니까, 편한 걸로 오늘 밤 열두 시 전까지 숙제방에 올려 주세요. 1분이 좀 안 돼도 괜찮고, 하다가 막혀도 괜찮아요. 그럼 내일 마크 티쳐가 한 분 한 분 다 듣고, 직접 목소리로 답장을 보내 드릴 거예요. 기대되시죠? *(When you're ready, post a voice recording or a video in your homework room before midnight. A little under a minute is fine, and so is getting stuck. Tomorrow Mark listens to every single one and replies with a voice message.)*
+[중금-06 / Int-Fri-06] **Joy** 다 되셨으면 이제 진짜 발표예요! 녹음도 좋고 영상도 좋으니까, 편한 걸로 해 주세요. 1분이 좀 안 돼도 괜찮고, 하다가 막혀도 괜찮아요. 다 하시면 월요일 녹음이랑 이어서 한번 들어 보세요. 일주일 동안 이만큼이나 오신 거예요. 진짜 고생 많으셨어요! *(When you're ready, it's show time! A voice recording or a video, whichever is easier. A little under a minute is fine, and so is getting stuck. When you're done, play it right after your Monday recording. That's how far you've come in one week. Well done!)*
 > 🖥 📈 월요일: 이름 + 직업 → 금요일: **1분 동안 영어로 내 이야기!** · 이번 주 영어로 말한 횟수 169번 *(📈 Monday: name + job → Friday: **one minute of my own story in English!** · Times you spoke English this week: 169)*
 [중금-07 / Int-Fri-07] **Mark** Take a breath, smile, and tell me about you. I can't wait!
 

@@ -47,7 +47,7 @@ def culture(L, i):
 def talk(l):
     def f(L, i):
         b = "".join(f'<div style="align-self:flex-start;background:#fff;border-radius:8px 28px 28px 28px;padding:16px 30px;max-width:88%"><div style="font-size:23px;color:#2F7D47">마크 티쳐 Mark</div><div style="font-size:35px;line-height:1.3">{q}</div></div><div style="align-self:flex-end;background:#CFEFCB;border-radius:28px 8px 28px 28px;padding:16px 30px;max-width:88%"><div style="font-size:23px;color:#2F7D47">나 You</div><div style="font-size:35px;line-height:1.3">{a}</div></div>' for q, a in l)
-        return top(L, i) + head("마크 티쳐와 이런 대화를 해요", "Chatting with Mark") + f'<div class="b" style="justify-content:space-evenly">{b}</div>' + use("구경하는 대화가 아니라<br>내가 직접 하는 대화예요.")
+        return top(L, i) + head("이런 대화를 연습해요", "Conversation practice") + f'<div class="b" style="justify-content:space-evenly">{b}</div>' + use("영상 속 마크 티쳐 질문에<br>소리 내서 대답해 봐요.")
     return f
 def me(L, i):
     return top(L, i) + head("이렇게 나를 소개하게 돼요", "Introducing yourself") + f'<div class="c" style="background:#fff"><div style="font-size:{L["fs"]}px;line-height:1.6">{L["me"]}</div></div>' + use("4주 동안 나온 말들이 모이면<br>내 이야기가 돼요.")

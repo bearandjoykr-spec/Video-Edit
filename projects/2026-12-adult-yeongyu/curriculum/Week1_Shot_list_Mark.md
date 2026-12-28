@@ -44,9 +44,9 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 **[Mon-16]** I'm a teacher. ⏸ I'm a student. ⏸ I'm a coffee lover. ⏸ I'm a dog lover. ⏸
 > *(Joy: Let's switch. When you see the Korean, you say it in English first. Mark gives t…)*
 **[Mon-19]** Ready? ⏳ I'm a teacher. ⏳ I'm a student. ⏳ I'm a coffee lover. ⏳ Lovely to meet you! Brilliant!
-> *(Joy: Now it's time to talk with Mark yourself. First with the hints on the screen, th…)*
+> *(Joy: Now let's practise a conversation. On screen, Mark asks a question and leaves yo…)*
 
-### ⑤ Talk with Mark · Meeting for the first time
+### ⑤ Conversation practice · Meeting for the first time
 **[Mon-21]** Hello! I'm Mark. What's your name? ⏳ Lovely to meet you! ⏳ I'm a teacher. And you? ⏳ Oh, lovely! Well done!
 
 ### ⑥ Britain × Korea · When you get your coffee
@@ -89,9 +89,9 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 ### ④ Swap
 **[Tue-13]** I'm from Busan. ⏸ I'm from Korea. ⏸ I live in Seoul. ⏸ I live in a flat. ⏸ I live in a house. ⏸ I live in a flat in Seoul. ⏸
 **[Tue-14]** Your turn first. Ready? ⏳ I'm from Busan. ⏳ I live in Seoul. ⏳ I live in a flat. ⏳ I live in a flat in Seoul. Lovely!
-> *(Joy: Today, don't only answer: ask Mark back too. Add the two little words on the scr…)*
+> *(Joy: Today, let's not only answer; let's practise asking back, too. If you only answe…)*
 
-### ⑤ Talk with Mark · Where are you from?
+### ⑤ Conversation practice · Where are you from?
 **[Tue-16]** And you? ⏸ And you? ⏸ OK, let's talk! Where are you from? ⏳ Me? I'm from Oxford. Where do you live? ⏳ I live in England. Do you live in a flat? ⏳ Oh, lovely! Well done!
 
 ### ⑥ Britain × Korea · Our homes
@@ -136,7 +136,7 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 **[Wed-14]** I love K-dramas. ⏸ I love cats. ⏸ I like coffee. ⏸ I don't like cucumbers. ⏸ I don't like Mondays. ⏸
 **[Wed-15]** Your turn first. Ready? ⏳ I love K-dramas. ⏳ I like coffee. ⏳ I don't like cucumbers. ⏳ I don't like Mondays. Brilliant!
 
-### ⑤ Talk with Mark · Things we like
+### ⑤ Conversation practice · Things we like
 **[Wed-16]** Let's talk! I love tea. What do you love? ⏳ Oh, lovely! Do you like coffee? ⏳ I like coffee, too. And what don't you like? ⏳ Ha! I don't like Mondays. Well done!
 
 ### ⑥ Britain × Korea · A cup of tea, a meal together
@@ -179,7 +179,7 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 > *(Joy: I have an older brother and an older sister. In English, an older or younger sis…)*
 **[Thu-13]** Your turn first. Ready? ⏳ I've got a dog. ⏳ I've got two kids. ⏳ I've got a sister. ⏳ I've got a question! Brilliant!
 
-### ⑤ Talk with Mark · Family and pets
+### ⑤ Conversation practice · Family and pets
 **[Thu-14]** If you haven't got one, just say: No, I haven't. ⏸ No, I haven't. ⏸
 **[Thu-15]** OK, let's talk! Have you got a pet? ⏳ Ah, I see! I love dogs. Have you got brothers or sisters? ⏳ Ah, lovely! Me? I've got lots of lovely students. Well done!
 
@@ -204,15 +204,15 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 
 ### 0 · Listen to Monday's you
 **[Fri-01]** Good morning, everyone! It's Friday. It's show day!
-> *(Joy: It's our first show! There's one thing to do first. Listen to your Monday record…)*
+> *(Joy: It's our first show! There's one thing to do first. Remember the Monday recordin…)*
 
 ### ① Mark goes first
 **[Fri-03]** Let's warm up. Apple. ⏸ Egg. ⏸ Fish. ⏸ Cup. ⏸ Lovely! Now, I'll go first. Hello! I'm Mark, and I'm a teacher. I'm from Oxford. I live in England. I love tea, coffee and dogs. I don't like Mondays! I've got lots of lovely students. Lovely to meet you!
 > *(Joy: Now it's your turn. Pause the video here and fill in the blanks with your own st…)*
 
-### ③ Practise line by line with Mark
+### ③ Practise line by line
 **[Fri-05]** Let's practise together. I start, you finish. Hello! I'm … ⏳ I'm from … ⏳ I live in … ⏳ I love … ⏳ I don't like … ⏳ I've got … ⏳ Lovely to meet you! ⏸ Brilliant!
-> *(Joy: When you're ready, post a voice recording or a video in your homework room befor…)*
+> *(Joy: When you're ready, it's show time! A voice recording or a video, whichever is ea…)*
 
 ### ④ Send your show
 **[Fri-07]** Take a breath, smile, and go. I can't wait to hear you!
