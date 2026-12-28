@@ -51,7 +51,7 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 
 ### ⑥ Britain × Korea · Friendly names
 **[Mon-22]** In England, we say 'lovely' all the time. A cup of tea? Lovely. A sunny day? Lovely. A rainy day? Hmm … still lovely! At the shop, I say: 'Lovely, thank you!' And on the bus, the driver says: 'Thanks, love!' It's a warm, friendly word.
-> *(Joy: Did you hear what the bus driver called the passenger? The word means 'love', bu…)*
+> *(Joy: Did you hear what the bus driver said at the end? The driver called a complete s…)*
 
 ### ⑦ The question again
 **[Mon-24]** Let's put it all together. Hello! I'm Mark, ⏸ and I'm a teacher. ⏸ Lovely to meet you! ⏸

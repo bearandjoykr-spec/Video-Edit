@@ -30,9 +30,9 @@
 | ③ 🇬🇧 Twist | 2:58–3:36 | Textbook English → what Mark really says. Just one |
 | ④ Swap | 3:36–4:51 | Repeat → see the Korean and say it first |
 | ⑤ Talk with Mark | 4:51–6:00 | One-to-one chat with a British person: once with hints, once without |
-| ⑥ Britain × Korea | 6:00–6:45 | Mark's British story + Joy links it to Korean life |
-| ⑦ The question again | 6:45–7:33 | Same question as the start: students hear how much they've grown |
-| ⑧ Homework | 7:33–7:53 | Record that answer as their own story |
+| ⑥ Britain × Korea | 6:00–6:48 | Mark's British story + Joy links it to Korean life |
+| ⑦ The question again | 6:48–7:36 | Same question as the start: students hear how much they've grown |
+| ⑧ Homework | 7:36–7:56 | Record that answer as their own story |
 
 ---
 
@@ -89,7 +89,7 @@
 > 🖥 🇬🇧 No need to catch it all. How many times do you hear today's word?
 [Mon-22] **Mark** In England, we say 'lovely' all the time. A cup of tea? Lovely. A sunny day? Lovely. A rainy day? Hmm … still lovely! At the shop, I say: 'Lovely, thank you!' And on the bus, the driver says: 'Thanks, love!' It's a warm, friendly word.
 > 🖥 Korean subtitles for the line above
-[Mon-23] **Joy** *Did you hear what the bus driver called the passenger? The word means 'love', but it's not a confession. It's like calling the lady at a restaurant 'Auntie!' in Korea. She isn't your aunt; it's just warm.*
+[Mon-23] **Joy** *Did you hear what the bus driver said at the end? The driver called a complete stranger 'love'. Surprised? It's not a confession, just a friendly way to talk to someone. In Korea we call the lady at a restaurant 'Auntie!' even though she isn't our aunt. It's just like that.*
 > 🖥 🇬🇧 Thanks, **love**! ≒ 🇰🇷 'Imo-nim!' (Auntie)
 
 ### ⑦ The question again

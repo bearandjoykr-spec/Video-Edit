@@ -100,8 +100,8 @@ DAYS.append(dict(ko="DAY 1 (월) · Hello! I'm ___. · 🇬🇧 Lovely to meet y
    ("C", "🇬🇧 다 못 알아들어도 괜찮아요. 오늘 배운 말이 몇 번 나오는지 들어 보세요!", "🇬🇧 No need to catch it all. How many times do you hear today's word?"),
    ("M", "In England, we say 'lovely' all the time. A cup of tea? Lovely. A sunny day? Lovely. A rainy day? Hmm … still lovely! At the shop, I say: 'Lovely, thank you!' And on the bus, the driver says: 'Thanks, love!' It's a warm, friendly word."),
    ("C", "한국어 자막: 영국에서는 '러블리'라는 말을 늘 써요. 차 한 잔? 러블리. 맑은 날? 러블리. 비 오는 날? 음… 그래도 러블리! 가게에서 저는 말해요. \"좋아요, 고맙습니다!\" 버스에서는 기사님이 말해요. \"고마워요, 손님!\" 따뜻하고 다정한 말이에요.", "Korean subtitles for the line above"),
-   ("J", "버스 기사님이 손님을 부른 말, 들으셨어요? 원래는 사랑이라는 뜻인데, 고백하는 게 아니에요. 우리가 식당에서 '이모님!' 하고 부르는 거랑 비슷해요. 진짜 이모는 아니지만 정겹게 부르는 거죠.",
-         "Did you hear what the bus driver called the passenger? The word means 'love', but it's not a confession. It's like calling the lady at a restaurant 'Auntie!' in Korea. She isn't your aunt; it's just warm."),
+   ("J", "마지막에 버스 기사님이 한 말, 들으셨어요? 처음 보는 손님을 '사랑'이라고 불렀어요. 깜짝 놀라셨죠? 그런데 고백한 게 아니라, 그냥 다정하게 부르는 말이에요. 우리도 식당에서 진짜 이모가 아닌데 '이모님!' 하고 부르잖아요. 딱 그런 느낌이에요.",
+         "Did you hear what the bus driver said at the end? The driver called a complete stranger 'love'. Surprised? It's not a confession, just a friendly way to talk to someone. In Korea we call the lady at a restaurant 'Auntie!' even though she isn't our aunt. It's just like that."),
    ("C", "🇬🇧 Thanks, **love**! ≒ 🇰🇷 이모님~!", "🇬🇧 Thanks, **love**! ≒ 🇰🇷 'Imo-nim!' (Auntie)")]),
   (S7, [
    ("M", "Let's put it all together. Hello! I'm Mark, ⏸ and I'm a teacher. ⏸ Lovely to meet you! ⏸"),

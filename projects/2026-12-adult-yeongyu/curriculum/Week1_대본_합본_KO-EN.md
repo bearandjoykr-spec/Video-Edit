@@ -18,9 +18,9 @@
 | ③ 🇬🇧 한 끗 · 🇬🇧 Twist | 2:58–3:36 | 교과서 영어 → 마크쌤 영어, 딱 하나 · Textbook English → what Mark really says. Just one |
 | ④ 바꿔 말하기 · Swap | 3:36–4:51 | 따라 하기 → 한국어 보고 내가 먼저 말하기 · Repeat → see the Korean and say it first |
 | ⑤ 마크쌤과 대화 · Talk with Mark | 4:51–6:00 | 영국 사람과 1:1 대화. 힌트 보고 한 번, 힌트 없이 한 번 · One-to-one chat with a British person: once with hints, once without |
-| ⑥ 영국 × 한국 · Britain × Korea | 6:00–6:45 | 마크쌤의 영국 이야기 + 조이쌤이 이어 주는 한국 이야기 · Mark's British story + Joy links it to Korean life |
-| ⑦ 오늘의 질문, 다시 · The question again | 6:45–7:33 | 처음 질문에 다시 대답하고 달라진 나를 확인하기 · Same question as the start: students hear how much they've grown |
-| ⑧ 숙제 · Homework | 7:33–7:53 | 방금 한 대답을 내 이야기로 녹음하기 · Record that answer as their own story |
+| ⑥ 영국 × 한국 · Britain × Korea | 6:00–6:48 | 마크쌤의 영국 이야기 + 조이쌤이 이어 주는 한국 이야기 · Mark's British story + Joy links it to Korean life |
+| ⑦ 오늘의 질문, 다시 · The question again | 6:48–7:36 | 처음 질문에 다시 대답하고 달라진 나를 확인하기 · Same question as the start: students hear how much they've grown |
+| ⑧ 숙제 · Homework | 7:36–7:56 | 방금 한 대답을 내 이야기로 녹음하기 · Record that answer as their own story |
 
 ---
 
@@ -78,7 +78,7 @@
 > 🖥 🇬🇧 다 못 알아들어도 괜찮아요. 오늘 배운 말이 몇 번 나오는지 들어 보세요! *(🇬🇧 No need to catch it all. How many times do you hear today's word?)*
 [월-22 / Mon-22] **Mark** In England, we say 'lovely' all the time. A cup of tea? Lovely. A sunny day? Lovely. A rainy day? Hmm … still lovely! At the shop, I say: 'Lovely, thank you!' And on the bus, the driver says: 'Thanks, love!' It's a warm, friendly word.
 > 🖥 한국어 자막: 영국에서는 '러블리'라는 말을 늘 써요. 차 한 잔? 러블리. 맑은 날? 러블리. 비 오는 날? 음… 그래도 러블리! 가게에서 저는 말해요. "좋아요, 고맙습니다!" 버스에서는 기사님이 말해요. "고마워요, 손님!" 따뜻하고 다정한 말이에요. *(Korean subtitles for the line above)*
-[월-23 / Mon-23] **Joy** 버스 기사님이 손님을 부른 말, 들으셨어요? 원래는 사랑이라는 뜻인데, 고백하는 게 아니에요. 우리가 식당에서 '이모님!' 하고 부르는 거랑 비슷해요. 진짜 이모는 아니지만 정겹게 부르는 거죠. *(Did you hear what the bus driver called the passenger? The word means 'love', but it's not a confession. It's like calling the lady at a restaurant 'Auntie!' in Korea. She isn't your aunt; it's just warm.)*
+[월-23 / Mon-23] **Joy** 마지막에 버스 기사님이 한 말, 들으셨어요? 처음 보는 손님을 '사랑'이라고 불렀어요. 깜짝 놀라셨죠? 그런데 고백한 게 아니라, 그냥 다정하게 부르는 말이에요. 우리도 식당에서 진짜 이모가 아닌데 '이모님!' 하고 부르잖아요. 딱 그런 느낌이에요. *(Did you hear what the bus driver said at the end? The driver called a complete stranger 'love'. Surprised? It's not a confession, just a friendly way to talk to someone. In Korea we call the lady at a restaurant 'Auntie!' even though she isn't our aunt. It's just like that.)*
 > 🖥 🇬🇧 Thanks, **love**! ≒ 🇰🇷 이모님~! *(🇬🇧 Thanks, **love**! ≒ 🇰🇷 'Imo-nim!' (Auntie))*
 
 ### ⑦ 오늘의 질문, 다시 · The question again
