@@ -23,9 +23,9 @@ else:
 
 GOAL = ("1분", "one minute") if MID else ("30초", "30 seconds")
 IDEA_KO = [f"1. **느는 게 느껴지게:** 매일 같은 질문을 수업 처음과 끝에 두 번 받아요. 금요일에는 월요일 녹음을 듣고 {GOAL[0]} 발표를 해요.",
-           "2. **영국 사람 마크쌤 × 한국 사람 조이쌤:** 마크쌤은 진짜 영국 영어를, 조이쌤은 한국 사람이 막히는 이유와 두 나라 이야기를 맡아요.",
-           "3. **영어 소리는 전부 마크쌤:** 조이쌤은 발음을 가르치지 않고, 영어를 말하지 않아요. 필요한 영어는 화면 카드에 나와요.",
-           "4. **구경하는 대화는 없어요:** 학생이 마크쌤과 직접 대화해요. 힌트를 보고 한 번, 힌트 없이 한 번.",
+           "2. **영국 사람 마크 티쳐 × 한국 사람 조이쌤:** 마크 티쳐는 진짜 영국 영어를, 조이쌤은 한국 사람이 막히는 이유와 두 나라 이야기를 맡아요.",
+           "3. **영어 소리는 전부 마크 티쳐:** 조이쌤은 발음을 가르치지 않고, 영어를 말하지 않아요. 필요한 영어는 화면 카드에 나와요.",
+           "4. **구경하는 대화는 없어요:** 학생이 마크 티쳐와 직접 대화해요. 힌트를 보고 한 번, 힌트 없이 한 번.",
            "5. **🇬🇧 영국식 한 끗은 하루 딱 1개.** 조이쌤 말은 꼭 필요한 곳에만 있어요."]
 IDEA_EN = [f"1. **Students feel they're improving.** They get the same question at the start and end of every lesson. On Friday they listen to Monday's recording, then speak for {GOAL[1]}.",
            "2. **British Mark × Korean Joy.** You bring real British English; Joy explains why Koreans get stuck and links British life to Korean life.",
@@ -106,7 +106,7 @@ FILM_EN = """## Filming separately: rules for both of you
 
 def head_ko():
     o = [f"# 🐻 성인 영유 {LV_KO} · 1주차 수업영상 대본 (한국어판)", "",
-         f"월~목 수업 4편(**각 약 {LEN}분**) + 금요일 발표회 시범 1편 · {VER_KO} · 조이쌤과 마크쌤이 따로 찍어서 합쳐요", "",
+         f"월~목 수업 4편(**각 약 {LEN}분**) + 금요일 발표회 시범 1편 · {VER_KO} · 조이쌤과 마크 티쳐가 따로 찍어서 합쳐요", "",
          "## 이번 버전의 원칙",
          *IDEA_KO, "",
          "**이어 말하기 → 금요일 30초 자기소개**",
@@ -178,14 +178,14 @@ def shots(who):
              "*(Joy: …)* in grey shows what Joy has just said, so you know where you are. Full script: " + ("Intermediate" if MID else "Beginner") + "_Week1_Lesson_Scripts_English.", ""]
     else:
         o = [f"# 🎬 조이쌤 촬영 대본 · {LV_KO} 1주차 (월~금)", "",
-             "**조이쌤 컷만** 순서대로 모았어요. 마크쌤은 따로 찍고, 편집에서 번호대로 이어 붙여요.",
-             "(마크쌤: …)은 바로 앞에 마크쌤이 하는 말이에요. 흐름만 보시면 돼요. 전체 대본: " + LV_KO + "_1주차_수업영상대본_한국어", ""]
+             "**조이쌤 컷만** 순서대로 모았어요. 마크 티쳐는 따로 찍고, 편집에서 번호대로 이어 붙여요.",
+             "(마크 티쳐: …)은 바로 앞에 마크 티쳐가 하는 말이에요. 흐름만 보시면 돼요. 전체 대본: " + LV_KO + "_1주차_수업영상대본_한국어", ""]
     if en:
         o += ["**New version (26 Dec).** The lessons and all cut numbers are new, so please use only this list.",
               "**The students are your conversation partners.** After a question, stop for a moment and look into the lens as if you're listening. Then say your reply.", ""]
     else:
         o += ["**새 대본이에요 (12월 26일).** 수업 흐름과 컷 번호가 모두 바뀌었으니 예전 대본과 섞지 마세요.",
-              "**적힌 그대로 읽으시면 돼요.** 조이쌤 대사는 모두 우리말이에요. 영어는 마크쌤 목소리와 화면 카드로 나와요.", ""]
+              "**적힌 그대로 읽으시면 돼요.** 조이쌤 대사는 모두 우리말이에요. 영어는 마크 티쳐 목소리와 화면 카드로 나와요.", ""]
     o.append(FILM_EN if en else FILM_KO)
     for day in DAYS:
         o += ["---", "", f"## {day['en' if en else 'ko']}"]
@@ -199,7 +199,7 @@ def shots(who):
                 sec = se if en else sk
                 cue = None
                 if prev and prev[0] != who:
-                    cue = f"> *(Joy: {prev[1]})*" if en else f"> (마크쌤: {prev[1]})"
+                    cue = f"> *(Joy: {prev[1]})*" if en else f"> (마크 티쳐: {prev[1]})"
                 if sec != last:
                     if cue and last is not None:
                         o.append(cue); cue = None
@@ -230,9 +230,9 @@ def shots(who):
         o += [f"**[Mark_{r}]** {t}" for r, t in REACT_M]
     else:
         o += ["## 🎭 리액션 컷 (한 번만 찍으면 일주일 내내 써요)",
-              "마크쌤은 영국, 조이쌤은 한국이라 같이 찍을 수 없어서, 이 짧은 컷들로 대화가 같이 있는 것처럼 보이게 이어 붙여요. "
+              "마크 티쳐는 영국, 조이쌤은 한국이라 같이 찍을 수 없어서, 이 짧은 컷들로 대화가 같이 있는 것처럼 보이게 이어 붙여요. "
               "수업과 같은 자리·같은 화면에서 하나씩 따로 찍고, 파일 이름에 번호(예: Joy_R-03)를 붙여 주세요. "
-              "마크쌤이 방금 말했다고 생각하고 렌즈를 보면 돼요.", ""]
+              "마크 티쳐가 방금 말했다고 생각하고 렌즈를 보면 돼요.", ""]
         o += [f"**[Joy_{r}]** {t}" for r, t, _ in REACT_J]
     o += ["", ("**Matching the two cameras:** face a window (daylight), plain light wall behind, phone at eye level, "
                "chest up. The editor matches colour and size." if en else
@@ -242,12 +242,12 @@ def shots(who):
 
 
 def both():
-    o = [f"# 🐻 성인 영유 {LV_KO} · 1주차 수업영상 대본 (마크쌤 + 조이쌤 합본)",
+    o = [f"# 🐻 성인 영유 {LV_KO} · 1주차 수업영상 대본 (마크 티쳐 + 조이쌤 합본)",
          "# Week 1 lesson video scripts (Mark + Joy, combined)", "",
          f"월~목 수업 4편(각 약 {LEN}분) + 금요일 발표회 시범 1편 · {VER_KO} · 4 lessons + 1 Friday show video", "",
          "## 읽는 법 · How to read",
          "- **Mark** 영어로 말해요. Speaks English.",
-         "- **Joy** 한국어로 말해요. 괄호 안 영어는 마크쌤을 위한 뜻이에요(화면에는 안 나와요). "
+         "- **Joy** 한국어로 말해요. 괄호 안 영어는 마크 티쳐를 위한 뜻이에요(화면에는 안 나와요). "
          "Joy speaks Korean; the English in brackets is what she means, for Mark (not shown on screen).",
          "- 🖥 화면 카드 · on-screen card (editor) · `⏸` 2초 따라 말하기 · 2 s to repeat · `⏳` 5초 대답하기 · 5 s to answer · `⏱` 10초 길게 말하기 · 10 s to speak longer",
          "- **[월-05 / Mon-05]** 촬영 컷 번호 · cut number (same in each shot list)", "",

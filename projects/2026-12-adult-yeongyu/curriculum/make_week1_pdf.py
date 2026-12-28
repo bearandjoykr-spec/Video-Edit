@@ -85,7 +85,7 @@ def row(day, it, n):
 def build():
     o = [f"<!DOCTYPE html><html><head><meta charset='utf-8'><style>{CSS}</style></head><body>"]
     o.append("<h1>🐻 성인 영유 " + ns['LV_KO'] + " · 1주차 수업영상 대본</h1>")
-    o.append(f"<div class='sub'>마크쌤 + 조이쌤 합본 · Mark + Joy combined script · {ns['LV_EN']}<br>월~목 수업 4편 (각 약 {ns['LEN']}분) + 금요일 발표회 시범 1편 · {ns['VER_KO']}</div>")
+    o.append(f"<div class='sub'>마크 티쳐 + 조이쌤 합본 · Mark + Joy combined script · {ns['LV_EN']}<br>월~목 수업 4편 (각 약 {ns['LEN']}분) + 금요일 발표회 시범 1편 · {ns['VER_KO']}</div>")
     o.append("<div class='legend'>"
              "<div class='chip M'><b>Mark</b> 영어 대사 · English</div>"
              "<div class='chip J'><b>Joy</b> 한국어 대사 + <i>영어 뜻 (for Mark)</i></div>"
@@ -124,7 +124,7 @@ def build():
     film = lambda t: "".join(f"<li>{fmt(l[2:])}</li>" for l in t.strip().split("\n") if l.startswith("- "))
     RJ, RM = ns["REACT_J"], ns["REACT_M"]
     o.append("<div class='film'><h1 style='font-size:18pt'>🎭 리액션 컷 · Reaction cuts</h1>"
-             "<p>마크쌤은 영국, 조이쌤은 한국에서 따로 찍어요. 이 짧은 컷들을 대화 사이사이에 넣어 같이 있는 것처럼 이어 붙여요. 한 번 찍으면 일주일 내내 써요."
+             "<p>마크 티쳐는 영국, 조이쌤은 한국에서 따로 찍어요. 이 짧은 컷들을 대화 사이사이에 넣어 같이 있는 것처럼 이어 붙여요. 한 번 찍으면 일주일 내내 써요."
              "<div class='en'>Mark films in the UK, Joy in Korea. These short clips go between dialogue lines so you look together. Film once, use all week.</div></p>"
              "<table class='steps'><tr><td>Joy</td><td></td><td>Mark</td></tr>"
              + "".join(f"<tr><td>{j[0]}</td><td>{fmt(j[1])}<div class='en'>{fmt(j[2])}</div></td><td>{m[0]} {fmt(m[1])}</td></tr>" for j, m in zip(RJ, RM))

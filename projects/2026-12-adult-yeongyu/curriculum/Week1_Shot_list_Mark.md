@@ -49,9 +49,9 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 ### ⑤ Talk with Mark · Meeting for the first time
 **[Mon-21]** Hello! I'm Mark. What's your name? ⏳ Lovely to meet you! ⏳ I'm a teacher. And you? ⏳ Oh, lovely! Well done!
 
-### ⑥ Britain × Korea · Friendly names
-**[Mon-22]** In England, we say 'lovely' all the time. A cup of tea? Lovely. A sunny day? Lovely. A rainy day? Hmm … still lovely! At the shop, I say: 'Lovely, thank you!' And on the bus, the driver says: 'Thanks, love!' It's a warm, friendly word.
-> *(Joy: Did you hear what the bus driver said at the end? The driver called a complete s…)*
+### ⑥ Britain × Korea · When you get your coffee
+**[Mon-22]** In England, we say 'lovely' all the time. A cup of tea? Lovely. A sunny day? Lovely. A rainy day? Hmm … still lovely! And at the café, I get my coffee, and I say: 'Lovely, thank you!' It's a warm, friendly word.
+> *(Joy: Did you hear that? They even say 'lovely' when they get their coffee! It doesn't…)*
 
 ### ⑦ The question again
 **[Mon-24]** Let's put it all together. Hello! I'm Mark, ⏸ and I'm a teacher. ⏸ Lovely to meet you! ⏸

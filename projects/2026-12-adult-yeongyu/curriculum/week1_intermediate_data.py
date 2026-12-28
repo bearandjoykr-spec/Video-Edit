@@ -1,11 +1,11 @@
 # 중급반 (Intermediate) Week 1 lesson scripts, v2 (26 Dec 2026). Same item format and rules as week1_script_data.py.
 # Theme: "나를 길게 말해요". ⏸ = 2 s repeat · ⏳ = 5 s answer · ⏱ = 10 s answer (answer + one more sentence)
-STEPS_KO = [("0 오늘의 질문", "", "마크쌤 질문에 먼저 대답해 보기 (수업 전 내 실력) + 어제 복습"),
+STEPS_KO = [("0 오늘의 질문", "", "마크 티쳐 질문에 먼저 대답해 보기 (수업 전 내 실력) + 어제 복습"),
             ("① 오늘의 표현", "", "우리말과 달라서 막히는 곳을 짚고, 표현 하나 익히기"),
-            ("② 자연스럽게 말하기", "", "마크쌤 소리로 잇기·강세·끊기 중 하나 + 쉐도잉"),
-            ("③ 🇬🇧 한 끗", "", "교과서 영어 → 마크쌤 영어, 딱 하나"),
+            ("② 자연스럽게 말하기", "", "마크 티쳐 소리로 잇기·강세·끊기 중 하나 + 쉐도잉"),
+            ("③ 🇬🇧 한 끗", "", "교과서 영어 → 마크 티쳐 영어, 딱 하나"),
             ("④ 바꿔 말하기", "", "따라 하기 → 한국어 보고 내가 먼저 말하기"),
-            ("⑤ 마크쌤과 대화", "", "영국 사람과 1:1 대화. 힌트 보고 한 번, 힌트 없이 한 번"),
+            ("⑤ 마크 티쳐와 대화", "", "영국 사람과 1:1 대화. 힌트 보고 한 번, 힌트 없이 한 번"),
             ("⑥ 영국 × 한국", "", "질문을 먼저 듣고 영국 이야기에서 답 찾기 + 한국 이야기"),
             ("⑦ 오늘의 질문, 다시", "", "처음 질문에 더 길게 대답하고 달라진 나를 확인하기"),
             ("⑧ 숙제", "", "방금 한 대답을 내 이야기로 녹음하기")]
@@ -20,13 +20,13 @@ STEPS_EN = [("0 Today's question", "", "Students answer Mark cold (their 'before
             ("⑧ Homework", "", "Record that answer as their own story")]
 
 S0 = ("0 · 오늘의 질문", "0 · Today's question")
-S5 = lambda k, e: (f"⑤ 마크쌤과 대화 · {k}", f"⑤ Talk with Mark · {e}")
+S5 = lambda k, e: (f"⑤ 마크 티쳐와 대화 · {k}", f"⑤ Talk with Mark · {e}")
 S7 = ("⑦ 오늘의 질문, 다시", "⑦ The question again")
 S8 = ("⑧ 숙제", "⑧ Homework")
-SHADOW = ("C", "🗣 쉐도잉: ① 천천히 ② 조금 빠르게 ③ 마크쌤 속도", "🗣 Shadowing: ① slowly ② a bit faster ③ Mark's speed")
-ROUND1 = ("C", "🗣 1바퀴: 마크쌤 따라 하기", "🗣 Round 1: repeat after Mark")
-ROUND2 = ("C", "💡 2바퀴: 한국어를 보고 내가 먼저! (5초 뒤 마크쌤 정답)", "💡 Round 2: see the Korean, say it first (Mark's answer after 5 s)")
-AGAIN = ("C", "🔁 이번에는 힌트 없이! (편집: 바로 위 마크쌤 컷을 힌트 카드 없이 한 번 더 재생)", "🔁 Now without hints! (editor: replay Mark's cut above with no hint card)")
+SHADOW = ("C", "🗣 쉐도잉: ① 천천히 ② 조금 빠르게 ③ 마크 티쳐 속도", "🗣 Shadowing: ① slowly ② a bit faster ③ Mark's speed")
+ROUND1 = ("C", "🗣 1바퀴: 마크 티쳐 따라 하기", "🗣 Round 1: repeat after Mark")
+ROUND2 = ("C", "💡 2바퀴: 한국어를 보고 내가 먼저! (5초 뒤 마크 티쳐 정답)", "💡 Round 2: see the Korean, say it first (Mark's answer after 5 s)")
+AGAIN = ("C", "🔁 이번에는 힌트 없이! (편집: 바로 위 마크 티쳐 컷을 힌트 카드 없이 한 번 더 재생)", "🔁 Now without hints! (editor: replay Mark's cut above with no hint card)")
 ASKAGAIN = ("C", "🔁 오늘의 질문, 다시! 이번에는 길게 (편집: 맨 처음 질문 컷을 다시 재생, 대답 시간은 20초)", "🔁 Today's question again! Longer this time (editor: replay the question cut from the start, 20 s to answer)")
 PLUS1 = ("C", "🔙 어제 배운 말로 대답하기 · 대답 + 한 문장 더!", "🔙 Answer with yesterday's lines · answer + one more sentence!")
 SUBS = ("C", "영어 + 한국어 자막 (한 문장씩)", "English + Korean subtitles, line by line")
@@ -40,9 +40,9 @@ DAYS.append(dict(ko="DAY 1 (월) · I'm ___, and I work as ___. · 🇬🇧 a bi
  tag=("중월", "Int-Mon"), sub=("이어 말하기 · linking", "a bit of a ___"), sections=[
   (S0, [
    ("M", "Hello, everyone! I'm Mark. Welcome to the Intermediate Class!"),
-   ("J", "안녕하세요, 여러분! 조이쌤이에요, 반가워요! 우리 반은 영국 사람 마크쌤이랑 한국 사람인 제가 같이 해요. 영어는 마크쌤 목소리로 들으시고요, 우리 한국 사람들이 꼭 막히는 데가 있잖아요. 거기가 왜 막히는지는 제가 우리말로 얘기해 드릴게요.",
+   ("J", "안녕하세요, 여러분! 조이쌤이에요, 반가워요! 우리 반은 영국 사람 마크 티쳐랑 한국 사람인 제가 같이 해요. 영어는 마크 티쳐 목소리로 들으시고요, 우리 한국 사람들이 꼭 막히는 데가 있잖아요. 거기가 왜 막히는지는 제가 우리말로 얘기해 드릴게요.",
          "Hello, everyone! I'm Joy. In this class you have Mark, who's British, and me, a Korean. Hear the English in Mark's voice, and I'll explain in Korean why we keep getting stuck."),
-   ("J", "자, 먼저 마크쌤 질문에 대답부터 해 볼까요? 한두 마디만 하셔도 괜찮아요. 이따 끝날 때 똑같은 질문을 또 할 거거든요. 그때 대답이 얼마나 길어지는지 한번 비교해 보세요.",
+   ("J", "자, 먼저 마크 티쳐 질문에 대답부터 해 볼까요? 한두 마디만 하셔도 괜찮아요. 이따 끝날 때 똑같은 질문을 또 할 거거든요. 그때 대답이 얼마나 길어지는지 한번 비교해 보세요.",
          "First, let's answer Mark's question. A word or two is fine. You'll get the same question at the end, so you can compare how much longer your answer gets."),
    ("M", "So, what do you do? Tell me a bit about yourself. ⏱"),
    ("C", "⭐ 오늘의 질문 · 수업 전: 무슨 일 하세요? 자기소개 좀 해 주세요.", "⭐ Today's question · Before the lesson"),
@@ -51,18 +51,18 @@ DAYS.append(dict(ko="DAY 1 (월) · I'm ___, and I work as ___. · 🇬🇧 a bi
    ("M", "Answer, then add one more. That's all. You can do this!")]),
   (("① 오늘의 표현 · I'm ___, and I work as ___.", "① Expression · I'm ___, and I work as ___."), [
    ("M", "I'm Mark, and I work as a teacher. ⏸"),
-   ("J", "우리말은 참 편해요. 간호사로 일해도, 은행에서 일해도, 마케팅 쪽에서 일해도 그냥 다 '일해요' 하면 되잖아요. 근데 영어는 뒤에 뭐가 오느냐에 따라서 하늘색 글자가 바뀌어요. 외우려고 하지 마시고, 마크쌤 따라 하면서 같이 볼게요.",
+   ("J", "우리말은 참 편해요. 간호사로 일해도, 은행에서 일해도, 마케팅 쪽에서 일해도 그냥 다 '일해요' 하면 되잖아요. 근데 영어는 뒤에 뭐가 오느냐에 따라서 하늘색 글자가 바뀌어요. 외우려고 하지 마시고, 마크 티쳐 따라 하면서 같이 볼게요.",
          "In Korean it's always just 'I work', whether you're a nurse, at a bank or in marketing. In English the blue word changes with what follows. Let's look at it while we repeat after Mark."),
    ("M", "I work as a nurse. ⏸ I work in marketing. ⏸ I work for a bank. ⏸"),
    ("C", "work **as** a nurse 직업 / work **in** marketing 분야 / work **for** a bank 회사", "work **as** a nurse (job) / work **in** marketing (field) / work **for** a bank (employer)"),
-   ("J", "그리고 이거 진짜 많이들 하시는데요. '저 회사원이에요'를 영어로 그대로 옮기면, 영국 사람한테는 좀 어색하게 들려요. 마크쌤은 뭐라고 하는지 들어 볼까요?",
+   ("J", "그리고 이거 진짜 많이들 하시는데요. '저 회사원이에요'를 영어로 그대로 옮기면, 영국 사람한테는 좀 어색하게 들려요. 마크 티쳐는 뭐라고 하는지 들어 볼까요?",
          "And if you translate 'I'm a company worker' straight into English, it sounds a little odd to a British person. This is how Mark would say it."),
    ("M", "I work in an office. ⏸ I'm a full-time mum. ⏸ I'm a full-time dad. ⏸ I'm retired. ⏸"),
    ("C", "😐 ~~I work as an office worker.~~ → 😊 **I work in an office.** 회사원이에요 · a full-time mum / dad 전업주부 · retired 은퇴했어요 · between jobs 쉬고 있어요", "😐 ~~I work as an office worker.~~ → 😊 **I work in an office.** · a full-time mum / dad · retired · between jobs")]),
   (("② 자연스럽게 말하기 · 이어 말하기", "② Sound natural · Linking"), [
    ("M", "Listen to this. And … I. That's two words. But when I speak, it's: and I. ⏸ And I work. ⏸ And I work as a teacher. ⏸"),
    ("C", "🎧 두 단어가 하나처럼 붙어요: **and‿I** · work‿as‿a", "🎧 The words join up: **and‿I** · work‿as‿a"),
-   ("J", "이번엔 마크쌤이 같은 문장을 세 번 말해 줄 건데요, 점점 빨라져요. 그림자처럼 바로 뒤에 딱 붙어서 따라 해 보세요. 마지막은 마크쌤이 평소에 말하는 속도예요. 좀 빠르죠? 놓쳐도 괜찮으니까 편하게 따라오세요!",
+   ("J", "이번엔 마크 티쳐가 같은 문장을 세 번 말해 줄 건데요, 점점 빨라져요. 그림자처럼 바로 뒤에 딱 붙어서 따라 해 보세요. 마지막은 마크 티쳐가 평소에 말하는 속도예요. 좀 빠르죠? 놓쳐도 괜찮으니까 편하게 따라오세요!",
          "Now Mark will say the same sentence at three speeds. Follow right behind, like a shadow. The last one is Mark's everyday speed."),
    ("M", "Slowly. I'm Mark, and I work as a teacher. ⏸ A bit faster. I'm Mark, and I work as a teacher. ⏸ And my normal speed. I'm Mark, and I work as a teacher! ⏸ Lovely!"),
    SHADOW]),
@@ -75,13 +75,13 @@ DAYS.append(dict(ko="DAY 1 (월) · I'm ___, and I work as ___. · 🇬🇧 a bi
   (("④ 바꿔 말하기", "④ Swap"), [
    ROUND1,
    ("M", "I'm Jenny, and I work as a designer. ⏸ I'm Tom, and I work in sales. ⏸ I'm a full-time mum, and I'm a bit of a foodie. ⏸ I'm a student, and I'm a bit of a night owl. ⏸"),
-   ("J", "자, 이제 거꾸로 해 볼게요. 화면에 우리말이 나오면 여러분이 먼저 영어로 말해 보는 거예요. 조금 기다리면 마크쌤이 답을 말해 줄 거니까, 틀릴까 봐 걱정하지 말고 일단 말해 보세요!",
+   ("J", "자, 이제 거꾸로 해 볼게요. 화면에 우리말이 나오면 여러분이 먼저 영어로 말해 보는 거예요. 조금 기다리면 마크 티쳐가 답을 말해 줄 거니까, 틀릴까 봐 걱정하지 말고 일단 말해 보세요!",
          "Let's switch. When you see the Korean, you say it in English first. Mark gives the answer a moment later."),
    ROUND2,
    ("M", "Ready? ⏳ I'm Jenny, and I work as a designer. ⏳ I'm Tom, and I work in sales. ⏳ I'm a full-time mum, and I'm a bit of a foodie. ⏳ I'm a student, and I'm a bit of a night owl. Brilliant!"),
    ("C", "한국어: ① 저는 제니이고, 디자이너로 일해요. ② 저는 톰이고, 영업 일을 해요. ③ 저는 전업맘이고, 제가 좀 미식가예요. ④ 저는 학생이고, 제가 좀 올빼미형이에요.", "Korean prompts, in the same order")]),
   (S5("모임에서 처음 만난 날", "Meeting at an event"), [
-   ("J", "이제 마크쌤이랑 직접 얘기해 볼 시간이에요! 여러분이 어떤 모임에 갔는데, 마크쌤이 '어, 저희 처음 뵙는 것 같은데요?' 하고 먼저 말을 걸어요. 처음엔 화면에 있는 힌트 보면서 하시고요, 두 번째는 힌트 없이 해 볼게요.",
+   ("J", "이제 마크 티쳐랑 직접 얘기해 볼 시간이에요! 여러분이 어떤 모임에 갔는데, 마크 티쳐가 '어, 저희 처음 뵙는 것 같은데요?' 하고 먼저 말을 걸어요. 처음엔 화면에 있는 힌트 보면서 하시고요, 두 번째는 힌트 없이 해 볼게요.",
          "Now it's time to talk with Mark yourself. At an event, Mark comes up and says, 'I don't think we've met'. First with the hints, then without."),
    ("M", "Hi, I don't think we've met. I'm Mark. ⏳ Lovely to meet you! So, what do you do? ⏱ Oh, that sounds interesting! And what do you do for fun? ⏱ Ha! Lovely. Me? I'm a bit of a tea addict. Well done!"),
    ("C", "💬 힌트: Hi, Mark! I'm ___. → I work as / in / for ___. **+ 한 문장 더** → I like ___. I'm a bit of a ___.", "💬 Hints: Hi, Mark! I'm ___. → I work as / in / for ___. **+ one more** → I like ___. I'm a bit of a ___."),
@@ -103,9 +103,9 @@ DAYS.append(dict(ko="DAY 1 (월) · I'm ___, and I work as ___. · 🇬🇧 a bi
    ("J", "어떠세요, 아까보다 훨씬 길어졌죠? 처음에는 이름이랑 직업 말하고 멈췄는데, 지금은 이만큼이나 이어서 말하셨어요. 금요일에는 이걸로 1분을 말하실 거예요. 진짜로요!",
          "Compare it with your first answer. It used to stop at your name and job, and now it keeps going. On Friday it'll be a full minute.")]),
   (S8, [
-   ("J", "오늘 숙제는요, 방금 말한 거 녹음하시면 돼요. 마크쌤 목소리 먼저 두 번 따라 하시고, 그다음에 내 이야기로 30초쯤 말해 보세요. 하다가 막히면 화면에 있는 질문에 하나씩 대답하시면 돼요. 아, 그리고 이 녹음은 절대 지우시면 안 돼요! 금요일에 다시 꺼내서 들어 볼 거거든요.",
+   ("J", "오늘 숙제는요, 방금 말한 거 녹음하시면 돼요. 마크 티쳐 목소리 먼저 두 번 따라 하시고, 그다음에 내 이야기로 30초쯤 말해 보세요. 하다가 막히면 화면에 있는 질문에 하나씩 대답하시면 돼요. 아, 그리고 이 녹음은 절대 지우시면 안 돼요! 금요일에 다시 꺼내서 들어 볼 거거든요.",
          "Today's homework is to record that answer. Copy Mark's voice twice first, then tell your own story for about 30 seconds. If you get stuck, answer the questions on the screen one by one. And don't delete it. We'll listen to it again on Friday."),
-   ("C", "✏️ 오늘의 숙제 ① 마크쌤 목소리 듣고 두 번 따라 하기: I'm Mark, and I work as a teacher. ② 내 이야기 녹음 (30초): **I'm ___, and I work ___. I'm from ___. I'm a bit of a ___.** + 한 문장 더 ③ 막히면: 어떤 일을 해요? · 쉬는 날엔 뭘 해요? · 요즘 뭐에 빠졌어요?" + DUE + " · 💾 입학 녹음이에요. 금요일과 졸업하는 날 다시 들어요!",
+   ("C", "✏️ 오늘의 숙제 ① 마크 티쳐 목소리 듣고 두 번 따라 하기: I'm Mark, and I work as a teacher. ② 내 이야기 녹음 (30초): **I'm ___, and I work ___. I'm from ___. I'm a bit of a ___.** + 한 문장 더 ③ 막히면: 어떤 일을 해요? · 쉬는 날엔 뭘 해요? · 요즘 뭐에 빠졌어요?" + DUE + " · 💾 입학 녹음이에요. 금요일과 졸업하는 날 다시 들어요!",
          "✏️ Homework ① Copy Mark's voice twice: I'm Mark, and I work as a teacher. ② Record your story (30 s): **I'm ___, and I work ___. I'm from ___. I'm a bit of a ___.** + one more sentence ③ Stuck? What's your job like? · What do you do on days off? · What are you into lately?" + DUE_EN + " · 💾 This is your day-one recording. We'll play it again on Friday and at graduation!"),
    ("M", "Well done, everyone. See you tomorrow!"),
    EMOJI])]))
@@ -145,7 +145,7 @@ DAYS.append(dict(ko="DAY 2 (화) · I've been ___ing for ___. · 🇬🇧 for ag
    ("M", "Now let's make it longer. I've been doing yoga. ⏸ I've been doing yoga for two years. ⏸ I've been doing yoga for two years, and it helps me sleep. ⏸ Now you. I've been … ⏱ Lovely!"),
    ("C", "🌱 문장 늘리기: 짧게 → 길게 → 내 이야기로", "🌱 Grow the sentence: short → longer → your own")]),
   (S5("런던 버스 정류장", "A London bus stop"), [
-   ("J", "이번에는 여러분이 런던에 여행을 간 거예요. 버스는 안 오고, 옆에 서 있던 영국 사람이 갑자기 말을 걸어요. 우리 같으면 이럴 때 그냥 휴대폰 보잖아요. 오늘은 휴대폰 넣어 두고, 마크쌤이랑 얘기 좀 해 볼게요.",
+   ("J", "이번에는 여러분이 런던에 여행을 간 거예요. 버스는 안 오고, 옆에 서 있던 영국 사람이 갑자기 말을 걸어요. 우리 같으면 이럴 때 그냥 휴대폰 보잖아요. 오늘은 휴대폰 넣어 두고, 마크 티쳐랑 얘기 좀 해 볼게요.",
          "This time, you're on a trip to London. The bus isn't coming, and the British person next to you starts to chat. In Korea we'd look at our phones, but today let's have a conversation with Mark."),
    ("M", "Excuse me, have you been waiting long? ⏳ Oh dear. Are you here on holiday? ⏱ Lovely! And how long have you been learning English? ⏱ Well, you're doing really well! Oh, look! Here's the bus!"),
    ("C", "💬 힌트: Yes, I've been waiting for ages! → Yes, I'm from Korea. **+ 한 문장 더** → I've been learning English for / since ___. **+ 한 문장 더**", "💬 Hints: Yes, I've been waiting for ages! → Yes, I'm from Korea. **+ one more** → I've been learning English for / since ___. **+ one more**"),
@@ -155,7 +155,7 @@ DAYS.append(dict(ko="DAY 2 (화) · I've been ___ing for ___. · 🇬🇧 for ag
    ("M", "British people are very good at one thing: queuing. We queue at the bus stop. We queue at the bank. For the tennis at Wimbledon, some people sleep in a tent and queue all night! We can wait for ages, and we don't complain. Well, not out loud. But what if someone jumps the queue? Do we shout? No. We say, very quietly, 'Excuse me, there's a queue.' That's a very angry British person."),
    ("C", "한국어 자막: 영국 사람들이 정말 잘하는 게 하나 있어요. 바로 줄 서기예요. 버스 정류장에서도, 은행에서도 줄을 서요. 윔블던 테니스를 보려고 텐트에서 자면서 밤새 줄을 서는 사람도 있어요! 우리는 아주 오래 기다릴 수 있고, 불평도 안 해요. 음, 소리 내서는요. 그런데 누가 새치기를 하면요? 소리를 지를까요? 아니요. 아주 조용히 말해요. \"실례지만, 여기 줄이 있어요.\" 이게 아주 화난 영국 사람이에요.", SUB_EN),
    ("M", "So, what do we say? ⏳ 'Excuse me, there's a queue.' ⏸"),
-   ("J", "우리도 줄 서는 건 진짜 잘하잖아요. 근데 누가 앞에 쓱 끼어들면 '저기요, 줄 서신 거예요?' 하는 그 차가운 말투 있죠? 방금 마크쌤이 조용히 한 말이 딱 그 말투예요.",
+   ("J", "우리도 줄 서는 건 진짜 잘하잖아요. 근데 누가 앞에 쓱 끼어들면 '저기요, 줄 서신 거예요?' 하는 그 차가운 말투 있죠? 방금 마크 티쳐가 조용히 한 말이 딱 그 말투예요.",
          "Koreans are second to none at queuing, too. You know that chilly tone when we ask 'Excuse me, are you in the queue?' Mark's one quiet sentence has exactly that feeling."),
    ("C", "🇬🇧 Excuse me, there's a queue. ≒ 🇰🇷 저기요, 줄 서신 거예요?", "🇬🇧 Excuse me, there's a queue. ≒ 🇰🇷 Excuse me, are you in the queue?")]),
   (S7, [
@@ -165,7 +165,7 @@ DAYS.append(dict(ko="DAY 2 (화) · I've been ___ing for ___. · 🇬🇧 for ag
   (S8, [
    ("J", "오늘은 어제 녹음한 거에다가, 내가 꾸준히 해 온 거 하나만 더 붙여서 40초쯤 말해 보세요. 운동도 좋고요, 드라마 보는 것도 좋아요. 그걸 왜 시작했는지까지 얘기하면 40초는 금방 가요.",
          "Today, add something you've been doing for a while to yesterday's story, and talk for about 40 seconds. Exercise is good, watching dramas is good too. Say why you started, and the time will fill up quickly."),
-   ("C", "✏️ 오늘의 숙제 ① 마크쌤 목소리 듣고 두 번 따라 하기: I've been learning English for ages. ② 내 이야기 녹음 (40초): **어제 이야기 + I've been ___ing for ___.** + 한 문장 더 ③ 막히면: 지금 일은 얼마나 했어요? · 꾸준히 하는 건요? · 왜 시작했어요?" + DUE,
+   ("C", "✏️ 오늘의 숙제 ① 마크 티쳐 목소리 듣고 두 번 따라 하기: I've been learning English for ages. ② 내 이야기 녹음 (40초): **어제 이야기 + I've been ___ing for ___.** + 한 문장 더 ③ 막히면: 지금 일은 얼마나 했어요? · 꾸준히 하는 건요? · 왜 시작했어요?" + DUE,
          "✏️ Homework ① Copy Mark's voice twice: I've been learning English for ages. ② Record your story (40 s): **yesterday's story + I've been ___ing for ___.** + one more sentence ③ Stuck? How long have you had your job? · What do you do regularly? · Why did you start?" + DUE_EN),
    ("M", "Two days done. Lovely work. See you tomorrow!"),
    EMOJI])]))
@@ -226,7 +226,7 @@ DAYS.append(dict(ko="DAY 3 (수) · What I like most about ___ is ___. · 🇬�
   (S8, [
    ("J", "오늘은 어제까지 만든 이야기에, 제일 좋은 거 하나랑 좀 별로인 거 하나를 붙여서 50초쯤 말해 보세요. 그리고 왜 그런지도 한 문장만 꼭 얘기해 주세요. 이유가 들어가야 듣는 사람도 '아, 그래요?' 하고 더 물어보고 싶어지거든요.",
          "Today, add one thing you like most and one thing you're not keen on, and talk for about 50 seconds. Be sure to add a sentence saying why. That one sentence is what turns it into real conversation."),
-   ("C", "✏️ 오늘의 숙제 ① 마크쌤 목소리 듣고 두 번 따라 하기: What I like MOST about my job is the PEOPLE. ② 내 이야기 녹음 (50초): **어제까지 이야기 + What I like most about ___ is ___. I'm not keen on ___, though.** + 이유 한 문장 ③ 막히면: 내 일에서 제일 좋은 건? · 우리 동네에서는요? · 왜 좋아요?" + DUE,
+   ("C", "✏️ 오늘의 숙제 ① 마크 티쳐 목소리 듣고 두 번 따라 하기: What I like MOST about my job is the PEOPLE. ② 내 이야기 녹음 (50초): **어제까지 이야기 + What I like most about ___ is ___. I'm not keen on ___, though.** + 이유 한 문장 ③ 막히면: 내 일에서 제일 좋은 건? · 우리 동네에서는요? · 왜 좋아요?" + DUE,
          "✏️ Homework ① Copy Mark's voice twice: What I like MOST about my job is the PEOPLE. ② Record your story (50 s): **everything so far + What I like most about ___ is ___. I'm not keen on ___, though.** + one sentence saying why ③ Stuck? Best thing about your job? · Your town? · Why?" + DUE_EN),
    ("M", "Three days done! You're doing so well. See you tomorrow!"),
    EMOJI])]))
@@ -266,18 +266,18 @@ DAYS.append(dict(ko="DAY 4 (목) · I'm the kind of person who ___. · 🇬🇧 
    ROUND2,
    ("M", "Your turn first. Ready? ⏳ I'm the kind of person who's always early. ⏳ I'm the kind of person who doesn't give up. ⏳ I'm the sort of person who cries at films. ⏳ I'm the sort of person who tries everything once. Brilliant!"),
    ("C", "한국어: ① 저는 늘 일찍 오는 사람이에요. ② 저는 포기하지 않는 사람이에요. ③ 저는 영화 보면서 우는 사람이에요. ④ 저는 뭐든 한 번은 해 보는 사람이에요.", "Korean prompts, in the same order")]),
-  (S5("마크쌤이 한국에 온다면", "If Mark came to Korea"), [
-   ("J", "마크쌤이 한국에 놀러 왔다고 한번 상상해 보세요. 이번에는 여러분이 한국을 안내해 주는 거예요. 근데 마크쌤이 부산에 가고 싶대요! 여러분은 여행 갈 때 어떤 사람인지, 마크쌤한테 얘기해 주세요.",
+  (S5("마크 티쳐가 한국에 온다면", "If Mark came to Korea"), [
+   ("J", "마크 티쳐가 한국에 놀러 왔다고 한번 상상해 보세요. 이번에는 여러분이 한국을 안내해 주는 거예요. 근데 마크 티쳐가 부산에 가고 싶대요! 여러분은 여행 갈 때 어떤 사람인지, 마크 티쳐한테 얘기해 주세요.",
          "Imagine Mark has come to visit Korea. This time, you're the one showing Korea around. Mark wants to go to Busan. Say what you're like when you travel."),
    ("M", "Shall we go to Busan this weekend? ⏳ Lovely! So, are you a planner? ⏱ Ha! I'm the sort of person who just turns up. And what's good to eat in Busan? ⏱ Ooh, that sounds delicious. Let's go!"),
    ("C", "💬 힌트: Yes, let's go! → I'm the sort of person who ___. **+ 한 문장 더** → You should try ___. It's ___. / planner 계획형 · just turn up 계획 없이 그냥 가다", "💬 Hints: Yes, let's go! → I'm the sort of person who ___. **+ one more** → You should try ___. It's ___. / planner · just turn up"),
    AGAIN]),
   (("⑥ 영국 × 한국 · 우유 먼저? 소스 먼저?", "⑥ Britain × Korea · Milk first? Sauce first?"), [
-   ("C", "❓ 마크쌤은 우유를 먼저 넣을까요, 나중에 넣을까요? 이야기 속에서 답을 찾아보세요.", "❓ Does Mark put the milk in first or last? Find the answer in the story."),
+   ("C", "❓ 마크 티쳐는 우유를 먼저 넣을까요, 나중에 넣을까요? 이야기 속에서 답을 찾아보세요.", "❓ Does Mark put the milk in first or last? Find the answer in the story."),
    ("M", "In Britain, there are two sorts of people. The sort of person who puts the milk in first, and the sort of person who puts the milk in last. It sounds small. It isn't. Families argue about it! Me? I'm the sort of person who puts the milk in last. Tea first, wait, then milk."),
    ("C", "한국어 자막: 영국에는 두 종류의 사람이 있어요. 우유를 먼저 넣는 사람, 그리고 우유를 나중에 넣는 사람. 별일 아닌 것 같죠? 아니에요. 가족끼리도 다퉈요! 저요? 저는 우유를 나중에 넣는 사람이에요. 차 먼저, 기다렸다가, 그다음에 우유죠.", SUB_EN),
    ("M", "So, do I put the milk in first, or last? ⏳ Last!"),
-   ("J", "우리도 이런 거 있잖아요. 탕수육 부먹이냐, 찍먹이냐! 이거 영국 사람한테 영어로 설명해 주면 진짜 재미있겠죠? 마크쌤 따라서 한번 말해 볼까요?",
+   ("J", "우리도 이런 거 있잖아요. 탕수육 부먹이냐, 찍먹이냐! 이거 영국 사람한테 영어로 설명해 주면 진짜 재미있겠죠? 마크 티쳐 따라서 한번 말해 볼까요?",
          "We have a problem like this, too: with sweet and sour pork, do you pour the sauce or dip? It would be such fun to explain this to a British person in English. Shall we say it after Mark?"),
    ("M", "I'm the sort of person who pours the sauce. ⏸ I'm the sort of person who dips. ⏸ And you? Which sort are you? ⏳"),
    ("C", "🇬🇧 우유 먼저 vs 차 먼저 = 🇰🇷 부먹 vs 찍먹 · pour 붓다 · dip 찍다", "🇬🇧 milk first vs tea first = 🇰🇷 pour vs dip")]),
@@ -293,7 +293,7 @@ DAYS.append(dict(ko="DAY 4 (목) · I'm the kind of person who ___. · 🇬🇧 
   (S8, [
    ("J", "오늘 숙제는 지금까지 만든 이야기를 처음부터 끝까지 쭉 이어서, 1분 동안 말해 보는 거예요. 내가 어떤 사람인지 말하고 나서 예를 하나만 들어 주면 훨씬 재미있어요. 발표회 영상이랑 대본 틀은 내일 아침에 응원방에 올려 드릴게요.",
          "Today, tell the whole story from start to finish for one minute. After you say what sort of person you are, give an example; it makes it much more fun. Tomorrow morning I'll post the show video and the script frame in the cheer room."),
-   ("C", "✏️ 오늘의 숙제 ① 마크쌤 목소리 듣고 두 번 따라 하기: I'm the sort of person ✂️ who needs tea first. ② 내 이야기 녹음 (1분): **어제까지 이야기 + I'm the sort of person who ___.** + 예 한 문장 ③ 막히면: 아침에 나는? · 여행 갈 때 나는? · 친구들이 뭐라고 해요?" + DUE,
+   ("C", "✏️ 오늘의 숙제 ① 마크 티쳐 목소리 듣고 두 번 따라 하기: I'm the sort of person ✂️ who needs tea first. ② 내 이야기 녹음 (1분): **어제까지 이야기 + I'm the sort of person who ___.** + 예 한 문장 ③ 막히면: 아침에 나는? · 여행 갈 때 나는? · 친구들이 뭐라고 해요?" + DUE,
          "✏️ Homework ① Copy Mark's voice twice: I'm the sort of person ✂️ who needs tea first. ② Record your story (1 min): **everything so far + I'm the sort of person who ___.** + one example ③ Stuck? In the morning? · On holiday? · What do your friends say?" + DUE_EN),
    ("M", "Tomorrow is our first Friday show. I can't wait to hear you!"),
    EMOJI])]))
@@ -306,7 +306,7 @@ DAYS.append(dict(ko="DAY 5 (금) · 첫 발표회 · 1분 자기소개", en="DAY
    ("J", "여러분, 드디어 첫 발표회 날이에요! 시작하기 전에 꼭 하셔야 할 게 하나 있어요. 숙제방에 가셔서 월요일에 올린 내 녹음을 한번 들어 보세요. 그거 듣고 나서 오늘 발표를 녹음하시면, '어, 나 진짜 늘었네?' 하고 바로 느껴지실 거예요.",
          "It's our first show! There's one thing to do first. Listen to your Monday recording in your homework room. Then when you do today's show, you'll hear for yourself how much you've improved in a week."),
    ("C", "⏯ 영상을 멈추고, 월요일 녹음 듣고 오기!", "⏯ Pause the video and listen to your Monday recording!")]),
-  (("① 마크쌤 시범", "① Mark goes first"), [
+  (("① 마크 티쳐 시범", "① Mark goes first"), [
    ("M", "Let's warm up. And I work as a teacher. ⏸ I've been learning English for ages. ⏸ What I like most is the people. ⏸ Lovely! Now, I'll go first. " + TALK),
    ("C", TALK_KO + " · 이번 주 표현이 나오면 하늘색으로", SUB_EN + " · this week's expressions in blue"), SUBS]),
   (("② 내 대본 만들기", "② Make your script"), [
@@ -314,10 +314,10 @@ DAYS.append(dict(ko="DAY 5 (금) · 첫 발표회 · 1분 자기소개", en="DAY
          "Now it's your turn. Put your own story into the frame on the screen. Don't write it all out: note just a few key words, and you'll sound natural, not like you're reading."),
    ("C", "📝 대본 틀: " + FRAME, "📝 Script frame: " + FRAME_EN),
    ("C", "⏯ 영상을 멈추고, 중요한 단어만 메모하기!", "⏯ Pause the video and note your key words!")]),
-  (("③ 마크쌤과 한 줄씩 연습", "③ Practise line by line with Mark"), [
+  (("③ 마크 티쳐와 한 줄씩 연습", "③ Practise line by line with Mark"), [
    ("M", "Let's practise together. I start, you finish. " + LINES + " Brilliant!")]),
   (("④ 발표 보내기", "④ Send your show"), [
-   ("J", "다 되셨으면 녹음도 좋고 영상도 좋으니까, 편한 걸로 오늘 밤 열두 시 전까지 숙제방에 올려 주세요. 1분이 좀 안 돼도 괜찮고, 하다가 막혀도 괜찮아요. 그럼 내일 마크쌤이 한 분 한 분 다 듣고, 직접 목소리로 답장을 보내 드릴 거예요. 기대되시죠?",
+   ("J", "다 되셨으면 녹음도 좋고 영상도 좋으니까, 편한 걸로 오늘 밤 열두 시 전까지 숙제방에 올려 주세요. 1분이 좀 안 돼도 괜찮고, 하다가 막혀도 괜찮아요. 그럼 내일 마크 티쳐가 한 분 한 분 다 듣고, 직접 목소리로 답장을 보내 드릴 거예요. 기대되시죠?",
          "When you're ready, post a voice recording or a video in your homework room before midnight. A little under a minute is fine, and so is getting stuck. Tomorrow Mark listens to every single one and replies with a voice message."),
    ("C", "📈 월요일: 이름 + 직업 → 금요일: **1분 동안 영어로 내 이야기!** · 이번 주 영어로 말한 횟수 {W}번", "📈 Monday: name + job → Friday: **one minute of my own story in English!** · Times you spoke English this week: {W}"),
    ("M", "Take a breath, smile, and tell me about you. I can't wait!")])]))
