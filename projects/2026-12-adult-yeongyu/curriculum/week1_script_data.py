@@ -100,9 +100,9 @@ DAYS.append(dict(ko="DAY 1 (월) · Hello! I'm ___. · 🇬🇧 Lovely to meet y
    ("C", "🇬🇧 다 못 알아들어도 괜찮아요. 오늘 배운 말이 몇 번 나오는지 들어 보세요!", "🇬🇧 No need to catch it all. How many times do you hear today's word?"),
    ("M", "In England, we say 'lovely' all the time. A cup of tea? Lovely. A sunny day? Lovely. A rainy day? Hmm … still lovely! And at the café, I get my coffee, and I say: 'Lovely, thank you!' It's a warm, friendly word."),
    ("C", "한국어 자막: 영국에서는 '러블리'라는 말을 늘 써요. 차 한 잔? 러블리. 맑은 날? 러블리. 비 오는 날? 음… 그래도 러블리! 그리고 카페에서 커피를 받으면 이렇게 말해요. \"러블리, 고맙습니다!\" 따뜻하고 다정한 말이에요.", "Korean subtitles for the line above"),
-   ("J", "여러분, 들으셨어요? 카페에서 커피 받을 때도 '러블리!' 한대요. 커피가 사랑스럽다는 게 아니라요, '와, 좋아요!' 이런 뜻이에요. 우리도 커피 받으면 '네, 감사합니다~' 하잖아요. 영국 사람들은 거기에 '러블리' 한마디를 더 붙이는 거예요. 다음에 카페 가시면 속으로라도 한번 해 보세요!",
-         "Did you hear that? They even say 'lovely' when they get their coffee! It doesn't mean the coffee is lovable; it's more like 'Oh, great!' In Korea we just say 'Thank you~' when we get our coffee. British people add a little 'lovely'. Next time you're at a café, try it, even just in your head!"),
-   ("C", "☕ 🇰🇷 네, 감사합니다~ → 🇬🇧 **Lovely**, thank you!", "☕ 🇰🇷 'Thank you~' → 🇬🇧 **Lovely**, thank you!")]),
+   ("J", "여러분, 들으셨어요? 카페에서 커피 받을 때도 '러블리!' 하잖아요. 저도 영국에 살았을 때 이 말을 진짜 엄청 들었어요. 커피가 사랑스럽다는 게 아니라요, 그냥 추임새라고 생각하시면 돼요. 우리도 얘기하다가 '오, 좋아요!', '아, 좋다~' 하잖아요. 딱 그런 거예요. 다음에 카페 가시면 속으로라도 한번 해 보세요, '러블리!'",
+         "Did you hear that? They say 'lovely' even when they get their coffee! When I lived in Britain, I heard this word all the time. It doesn't mean the coffee is lovable; just think of it as a little filler, like when Koreans say 'Oh, nice!' as they chat. Next time you're at a café, try it, even just in your head: 'Lovely!'"),
+   ("C", "☕ 🇰🇷 오, 좋아요! 감사합니다~ → 🇬🇧 **Lovely**, thank you!", "☕ 🇰🇷 'Oh, nice! Thank you~' → 🇬🇧 **Lovely**, thank you!")]),
   (S7, [
    ("M", "Let's put it all together. Hello! I'm Mark, ⏸ and I'm a teacher. ⏸ Lovely to meet you! ⏸"),
    ("J", "맨 처음에 마크 티쳐가 했던 질문, 기억나시죠? 그 질문을 지금 다시 할 거예요. 이번엔 이름만 말하고 끝내지 마시고요, 오늘 배운 거 다 붙여서 한번 길게 말해 보세요!",

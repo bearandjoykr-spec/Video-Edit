@@ -51,7 +51,7 @@ Only **your** cuts, in order. Joy films hers separately; the editor joins them b
 
 ### ⑥ Britain × Korea · When you get your coffee
 **[Mon-22]** In England, we say 'lovely' all the time. A cup of tea? Lovely. A sunny day? Lovely. A rainy day? Hmm … still lovely! And at the café, I get my coffee, and I say: 'Lovely, thank you!' It's a warm, friendly word.
-> *(Joy: Did you hear that? They even say 'lovely' when they get their coffee! It doesn't…)*
+> *(Joy: Did you hear that? They say 'lovely' even when they get their coffee! When I liv…)*
 
 ### ⑦ The question again
 **[Mon-24]** Let's put it all together. Hello! I'm Mark, ⏸ and I'm a teacher. ⏸ Lovely to meet you! ⏸

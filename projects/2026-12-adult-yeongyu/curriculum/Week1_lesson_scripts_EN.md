@@ -30,9 +30,9 @@
 | ③ 🇬🇧 Twist | 3:11–3:51 | Textbook English → what Mark really says. Just one |
 | ④ Swap | 3:51–5:16 | Repeat → see the Korean and say it first |
 | ⑤ Talk with Mark | 5:16–6:28 | One-to-one chat with a British person: once with hints, once without |
-| ⑥ Britain × Korea | 6:28–7:16 | Mark's British story + Joy links it to Korean life |
-| ⑦ The question again | 7:16–8:08 | Same question as the start: students hear how much they've grown |
-| ⑧ Homework | 8:08–8:30 | Record that answer as their own story |
+| ⑥ Britain × Korea | 6:28–7:18 | Mark's British story + Joy links it to Korean life |
+| ⑦ The question again | 7:18–8:10 | Same question as the start: students hear how much they've grown |
+| ⑧ Homework | 8:10–8:32 | Record that answer as their own story |
 
 ---
 
@@ -89,8 +89,8 @@
 > 🖥 🇬🇧 No need to catch it all. How many times do you hear today's word?
 [Mon-22] **Mark** In England, we say 'lovely' all the time. A cup of tea? Lovely. A sunny day? Lovely. A rainy day? Hmm … still lovely! And at the café, I get my coffee, and I say: 'Lovely, thank you!' It's a warm, friendly word.
 > 🖥 Korean subtitles for the line above
-[Mon-23] **Joy** *Did you hear that? They even say 'lovely' when they get their coffee! It doesn't mean the coffee is lovable; it's more like 'Oh, great!' In Korea we just say 'Thank you~' when we get our coffee. British people add a little 'lovely'. Next time you're at a café, try it, even just in your head!*
-> 🖥 ☕ 🇰🇷 'Thank you~' → 🇬🇧 **Lovely**, thank you!
+[Mon-23] **Joy** *Did you hear that? They say 'lovely' even when they get their coffee! When I lived in Britain, I heard this word all the time. It doesn't mean the coffee is lovable; just think of it as a little filler, like when Koreans say 'Oh, nice!' as they chat. Next time you're at a café, try it, even just in your head: 'Lovely!'*
+> 🖥 ☕ 🇰🇷 'Oh, nice! Thank you~' → 🇬🇧 **Lovely**, thank you!
 
 ### ⑦ The question again
 [Mon-24] **Mark** Let's put it all together. Hello! I'm Mark, ⏸ and I'm a teacher. ⏸ Lovely to meet you! ⏸

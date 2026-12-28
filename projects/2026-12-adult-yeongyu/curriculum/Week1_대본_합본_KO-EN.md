@@ -18,9 +18,9 @@
 | ③ 🇬🇧 한 끗 · 🇬🇧 Twist | 3:11–3:51 | 교과서 영어 → 마크 티쳐 영어, 딱 하나 · Textbook English → what Mark really says. Just one |
 | ④ 바꿔 말하기 · Swap | 3:51–5:16 | 따라 하기 → 한국어 보고 내가 먼저 말하기 · Repeat → see the Korean and say it first |
 | ⑤ 마크 티쳐와 대화 · Talk with Mark | 5:16–6:28 | 영국 사람과 1:1 대화. 힌트 보고 한 번, 힌트 없이 한 번 · One-to-one chat with a British person: once with hints, once without |
-| ⑥ 영국 × 한국 · Britain × Korea | 6:28–7:16 | 마크 티쳐의 영국 이야기 + 조이쌤이 이어 주는 한국 이야기 · Mark's British story + Joy links it to Korean life |
-| ⑦ 오늘의 질문, 다시 · The question again | 7:16–8:08 | 처음 질문에 다시 대답하고 달라진 나를 확인하기 · Same question as the start: students hear how much they've grown |
-| ⑧ 숙제 · Homework | 8:08–8:30 | 방금 한 대답을 내 이야기로 녹음하기 · Record that answer as their own story |
+| ⑥ 영국 × 한국 · Britain × Korea | 6:28–7:18 | 마크 티쳐의 영국 이야기 + 조이쌤이 이어 주는 한국 이야기 · Mark's British story + Joy links it to Korean life |
+| ⑦ 오늘의 질문, 다시 · The question again | 7:18–8:10 | 처음 질문에 다시 대답하고 달라진 나를 확인하기 · Same question as the start: students hear how much they've grown |
+| ⑧ 숙제 · Homework | 8:10–8:32 | 방금 한 대답을 내 이야기로 녹음하기 · Record that answer as their own story |
 
 ---
 
@@ -78,8 +78,8 @@
 > 🖥 🇬🇧 다 못 알아들어도 괜찮아요. 오늘 배운 말이 몇 번 나오는지 들어 보세요! *(🇬🇧 No need to catch it all. How many times do you hear today's word?)*
 [월-22 / Mon-22] **Mark** In England, we say 'lovely' all the time. A cup of tea? Lovely. A sunny day? Lovely. A rainy day? Hmm … still lovely! And at the café, I get my coffee, and I say: 'Lovely, thank you!' It's a warm, friendly word.
 > 🖥 한국어 자막: 영국에서는 '러블리'라는 말을 늘 써요. 차 한 잔? 러블리. 맑은 날? 러블리. 비 오는 날? 음… 그래도 러블리! 그리고 카페에서 커피를 받으면 이렇게 말해요. "러블리, 고맙습니다!" 따뜻하고 다정한 말이에요. *(Korean subtitles for the line above)*
-[월-23 / Mon-23] **Joy** 여러분, 들으셨어요? 카페에서 커피 받을 때도 '러블리!' 한대요. 커피가 사랑스럽다는 게 아니라요, '와, 좋아요!' 이런 뜻이에요. 우리도 커피 받으면 '네, 감사합니다~' 하잖아요. 영국 사람들은 거기에 '러블리' 한마디를 더 붙이는 거예요. 다음에 카페 가시면 속으로라도 한번 해 보세요! *(Did you hear that? They even say 'lovely' when they get their coffee! It doesn't mean the coffee is lovable; it's more like 'Oh, great!' In Korea we just say 'Thank you~' when we get our coffee. British people add a little 'lovely'. Next time you're at a café, try it, even just in your head!)*
-> 🖥 ☕ 🇰🇷 네, 감사합니다~ → 🇬🇧 **Lovely**, thank you! *(☕ 🇰🇷 'Thank you~' → 🇬🇧 **Lovely**, thank you!)*
+[월-23 / Mon-23] **Joy** 여러분, 들으셨어요? 카페에서 커피 받을 때도 '러블리!' 하잖아요. 저도 영국에 살았을 때 이 말을 진짜 엄청 들었어요. 커피가 사랑스럽다는 게 아니라요, 그냥 추임새라고 생각하시면 돼요. 우리도 얘기하다가 '오, 좋아요!', '아, 좋다~' 하잖아요. 딱 그런 거예요. 다음에 카페 가시면 속으로라도 한번 해 보세요, '러블리!' *(Did you hear that? They say 'lovely' even when they get their coffee! When I lived in Britain, I heard this word all the time. It doesn't mean the coffee is lovable; just think of it as a little filler, like when Koreans say 'Oh, nice!' as they chat. Next time you're at a café, try it, even just in your head: 'Lovely!')*
+> 🖥 ☕ 🇰🇷 오, 좋아요! 감사합니다~ → 🇬🇧 **Lovely**, thank you! *(☕ 🇰🇷 'Oh, nice! Thank you~' → 🇬🇧 **Lovely**, thank you!)*
 
 ### ⑦ 오늘의 질문, 다시 · The question again
 [월-24 / Mon-24] **Mark** Let's put it all together. Hello! I'm Mark, ⏸ and I'm a teacher. ⏸ Lovely to meet you! ⏸
