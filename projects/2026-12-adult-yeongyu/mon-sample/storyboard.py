@@ -1,6 +1,6 @@
 """Storyboard for the Day 1 sample Mark watches before filming (Joy, 28 Dec 2026).
-Joy = real stills; Mark = stand-in still with his cut number, line and pause. English notes are for Mark only.
-Run: python3 storyboard.py <stills dir with f3,f17,f40,f62.jpg> <out dir>"""
+Joy = real stills cut out (hyperframes remove-background) on the same cream as Mark (Joy asked, 28 Dec); Mark = stand-in still with his cut number, line and pause. English notes are for Mark only.
+Run: python3 storyboard.py <stills dir with m3,m40,m62.png> <out dir>"""
 import os, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 SRC, OUT = map(os.path.abspath, sys.argv[1:3])
@@ -29,7 +29,7 @@ CSS = f"""<meta charset=utf-8><style>*{{box-sizing:border-box}}body{{margin:0;wi
 def top(s): return f'<div class=top><span class=day>Day 1</span><span class=step>{s}</span></div>'
 def card(t, c, h): return f'<div class=card><span class=tab style="background:{c}">{t}</span>{h}</div>'
 def sub(a, b): return f'<div class=sub><b>{a}</b><span>{b}</span></div>'
-def joy(n, s, c, a, b): return f'<img class=bg src="file://{SRC}/f{n}.jpg">' + top(s) + c + sub(a, b)
+def joy(n, s, c, a, b): return f'<img class=bg src="file://{SRC}/m{n}.png">' + top(s) + c + sub(a, b)
 def mark(cut, note, s, c, a, b): return '<div class=mk></div>' + top(s) + c + sub(a, b) + f'<div class=note><i>MARK · {cut}</i> · your video goes here<br>{note}</div>'
 def pause(t): return f'<div class=mid style="margin-top:34px;background:{CREAM};border-radius:22px;padding:22px 26px">🎤 {t}<div class=bar><u></u></div></div>'
 Q = "오늘의 질문"; ST = "② 문장"
