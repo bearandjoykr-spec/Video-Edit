@@ -324,3 +324,10 @@ Remade from Mark's paper-collage version (Joy found its fonts 촌스러워). `re
 ### Christmas message reel (Joy, 25 Dec 2026)
 - Emotional greeting format: Joy asks a warm question, Mark's voice reads the lines as a letter that writes itself and scrolls, Joy ends by asking viewers to send the video on. No teaching, no comment keyword. Example: `projects/2026-12-christmas/` (drawn room behind Joy, music box "Silent Night" synthesised in the repo).
 - A plain wall behind Joy makes a clean seasonal background possible. Check every frame where her hand waves.
+
+### List-style information reel (Joy, 28 Dec 2026, "그럴 수도 있지")
+- Keep the real filmed background. No drawn rooms, pasted bear or floating emoji: Joy said it looks like AI.
+- Type copied from Joy's reference (all three looks together): (1) slim white gothic with a soft dark shadow (Pretendard Bold, scaleX .7), (2) mint (#A8F0B4) box with slim black type, plus a round mint number, (3) mint handwriting for every caption (Gaegu Bold; she compared it with Kyobo Handwriting 2025 and preferred Gaegu).
+- The top label shows the Korean reading in brackets under the English phrase, in mint Kyobo Handwriting 2025 with a soft shadow: (잇 해픈즈), (페어 이너프), (아이 겟 댓). Joy tried deep pink and chose mint.
+- Cover and hook title: large tall cream (#FFF1A6) and white type with a black outline. Template: `remotion/src/ItHappens.tsx`.
+- Layout (Joy chose it over a plain wall and a mint border): solid deep green page (#1F4A3C), title and phrase label on the green, Joy in a rounded window below (x 44-1036, y 710-1856). Name tags (친구 / 나) sit beside the Korean line, never on her mouth.
