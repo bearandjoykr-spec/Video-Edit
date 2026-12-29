@@ -14,9 +14,9 @@ That's you, on Friday! We'll build it step by step. Today is step one: what you 
 
 MARK 2
 Yes, let's start! Here's a quick question. What do you do?
-PAUSE 3
+PAUSE 5
 And tell me one more thing about you.
-PAUSE 3
+PAUSE 5
 Thank you! Was the second one harder? That's what we're going to work on today.
 
 MARK 3
@@ -51,38 +51,38 @@ PAUSE 3
 I'm a bit of a night owl.
 PAUSE 3
 How about you? What are you a bit of?
-PAUSE 3
+PAUSE 5
 Oh, me too!
 
 MARK 6
 Now, remember our rule. Answer, then add one more sentence. Listen.
 I work in marketing. It's busy, but I like it.
-PAUSE 3
+PAUSE 5
 I work as a nurse. I meet a lot of lovely people.
-PAUSE 3
+PAUSE 5
 I'm a full-time mum. I'm a bit of a night owl.
-PAUSE 3
+PAUSE 5
 
 MARK 7
 Now, let's practise the chat. The words are on the screen.
 Hi, I don't think we've met. I'm Mark.
-PAUSE 3
+PAUSE 5
 So, what do you do?
-PAUSE 3
+PAUSE 5
 Oh, that sounds interesting! Tell me more.
-PAUSE 3
+PAUSE 5
 And what do you do for fun?
-PAUSE 3
+PAUSE 5
 Lovely! Well done.
 
 MARK 8
 One more time. This time, there are no words on the screen. And don't forget to ask me, too!
 Hi, I don't think we've met. I'm Mark.
-PAUSE 3
+PAUSE 5
 So, what do you do?
-PAUSE 3
+PAUSE 5
 Oh, that sounds interesting! Tell me more.
-PAUSE 3
+PAUSE 5
 Me? I work as a teacher, and I'm a bit of a tea addict. Thanks for asking!
 
 MARK 9
