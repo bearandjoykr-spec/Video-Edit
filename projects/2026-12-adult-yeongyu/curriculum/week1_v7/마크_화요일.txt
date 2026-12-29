@@ -10,7 +10,7 @@ Thank you, Joy! Hello again, everyone. How's your day going?
 PAUSE 3
 Lovely! Now, here's a new question. Where are you from?
 PAUSE 3
-Thank you! Today, we're going to say a little bit more.
+Thank you! Today is step two. We're going to say a little bit more.
 
 MARK 2
 I'm talking to Jenny again. First, just listen.
@@ -70,4 +70,4 @@ PAUSE 3
 Me? I'm from Oxford, in England. Thanks for asking.
 
 MARK 8
-Well done, everyone! That was a real chat, and you kept it going. Over to you, Joy!
+Well done, everyone! That was step two. You kept the chat going, and you said much more. Over to you, Joy!
