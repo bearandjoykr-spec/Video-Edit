@@ -105,7 +105,7 @@ Our class rule: answer, then add one more sentence.
 In MARK 2, please read both people.
 
 조이쌤 1
-안녕하세요, 여러분. 조이쌤이에요. 예전에 시작해서 지금도 하고 있는 일 있잖아요. 우리말로는 그냥 '3년째 해요' 하면 끝인데, 영어로 하려면 갑자기 막막해지죠? 영어에는 이럴 때 쓰는 모양이 따로 있거든요. 문법으로 따지지 마시고, 마크 티쳐가 말하는 대로 통째로 가져가시면 돼요. 오늘 두 번째 단계를 하고 나면, 내가 꾸준히 해 온 일을 말할 수 있게 돼요. 한 문장 더 붙이기, 잊지 않으셨죠? 그럼 시작해 볼까요?
+안녕하세요, 여러분! 오늘도 만나서 반가워요. 예전에 시작해서 지금도 하고 있는 일 있잖아요. 우리말로는 그냥 '3년째 해요' 하면 끝인데, 영어로 하려면 갑자기 막막해지죠? 영어에는 이럴 때 쓰는 모양이 따로 있거든요. 문법으로 따지지 마시고, 마크 티쳐가 말하는 대로 통째로 가져가시면 돼요. 오늘 두 번째 단계를 하고 나면, 내가 꾸준히 해 온 일을 말할 수 있게 돼요. 한 문장 더 붙이기, 잊지 않으셨죠? 그럼 시작해 볼까요?
 
 MARK 1
 Yes, let's start! Hello again, everyone. What do you do?
@@ -194,10 +194,10 @@ Our class rule: answer, then add one more sentence.
 In MARK 2, please read both people.
 
 조이쌤 1
-안녕하세요, 여러분. 조이쌤이에요. 우리말로는 '저는 사람들이 제일 좋아요' 하고 답부터 나오잖아요. 그런데 영어로는 무엇에 대한 이야기인지 먼저 말하고, 답을 맨 끝에 꺼내는 말이 있어요. 그래서 듣는 사람이 끝까지 귀를 기울이게 돼요. 오늘 세 번째 단계에서는 이렇게 제일 좋은 점을 말하는 법이랑, 별로인 걸 부드럽게 말하는 법을 배울 거예요. 내가 사는 동네를 떠올리면서 들어 보세요. 그럼 시작해 볼까요?
+여러분, 안녕하세요! 벌써 세 번째 시간이에요. 우리말로는 '저는 사람들이 제일 좋아요' 하고 답부터 나오잖아요. 그런데 영어로는 무엇에 대한 이야기인지 먼저 말하고, 답을 맨 끝에 꺼내는 말이 있어요. 그래서 듣는 사람이 끝까지 귀를 기울이게 돼요. 오늘 세 번째 단계에서는 이렇게 제일 좋은 점을 말하는 법이랑, 별로인 걸 부드럽게 말하는 법을 배울 거예요. 내가 사는 동네를 떠올리면서 들어 보세요. 그럼 시작해 볼까요?
 
 MARK 1
-Yes, let's start! Hello again, everyone. How long have you been living in your town?
+Yes, let's start! Good to see you again, everyone. How long have you been living in your town?
 PAUSE 5
 Lovely! Now, here's a new question. What do you like most about it?
 PAUSE 5
@@ -280,10 +280,10 @@ At the end, they put the whole week together for Friday.
 In MARK 2, please read both people.
 
 조이쌤 1
-안녕하세요, 여러분. 조이쌤이에요. 우리는 어떤 사람이냐고 물으면 알파벳 네 글자로 대답하잖아요. 그런데 그 네 글자를 모르는 사람을 만나면, 말로 풀어서 얘기해야 하거든요. 그래서 오늘 네 번째 단계에서는 나는 이런 사람이에요, 하고 내 성격을 말하는 법을 배울 거예요. 여기에 예를 하나만 들어 주면 훨씬 재밌어져요. 그리고 마지막에는요, 월요일에 들었던 그 긴 소개를 여러분이 직접 해 보실 거예요. 그럼 시작해 볼까요?
+안녕하세요, 여러분! 오늘도 잘 오셨어요. 우리는 어떤 사람이냐고 물으면 알파벳 네 글자로 대답하잖아요. 그런데 그 네 글자를 모르는 사람을 만나면, 말로 풀어서 얘기해야 하거든요. 그래서 오늘 네 번째 단계에서는 나는 이런 사람이에요, 하고 내 성격을 말하는 법을 배울 거예요. 여기에 예를 하나만 들어 주면 훨씬 재밌어져요. 그리고 마지막에는요, 월요일에 들었던 그 긴 소개를 여러분이 직접 해 보실 거예요. 그럼 시작해 볼까요?
 
 MARK 1
-Yes, let's start! Hello again, everyone. What do you like most about weekends?
+Yes, let's start! Welcome back, everyone. What do you like most about weekends?
 PAUSE 5
 And what are you not keen on?
 PAUSE 5
@@ -376,7 +376,7 @@ Hi, I'm Jenny, and I work in marketing. I'm a bit of a foodie. I've been living 
 On Monday, that was Jenny. Today, it's you! Over to you, Joy!
 
 조이쌤 1
-안녕하세요, 여러분. 조이쌤이에요. 드디어 금요일이에요! 방금 들으신 거, 월요일보다 훨씬 잘 들리지 않으셨어요? 오늘은 새로 배우는 거 없어요. 이번 주에 한 말들을 모아서 1분 동안 내 이야기를 해 볼 거예요. 시작하기 전에 하나만 해 주세요. 월요일에 녹음한 거, 제가 지우지 말라고 했던 거 있죠? 영상을 잠깐 멈추고 그걸 먼저 들어 보세요. 다 들으셨으면, 그럼 시작해 볼까요?
+여러분, 안녕하세요! 드디어 금요일이에요! 방금 들으신 거, 월요일보다 훨씬 잘 들리지 않으셨어요? 오늘은 새로 배우는 거 없어요. 이번 주에 한 말들을 모아서 1분 동안 내 이야기를 해 볼 거예요. 시작하기 전에 하나만 해 주세요. 월요일에 녹음한 거, 제가 지우지 말라고 했던 거 있죠? 영상을 잠깐 멈추고 그걸 먼저 들어 보세요. 다 들으셨으면, 그럼 시작해 볼까요?
 
 MARK 2
 Yes, let's start! First, let's warm up. Say it with me.
@@ -395,7 +395,7 @@ Hi, I'm Mark, and I work as a teacher. I'm a bit of a tea addict. I'm from Oxfor
 
 MARK 4
 Now, it's your turn. Let's do it as a chat first. I ask, and you answer.
-Hi, I'm Mark. So, what do you do?
+Hi there! So, what do you do?
 PAUSE 5
 Oh, that sounds interesting! And what are you a bit of?
 PAUSE 5
