@@ -10,14 +10,16 @@ q = lambda d: ('p', 0, d, d)   # silence for the student, no footage
 # Korean first -> a chat -> the student starts the chat. Scene names: r1x repeat, r2x Korean first, r3 / r4 chat, *t = short intro.
 SAY = {'name': s(133.2, 135.4), 'too': s(138.5, 140.4), 'how': s(143.65, 145.4), 'bad': s(149.15, 151.05), 'you': s(154.3, 155.85), 'good': s(202.0, 203.6), 'busy': s(207.45, 209.5), 'tired': s(212.45, 215.85)}
 R1 = ['name', 'too', 'how', 'bad', 'you', 'good', 'busy', 'tired']; R2 = ['how', 'bad', 'you', 'busy', 'too']
-REVIEW = [('rt', 'V', [q(1.2), s(262.3, 264.35), q(1.4)]), ('r1t', 'V', [q(.5), s(198.95, 200.8), q(1.2)]),
+REVIEW = [('rt', 'V', [q(1.2), s(262.3, 264.47), q(1.3)]), ('r1t', 'V', [q(.5), s(198.95, 200.8), q(1.2)]),
  *[('r1' + k, 'V', [q(.4), SAY[k], q(3), SAY[k], q(3)]) for k in R1],
  ('r2t', 'V', [q(1.6), s(272.45, 273.45), q(1.2)]), *[('r2' + k, 'V', [q(4), SAY[k], q(1.5)]) for k in R2],
  ('r3t', 'V', [q(.4), s(235.95, 239.2), q(.8)]), ('r3', 'V', [q(.4), s(274.45, 277.95), q(4.5), s(280.55, 282.2), q(5), s(285.75, 291), q(.6)]),
  ('r4t', 'V', [q(3.2)]), ('r4', 'V', [q(4), s(149.15, 151.05), s(118.7, 120.2), q(5), s(227.85, 229), q(.7), s(255.5, 256.6), q(1)])]
+# seconds of sound that run on after the picture has moved on: the s of "Class" is still sounding when his hands reach his mouth
+TAIL = {('m1', .3): .14}
 SCENES = [
  ('title', None, [('t', 0, 3.4)]),
- ('m1', 'M', [s(.3, 5.62), s(8.72, 14.95)]),
+ ('m1', 'M', [s(.3, 5.87), p(8.48, 8.72, .47), s(8.72, 14.95)]),
  ('m1t', 'M', [s(16.0, 35.5)]),
  ('m1c', 'M', [s(37.55, 56.7)]),
  ('j1', 'J', [s(.2, 40.25)]),

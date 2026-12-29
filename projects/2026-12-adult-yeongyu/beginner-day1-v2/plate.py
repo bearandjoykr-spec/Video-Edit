@@ -1,11 +1,14 @@
 """Mark (colour evened, a touch smaller, moved right to sit where Joy sits) and Joy on the class cream, cut together by edl.py. Matte = hyperframes.
 The brown chair corners behind Mark's shoulders are removed by colour. fx-venv python plate.py workdir wall|<scene id>,...|join"""
 import subprocess, sys, os, glob, re, numpy as np, cv2
+from scipy.ndimage import median_filter
+from scipy.sparse import diags
+from scipy.sparse.linalg import spsolve
 from edl import layout
 W0, what = sys.argv[1:3]; os.environ['ROOM'] = f'{W0}/room.npz'
-from fill import fill; W, H = 1920, 1080; CREAM = np.array([0xFB, 0xF7, 0xEE], np.float32)
+from fill import fill, ROOM, KN; W, H = 1920, 1080; CREAM = np.array([0xFB, 0xF7, 0xEE], np.float32)
 HANDS = {'J': [(480, 120, 1080, 1080), (1400, 120, 1920, 1080)]}
-REPEAT = {('M', 9377)}   # one blurred frame of his thumb that cannot be cut out cleanly: show the frame before it again
+REPEAT = {('M', 9377), ('M', 9339)}   # single frames (blurred thumb, hole at the wrist) that cannot be cut out cleanly: show the frame before again
 CH = {}
 for f in glob.glob(f'{W0}/rg/*.webm'):
     m = re.search(r'/([MJ])_(\d+)_(\d+)\.webm$', f)
@@ -25,6 +28,61 @@ def grade_lut():
 LUT = grade_lut()
 def grade(o):   # Mark's room light is yellow and dim; bring him near Joy's daylight
     y = np.stack([LUT[o[..., i], i] for i in range(3)], 2); l = y.mean(2, keepdims=True); return np.clip(l + (y - l) * .92, 0, 255)
+def smooth_line(y, lam=4e3, inner=.88):   # smooth curve that hugs the cloth: bumps outwards (leftover chair or wall) count for little
+    n = len(y); D = diags([1, -2, 1], [0, 1, 2], shape=(n - 2, n), dtype=float); P = lam * (D.T @ D); w = np.ones(n)
+    for _ in range(8): z = spsolve((diags(w) + P).tocsc(), w * y); w = np.where(y > z, inner, 1 - inner)
+    return z
+def shoulders(o, a):   # redraw both shoulder lines, where the chair corners and the yellow wall leave small steps
+    k = np.clip((np.arange(H) - 600) / 60, 0, 1).astype(np.float32)[:, None]; a = a * (1 - k) + np.clip((a - .3) / .6, 0, 1) * k   # trim the yellow rim on the shirt
+    top, bot = 580, 900
+    for x0, x1 in ((600, 960), (1230, 1600)):
+        s = a[top:bot, x0:x1]; on = s > .5; headless = ~on[:4].any(0)
+        solid = cv2.erode(on.astype(np.uint8), np.ones((24, 1), np.uint8), anchor=(0, 0), borderValue=1) > 0; on = solid   # chair crumbs are thin; cloth and hands are not
+        y = on.argmax(0)
+        skin = np.ones(len(y), bool)
+        for dy in (8, 26): c = o[np.clip(y + top + dy, 0, H - 1), np.arange(x0, x1)].astype(int); skin &= (c[:, 0] - c[:, 1] > 28) & (c[:, 0] - c[:, 2] > 42)
+        ok = on.any(0) & (y > 3) & headless & ~cv2.morphologyEx(skin.astype(np.uint8), cv2.MORPH_OPEN, np.ones((9, 1), np.uint8)).astype(bool).ravel()
+        y = y.astype(float); idx = np.arange(len(y)); st = 0
+        for i in range(1, len(y) + 1):   # chair or wall crumbs sitting on the cloth stick up from the line: bridge over them
+            if i == len(y) or ok[i] != ok[i - 1]:
+                if ok[st] and i - st > 60:
+                    v = y[st:i]; up = v < median_filter(v, 121, mode='nearest') - 4; up = cv2.dilate(up.astype(np.uint8), np.ones((9, 1), np.uint8)).ravel() > 0
+                    if 0 < up.sum() < .6 * len(v): v[up] = np.interp(idx[st:i][up], idx[st:i][~up], v[~up])
+                st = i
+        j = np.abs(np.diff(y, prepend=y[0])) > 14; best = (0, 0); st = 0
+        for i in range(len(y) + 1):
+            if i == len(y) or not ok[i] or (j[i] and i > st):
+                if i - st > best[1] - best[0]: best = (st, i)
+                st = i if i < len(y) and ok[i] else i + 1
+        l, r = best
+        if r - l < 70: continue
+        y = y[l:r].astype(float); z = np.maximum(smooth_line(y), y - 1) + 1; e = np.clip(np.minimum(np.arange(r - l), np.arange(r - l)[::-1]) / 14, 0, 1); z = y * (1 - e) + z * e
+        g = np.arange(bot - top)[:, None]; ramp = np.clip((g - z) / 1.8 + .5, 0, 1); near = (g < z + 5)
+        s[:, l:r] = np.where(near, np.where(e > .02, ramp, s[:, l:r]), s[:, l:r])
+    return a
+KNF = cv2.resize(KN, (W, H)); ROOMF = cv2.resize(ROOM, (W, H))
+def bare_wall(o, a):   # patches between fingers or beside his neck that are simply the empty wall
+    out = (a < .02) & (KNF > .9); f = cv2.GaussianBlur(o, (5, 5), 0).astype(np.float32); u = f[out][::40] / np.maximum(ROOMF[out][::40], 1); room = ROOMF * np.median(u, 0)
+    off = cv2.blur((f - room) * out[..., None], (161, 161)) / np.maximum(cv2.blur(out.astype(np.float32), (161, 161)), .05)[..., None]; room = room + np.clip(off, -14, 14)   # his arms shade the wall a little
+    d = np.abs(f - room).max(2); m = ((d < 10) & (KNF > .9) & (a > .02) & (ROOMF[..., 0] - ROOMF[..., 2] > 50)).astype(np.uint8)   # the yellow wall only: the white door is too close to the shirt
+    m = cv2.morphologyEx(m, cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (25, 25)))   # and only real patches, never a nibble at an edge
+    n, lb, st, _ = cv2.connectedComponentsWithStats(m); keep = np.zeros(n, np.uint8); keep[1:] = st[1:, 4] > 700; open_ = np.zeros(n, bool); open_[np.unique(lb[cv2.dilate((a < .3).astype(np.uint8), np.ones((9, 9), np.uint8)) > 0])] = True; m = (keep * open_)[lb].astype(np.uint8)   # never a hole inside a blurred hand
+    return a * (1 - cv2.GaussianBlur(cv2.dilate(m, np.ones((5, 5), np.uint8)).astype(np.float32), (7, 7), 0)) if m.any() else a
+def fingers(o, a):   # blurred fingers are part wall: take the yellow wall (known from his empty room) out of their edges
+    x = o.astype(np.int16); R, G, B = x[..., 0], x[..., 1], x[..., 2]; hand = ((R - G > 30) & (R - B > 45) & (R > 80) & (a > .5)).astype(np.uint8); hand[:760, 670:1150] = 0   # not his face or neck
+    s = cv2.morphologyEx(cv2.resize(hand, (480, 270), interpolation=cv2.INTER_AREA), cv2.MORPH_OPEN, np.ones((5, 5), np.uint8))
+    if s.sum() < 60: return 0
+    small = lambda m, k: cv2.dilate(m, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k, k)))
+    free = cv2.resize((a < .05).astype(np.uint8), (480, 270), interpolation=cv2.INTER_AREA); band = small(s, 23) & small(free, 17) & (cv2.resize(KN.astype(np.uint8), (480, 270), interpolation=cv2.INTER_NEAREST) > 0); band[:190, 167:288] = 0
+    band = np.clip(cv2.resize(cv2.GaussianBlur(band.astype(np.float32), (5, 5), 0), (W, H)) * 1.3, 0, 1)
+    room = cv2.resize(ROOM, (W, H)); out = (a < .02) & (cv2.resize(KN, (W, H)) > .9); near = out & (band > 0); f = o.astype(np.float32); use = near if near.sum() > 3000 else out
+    room = room * np.median(f[use][::20] / np.maximum(room[use][::20], 1), 0)
+    shirt = cv2.morphologyEx(cv2.resize(((R - B < 14) & (a > .6)).astype(np.uint8), (480, 270), interpolation=cv2.INTER_AREA), cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
+    band = band * (1 - cv2.resize(cv2.GaussianBlur(small(shirt, 11).astype(np.float32), (5, 5), 0), (W, H)))   # where finger and shirt blur together their mix looks like wall: leave it
+    d = np.abs(cv2.GaussianBlur(f - room, (5, 5), 0)).max(2); rg = lambda c: (c[..., 0] - c[..., 1]) / np.maximum(c[..., 0], 1); sf = cv2.GaussianBlur(f, (5, 5), 0)
+    k = np.maximum(np.clip((d - 14) / 26, 0, 1), np.clip((rg(sf) - rg(room) - .015) / .09, 0, 1)); k = cv2.GaussianBlur(k.astype(np.float32), (7, 7), 0)   # only what has both the wall's colour and its brightness goes
+    g = grade(np.clip(room, 0, 255).astype(np.uint8)); soft = CREAM * (g.mean(2, keepdims=True) / CREAM.mean() * .62 + .38)   # same tint as the page, only a little lighter, so nothing flashes white
+    return ((1 - k) * band * a)[..., None] * (soft - g)   # swap the wall's share of the colour
 def unwall(o, a, wall):   # Joy's hair edges still hold a little grey wall: turn just that grey into the cream
     band = cv2.GaussianBlur(cv2.dilate((a < .6).astype(np.uint8), np.ones((61, 61), np.uint8)).astype(np.float32), (31, 31), 0)
     if not hasattr(unwall, 'g'): unwall.g = CREAM / np.load(f'{W0}/wallrgb_J.npy')
@@ -34,13 +92,19 @@ def comp(w, o, m, wall, hands=True):
     a = m[..., 3].astype(np.float32) / 255
     if w == 'M':
         a, _ = fill(o, np.clip((a - .08) / .9, 0, 1).astype(np.float32))
+        h = cv2.resize(o, (960, 540), interpolation=cv2.INTER_AREA).astype(np.int16); h = cv2.morphologyEx(((h[..., 0] - h[..., 1] > 34) & (h[..., 0] > 95)).astype(np.uint8), cv2.MORPH_OPEN, np.ones((7, 7), np.uint8))
+        n, lb, st, _ = cv2.connectedComponentsWithStats(h); big = np.zeros(n, np.uint8); big[1:] = st[1:, 4] > 3500   # hands are large; the brown chair corner alone is not
+        HD = cv2.resize(cv2.dilate(big[lb], np.ones((23, 23), np.uint8)), (W, H), interpolation=cv2.INTER_NEAREST)
         for x0, x1 in ((680, 880), (1320, 1510)):   # the chair never moves; only its brown corners go, not the shirt
             x = cv2.GaussianBlur(o[690:800, x0:x1], (5, 5), 0).astype(np.int16); s = a[690:800, x0:x1]; R, G, B = x[..., 0], x[..., 1], x[..., 2]
-            br = ((R + G + B < 450) & (R - B > 34) & (R - G < (G - B) * 1.35 + 4) & (s > .03)).astype(np.uint8); outside = cv2.dilate((s < .04).astype(np.uint8), np.ones((9, 9), np.uint8))
+            br = ((R + G + B < 450) & (R - B > 34) & (R - G < (G - B) * 1.35 + 4) & (s > .03)).astype(np.uint8); outside = cv2.dilate((s < .35).astype(np.uint8), np.ones((15, 15), np.uint8))
             n, lb, st, _ = cv2.connectedComponentsWithStats(br); k = np.zeros(s.shape, np.uint8)
+            hand = HD[690:800, x0:x1]
             for i in range(1, n):
-                if st[i, 4] > 25 and (outside[lb == i] > 0).sum() > 5: k[lb == i] = 1
+                q = lb == i
+                if st[i, 4] > 25 and (outside[q] > 0).sum() > 5 and hand[q].mean() < .04: k[q] = 1   # never a finger in front of the chair
             if k.any(): s *= 1 - np.clip(cv2.GaussianBlur(cv2.dilate(k, np.ones((7, 7), np.uint8)).astype(np.float32), (5, 5), 0), 0, 1)
+        a = bare_wall(o, a); a = shoulders(o, a)
         n, lb, st, _ = cv2.connectedComponentsWithStats((a > .06).astype(np.uint8))   # loose specks
         for i in range(1, n):
             if st[i, 4] < 5000: a[lb == i] = 0
@@ -49,7 +113,8 @@ def comp(w, o, m, wall, hands=True):
         d = cv2.GaussianBlur(np.linalg.norm(lab(o[y0:y1, x0:x1]) - wall[y0:y1, x0:x1], axis=2), (7, 7), 0); h = np.clip((d - lo) / sp, 0, 1)
         h *= cv2.dilate(cv2.morphologyEx((h > .5).astype(np.uint8), cv2.MORPH_OPEN, np.ones((15, 15), np.uint8)), np.ones((41, 41), np.uint8))
         a[y0:y1, x0:x1] = np.maximum(a[y0:y1, x0:x1], h)
-    a = a[..., None]; f = grade(o) if w == 'M' else unwall(o, a[..., 0], wall); out = f * a + CREAM * (1 - a)
+    extra = fingers(o, a) if w == 'M' else 0
+    a = a[..., None]; f = grade(o) if w == 'M' else unwall(o, a[..., 0], wall); out = f * a + CREAM * (1 - a) + extra
     if w == 'M': out = cv2.warpAffine(out, np.float32([[.95, 0, 175], [0, .95, H * .05]]), (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_CONSTANT, borderValue=CREAM.tolist())
     return np.clip(out + .5, 0, 255).astype(np.uint8)
 def stream(w, f0, hands=True):   # composited frames of source w from frame f0 on
