@@ -19,7 +19,7 @@ for c in('beginner','intermediate'):
         for b in B:
             h,*ls=b.split('\n')
             if h[0]=='조':
-                s='오늘 배울 것 소개' if h[-1]=='1' else '칭찬과 숙제'
+                s='오늘 배울 것 소개' if h[-1]=='1' else '칭찬과 오늘 해 볼 것'
                 if n==5:s='첫 녹음 다시 듣기 안내' if h[-1]=='1' else '발표 방법 안내'
                 f+=f'<div class="b j"><h3>{h}<span>{s}</span></h3>{e(ls[0])}</div>';L.append(f'<li><span class="jj">조이쌤</span> {s}</li>');continue
             lab,*ko=T[m];m+=1;en=[x for x in ls if not x.startswith('PAUSE')];assert len(en)==len(ko),(c,n,h,len(en),len(ko))
