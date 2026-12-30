@@ -32,11 +32,11 @@ C = [(.86, 0, "[2027 성인 영유]\n개강 5일 전!", dict(chip=["1기 모집"
      (67.03, 67.7, "1기는 한 반에\n[딱 12명]만 받아요", dict(cam="in")),
      (70.92, 72.58, "댓글에 [\"영유\"] 남겨 주시면\n[입학 안내서] 보내 드려요", dict(chip=["댓글", "p"])),
      (75.40, 0, "[1월 4일 월요일]에 시작해요", dict(chip=["D-5", "p"])),
-     (78.10, 0, "그날 [만나요!]", dict()),
-     (79.25, 0, "안녕! 👋", dict())]
+     (78.10, 0, "그날 [만나요!]", dict())]
+total = 1815 / 30   # ends on 'See you there!': the blurred goodbye wave cannot be cut out cleanly
 s = [m(c[0]) for c in C]; caps = []
 for i, (a, l2, t, o) in enumerate(C): caps.append(dict(s=round(s[i], 3), e=round(s[i + 1] if i + 1 < len(C) else total, 3), l2=round(m(l2), 3) if l2 else 0, t=t, **o))
-json.dump(dict(frames=round(total * 30), caps=caps, blocks=round(m(8.15), 3), spin=round(m(53.88), 3)), open("remotion/src/data/yeongyuMark.json", "w"), ensure_ascii=False, indent=1)
+json.dump(dict(frames=round(total * 30), caps=caps, blocks=round(m(8.15), 3)), open("remotion/src/data/yeongyuMark.json", "w"), ensure_ascii=False, indent=1)
 print(round(total, 2), "s"); [print(c["s"], c["l2"], c["t"].replace("\n", " / ")) for c in caps]
 if sys.argv[1:] == ["data"]: sys.exit()
 f = "".join(f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS[v{i}];[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.012,afade=t=out:st={b-a-.02}:d=0.02[a{i}];" for i, (a, b) in enumerate(K))

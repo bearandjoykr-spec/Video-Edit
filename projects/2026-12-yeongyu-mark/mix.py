@@ -1,7 +1,7 @@
 """Mark's voice + light SFX (no music: Joy adds her own), -14 LUFS. Usage: .venv/bin/python projects/2026-12-yeongyu-mark/mix.py PICTURE OUT"""
 import json, re, subprocess, sys
 pic, out = sys.argv[1:3]; J = json.load(open("remotion/src/data/yeongyuMark.json")); dur = J["frames"] / 30; C = J["caps"]; K = "projects/2026-11-day34-bookguide/versions/main/audio/sfx_"
-S = [(.05, "sparkle", -22), (J["blocks"] - .85, "sparkle", -20), (J["spin"], "whoosh", -18)]
+S = [(.05, "sparkle", -22), (J["blocks"] - .5, "sparkle", -20)]
 for i, c in enumerate(C):
     if i and c.get("chip") and c["chip"] != C[i - 1].get("chip"): S.append((max(0, c["s"] - .08), "pop", -19))
     if bool(c.get("shots")) != bool(C[i - 1].get("shots")) and i: S.append((c["s"] - .1, "whoosh", -21))
