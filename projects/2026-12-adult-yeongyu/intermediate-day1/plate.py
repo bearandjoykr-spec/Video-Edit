@@ -5,7 +5,7 @@ from edl import layout
 W0, what = sys.argv[1:3]; os.environ['ROOM'] = f'{W0}/room.npz'
 from fill import ROOM, KN; W, H = 1920, 1080; CREAM = np.array([0xFB, 0xF7, 0xEE], np.float32)
 HANDS = {'J': [(480, 120, 1080, 1080), (1400, 120, 1920, 1080)]}
-REPEAT = {('M', 3248)}   # single frames that cannot be cut out cleanly: show the frame before again
+REPEAT = {('M', 3230), ('M', 3248)}   # single frames that cannot be cut out cleanly: show the frame before again
 LEAD = {}   # frames; both files of this day are in sync (lipcheck.py)
 CH = {}
 for f in glob.glob(f'{W0}/rg/*.webm'):
@@ -91,15 +91,52 @@ def inner(f, a):   # his outline still carries a little yellow wall: take the co
     for r in (61, 31, 13):   # the nearest solid colour wins
         b = cv2.GaussianBlur(d, (r, r), 0); q = cv2.GaussianBlur(c, (r, r), 0) / np.maximum(b, 1e-4)[..., None]; k = np.clip(b / .04, 0, 1)[..., None]; col = f * (1 - k) + q * k if col is None else col * (1 - k) + q * k
     return f * (1 - t[..., None]) + col * t[..., None]
+ARM = range(11325, 11445)   # he reaches right across to wipe the words away
+def arm(o, a):   # the dark slit of his open cuff runs down the outside of the sleeve and looks like a bad edge: cut just inside it. Also the bit of chair in the crook of his elbow
+    x = cv2.GaussianBlur(o, (3, 3), 0).astype(np.int16); y = x.mean(2); dk = ((y < 122) & (x[..., 2] >= x[..., 0] - 12) & (a > .3)).astype(np.uint8); dk[:, 620:] = 0
+    wide = cv2.dilate(cv2.morphologyEx((y < 85).astype(np.uint8), cv2.MORPH_OPEN, np.ones((9, 45), np.uint8)), np.ones((31, 61), np.uint8)); dk &= 1 - wide   # the watch strap stays
+    on = a > .5; first = np.where(on.any(1), on.argmax(1), W); cut = np.full(H, -1.); ends = np.full(H, -1.)
+    for r in range(300, H):
+        l = first[r]
+        if l > 560: continue
+        q = np.flatnonzero(dk[r, l:l + 60])
+        if len(q) and q[0] < 40: e = q[int(np.argmax(np.append(np.diff(q) > 4, True)))]; ends[r] = e if e < 56 else -1
+    r = np.flatnonzero(ends >= 0)
+    for i in r:   # steady line: the middle of its neighbours
+        n = r[abs(r - i) < 45]
+        if len(n) > 30: cut[i] = np.median((first + ends)[n] - np.polyval(np.polyfit(n, first[n], 1), n)) + np.polyval(np.polyfit(n, first[n], 1), i) + 7
+    r = np.flatnonzero(cut > 0)
+    if len(r) > 40:
+        line = np.interp(np.arange(H), r, cut[r]); line = cv2.GaussianBlur(line.astype(np.float32)[:, None], (1, 41), 0)[:, 0]; lo, hi = r[0] - 25, r[-1] + 130; k = np.clip(np.minimum((np.arange(H) - lo) / 25, (hi - np.arange(H)) / 130), 0, 1); k = k * k * (3 - 2 * k); line = first * (1 - k) + line * k - 60 * (k <= 0)
+        a = a * np.where(np.arange(W)[None] < 700, np.clip((np.arange(W, dtype=np.float32)[None] - line[:, None]) / 3 + .5, 0, 1), 1).astype(np.float32)
+    if FR >= 11395:
+        c = ((y < 60) & (x[..., 0] - x[..., 2] > 4)).astype(np.uint8); c[:930] = 0; c[:, :665] = 0; c[:, 820:] = 0; n, lb, st, _ = cv2.connectedComponentsWithStats(c); c = np.isin(lb, [i for i in range(1, n) if st[i, 4] > 60]).astype(np.uint8); a = a * (1 - cv2.GaussianBlur(cv2.dilate(c, EL(7)).astype(np.float32), (7, 7), 0))
+    if FR >= 11384: z = np.clip((680 - np.arange(W, dtype=np.float32)[None]) / 60, 0, 1); a = a * (1 - z) + np.clip((cv2.GaussianBlur(a, (0, 0), 8) - .25) / .5, 0, 1) * z   # moving fast: an even, soft edge
+    return a
+NECK = range(6612, 6662)   # hands beside his neck, with bits of wall between them
+def hair(o, m, a):   # hair (and the gaps beside his neck) are cut by colour instead: how much of each pixel is the bright wall? Returns the matte, the picture without the wall in it, and where that counts
+    p, g = (cv2.GaussianBlur(m[..., i], (3, 3), 0).astype(np.float32) / 255 for i in (0, 1)); f = o.astype(np.float32); x = cv2.GaussianBlur(o, (3, 3), 0).astype(np.float32); R, G, B = x[..., 0], x[..., 1], x[..., 2]; y = x.mean(2)
+    air = (cv2.dilate(np.maximum(p, g), EL(15)) < .05).astype(np.float32); s = cv2.resize(np.dstack([f * air[..., None], air]), (W // 4, H // 4), interpolation=cv2.INTER_AREA); n = cv2.GaussianBlur(s, (0, 0), 14) + cv2.GaussianBlur(s, (0, 0), 60) * .01; wl = cv2.resize(n[..., :3] / np.maximum(n[..., 3:], 1e-6), (W, H)); wy = wl.mean(2)
+    k = ((p > .9) & (y < 135) & (R - B > 12) & (R - G < .62 * (R - B))).astype(np.uint8); k[560:] = 0; k = cv2.morphologyEx(k, cv2.MORPH_OPEN, EL(9)); n, lb, st, _ = cv2.connectedComponentsWithStats(k); Z = np.zeros((H, W), np.float32); K = a.copy()
+    if n > 1 and st[1:, 4].max() > 8000:
+        i = 1 + st[1:, 4].argmax(); h = (lb == i).astype(np.uint8); dark = np.median(y[h > 0]); t = (wy - y) / np.maximum(wy - dark, 30)
+        core = cv2.GaussianBlur(cv2.erode((np.maximum(p, g) > .5).astype(np.uint8), EL(51)).astype(np.float32), (21, 21), 0); K = np.maximum(np.clip((t - .07) / .42, 0, 1), core) * (cv2.dilate((p > .3).astype(np.uint8), EL(15)) > 0)
+        low = st[i, 1] + .62 * st[i, 3]; Z = cv2.GaussianBlur(cv2.dilate(h, EL(61)).astype(np.float32), (31, 31), 0) * np.clip((low - np.arange(H, dtype=np.float32)[:, None]) / 40, 0, 1); Z *= 1 - np.clip(cv2.GaussianBlur((cv2.morphologyEx(((R - G > .66 * (R - B)) & (R - G > 24) & (p > .3)).astype(np.uint8), cv2.MORPH_OPEN, EL(25))).astype(np.float32), (31, 31), 0) * 2, 0, 1)   # not where a hand or his forehead is
+    if FR in NECK:
+        q = np.zeros((H, W), np.uint8); q[520:790, 780:1330] = 1; q &= cv2.dilate(((p < .985) & (p > .02)).astype(np.uint8), EL(13)); q = cv2.GaussianBlur(q.astype(np.float32), (9, 9), 0); d = np.abs(x - wl).max(2); K = K * (1 - q) + np.clip((d - 22) / 22, 0, 1) * q; Z = np.maximum(Z, q)
+    b = K[..., None]; return a * (1 - Z) + K * Z, np.clip((f - (1 - b) * wl) / np.maximum(b, .12), 0, 255).astype(np.uint8), Z[..., None]
 def comp(w, o, m, wall, hands=True):
     if w == 'M':
-        a = person(o, m)
+        a, o2, Z = hair(o, m, person(o, m))
         if FR in CHAIR: a = chair(o, a)
+        if FR in ARM: a = arm(o, a)
+        if FR in range(3234, 3276):   # a bit of door between his wrist and shoulder
+            x = cv2.GaussianBlur(o, (5, 5), 0).astype(np.int16)[720:900, 580:780]; k = cv2.morphologyEx(((x[..., 0] - x[..., 2] > 26) & (x[..., 0] - x[..., 1] < .6 * (x[..., 0] - x[..., 2])) & (x.mean(2) > 115)).astype(np.uint8), cv2.MORPH_OPEN, EL(5)); a[720:900, 580:780] *= 1 - cv2.GaussianBlur(cv2.dilate(k, EL(7)).astype(np.float32), (5, 5), 0)
         if FR in MUG: a = mug(o, a)
         n, lb, st, _ = cv2.connectedComponentsWithStats((a > .06).astype(np.uint8))   # loose specks
         for i in range(1, n):
             if st[i, 4] < 5000: a[lb == i] = 0
-        f = inner(grade(o), a); a = a[..., None]
+        f = inner(grade(o), a) * (1 - Z) + grade(o2) * Z; a = a[..., None]
         out = cv2.warpAffine(f * a + CREAM * (1 - a), np.float32([[.95, 0, 175], [0, .95, H * .05]]), (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_CONSTANT, borderValue=CREAM.tolist())
         return np.clip(out + .5, 0, 255).astype(np.uint8)
     a = m[..., 3].astype(np.float32) / 255
@@ -147,7 +184,7 @@ def scene(sc):
                 try: fi, fr = next(g)
                 except StopIteration: print('SHORT', sc['id'], q); break
             o = cv2.addWeighted(before, 1 - pos % 1, fr, pos % 1, 0) if slow and want > f0 + int(pos) else fr
-            if cut and i < 7: t = (i + 1) / 8; o = cv2.addWeighted(held, 1 - t, fr, t, 0)
+            if cut and i < 3: t = (i + 1) / 4; o = cv2.addWeighted(held, 1 - t, fr, t, 0)
             e.stdin.write(o.tobytes())
         last = o; prev_end = q['b']; g.close()
     e.stdin.close(); e.wait(); print('scene', sc['id'], sc['n'], flush=True)

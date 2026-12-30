@@ -19,6 +19,8 @@ for sc in L:
         o = int(q['at'] / 30 * SR); buf[o:o + m] += x * e
     v = lufs(buf); g = 10 ** ((-13.6 - v) / 20); print(sc['id'], round(v, 1), end=' | ')
     o = int((sc['at'] / 30 + DELAY.get(sc['who'], 0)) * SR); y[o:o + len(buf)] += buf * g
+t = np.arange(int(.6 * SR)) / SR; f = 210 + 190 * np.exp(-3.2 * t) * np.sin(2 * np.pi * 11 * t) + 120 * t; ph = 2 * np.pi * np.cumsum(f) / SR   # a soft 'boing' as the mug sticker springs up (MUG_IN in IntermediateDay1.tsx)
+o = int((next(s['at'] for s in L if s['id'] == 'm5') + 80) / 30 * SR); y[o:o + len(t)] += (.055 * (np.sin(ph) + .4 * np.sin(2 * ph) + .15 * np.sin(3 * ph)) * np.exp(-5 * t) * np.minimum(t / .008, 1)).astype(np.float32)
 y = y[:int(n / 30 * SR)]; sf.write(out + '.raw.wav', y, SR, subtype='FLOAT')
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', out + '.raw.wav', '-af', 'acompressor=threshold=-20dB:ratio=2.5:attack=8:release=140:makeup=1.6,volume=2.4dB,alimiter=limit=0.8:level=false:attack=3:release=60', '-ar', '48000', '-ac', '2', out], check=True)
 z, _ = sf.read(out); print('\nLUFS', lufs(z[:, 0]) + 3, 'peak', 20 * np.log10(abs(z).max()))
