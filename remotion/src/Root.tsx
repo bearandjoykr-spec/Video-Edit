@@ -1,4 +1,5 @@
 import {ThatsAShame, TS_FRAMES} from './ThatsAShame';
+import {YeongyuMark, YM_FRAMES} from './YeongyuMark';
 import {ItHappens, IH_FRAMES} from './ItHappens';
 import {Christmas, XM_FRAMES} from './Christmas';
 import {TravelWords, TW_FRAMES} from './TravelWords';
@@ -181,6 +182,7 @@ export const Root: React.FC = () => (
         calculateMetadata={({props}) => ({width: props.w, height: props.h})} />
       <Composition id="ItHappens" component={ItHappens} durationInFrames={IH_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="ThatsAShame" component={ThatsAShame} durationInFrames={TS_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="YeongyuMark" component={YeongyuMark} durationInFrames={YM_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="Christmas" component={Christmas} durationInFrames={XM_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="TravelWords" component={TravelWords} durationInFrames={TW_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="CurriculumPage" component={CurriculumPage} durationInFrames={1} fps={30} width={1080} height={1350} defaultProps={{name: 'Main'}} />
