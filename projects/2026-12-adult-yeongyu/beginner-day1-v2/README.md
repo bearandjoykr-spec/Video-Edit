@@ -7,3 +7,5 @@ W holds `a.mp4` (Joy) and `b.mp4` (Mark).
 - Captions: never trust whisper word times. Set each start at the first sound after the silence (`onset.py` has `gaps()`), then listen to every caption window.
 - Fonts (Joy chose, 30 Dec 2026): English Playfair Display Bold, Korean captions Pretendard, titles and tabs Jua, small Korean meanings Gowun Dodum. Gaegu is too hard to read when small.
 - Mark's outline (plate.py): `shoulders` redraws the shoulder line, the chair colour is removed only away from hands, `bare_wall` and `fingers` take the yellow wall out of hand edges. Check every frame, not samples.
+- Lip sync: Joy's file (29 Dec 2026) has the sound 0.14 s ahead of the lips; Mark's is in sync. `LEAD` in plate.py takes Joy's picture 4 frames later, so sound and captions stay put. Check every new file with `lipcheck.py`: on every m, b and p the lips must part exactly when the sound starts. Loudness correlation gave wrong answers.
+- `cuff` keeps the pale sleeve in front of the white door under a raised hand (also button and wristband clasp); `BODY` keeps the shirt and its logo solid. `check_float.py` finds limbs cut off in the air, `check_holes.py` small holes.

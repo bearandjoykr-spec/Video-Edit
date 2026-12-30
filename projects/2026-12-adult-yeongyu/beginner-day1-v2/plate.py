@@ -9,6 +9,7 @@ W0, what = sys.argv[1:3]; os.environ['ROOM'] = f'{W0}/room.npz'
 from fill import fill, ROOM, KN; W, H = 1920, 1080; CREAM = np.array([0xFB, 0xF7, 0xEE], np.float32)
 HANDS = {'J': [(480, 120, 1080, 1080), (1400, 120, 1920, 1080)]}
 REPEAT = {('M', 9377), ('M', 9339)}   # single frames (blurred thumb, hole at the wrist) that cannot be cut out cleanly: show the frame before again
+LEAD = {'J': 4}   # frames: in Joy's file the sound runs 0.14 s ahead of the lips (seen on every m and p), so take the picture 4 frames later
 CH = {}
 for f in glob.glob(f'{W0}/rg/*.webm'):
     m = re.search(r'/([MJ])_(\d+)_(\d+)\.webm$', f)
@@ -60,6 +61,20 @@ def shoulders(o, a):   # redraw both shoulder lines, where the chair corners and
         g = np.arange(bot - top)[:, None]; ramp = np.clip((g - z) / 1.8 + .5, 0, 1); near = (g < z + 5)
         s[:, l:r] = np.where(near, np.where(e > .02, ramp, s[:, l:r]), s[:, l:r])
     return a
+BODY = cv2.erode((KN < .5).astype(np.uint8), np.ones((9, 9), np.uint8)); BODY[:350] = 0; BODY = cv2.GaussianBlur(cv2.resize(BODY, (W, H)).astype(np.float32), (9, 9), 0)   # the middle of his shirt, never empty in any shot: always solid, also around the little logo
+def cuff(o, a, HD):   # his pale sleeve in front of the white door, under a raised hand: the matte loses it for whole frames, but the door is yellowish and the cloth is not
+    y0, x1 = 640, 780; hand = HD[600:, :x1 - 80]
+    if hand.sum() < 9000 or HD[480:660, :x1 - 80].sum() < 3000: return a   # only for a hand that is up
+    near = cv2.GaussianBlur(cv2.resize(cv2.dilate(cv2.resize(HD, (480, 270), interpolation=cv2.INTER_NEAREST), np.ones((75, 61), np.uint8)), (W, H)).astype(np.float32), (41, 41), 0)[y0:, :x1] * np.clip(np.arange(H - y0) / 30, 0, 1)[:, None]
+    near *= np.clip((x1 - np.arange(x1)) / 60, 0, 1); x = cv2.GaussianBlur(o[y0:, :x1], (5, 5), 0).astype(np.float32); rb = x[..., 0] - x[..., 2]; s = a[y0:, :x1].copy()
+    door = ((rb > 33) & (rb < 74) & (x.mean(2) > 95) & (HD[y0:, :x1] == 0)).astype(np.uint8); n, lb, st, _ = cv2.connectedComponentsWithStats(door); st[0, 4] = 0; door = (st[:, 4] > 2500)[lb].astype(np.uint8); cloth = cv2.medianBlur((rb < 31).astype(np.uint8), 15)
+    n, lb, st, _ = cv2.connectedComponentsWithStats(cloth | (s > .6).astype(np.uint8)); cloth &= np.isin(lb, [i for i in range(1, n) if st[i, 4] > 4000]).astype(np.uint8)
+    soft = lambda m: cv2.GaussianBlur(m.astype(np.float32), (5, 5), 0); q = np.maximum(s, soft(cloth)); q *= 1 - soft(cv2.medianBlur(door, 9)) * (1 - soft(cloth)); s = s * (1 - near) + q * near
+    n, lb, st, _ = cv2.connectedComponentsWithStats((s < .8).astype(np.uint8))   # the wristband's orange clasp, the cuff button: small closed holes
+    for i in range(1, n):
+        l, u, w_, h_, ar = st[i]
+        if l > 0 and u > 0 and l + w_ < x1 and (ar < 900 or ar < 5000 and u + h_ < H - y0 and door[lb == i].mean() < .5): s = np.maximum(s, soft(cv2.dilate((lb == i).astype(np.uint8), np.ones((5, 5), np.uint8))))
+    a = a.copy(); a[y0:, :x1] = s; return a
 KNF = cv2.resize(KN, (W, H)); ROOMF = cv2.resize(ROOM, (W, H))
 def bare_wall(o, a):   # patches between fingers or beside his neck that are simply the empty wall
     out = (a < .02) & (KNF > .9); f = cv2.GaussianBlur(o, (5, 5), 0).astype(np.float32); u = f[out][::40] / np.maximum(ROOMF[out][::40], 1); room = ROOMF * np.median(u, 0)
@@ -95,6 +110,7 @@ def comp(w, o, m, wall, hands=True):
         h = cv2.resize(o, (960, 540), interpolation=cv2.INTER_AREA).astype(np.int16); h = cv2.morphologyEx(((h[..., 0] - h[..., 1] > 34) & (h[..., 0] > 95)).astype(np.uint8), cv2.MORPH_OPEN, np.ones((7, 7), np.uint8))
         n, lb, st, _ = cv2.connectedComponentsWithStats(h); big = np.zeros(n, np.uint8); big[1:] = st[1:, 4] > 3500   # hands are large; the brown chair corner alone is not
         HD = cv2.resize(cv2.dilate(big[lb], np.ones((23, 23), np.uint8)), (W, H), interpolation=cv2.INTER_NEAREST)
+        a = cuff(o, a, HD)
         for x0, x1 in ((680, 880), (1320, 1510)):   # the chair never moves; only its brown corners go, not the shirt
             x = cv2.GaussianBlur(o[690:800, x0:x1], (5, 5), 0).astype(np.int16); s = a[690:800, x0:x1]; R, G, B = x[..., 0], x[..., 1], x[..., 2]
             br = ((R + G + B < 450) & (R - B > 34) & (R - G < (G - B) * 1.35 + 4) & (s > .03)).astype(np.uint8); outside = cv2.dilate((s < .35).astype(np.uint8), np.ones((15, 15), np.uint8))
@@ -113,6 +129,7 @@ def comp(w, o, m, wall, hands=True):
         d = cv2.GaussianBlur(np.linalg.norm(lab(o[y0:y1, x0:x1]) - wall[y0:y1, x0:x1], axis=2), (7, 7), 0); h = np.clip((d - lo) / sp, 0, 1)
         h *= cv2.dilate(cv2.morphologyEx((h > .5).astype(np.uint8), cv2.MORPH_OPEN, np.ones((15, 15), np.uint8)), np.ones((41, 41), np.uint8))
         a[y0:y1, x0:x1] = np.maximum(a[y0:y1, x0:x1], h)
+    if w == 'M': a = np.maximum(a, BODY)
     extra = fingers(o, a) if w == 'M' else 0
     a = a[..., None]; f = grade(o) if w == 'M' else unwall(o, a[..., 0], wall); out = f * a + CREAM * (1 - a) + extra
     if w == 'M': out = cv2.warpAffine(out, np.float32([[.95, 0, 175], [0, .95, H * .05]]), (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_CONSTANT, borderValue=CREAM.tolist())
@@ -142,7 +159,7 @@ def scene(sc):
         if sc['who'] in (None, 'V'):
             for _ in range(q['n']): e.stdin.write(np.broadcast_to(CREAM.astype(np.uint8), (H, W, 3)).tobytes())
             continue
-        f0 = round(q['a'] * 30); L = q['b'] * 30 - q['a'] * 30; g = stream(sc['who'], f0); fi, fr = next(g); cut = prev_end is not None and abs(prev_end - q['a']) > .02; held = last
+        f0 = round(q['a'] * 30) + LEAD.get(sc['who'], 0); L = q['b'] * 30 - q['a'] * 30; g = stream(sc['who'], f0); fi, fr = next(g); cut = prev_end is not None and abs(prev_end - q['a']) > .02; held = last
         for i in range(q['n']):
             want = f0 + int(i * L / q['n'] + .001)
             while fi < want:
