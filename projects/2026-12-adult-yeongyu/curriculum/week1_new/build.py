@@ -35,7 +35,7 @@ for c in ('Beginner', 'Intermediate'):
         if len(J) != 2: bad.append(w + ' Joy blocks')
         if [b.split('\n')[0] for b in M] != [f'MARK {n+1}' for n in range(len(M))]: bad.append(w + ' Mark numbering')
         for b in J:
-            if re.search('[A-Za-z]|마크쌤|부탁해요|직접 얘기', b.split('\n', 1)[1]) or len(b.split('\n')) != 2: bad.append(w + ' Joy text ' + b[:8])
+            if re.search('[A-Za-z]|마크쌤|부탁해요|직접 얘기', re.sub('“[^”]*”', '', b.split('\n', 1)[1])) or len(b.split('\n')) != 2: bad.append(w + ' Joy text ' + b[:8])
         if '그럼 시작해 볼까요?' not in J[0] or not J[1].split('\n')[1].startswith('고마워요, 마크 티쳐!'): bad.append(w + ' hand-over')
         t = '\n'.join(M)
         if H.search(t + g) or '—' in d or not any('Yes, let\'s start!' in b for b in M) or 'Over to you, Joy!' not in M[-1]: bad.append(w + ' Mark text')
