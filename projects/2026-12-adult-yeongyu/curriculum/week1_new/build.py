@@ -3,9 +3,9 @@
 import re, sys, os, html, subprocess, tempfile
 from concurrent.futures import ThreadPoolExecutor
 OUT = sys.argv[1]; CH = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"; H = re.compile('[가-힣]')
-KO = ['월요일', '화요일', '수요일', '목요일', '금요일']
-TOPIC = {'Beginner': ['처음 만나서 안부 주고받기', '고향과 사는 곳', '좋아하는 것, 별로인 것', '내 가족 이야기', '금요일 발표'],
-         'Intermediate': ['하는 일과 나는 어떤 사람', '꾸준히 해 온 일', '제일 좋은 점, 별로인 점', '나는 이런 사람', '금요일 발표']}
+KO = ['Day 1', 'Day 2', 'Day 3', 'Day 4', 'Day 5']
+TOPIC = {'Beginner': ['처음 만나서 안부 주고받기', '고향과 사는 곳', '좋아하는 것, 별로인 것', '내 가족 이야기', '발표하는 날'],
+         'Intermediate': ['하는 일과 나는 어떤 사람', '꾸준히 해 온 일', '제일 좋은 점, 별로인 점', '나는 이런 사람', '발표하는 날']}
 CSS = """@page{size:A4;margin:14mm 14mm}*{box-sizing:border-box}body{font-family:'Helvetica Neue','Apple SD Gothic Neo',sans-serif;color:#1d2a44;margin:0;font-size:12pt;line-height:1.6;word-break:keep-all}
 .d{break-before:page}.d:first-child{break-before:auto}h1{font-size:19pt;margin:0 0 1mm;color:#fff;background:#1d3557;border-radius:10px;padding:3mm 5mm}h1 small{font-size:12pt;font-weight:500;margin-left:3mm}
 .goal{background:#f4f1e6;border-radius:8px;padding:2.5mm 4mm;margin:3mm 0;font-size:10.5pt;line-height:1.45}.b{border-left:5px solid #a9d3ff;padding:0 0 0 4mm;margin:4.5mm 0}.b.j{border-color:#f2b8c0;background:#fdf3f4;padding:2.5mm 4mm;border-radius:0 8px 8px 0}
