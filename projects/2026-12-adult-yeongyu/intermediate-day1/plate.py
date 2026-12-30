@@ -118,15 +118,52 @@ def mug(o, a):   # his teal mug is not a person: the matte drops parts of it
         l, u, w_, _ = cv2.boundingRect(p); cv2.ellipse(h, (l + w_ // 2, u + 4), (w_ // 2 + 8, 48), 0, 0, 360, 1, -1)
         if FR > 6509: h[u + 14:, max(0, l - 14):] = 1
     return np.maximum(a, cv2.GaussianBlur(h.astype(np.float32), (5, 5), 0))
+_c = np.load(f'{W0}/chairmap.npz'); SEAT = []   # the chair never moves: its place and colours come from chairmap.py
+BACK = (((700, 815), (706, 770), (722, 735), (740, 722), (800, 714), (870, 708), (940, 704), (940, 735), (870, 760), (800, 800), (740, 815)),
+        ((1270, 712), (1345, 719), (1385, 724), (1425, 734), (1450, 741), (1465, 752), (1480, 775), (1497, 822), (1440, 815), (1385, 790), (1345, 770), (1270, 745)))
+for q, (x0, x1, y0, y1) in zip(BACK, ((690, 950, 690, 830), (1260, 1510, 690, 830))):
+    c = cv2.dilate(cv2.fillPoly(np.zeros((y1 - y0, x1 - x0), np.uint8), [np.int32(q) - [x0, y0]], 1), np.ones((9, 9), np.uint8))
+    n, m = (_c[z][y0 - 670:y1 - 670, x0 - 620:x1 - 620] for z in ('count', 'med')); w = ((n >= 12) & (c > 0)).astype(np.float32); b = cv2.blur(w, (61, 61))[..., None]
+    SEAT.append((x0, x1, y0, y1, c, np.where(b > .01, cv2.blur(m * w[..., None], (61, 61)) / np.maximum(b, .01), np.median(m[w > 0], 0))))
+def seat(o, a):
+    a = a.copy()
+    for x0, x1, y0, y1, zone, med in SEAT:
+        x = cv2.GaussianBlur(o[y0:y1, x0:x1], (5, 5), 0).astype(np.float32); s = a[y0:y1, x0:x1]; R, G, B = x[..., 0], x[..., 1], x[..., 2]; d = np.abs(x - med).max(2)
+        skin = ((R - G > 14) & (R - G > .6 * (R - B))).astype(np.uint8)   # skin is pinker than the chair, however dark it gets
+        n, lb, st, _ = cv2.connectedComponentsWithStats(cv2.morphologyEx(skin, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8)))
+        for i in range(1, n):
+            if st[i, 4] < 700 and (R - G)[lb == i].mean() < 40: lb[lb == i] = 0   # small and dull: a fold of the chair
+        skin &= cv2.dilate((lb > 0).astype(np.uint8), np.ones((5, 5), np.uint8))
+        shirt = (R - B < 22).astype(np.uint8); k = cv2.morphologyEx(((d < 34) & (skin == 0) & (shirt == 0)).astype(np.uint8) & zone, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
+        big = cv2.morphologyEx(skin, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8)); by = cv2.dilate(big, np.ones((9, 9), np.uint8)); far = cv2.dilate(big, np.ones((31, 31), np.uint8)) == 0
+        if ((G - R > 14) & (B - R > 14) & (R < 110)).sum() > 60: continue   # his mug is there, not the chair
+        LIT = (R < 198) & (R - B > 34) & (skin == 0); open_ = (s < .3) | ((R > 195) & (R - B > 50))   # the lit top of the chair; the wall it always touches
+        k |= cv2.morphologyEx((LIT | (far & (R < 150) & (R - B > 14))).astype(np.uint8) & zone, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))   # with no hand near, whatever is not shirt is chair
+        n, lb, st, _ = cv2.connectedComponentsWithStats(cv2.morphologyEx(k, cv2.MORPH_CLOSE, np.ones((7, 7), np.uint8)))
+        for i in range(1, n):
+            c = (lb == i).astype(np.uint8); ring = (cv2.dilate(c, np.ones((11, 11), np.uint8)) > 0) & (c == 0)   # a patch with a hand all round it, or a few pixels at its edge, is the hand
+            if open_[ring].mean() < .15 or (st[i, 4] < 260 and by[c > 0].any()) or ((skin > 0) & (s > .5))[ring].mean() > .45: k[c > 0] = 0
+        if k.sum() < 40: continue
+        k = cv2.morphologyEx(k, cv2.MORPH_CLOSE, np.ones((15, 15), np.uint8)) & zone & (1 - skin) & (1 - shirt); k = cv2.dilate(k, np.ones((5, 5), np.uint8)) & (1 - skin); s *= 1 - np.clip(cv2.GaussianBlur(k.astype(np.float32), (3, 3), 0), 0, 1)
+        hand = cv2.dilate(cv2.morphologyEx(skin, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8)), np.ones((13, 13), np.uint8)); on = (s > .06).astype(np.uint8)   # thin slivers along its outline
+        body = cv2.dilate(cv2.morphologyEx(cv2.copyMakeBorder(on, 20, 20, 20, 20, cv2.BORDER_REPLICATE), cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (13, 13))), np.ones((5, 5), np.uint8))[20:-20, 20:-20]
+        s[(body == 0) & (zone > 0) & (hand == 0)] = 0
+    return a
+def face(o, a):   # small closed holes in his face (once, his teeth), unless the yellow wall shows through
+    y0, y1, x0, x1 = 100, 700, 760, 1240; s = a[y0:y1, x0:x1]; n, lb, st, _ = cv2.connectedComponentsWithStats((s < .9).astype(np.uint8)); x = o[y0:y1, x0:x1].astype(np.int16)
+    for i in range(1, n):
+        l, u, w_, h_, ar = st[i]
+        if l > 0 and u > 0 and l + w_ < x1 - x0 and u + h_ < y1 - y0 and ar < 4000 and np.median((x[..., 0] - x[..., 2])[lb == i]) < 65: s[cv2.dilate((lb == i).astype(np.uint8), np.ones((5, 5), np.uint8)) > 0] = 1
+    return a
 def strap(a):   # closed holes at the wristband
     s = a[560:, :800]; n, lb, st, _ = cv2.connectedComponentsWithStats((s < .8).astype(np.uint8)); s = s.copy()
     for i in range(1, n):
         if st[i, 0] > 0 and st[i, 1] > 0 and st[i, 0] + st[i, 2] < 800 and st[i, 4] < 12000: s = np.maximum(s, cv2.GaussianBlur(cv2.dilate((lb == i).astype(np.uint8), np.ones((5, 5), np.uint8)).astype(np.float32), (5, 5), 0))
     a = a.copy(); a[560:, :800] = s; return a
 def chair(o, a):   # the dark chair back beside his elbow when he leans over
-    y0, x0, x1 = 860, 1430, 1640; x = cv2.GaussianBlur(o[y0:, x0:x1], (7, 7), 0).astype(np.int16); k = cv2.morphologyEx(((x[..., 0] - x[..., 2] > 28) & (x.mean(2) < 92)).astype(np.uint8), cv2.MORPH_OPEN, np.ones((7, 7), np.uint8))
-    n, lb, st, _ = cv2.connectedComponentsWithStats(k); q = np.isin(lb, [i for i in range(1, n) if st[i, 4] > 500]).astype(np.uint8)
-    q = cv2.dilate(cv2.morphologyEx(q, cv2.MORPH_CLOSE, np.ones((25, 25), np.uint8)), np.ones((23, 23), np.uint8)); a[y0:, x0:x1] *= 1 - cv2.GaussianBlur(q.astype(np.float32), (7, 7), 0); return a
+    y0, x0, x1 = 900, 1440, 1640; x = cv2.GaussianBlur(o[y0:, x0:x1], (7, 7), 0).astype(np.int16); k = cv2.morphologyEx(((x[..., 0] - x[..., 2] > 26) & (x.mean(2) < 90)).astype(np.uint8), cv2.MORPH_OPEN, np.ones((5, 5), np.uint8))
+    n, lb, st, _ = cv2.connectedComponentsWithStats(k); q = np.isin(lb, [i for i in range(1, n) if st[i, 4] > 400 and st[i, 1] + st[i, 3] > H - y0 - 30]).astype(np.uint8)   # it always reaches the bottom of the picture
+    q = cv2.dilate(cv2.morphologyEx(q, cv2.MORPH_CLOSE, np.ones((25, 25), np.uint8)), np.ones((11, 11), np.uint8)); a[y0:, x0:x1] *= 1 - cv2.GaussianBlur(q.astype(np.float32), (7, 7), 0); return a
 def wave(o, a):   # he waves so fast that the matte drops hand and forearm for whole frames: whatever differs from his empty room is him
     x1 = 760; f = cv2.GaussianBlur(o, (7, 7), 0).astype(np.float32); out = (a < .02) & (KNF > .9); out[:, :x1] = False; room = ROOMF * np.median(f[out][::40] / np.maximum(ROOMF[out][::40], 1), 0)
     d = np.abs(f[:, :x1] - room[:, :x1]); g = f[:, :x1].mean(2) - room[:, :x1].mean(2); c = np.abs((f[:, :x1] - room[:, :x1]) - g[..., None]).max(2)   # colour change counts more than a shadow
@@ -143,19 +180,10 @@ def comp(w, o, m, wall, hands=True):
         n, lb, st, _ = cv2.connectedComponentsWithStats(h); big = np.zeros(n, np.uint8); big[1:] = st[1:, 4] > 3500   # hands are large; the brown chair corner alone is not
         HD = cv2.resize(cv2.dilate(big[lb], np.ones((23, 23), np.uint8)), (W, H), interpolation=cv2.INTER_NEAREST)
         if FR not in NOCUFF: a = cuff(o, a, HD)
-        for x0, x1 in ((680, 880), (1320, 1510)):   # the chair never moves; only its brown corners go, not the shirt
-            x = cv2.GaussianBlur(o[690:800, x0:x1], (5, 5), 0).astype(np.int16); s = a[690:800, x0:x1]; R, G, B = x[..., 0], x[..., 1], x[..., 2]
-            br = ((R + G + B < 450) & (R - B > 34) & (R - G < (G - B) * 1.35 + 4) & (s > .03)).astype(np.uint8); outside = cv2.dilate((s < .35).astype(np.uint8), np.ones((15, 15), np.uint8))
-            n, lb, st, _ = cv2.connectedComponentsWithStats(br); k = np.zeros(s.shape, np.uint8)
-            hand = HD[690:800, x0:x1]
-            for i in range(1, n):
-                q = lb == i
-                if st[i, 4] > 25 and (outside[q] > 0).sum() > 5 and hand[q].mean() < .04: k[q] = 1   # never a finger in front of the chair
-            if k.any(): s *= 1 - np.clip(cv2.GaussianBlur(cv2.dilate(k, np.ones((7, 7), np.uint8)).astype(np.float32), (5, 5), 0), 0, 1)
-        a = bare_wall(o, a); a = shoulders(o, a)
+        a = seat(o, a)
+        a = bare_wall(o, a); a = shoulders(o, face(o, a))
         if FR in STRAP: a = strap(a)
         if FR in WAVE: a = wave(o, a)
-        if FR in CHAIR: a = chair(o, a.copy())
         if FR in MUG: a = mug(o, a)
         n, lb, st, _ = cv2.connectedComponentsWithStats((a > .06).astype(np.uint8))   # loose specks
         for i in range(1, n):
@@ -166,6 +194,7 @@ def comp(w, o, m, wall, hands=True):
         h *= cv2.dilate(cv2.morphologyEx((h > .5).astype(np.uint8), cv2.MORPH_OPEN, np.ones((15, 15), np.uint8)), np.ones((41, 41), np.uint8))
         a[y0:y1, x0:x1] = np.maximum(a[y0:y1, x0:x1], h)
     if w == 'M': a = np.maximum(a, BODY)
+    if w == 'M' and FR in CHAIR: a = chair(o, a)
     extra = fingers(o, a) if w == 'M' else 0
     a = a[..., None]; f = grade(o) if w == 'M' else unwall(o, a[..., 0], wall); out = f * a + CREAM * (1 - a) + extra
     if w == 'M': out = cv2.warpAffine(out, np.float32([[.95, 0, 175], [0, .95, H * .05]]), (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_CONSTANT, borderValue=CREAM.tolist())

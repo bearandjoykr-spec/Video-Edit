@@ -1,7 +1,8 @@
 """Voices only, cut by edl.py: each scene levelled to the same loudness, silence in the pauses. fx-venv python mix.py workdir out.wav"""
 import subprocess, sys, re, numpy as np, soundfile as sf
 from edl import layout, TAIL
-W, out = sys.argv[1:3]; SR = 48000; L, n = layout()
+W, out = sys.argv[1:3]; SR = 48000; DELAY = {'M': .05, 'J': .033}   # both recordings have the sound 1-2 frames ahead of the lips (bookworm, bit, marketing)
+L, n = layout()
 def lufs(x):
     r = subprocess.run(['ffmpeg', '-hide_banner', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', 'ebur128', '-f', 'null', '-'], input=x.astype(np.float32).tobytes(), capture_output=True).stderr.decode()
     return float(re.findall(r'I:\s+(-?[\d.]+) LUFS', r)[-1])
@@ -17,7 +18,7 @@ for sc in L:
         a = int(q['a'] * SR); m = int((q['n'] / 30 + TAIL.get((sc['id'], q['a']), 0)) * SR); x = src['w' if q['k'] == 'w' else sc['who']][a:a + m].copy(); e = np.ones(m); e[:fade] = np.linspace(0, 1, fade); e[-fade:] = np.linspace(1, 0, fade)
         o = int(q['at'] / 30 * SR); buf[o:o + m] += x * e
     v = lufs(buf); g = 10 ** ((-13.6 - v) / 20); print(sc['id'], round(v, 1), end=' | ')
-    o = int(sc['at'] / 30 * SR); y[o:o + len(buf)] += buf * g
+    o = int((sc['at'] / 30 + DELAY.get(sc['who'], 0)) * SR); y[o:o + len(buf)] += buf * g
 y = y[:int(n / 30 * SR)]; sf.write(out + '.raw.wav', y, SR, subtype='FLOAT')
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', out + '.raw.wav', '-af', 'acompressor=threshold=-20dB:ratio=2.5:attack=8:release=140:makeup=1.6,volume=2.4dB,alimiter=limit=0.8:level=false:attack=3:release=60', '-ar', '48000', '-ac', '2', out], check=True)
 z, _ = sf.read(out); print('\nLUFS', lufs(z[:, 0]) + 3, 'peak', 20 * np.log10(abs(z).max()))
