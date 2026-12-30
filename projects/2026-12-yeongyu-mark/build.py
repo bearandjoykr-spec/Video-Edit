@@ -36,7 +36,13 @@ C = [(.86, 0, "[2027 성인 영유]\n개강 5일 전!", dict(chip=["1기 모집"
 total = 1815 / 30   # ends on 'See you there!': the blurred goodbye wave cannot be cut out cleanly
 s = [m(c[0]) for c in C]; caps = []
 for i, (a, l2, t, o) in enumerate(C): caps.append(dict(s=round(s[i], 3), e=round(s[i + 1] if i + 1 < len(C) else total, 3), l2=round(m(l2), 3) if l2 else 0, t=t, **o))
-json.dump(dict(frames=round(total * 30), caps=caps, blocks=round(m(8.15), 3)), open("remotion/src/data/yeongyuMark.json", "w"), ensure_ascii=False, indent=1)
+# Joy: open on the class scene ("영어가 내 하루로 들어와요") as the hook, then the introduction. main.mp4 / mark.webm stay in filming order; `src` = [new start, file start, length] in frames
+P, Q = 1027, 1182; src = [[0, P, Q - P], [Q - P, 0, P], [Q, Q, round(total * 30) - Q]]
+mv = lambda x: x - P / 30 if P - 1 <= x * 30 < Q - 1 else x + (Q - P) / 30 if x * 30 < P - 1 else x
+for c in caps: d = c["e"] - c["s"]; c["s"] = max(0, round(mv(c["s"]), 3)); c["e"] = round(c["s"] + d, 3); c["l2"] = c["l2"] and round(mv(c["l2"]), 3)
+caps.sort(key=lambda c: c["s"]); caps[0].update(s=0, l2=0, chip=["2027 성인 영유", "p"], shots=["i_141", "i_221", "i_246"])
+for a, b in zip(caps, caps[1:]): a["e"] = b["s"]
+json.dump(dict(frames=round(total * 30), src=src, caps=caps, blocks=round(mv(m(8.15)), 3)), open("remotion/src/data/yeongyuMark.json", "w"), ensure_ascii=False, indent=1)
 print(round(total, 2), "s"); [print(c["s"], c["l2"], c["t"].replace("\n", " / ")) for c in caps]
 if sys.argv[1:] == ["data"]: sys.exit()
 f = "".join(f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS[v{i}];[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.012,afade=t=out:st={b-a-.02}:d=0.02[a{i}];" for i, (a, b) in enumerate(K))
