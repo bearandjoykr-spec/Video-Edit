@@ -35,6 +35,7 @@ def unwall(o, a, wall):   # Joy's hair edges still hold a little grey wall: turn
 ZONE = np.zeros((H, W), np.uint8)   # where the chair back shows behind his shoulders; the chair never moves
 for q in (((690, 830), (700, 740), (722, 705), (800, 695), (950, 690), (950, 760), (870, 790), (800, 830)), ((1260, 695), (1385, 705), (1465, 728), (1500, 770), (1510, 830), (1440, 830), (1345, 790), (1260, 765))): cv2.fillPoly(ZONE, [np.int32(q)], 1)
 ZONE = cv2.GaussianBlur(ZONE.astype(np.float32), (41, 41), 0); CHAIR = np.zeros((H, W), np.float32); CHAIR[700:, 640:795] = 1; CHAIR[712:, 640:838] = 1; CHAIR[700:, 1335:1482] = 1; CHAIR[708:, 1290:1482] = 1; CHAIR = cv2.GaussianBlur(CHAIR, (21, 21), 0)
+TORSO = np.zeros((H, W), np.uint8); cv2.fillPoly(TORSO, [np.int32(((840, 700), (735, 768), (668, 850), (605, 980), (565, 1080), (1520, 1080), (1480, 980), (1420, 850), (1360, 768), (1250, 700)))], 1); TORSO = cv2.GaussianBlur(TORSO.astype(np.float32), (25, 25), 0)   # his chest and shoulders: the masks are right here, whatever his hands do in front
 EL = lambda k: cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k, k))
 cv2.setNumThreads(2)
 def max3(v): a, b, c = cv2.split(v.astype(np.float32, copy=False)); return cv2.max(cv2.max(a, b), c)
@@ -79,15 +80,25 @@ NECK = range(0)   # hands beside his neck, with bits of wall between them
 def hair(o, m, a):   # hair (and the gaps beside his neck) are cut by colour instead: how much of each pixel is the bright wall? Returns the matte, the picture without the wall in it, and where that counts
     p, g = (cv2.GaussianBlur(m[..., i], (3, 3), 0).astype(np.float32) / 255 for i in (0, 1)); f = o.astype(np.float32); x = cv2.GaussianBlur(o, (3, 3), 0).astype(np.float32); R, G, B = x[..., 0], x[..., 1], x[..., 2]; y = mean3(x)
     air = (dilate(np.maximum(p, g), EL(15)) < .05).astype(np.float32); s = cv2.resize(np.dstack([f * air[..., None], air]), (W // 4, H // 4), interpolation=cv2.INTER_AREA); n = cv2.GaussianBlur(s, (0, 0), 14) + cv2.GaussianBlur(s, (0, 0), 60) * .01; wl = cv2.resize(n[..., :3] / np.maximum(n[..., 3:], 1e-6), (W, H)); wy = mean3(wl)
-    k = ((p > .9) & (y < 135) & (R - B > 12) & (R - G < .62 * (R - B))).astype(np.uint8); k[560:] = 0; k = morph(k, cv2.MORPH_OPEN, EL(9)); n, lb, st, _ = cv2.connectedComponentsWithStats(k); Z = np.zeros((H, W), np.float32); K = a.copy()
-    if n > 1 and st[1:, 4].max() > 8000:
-        i = 1 + st[1:, 4].argmax(); h = (lb == i).astype(np.uint8); dark = np.median(y[h > 0]); t = (wy - y) / np.maximum(wy - dark, 30)
-        core = cv2.GaussianBlur(erode((np.maximum(p, g) > .5).astype(np.uint8), EL(51)).astype(np.float32), (21, 21), 0); K = np.maximum(np.clip((t - .07) / .42, 0, 1), core) * (dilate((p > .3).astype(np.uint8), EL(15)) > 0)
-        low = st[i, 1] + .62 * st[i, 3]; Z = cv2.GaussianBlur(dilate(h, EL(61)).astype(np.float32), (31, 31), 0) * np.clip((low - np.arange(H, dtype=np.float32)[:, None]) / 40, 0, 1); Z *= 1 - np.clip(cv2.GaussianBlur((morph(((R - G > .66 * (R - B)) & (R - G > 24) & (p > .3)).astype(np.uint8), cv2.MORPH_OPEN, EL(25))).astype(np.float32), (31, 31), 0) * 2, 0, 1)   # not where a hand or his forehead is
+    k = ((p > .9) & (y < 135) & (R - B > 12) & (R - G < .62 * (R - B))).astype(np.uint8); k[560:] = 0; k = morph(k, cv2.MORPH_OPEN, EL(9)); n, lb, st, _ = cv2.connectedComponentsWithStats(k); Z = np.zeros((H, W), np.float32); K = a.copy(); HC = None
+    cx = np.median(np.nonzero(k)[1]) if k.sum() > 6000 else None; headm = (p > .5).astype(np.uint8)
+    if HANDMASK is not None and HANDMASK.any(): headm &= 1 - dilate(HANDMASK, EL(31))
+    if cx is not None: cx = int(np.clip(cx, 200, W - 200)); r_ = headm[:560, cx - 130:cx + 130].sum(1) > 40; yt = int(r_.argmax()) if r_.any() else None
+    if cx is not None and yt is not None:   # the whole top of his head, found by its shape, so it is the same in every frame
+        inside = (cv2.GaussianBlur((p > .9).astype(np.float32), (0, 0), 3) > .9) & (y < wy - 70); hs = lambda v, q: cv2.GaussianBlur(cv2.resize(v, (W // 4, H // 4), interpolation=cv2.INTER_AREA), (0, 0), q); w1 = inside.astype(np.float32); HC = None
+        for q in (24, 8, 3):
+            b_ = hs(w1, q); e = hs(f * w1[..., None], q) / np.maximum(b_, 1e-4)[..., None]; k_ = np.clip(b_ / .08, 0, 1)[..., None]; HC = e if HC is None else HC * (1 - k_) + e * k_
+        HC = cv2.resize(HC, (W, H)); v = wl - HC; t = mean3((wl - f) * v) / np.maximum(mean3(v * v), 900)   # 0 = wall, 1 = the hair colour right there
+        solid = erode((p > .95).astype(np.uint8), EL(13)).astype(np.float32); solid = cv2.GaussianBlur(solid, (0, 0), 3) * np.clip((t - .3) / .25, 0, 1); solid = np.maximum(solid, cv2.GaussianBlur(erode((np.maximum(p, g) > .5).astype(np.uint8), EL(61)).astype(np.float32), (21, 21), 0))
+        K = np.maximum(np.clip((t - .06) / .8, 0, 1), solid) * np.clip(cv2.GaussianBlur(dilate((p > .3).astype(np.uint8), EL(31)).astype(np.float32), (9, 9), 0) * 1.2, 0, 1)
+        rows, cols = np.arange(H, dtype=np.float32)[:, None], np.arange(W, dtype=np.float32)[None]; Z = (np.clip((yt + 215 - rows) / 45, 0, 1) * np.clip((262 - np.abs(cols - cx)) / 40, 0, 1)).astype(np.float32)
+        if HANDMASK is not None and HANDMASK.any(): Z *= 1 - np.clip(cv2.GaussianBlur(dilate(HANDMASK, EL(31)).astype(np.float32), (31, 31), 0) * 1.5, 0, 1)
     if FR in NECK:
         q = np.zeros((H, W), np.uint8); q[520:790, 780:1330] = 1; q &= dilate(((p < .985) & (p > .02)).astype(np.uint8), EL(13)); q = cv2.GaussianBlur(q.astype(np.float32), (9, 9), 0); d = np.abs(x - wl).max(2); K = K * (1 - q) + np.clip((d - 22) / 22, 0, 1) * q; Z = np.maximum(Z, q)
-    b = K[..., None]; return a * (1 - Z) + K * Z, np.clip((f - (1 - b) * wl) / np.maximum(b, .12), 0, 255).astype(np.uint8), Z[..., None]
-HAND = None
+    b = K[..., None]; un = np.clip((f - (1 - b) * wl) / np.maximum(b, .12), 0, 255)
+    if HC is not None: q = np.clip((b - .45) / .45, 0, 1); un = un * q + np.minimum(HC, 255) * (1 - q)   # thin strands take the colour of the hair beside them, never the wall's
+    return a * (1 - Z) + K * Z, un.astype(np.uint8), Z[..., None]
+HAND = None; HANDMASK = None
 def shirt(o, m, a):   # navy and cream rugby shirt: skin, navy and the brown chair are told apart by colour
     p, g = (cv2.GaussianBlur(m[..., i], (3, 3), 0).astype(np.float32) / 255 for i in (0, 1)); x = cv2.GaussianBlur(o, (3, 3), 0).astype(np.float32); R, G, B = x[..., 0], x[..., 1], x[..., 2]; y = mean3(x); u = np.maximum(p, g)
     global HAND; HAND = None
@@ -101,6 +112,7 @@ def shirt(o, m, a):   # navy and cream rugby shirt: skin, navy and the brown cha
         c = lb == i
         if st[i, 4] > 700 and (c & (face > 0)).sum() < .3 * st[i, 4] and not (st[i, 4] < 9000 and (c & (head > 0)).sum() > .6 * st[i, 4]): hand[c] = 1
     if hand.any(): hand |= morph(hand, cv2.MORPH_CLOSE, EL(41)) & morph((red > .2).astype(np.uint8), cv2.MORPH_OPEN, EL(5))   # a bright spot in the palm
+    global HANDMASK; HANDMASK = hand
     # 1. cream cuff in front of the pale door: the masks know it better than its colour
     if dark.any() and hand.any():
         c = dilate(dark & dilate(hand, EL(91)), EL(261)).astype(np.float32); c[:600] = 0; c = cv2.GaussianBlur(c, (31, 31), 0) * (1 - cv2.GaussianBlur(dilate(hand, EL(9)).astype(np.float32), (9, 9), 0)); a = np.maximum(a, np.clip((cv2.GaussianBlur(u, (7, 7), 0) - .35) / .4, 0, 1) * c)
@@ -112,7 +124,8 @@ def shirt(o, m, a):   # navy and cream rugby shirt: skin, navy and the brown cha
     # 3. bits of door and wall the masks took for him: the same as his empty room once the light is matched
     hs = lambda v: cv2.resize(v, (W // 2, H // 2), interpolation=cv2.INTER_AREA); f2, r2, k2 = hs(o).astype(np.float32), hs(ROOMF), hs(KNF); w = (dilate(hs(u), EL(15)) < .03).astype(np.float32) * (k2 > .9); sm = lambda v: cv2.resize(cv2.GaussianBlur(cv2.resize(v, (W // 16, H // 16), interpolation=cv2.INTER_AREA), (0, 0), 5), (W // 2, H // 2)); w3 = w[..., None]
     L = (sm(f2 * w3) + .02 * (f2 * w3).sum((0, 1)) / max(w.sum(), 1)) / np.maximum(sm(r2 * w3) + .02 * (r2 * w3).sum((0, 1)) / max(w.sum(), 1), 1e-3); dl = max3(np.abs(cv2.GaussianBlur(f2, (5, 5), 0) - cv2.GaussianBlur(r2, (3, 3), 0) * L))
-    him = morph(morph((dl > 10).astype(np.uint8), cv2.MORPH_OPEN, EL(5)), cv2.MORPH_CLOSE, EL(17)); near = dilate(hs(((dilate(dark, EL(9)) > 0) & (dilate(hand, EL(61)) > 0)).astype(np.uint8)), EL(91)) & (hs(u) > .5); him |= (morph(cv2.copyMakeBorder((him & (hs(u) > .3)).astype(np.uint8), 60, 60, 60, 60, cv2.BORDER_REPLICATE), cv2.MORPH_CLOSE, EL(71))[60:-60, 60:-60] & near); sure = erode((hs(p) > .95).astype(np.uint8), EL(13)); door = morph(((dl < 10) & (k2 > .9) & (hs(head | face) == 0)).astype(np.uint8), cv2.MORPH_OPEN, EL(9)); door[285:] = 0; sure &= 1 - door; bare = morph(((him == 0) & (k2 > .5) & (sure == 0)).astype(np.uint8), cv2.MORPH_OPEN, EL(5)); n, lb = cv2.connectedComponents(bare); bare = np.isin(lb, [i for i in np.unique(lb[(bare > 0) & (hs(u) < .3)]) if i]).astype(np.uint8); a = a * (1 - cv2.GaussianBlur(cv2.resize(dilate(bare, EL(3)).astype(np.float32), (W, H)), (5, 5), 0))
+    him = morph(morph((dl > 10).astype(np.uint8), cv2.MORPH_OPEN, EL(5)), cv2.MORPH_CLOSE, EL(17)); near = dilate(hs(((dilate(dark, EL(9)) > 0) & (dilate(hand, EL(61)) > 0)).astype(np.uint8)), EL(91)) & (hs(u) > .5); him |= (morph(cv2.copyMakeBorder((him & (hs(u) > .3)).astype(np.uint8), 60, 60, 60, 60, cv2.BORDER_REPLICATE), cv2.MORPH_CLOSE, EL(71))[60:-60, 60:-60] & near); sure = erode((hs(p) > .95).astype(np.uint8), EL(13)); door = morph(((dl < 10) & (k2 > .9) & (hs(head | face) == 0)).astype(np.uint8), cv2.MORPH_OPEN, EL(9)); door[285:] = 0; sure &= 1 - door; bare = morph(((him == 0) & (k2 > .5) & (sure == 0)).astype(np.uint8), cv2.MORPH_OPEN, EL(5)); n, lb = cv2.connectedComponents(bare); bare = np.isin(lb, [i for i in np.unique(lb[(bare > 0) & (hs(u) < .3)]) if i]).astype(np.uint8); bite = bare & (hs(u) > .5); thick = dilate(morph(bite, cv2.MORPH_OPEN, EL(13)), EL(7)); bare &= 1 - (bite & (1 - thick));   # a thin nibble along his pale sleeve is sleeve, not wall
+    a = a * (1 - cv2.GaussianBlur(cv2.resize(dilate(bare, EL(3)).astype(np.float32), (W, H)), (5, 5), 0))
     a0 = a.copy()
     # 4. hands: skin is far redder than door or wall, so the gaps between the fingers come out clean
     if hand.any():
@@ -124,23 +137,55 @@ def shirt(o, m, a):   # navy and cream rugby shirt: skin, navy and the brown cha
         S = cv2.resize(S, (W, H)); v = S - bg; al = cv2.GaussianBlur((mean3((f - bg) * v) * 3 / np.maximum(mean3(v * v) * 3, 300)).astype(np.float32), (5, 5), 0); al = np.clip((al - .17) / .7, 0, 1); rb = cv2.split(bg); rb = (rb[0] - rb[1]) / np.maximum(rb[0], 30); al *= np.clip((red - np.minimum(rb + .025, .12)) / .05, 0, 1); al = np.maximum(cv2.GaussianBlur(al, (5, 5), 0), np.clip((red - .24) / .05, 0, 1) * np.clip((cv2.resize(dl, (W, H)) - 18) / 12, 0, 1))
         kn = erode((KNF > .9).astype(np.uint8), EL(9)).astype(np.float32); core = cv2.GaussianBlur(erode(morph(hand, cv2.MORPH_CLOSE, EL(9)), EL(27)).astype(np.float32), (27, 27), 0); t = np.maximum(t * (1 - kn) + al * kn, core); t = t * cv2.GaussianBlur(dilate(morph((t > .25).astype(np.uint8), cv2.MORPH_OPEN, EL(13)), EL(15)).astype(np.float32), (7, 7), 0)   # nothing as thin as a door line
         fast = morph(morph(((red > rb + .035) & (cv2.resize(dl, (W, H)) > 16) & (kn > 0)).astype(np.uint8), cv2.MORPH_OPEN, EL(11)) & dilate(hand, EL(221)) & (1 - own), cv2.MORPH_OPEN, EL(11))   # fingers too blurred to look like skin
-        z = cv2.GaussianBlur((dilate(hand, EL(75)) | dilate(fast, EL(35))).astype(np.float32), (15, 15), 0) * (1 - cv2.GaussianBlur(own.astype(np.float32), (15, 15), 0)); a = a * (1 - z) + t * z
+        z = cv2.GaussianBlur((dilate(hand, EL(75)) | dilate(fast, EL(35))).astype(np.float32), (15, 15), 0) * (1 - cv2.GaussianBlur(own.astype(np.float32), (15, 15), 0)) * (1 - TORSO); a = a * (1 - z) + t * z
         keep = morph(((u > .9) & (((KNF < .6) & (red < .22)) | ((R - B < 10) & (y < 115) & (cv2.resize(dl, (W, H)) > 34))) & ~((R - B > 14) & (y < 158) & (CHAIR > .3))).astype(np.uint8), cv2.MORPH_OPEN, EL(5)); keep = cv2.dilate(keep, EL(5)); keep[:560] = 0; a = np.maximum(a, a0 * cv2.GaussianBlur(keep.astype(np.float32), (5, 5), 0))   # his shirt seen between the fingers
-        HAND = z * kn; far = cv2.GaussianBlur(dilate(hand, EL(181)).astype(np.float32), (31, 31), 0) * (1 - z) * (1 - cv2.GaussianBlur((own | dilate(dark & dilate(hand, EL(91)), EL(261))).astype(np.float32), (15, 15), 0)) * kn; a = a * (1 - far) + np.minimum(a, np.clip((cv2.resize(dl, (W, H)) - 26) / 24, 0, 1)) * far   # a little further out: door the masks took for a blurred hand
-        c = z * kn * np.clip((.97 - t) / .1, 0, 1) * (1 - cv2.GaussianBlur(erode(dilate(hand, EL(9)), EL(27)).astype(np.float32), (41, 41), 0)); un = np.clip((f - (1 - t[..., None]) * bg) / np.maximum(t, .3)[..., None], 0, 255); o = (f * (1 - c[..., None]) + un * c[..., None]).astype(np.uint8)
+        HAND = z * kn; far = cv2.GaussianBlur(dilate(hand, EL(181)).astype(np.float32), (31, 31), 0) * (1 - z) * (1 - TORSO) * (1 - cv2.GaussianBlur((own | dilate(dark & dilate(hand, EL(91)), EL(261))).astype(np.float32), (15, 15), 0)) * kn; a = a * (1 - far) + np.minimum(a, np.clip((cv2.resize(dl, (W, H)) - 26) / 24, 0, 1)) * far   # a little further out: door the masks took for a blurred hand
+        c = z * kn * np.clip((.97 - t) / .1, 0, 1) * (1 - cv2.GaussianBlur(erode(dilate(hand, EL(9)), EL(27)).astype(np.float32), (41, 41), 0)); un = np.clip((f - (1 - t[..., None]) * bg) / np.maximum(t, .3)[..., None], 0, 255); q_ = np.clip((t - .12) / .25, 0, 1)[..., None]; un = un * q_ + np.clip(S, 0, 255) * (1 - q_); o = (f * (1 - c[..., None]) + un * c[..., None]).astype(np.uint8)
     # 5. the shoulder line is smooth: whatever still sticks out above it in front of the chair is chair
     b = cv2.copyMakeBorder(a, 40, 40, 40, 40, cv2.BORDER_REPLICATE); b = cv2.GaussianBlur(dilate(erode(b, EL(37)), EL(41))[40:-40, 40:-40], (5, 5), 0); z = CHAIR * (1 - cv2.GaussianBlur(dilate(hand, EL(13)).astype(np.float32), (9, 9), 0)); a = a * (1 - z) + np.minimum(a, b) * z
     return a, o
+def shoulder(o, m, a, hand):   # the navy yoke against wall, chair or door: navy has no warmth, everything behind it has. One smooth line per shoulder, drawn to a fraction of a pixel
+    x = cv2.GaussianBlur(o, (3, 3), 0).astype(np.float32); w = cv2.GaussianBlur(x[..., 0] - x[..., 2], (5, 5), 0); y = mean3(x); navy = ((w < 20) & (y < 125)).astype(np.uint8); navy[:640] = 0; navy = morph(navy, cv2.MORPH_OPEN, np.ones((9, 5), np.uint8)); navy[840:] = 0
+    top = np.where(navy.any(0), navy.argmax(0), -1); X = np.arange(W); yb = np.full(W, np.nan, np.float32); near = dilate(hand, EL(41)); S = np.zeros((H, W), np.float32); red = (x[..., 0] - x[..., 1]) / np.maximum(x[..., 0], 30); skin = morph(((red > .24) & (x[..., 0] > 60)).astype(np.uint8), cv2.MORPH_OPEN, EL(9)); skin = dilate(skin, EL(9))
+    for c in X[(top > 652) & (top < 830)]:
+        t = top[c]; e = t - 14
+        if near[max(0, t - 40):t + 12, c].any() or skin[300:t + 8, c].any() or not (a[e, c] < .5 or w[e, c] > 50) or not navy[t:t + 9, c].all(): continue
+        v = w[t - 9:t + 5, c]; hi = v[:3].mean(); th = (hi + 2) / 2; i = np.nonzero(v < th)[0]
+        if hi > 24 and len(i) and i[0] > 0: i = i[0]; yb[c] = t - 9 + i - 1 + (v[i - 1] - th) / max(v[i - 1] - v[i], 1e-3)
+    ok = ~np.isnan(yb); c = X[ok]
+    if len(c) < 60: return a, S
+    cut = np.nonzero((np.diff(c) > 12) | (np.abs(np.diff(yb[c])) > 5))[0] + 1
+    for g in np.split(c, cut):
+        if len(g) < 60: continue
+        l, r = g[0], g[-1]; q = np.interp(np.arange(l, r + 1), g, yb[g]); pad = 40; q = np.concatenate([2 * q[0] - q[pad:0:-1], q, 2 * q[-1] - q[-2:-pad - 2:-1]]); k = 21
+        q = np.median(np.lib.stride_tricks.sliding_window_view(np.pad(q, k // 2, 'edge'), k), 1); q = cv2.GaussianBlur(q.astype(np.float32).reshape(1, -1), (0, 0), 5).ravel()[pad:-pad]
+        t0, t1 = int(q.min()) - 90, int(q.max()) + 14; yy = np.arange(t0, t1, dtype=np.float32)[:, None]; new = np.clip((yy - q[None] - .2) / 2.2, 0, 1); n = r + 1 - l; z = np.clip(np.minimum(np.arange(n), n - 1 - np.arange(n)) / 16, 0, 1)[None].astype(np.float32)
+        z = z * np.clip((q[None] + 12 - yy) / 4, 0, 1) * np.clip((yy - q[None] + 88) / 10, 0, 1); a[t0:t1, l:r + 1] = a[t0:t1, l:r + 1] * (1 - z) + new * z; S[t0:t1, l:r + 1] = z
+    return a, S
+def cloth(o, a, Z, S):   # sleeves and shoulder caps have calm outlines: iron out ragged edges and cut off thin strips of door that stick to them
+    hand = HANDMASK; x = cv2.GaussianBlur(o, (5, 5), 0).astype(np.float32); red = (x[..., 0] - x[..., 1]) / np.maximum(x[..., 0], 30); free = 1 - np.maximum(np.clip(Z * 3, 0, 1), np.clip(S * 1.5, 0, 1)); free[:600] = np.minimum(free[:600], (red[:600] < .14))
+    strip = free.copy()
+    if hand.any(): strip = strip * (1 - cv2.GaussianBlur(dilate(hand, EL(11)).astype(np.float32), (7, 7), 0)); free = free * (1 - cv2.GaussianBlur(dilate(hand, EL(25)).astype(np.float32), (13, 13), 0))
+    if FAST is not None: free = free * (1 - np.clip(FAST * 1.5, 0, 1))
+    skin = dilate(morph(((red > .2) & (x[..., 0] > 60) & (a > .3)).astype(np.uint8), cv2.MORPH_OPEN, EL(9)), EL(31)); free = free * (1 - cv2.GaussianBlur(skin.astype(np.float32), (13, 13), 0))
+    b = cv2.copyMakeBorder((a > .5).astype(np.uint8), 60, 60, 60, 60, cv2.BORDER_REPLICATE); op = dilate(erode(b, EL(27)), EL(33)); pale = (mean3(x) > 150) & (red < .14); cut = cv2.GaussianBlur(((op[60:-60, 60:-60] == 0) & pale).astype(np.float32), (5, 5), 0); a = a * (1 - cut * (strip if FAST is None else strip * (1 - np.clip(FAST * 1.5, 0, 1))))
+    n, lb, st, _ = cv2.connectedComponentsWithStats((a > .06).astype(np.uint8)); small = [i for i in range(1, n) if st[i, 4] < 5000]
+    if small: a = np.where(np.isin(lb, small), 0, a)
+    b = cv2.copyMakeBorder((a > .5).astype(np.float32), 60, 60, 60, 60, cv2.BORDER_REPLICATE); e = cv2.GaussianBlur(b, (0, 0), 7)[60:-60, 60:-60]; e = np.clip((e - .5) * 8.8 + .45, 0, 1); return (a * (1 - free) + e * free).astype(np.float32)
 def comp(w, o, m, wall, hands=True):
     if w == 'M':
-        a, o = shirt(o, m, person(o, m)); a, o2, Z = hair(o, m, a)
+        global HAND
+        raw = o; a, o = shirt(o, m, person(o, m)); a, o2, Z = hair(raw, m, a)
+        x = cv2.GaussianBlur(raw, (5, 5), 0).astype(np.float32); left = ((x[..., 0] - x[..., 2] > 58) & (x[..., 1] > 150) & ((x[..., 0] - x[..., 1]) / np.maximum(x[..., 0], 30) < .165)).astype(np.uint8)   # wall yellow: nothing on him has it
+        if HANDMASK is not None: left &= 1 - dilate(HANDMASK, EL(7))
+        left = morph(left, cv2.MORPH_OPEN, EL(5)); n, lb = cv2.connectedComponents(left); left = np.isin(lb, [i for i in np.unique(lb[(left > 0) & (a < .15)]) if i]).astype(np.uint8); left = dilate(left, EL(5)); a = a * (1 - cv2.GaussianBlur(left.astype(np.float32), (5, 5), 0) * (1 - Z[..., 0]))
         n, lb, st, _ = cv2.connectedComponentsWithStats((a > .06).astype(np.uint8))   # loose specks
         for i in range(1, n):
             if st[i, 4] < 5000: a[lb == i] = 0
         n, lb, st, _ = cv2.connectedComponentsWithStats((a > .4).astype(np.uint8)); big = 1 + st[1:, 4].argmax() if n > 1 else 0   # crumbs of chair above his shoulder
         bits = [i for i in range(1, n) if i != big and st[i, 4] < 2500 and CHAIR[st[i, 1]:st[i, 1] + st[i, 3], st[i, 0]:st[i, 0] + st[i, 2]].max() > .5]
         if bits: a = a * (1 - cv2.GaussianBlur((dilate(np.isin(lb, bits).astype(np.uint8), EL(15)) & (lb != big)).astype(np.float32), (5, 5), 0))
-        f = inner(grade(o), a) * (1 - Z) + grade(o2) * Z; a = a[..., None]
+        a, S = shoulder(raw, m, a, HANDMASK); a = cloth(raw, a, Z[..., 0], S); S_ = S[..., None]; o = (o * (1 - S_) + raw * S_).astype(np.uint8); HAND = HAND * (1 - S) if HAND is not None else None; f = inner(grade(o), a) * (1 - Z) + grade(o2) * Z; a = a[..., None]
         out = cv2.warpAffine(f * a + CREAM * (1 - a), np.float32([[.95, 0, 175], [0, .95, H * .05]]), (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_CONSTANT, borderValue=CREAM.tolist())
         return np.clip(out + .5, 0, 255).astype(np.uint8)
     a = m[..., 3].astype(np.float32) / 255
