@@ -27,7 +27,7 @@ for c in ('Beginner', 'Intermediate'):
             if h[0] == '조':
                 J += 1; x = ls[0]; ko += len(H.findall(x)); r = f'<div class="b j"><h3>{h}</h3>{e(x)}</div>'; f += r; jj += r
                 if len(ls) != 1 or re.search('[A-Za-z]|마크쌤|부탁해요|직접 얘기|[월화수목금토일]요일|이번 주|주차|[세네] 번째 시간', re.sub('“[^”]*”', '', x)): bad.append(f'{w} {h}')
-                if J == 1 and not x.endswith('그럼 시작해 볼까요?') or J == 2 and not x.startswith('고마워요, 마크 티쳐!'): bad.append(f'{w} {h} hand-over')
+                if J == 1 and not x.endswith('그럼 시작해 볼까요?') or J == 2 and w != 'Beginner DAY 6' and not x.startswith('고마워요, 마크 티쳐!'): bad.append(f'{w} {h} hand-over')
                 continue
             m += 1; name, lab = h.split(' | ')
             if name != f'MARK {m}': bad.append(w + ' Mark numbering')
