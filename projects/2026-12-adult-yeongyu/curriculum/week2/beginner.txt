@@ -57,7 +57,7 @@ MARK 8 | 대화 연습, 힌트 없이
 One more time. This time, there are no words on the screen. And don't forget to ask me, too! :: 한 번 더 해요. 이번에는 화면에 글자가 없어요. 저한테도 물어보는 거 잊지 마세요!
 Hi! It's Mark. How's your day going? :: 안녕하세요! 마크예요. 오늘 하루 어때요? /3
 Not too bad, thanks. So, what are you up to? :: 나쁘지 않아요, 고마워요. 그래서, 지금 뭐 하고 있어요? /3
-Me? I'm just having a cup of tea. And I'm talking to you! Thanks for asking. :: 저요? 그냥 차 한 잔 마시고 있어요. 그리고 여러분이랑 얘기하고 있죠! 물어봐 줘서 고마워요.
+Me? I'm just having a coffee. And I'm talking to you! Thanks for asking. :: 저요? 그냥 커피 마시고 있어요. 그리고 여러분이랑 얘기하고 있죠! 물어봐 줘서 고마워요.
 
 MARK 9 | 마무리
 Brilliant, everyone! That was step one. Now you can tell a friend what you're doing, right now. Over to you, Joy! :: 여러분, 훌륭해요! 첫 번째 단계였어요. 이제 지금 뭐 하고 있는지 친구한테 말할 수 있어요. 조이, 부탁해요!
@@ -87,7 +87,7 @@ Jenny and I are talking about our mornings. First, just listen. :: 제니랑 아
 [Jenny] I usually get up at half seven. :: 보통 7시 반에 일어나요.
 [Mark] And what do you usually have for breakfast? :: 그럼 아침은 보통 뭐 먹어요?
 [Jenny] I usually have toast and coffee. How about you? :: 보통 토스트랑 커피요. 마크는요?
-[Mark] I usually have a cup of tea first! :: 저는 보통 차부터 한 잔 마셔요!
+[Mark] I usually have a coffee first! :: 저는 보통 커피부터 한 잔 마셔요!
 
 MARK 3 | 따라 하기
 Now, let's say it together. :: 자, 같이 말해 봐요.
@@ -123,7 +123,7 @@ One more time. This time, there are no words on the screen. And don't forget to 
 Hi! What are you up to? :: 안녕하세요! 뭐 하고 있어요? /3
 Oh, nice! So, what time do you usually get up? :: 오, 좋네요! 그럼, 보통 몇 시에 일어나세요? /3
 And what do you usually do in the evening? :: 저녁에는 보통 뭐 하세요? /3
-Me? I usually have a cup of tea. Morning, afternoon, and evening! Thanks for asking. :: 저요? 저는 보통 차를 마셔요. 아침에도, 오후에도, 저녁에도요! 물어봐 줘서 고마워요.
+Me? I usually have a coffee first. And then, one more coffee! Thanks for asking. :: 저요? 저는 보통 커피부터 마셔요. 그러고 나서, 커피 한 잔 더요! 물어봐 줘서 고마워요.
 
 MARK 8 | 마무리
 Well done, everyone! That was step two. Now you can talk about your whole day. Over to you, Joy! :: 여러분, 잘하셨어요! 두 번째 단계였어요. 이제 나의 하루를 전부 말할 수 있어요. 조이, 부탁해요!
@@ -289,7 +289,7 @@ Anyway, I need to go now. See you later! :: 아무튼, 나 이제 가야 해. �
 
 MARK 3 | 마크 티쳐의 메시지
 Now, it's my turn. This is my message. :: 이제 제 차례예요. 제 메시지를 들어 보세요.
-Hi, it's Mark! I'm having a cup of tea. I usually have tea first, and then I talk to my lovely students. It's a beautiful day today, so let's go for a walk! Anyway, I need to go now. My tea is getting cold! See you later! :: 안녕, 나 마크야! 차 한 잔 마시고 있어. 나는 보통 차부터 마시고, 그다음에 사랑스러운 학생들이랑 이야기해. 오늘 날씨가 정말 좋으니까, 우리 산책하자! 아무튼, 나 이제 가야 해. 차가 식고 있거든! 이따 봐!
+Hi, it's Mark! I'm having a coffee. I usually have coffee first, and then I talk to my lovely students. It's a beautiful day today, so let's go for a walk! Anyway, I need to go now. My coffee is getting cold! See you later! :: 안녕, 나 마크야! 커피 한 잔 마시고 있어. 나는 보통 커피부터 마시고, 그다음에 사랑스러운 학생들이랑 이야기해. 오늘 날씨가 정말 좋으니까, 우리 산책하자! 아무튼, 나 이제 가야 해. 커피가 식고 있거든! 이따 봐!
 
 MARK 4 | 대화로 먼저 연습하기
 Now, it's your turn. Let's do it as a chat first. I ask, and you answer. :: 이제 여러분 차례예요. 먼저 대화로 해 봐요. 제가 묻고, 여러분이 대답해요.
