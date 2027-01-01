@@ -24,6 +24,7 @@ A = ('-c:v', 'libvpx-vp9')
 GR = np.load(f'{W0}/grade.npy').astype(np.float32) if os.path.exists(f'{W0}/grade.npy') else None
 def grade(o): return o.astype(np.float32) if GR is None else np.clip(cv2.transform(o.astype(np.float32), np.c_[GR[:3].T, GR[3]]), 0, 255)   # Joy (1 Jan 2027): Mark keeps his natural colour, no filter. grade.npy only puts back the colours of the file she sent, which match the approved Day 3
 TORSO = cv2.GaussianBlur(cv2.resize(np.load(f'{W0}/torso.npy').astype(np.float32), (W, H)), (13, 13), 0) if os.path.exists(f'{W0}/torso.npy') else np.zeros((H, W), np.float32)   # torso.py: where Joy herself is in over 99 % of the frames, so no wall can show there, however fast a hand passes
+OFTEN = np.load(f'{W0}/often.npy').astype(np.float32) if os.path.exists(f'{W0}/often.npy') else np.zeros((H // 2, W // 2), np.float32); OFTEN[:310] = 0; OFTEN = cv2.GaussianBlur(cv2.resize(OFTEN, (W, H)), (9, 9), 0)
 KNF = cv2.resize(KN, (W, H)); ROOMF = cv2.resize(ROOM, (W, H))
 TEX = np.zeros((H, W), np.float32); TEX[780:, 380:530] = 1; TEX = cv2.GaussianBlur(TEX, (31, 31), 0)   # the door handle with the mug on it
 def unwall(o, a, wall, where):   # Joy's hair edges still hold a little grey wall: turn just that grey into the cream
@@ -164,7 +165,9 @@ def comp(w, o, m, wall, hands=True):
     hs = cv2.morphologyEx(skin, cv2.MORPH_OPEN, EL(15)); hs[:118, 225:345] = 0; q1 = cv2.GaussianBlur(lum, (0, 0), 2.5) / np.maximum(up(comp.wl, 3), 30) * float(np.median(q[ro]) / np.median((l4 / np.maximum(comp.wl, 30))[ro]) if ro.sum() > 2000 else 1)
     wedge = np.clip((q1 - .8) / .06, 0, 1) * np.clip((.16 - (sm[..., 0] - sm[..., 2]) / np.maximum(sm[..., 0], 30)) / .05, 0, 1) * np.clip((-.5 - up(bl, 9)) / 2.5, 0, 1) * up(cv2.dilate(hs, EL(45)) & cv2.dilate(wool, EL(31)), 25); wedge[:420] = 0
     a = np.maximum(a, hers) * (1 - cv2.GaussianBlur(wedge.astype(np.float32), (5, 5), 0))
-    a = np.maximum(a, TORSO); f = unwall(o, a, wall, free * (1 - sure) * (1 - TORSO)); a = a[..., None]; r = f * a + CREAM * (1 - a); over = np.clip((r.min(2, keepdims=True) - 225) / 10, 0, 1); r = r * (1 - over) + CREAM * over   # half-gone wall must not turn whiter than the paper
+    # where her shoulders nearly always are, brightness alone tells wool from wall (colour smears beside a fast hand)
+    qn = x.mean(2) / np.maximum(up(comp.wl, 3), 30) * float(np.median(q[ro]) / np.median((l4 / np.maximum(comp.wl, 30))[ro]) if ro.sum() > 2000 else 1); keep = OFTEN * np.clip((.875 - cv2.GaussianBlur(qn, (0, 0), 2)) / .05, 0, 1); body = np.maximum(TORSO, keep)
+    a = np.maximum(a, body); f = unwall(o, a, wall, free * (1 - sure) * (1 - body)); a = a[..., None]; r = f * a + CREAM * (1 - a); over = np.clip((r.min(2, keepdims=True) - 225) / 10, 0, 1); r = r * (1 - over) + CREAM * over   # half-gone wall must not turn whiter than the paper
     return np.clip(r + .5, 0, 255).astype(np.uint8)
 FR = -1
 DOOR = (); FIST = (); FN = threading.local(); FN.f = -1

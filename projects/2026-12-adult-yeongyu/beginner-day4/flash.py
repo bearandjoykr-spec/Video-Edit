@@ -1,6 +1,7 @@
 # flash.py W scene [out.jpg] : holes that flash for one or two frames. Paper colour where the frames just before and after show the person, as one solid patch
 import subprocess,sys,collections,numpy as np,cv2; cv2.setNumThreads(1)
-W,s=sys.argv[1:3]; w,h=960,540; K=np.ones((3,3),np.uint8)
+W,s=sys.argv[1:3]; w,h=960,540; K=np.ones((3,3),np.uint8); import os
+T=cv2.dilate(np.load(f'{W}/torso.npy'),np.ones((25,25),np.uint8)) if s[0]=='j' and os.path.exists(f'{W}/torso.npy') else 1   # Joy: only on and close to her body, her waving hands are no fault
 def rd():
     p=subprocess.Popen(['ffmpeg','-v','error','-i',f'{W}/plate/{s}.mp4','-vf',f'scale={w}:{h}:flags=area','-f','rawvideo','-pix_fmt','rgb24','-'],stdout=subprocess.PIPE)
     while len(b:=p.stdout.read(w*h*3))==w*h*3: yield np.frombuffer(b,np.uint8).reshape(h,w,3)
@@ -9,7 +10,7 @@ for i,f in enumerate(rd()):
     q.append((np.abs(f.astype(np.int16)-[249,246,237]).max(2)<7).astype(np.uint8))
     if len(q)<7: continue
     for a,b in ((2,4),(2,5)):   # one or two frames
-        x=q[3]&(1-q[a])&(1-q[b])&(1-q[1])&(1-q[6 if b==5 else 5]); x=cv2.morphologyEx(x,cv2.MORPH_OPEN,K); n,lb,st,_=cv2.connectedComponentsWithStats(x)
+        x=T*q[3]&(1-q[a])&(1-q[b])&(1-q[1])&(1-q[6 if b==5 else 5]); x=cv2.morphologyEx(x,cv2.MORPH_OPEN,K); n,lb,st,_=cv2.connectedComponentsWithStats(x)
         if n>1:
             k=1+int(st[1:,4].argmax())
             if st[k,4]>25: v.append((i-3,int(st[k,4]),int(st[k,0]*2),int(st[k,1]*2)))
