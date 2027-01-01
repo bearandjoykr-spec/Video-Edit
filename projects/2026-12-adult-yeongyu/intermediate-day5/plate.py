@@ -3,6 +3,7 @@
 import subprocess, sys, os, glob, re, collections, concurrent.futures, numpy as np, cv2
 TH = int(os.environ.get('TH', 2))   # frames worked on at once in one scene
 from edl import layout
+from nochair import nochair
 W0, what = sys.argv[1:3]; os.environ['ROOM'] = f'{W0}/room.npz'
 _r = np.load(os.environ['ROOM']); ROOM, KN = _r['med'], _r['known'].astype(np.float32); W, H = 1920, 1080; CREAM = np.array([0xFB, 0xF7, 0xEE], np.float32)
 HANDS = {'J': [(480, 120, 1080, 1080), (1400, 120, 1920, 1080)]}   # where Joy's hands move
@@ -23,6 +24,7 @@ def lab(x): return cv2.cvtColor(x, cv2.COLOR_RGB2LAB)[..., 1:].astype(np.float32
 A = ('-c:v', 'libvpx-vp9')
 GR = np.load(f'{W0}/grade.npy').astype(np.float32) if os.path.exists(f'{W0}/grade.npy') else None
 def grade(o): return o.astype(np.float32) if GR is None else np.clip(cv2.transform(o.astype(np.float32), np.c_[GR[:3].T, GR[3]]), 0, 255)   # Joy (1 Jan 2027): Mark keeps his natural colour, no filter. grade.npy only puts back the colours of the file she sent, which match the approved Day 3
+TORSO = cv2.GaussianBlur(cv2.resize(np.load(f'{W0}/torso.npy').astype(np.float32), (W, H)), (13, 13), 0) if os.path.exists(f'{W0}/torso.npy') else np.zeros((H, W), np.float32)   # torso.py: where Joy herself is in over 99 % of the frames, so no wall can show there, however fast a hand passes
 KNF = cv2.resize(KN, (W, H)); ROOMF = cv2.resize(ROOM, (W, H))
 TEX = np.zeros((H, W), np.float32); TEX[780:, 380:530] = 1; TEX = cv2.GaussianBlur(TEX, (31, 31), 0)   # the door handle with the mug on it
 def unwall(o, a, wall, where):   # Joy's hair edges still hold a little grey wall: turn just that grey into the cream
@@ -96,9 +98,18 @@ def mark(o, m):
     hole = (a < .97).astype(np.uint8); n, lb, st, _ = cv2.connectedComponentsWithStats(hole); far_in = np.bincount(lb.ravel(), (cv2.erode(u, EL(11)) > .9).ravel().astype(np.float64), n)
     btn = (st[:, 4] < 1500) & (far_in > .8 * st[:, 4]); btn[0] = False; a = np.maximum(a, cv2.GaussianBlur(cv2.dilate(btn[lb].astype(np.uint8), EL(5)).astype(np.float32), (3, 3), 0)); deep = np.maximum(deep, btn[lb].astype(np.float32))   # his collar button is as cream as the wall: a small hole well inside him is closed
     b = a[..., None]; F = FD * (1 - k[..., None]) + FS * k[..., None]; un = np.clip((f - (1 - b) * bg) / np.maximum(b, .25), 0, 255); w = np.clip((b - .35) / .5, 0, 1); w = np.maximum(w, deep[..., None]); un = un * (1 - T[..., None]) + f * T[..., None]; w = np.maximum(w, T[..., None]); s = np.clip((lit - .5) * 2, 0, 1)[..., None]; un = un * (1 - s) + f * s; w = np.maximum(w, s); return a.astype(np.float32), un * w + F * (1 - w), (x0, y0, x1, y1)
+def face(o, m):   # well inside his head everything is his: bright teeth are never wall (0..1, feathered)
+    x = cv2.GaussianBlur(o, (5, 5), 0)[::4, ::4].astype(np.float32); sk = (((x[..., 0] - x[..., 1]) / np.maximum(x[..., 0], 30) > .2) & (m[::4, ::4, 1] > 200)).astype(np.uint8)
+    n, lb, st, _ = cv2.connectedComponentsWithStats(cv2.morphologyEx(sk, cv2.MORPH_OPEN, EL(9))); sk[:] = 0
+    if n > 1: i = 1 + int(np.argmin(np.where(st[1:, 4] > 3000, st[1:, 1], 9999))); sk = (lb == i).astype(np.uint8)   # the topmost big piece of skin is the face, not a hand
+    z = cv2.erode(cv2.morphologyEx(cv2.copyMakeBorder(sk, 30, 30, 30, 30, cv2.BORDER_CONSTANT), cv2.MORPH_CLOSE, EL(41))[30:-30, 30:-30], EL(15)); return cv2.GaussianBlur(cv2.resize(z.astype(np.float32), (W, H)), (15, 15), 0)[..., None]
+def chair(m):   # the back of his chair shows over his left shoulder; it is as brown as the jacket, but Apple's first mask is never sure of it
+    k = np.ones((H, W), np.float32); b = np.s_[670:870, 720:1040]; p = cv2.GaussianBlur(m[..., 0], (3, 3), 0)[b].astype(np.float32) / 255; w = np.zeros_like(p); w[20:-20, 20:-20] = 1
+    s = np.clip((p - .88) / .1, 0, 1); z = cv2.copyMakeBorder((s > .5).astype(np.uint8), 20, 20, 20, 20, cv2.BORDER_REPLICATE); s *= cv2.dilate(cv2.morphologyEx(z, cv2.MORPH_OPEN, EL(25)), EL(5))[20:-20, 20:-20]   # no thorns: the shoulder is smooth
+    k[b] = 1 - cv2.GaussianBlur(w, (31, 31), 0) * (1 - cv2.GaussianBlur(s, (3, 3), 0)); return k
 def comp(w, o, m, wall, hands=True):
     if w == 'M':
-        a, f, (x0, y0, x1, y1) = mark(o, m); f = grade(np.clip(f + .5, 0, 255).astype(np.uint8)); a = a[..., None]; c = np.empty((H, W, 3), np.float32); c[:] = CREAM; c[y0:y1, x0:x1] = f * a + CREAM * (1 - a)
+        a, f, (x0, y0, x1, y1) = mark(o, m); f = grade(np.clip(f + .5, 0, 255).astype(np.uint8)); a = (a * chair(m)[y0:y1, x0:x1])[..., None]; c = np.empty((H, W, 3), np.float32); c[:] = CREAM; c[y0:y1, x0:x1] = f * a + CREAM * (1 - a); z = face(o, m); c = c * (1 - z) + grade(o) * z
         out = cv2.warpAffine(c, np.float32([[.95, 0, 175], [0, .95, H * .05]]), (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_CONSTANT, borderValue=CREAM.tolist())
         return np.clip(out + .5, 0, 255).astype(np.uint8)
     m, v = m; a = m[..., 3].astype(np.float32) / 255; p, g = (cv2.GaussianBlur(v[..., i], (3, 3), 0).astype(np.float32) / 255 for i in (0, 1)); x = cv2.GaussianBlur(o, (5, 5), 0).astype(np.float32)
@@ -133,19 +144,37 @@ def comp(w, o, m, wall, hands=True):
     pale = np.clip((cv2.GaussianBlur(o.mean(2).astype(np.float32), (0, 0), 2.5) - np.linspace(215, 160, H)[:, None]) / 12, 0, 1) * (1 - up(cv2.dilate(skin, EL(3)), 7)); sm = cv2.GaussianBlur(o.astype(np.float32), (0, 0), 2.5); pale = pale * np.clip((.11 - (sm[..., 0] - sm[..., 2]) / np.maximum(sm[..., 0], 30)) / .03, 0, 1); pale = pale * np.clip((8 - up(tint, 3)) / 4, 0, 1); pale[:470] = 0; pale[470:530] *= np.linspace(0, 1, 60)[:, None].astype(np.float32); a = a * (1 - pale)
     # a strip of wall in the shadow right under a hand: the only thing here that is light and has no pink in it
     grey = np.clip((.085 - (x[..., 0] - x[..., 1]) / np.maximum(x[..., 0], 30)) / .03, 0, 1) * np.clip((lum - 125) / 20, 0, 1) * up(cv2.dilate(skin, EL(25)), 15) * (1 - up(cv2.erode((s4(g) > .9).astype(np.uint8), EL(13)), 5)); a = a * (1 - cv2.GaussianBlur(grey.astype(np.float32), (5, 5), 0))
-    f = unwall(o, a, wall, free * (1 - sure)); a = a[..., None]; return np.clip(f * a + CREAM * (1 - a) + .5, 0, 255).astype(np.uint8)
+    # the edge of her pink knit against the wall: only the knit is pink, so its own colour draws the line, smooth and without the grey rim of the masks. Not beside hair or hands
+    sp3 = cv2.GaussianBlur(o, (7, 7), 0).astype(np.float32); rel = ((sp3[..., 0] + sp3[..., 2]) / 2 - sp3[..., 1]) / np.maximum(sp3.mean(2), 30); edge = np.clip((rel - .035) / .05, 0, 1); edge = np.clip((cv2.GaussianBlur(edge, (0, 0), 6) - .4) / .2, 0, 1); r4 = s4(rel)
+    sk2 = cv2.morphologyEx((skin & (x4[..., 2] - x4[..., 1] < -11)).astype(np.uint8), cv2.MORPH_OPEN, EL(3)); n, lb, st, _ = cv2.connectedComponentsWithStats(sk2); sk2 = np.array([False] + [st[i, 4] > 500 for i in range(1, n)])[lb].astype(np.uint8)   # a shaded patch of knit can pass for skin; hands and face are much bigger
+    pk = cv2.morphologyEx(((r4 > .075) & (sk2 == 0) & (x4.mean(2) > 75)).astype(np.uint8), cv2.MORPH_OPEN, EL(7)); pk[:105] = 0; n, lb, st, _ = cv2.connectedComponentsWithStats(pk); pk = np.array([False] + [st[i, 4] > 400 for i in range(1, n)])[lb].astype(np.uint8)
+    dark = cv2.morphologyEx((x4.mean(2) < 80).astype(np.uint8), cv2.MORPH_OPEN, EL(3)); dark = cv2.copyMakeBorder(dark, 0, 0, 0, 0, cv2.BORDER_REPLICATE)
+    line = cv2.dilate(pk, EL(19)) & (1 - cv2.dilate(dark, EL(13))) & (1 - cv2.dilate(sk2, EL(7))); line[:105] = 0; line = up(cv2.erode(line, EL(3)), 9); a = a * (1 - line) + edge * line
+    a = np.maximum(a, TORSO); f = unwall(o, a, wall, free * (1 - sure) * (1 - TORSO)); a = a[..., None]; r = f * a + CREAM * (1 - a); over = np.clip((r.min(2, keepdims=True) - 225) / 10, 0, 1); r = r * (1 - over) + CREAM * over   # half-gone wall must not turn whiter than the paper
+    return np.clip(r + .5, 0, 255).astype(np.uint8)
 FR = -1
+def calm(ms, r=3, b=np.s_[630:900, 690:1070, :2]):   # Apple's masks jump for one or two frames where the chair back meets his shoulder: there take the middle value of the frames around
+    q = collections.deque(); i = 0; done = False; ms = iter(ms)
+    while True:
+        while not done and len(q) < i + r + 1:
+            x = next(ms, None)
+            if x is None: done = True
+            else: q.append(x)
+        if i >= len(q): return
+        m = q[i].copy(); m[b] = np.median(np.stack([x[b] for x in q]), axis=0); yield m
+        if i < r: i += 1
+        else: q.popleft()
 def stream(w, f0, hands=True):   # composited frames of source w from frame f0 on
     global FR
     a, b, n = next(c for c in CH[w] if c[0] <= f0 < c[1]); wall = np.load(f'{W0}/wall_J.npy') if w == 'J' else None
     while True:
-        cut = rd(n.replace('/rg/', '/vm/') + '.mkv', 'rgb24', 3, f0 - a) if w == 'M' else zip(rd(n + '.webm', 'rgba', 4, f0 - a, *A), rd(n.replace('/rg/', '/vm/') + '.mkv', 'rgb24', 3, f0 - a))
+        cut = calm(rd(n.replace('/rg/', '/vm/') + '.mkv', 'rgb24', 3, f0 - a)) if w == 'M' else zip(rd(n + '.webm', 'rgba', 4, f0 - a, *A), rd(n.replace('/rg/', '/vm/') + '.mkv', 'rgb24', 3, f0 - a))
         with concurrent.futures.ThreadPoolExecutor(TH) as ex:
             q = collections.deque(); src = zip(rd(n + '.mp4', 'rgb24', 3, f0 - a), cut)
             while True:
                 while len(q) < TH + 1 and (x := next(src, None)) is not None: q.append(ex.submit(comp, w, x[0], x[1], wall))
                 if not q: break
-                yield f0, q.popleft().result(); f0 += 1
+                o = q.popleft().result(); yield f0, nochair(o) if w == 'M' else o; f0 += 1
         nx = [c for c in CH[w] if c[0] == b]
         if not nx: return
         a, b, n = nx[0]; f0 = a

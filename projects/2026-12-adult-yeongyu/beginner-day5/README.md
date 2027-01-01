@@ -25,3 +25,5 @@ Always check Joy's shoulder and white cuff beside a raised hand (the "hello" at 
 - Tweed jacket on a yellow wall: the shoulder line follows Apple's mask (`jk` in plate.py). Pink knit: judged by blue against green. The light strip of wall under Joy's hand is taken out by `grey`.
 - The review is a rehearsal: repeat, say it first, talk without hints, then the student's own show with a timer (45 s Beginner, 60 s Intermediate).
 - Check captions and word endings with beginner-day4/snap.py and endchk.py.
+- The bump on Mark's shoulder is the back of his chair: `chair` removes it, `calm` takes the middle mask of seven frames so the shoulder never jumps. `shoulder.py W scene` lists frames where the shoulder turns pale.
+- The edge of Joy's pink knit is drawn by its own colour (`edge` in plate.py). `torso.npy`: see Day 4.
