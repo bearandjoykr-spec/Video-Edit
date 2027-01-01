@@ -158,13 +158,14 @@ def scene(sc):
             continue
         f0 = round(q['a'] * 30) + LEAD.get(sc['who'], 0); L = q['b'] * 30 - q['a'] * 30; g = stream(sc['who'], f0); fi, fr = next(g); cut = prev_end is not None and abs(prev_end - q['a']) > .02; held = last
         slow = q['k'] == 'p' and q['n'] > 1.12 * L; before = fr   # a stretched pause: blend neighbouring frames so the slow motion stays smooth
-        if q['k'] == 'p' and q['n'] > 2.5 * L:   # a very short silence under a long pause: forward, rest, back, forward, rest in the same moment, never a jump to another one
+        if q['k'] == 'p' and q['n'] > 2.5 * L:   # a very short silence under a long pause: played forward once, slowing gently to a stop. Never backwards, never another moment (Joy)
             fs = [fr]
             for _, x in g:
                 fs.append(x)
                 if len(fs) >= round(L): break
-            m = len(fs); r1 = (q['n'] - 3 * m) // 2; r2 = q['n'] - 3 * m - r1; rest = lambda r: [(m - 1) * (1 - .15 * (1 - np.cos(2 * np.pi * i / max(r, 1)))) for i in range(r)]   # resting: a slow sway within the last part of the moment
-            for i, z in enumerate([*range(m), *rest(r1), *range(m - 1, -1, -1), *range(m), *rest(r2)]):
+            m = len(fs) - 1
+            for i in range(q['n']):
+                z = m * (1 - np.exp(-i / m))   # starts at real speed
                 j = int(z); w = z - j; o = fs[j] if w < .02 or j + 1 == len(fs) else cv2.addWeighted(fs[j], 1 - w, fs[j + 1], w, 0)
                 if cut and i < 3: o = cv2.addWeighted(held, 1 - (i + 1) / 4, o, (i + 1) / 4, 0)
                 e.stdin.write(o.tobytes()); done += 1

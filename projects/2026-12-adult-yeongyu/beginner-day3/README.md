@@ -16,6 +16,6 @@ Mark keeps the natural colour of the footage: no brightening grade, no sharpenin
 Always check Joy's shoulder and white cuff beside a raised hand (the "hello" at the start, the thumbs up).
 
 ## Pauses (Joy, 1 Jan 2027)
-- Never splice a different moment into a pause. One short moment plays forward, rests, goes back and forward again (`p(a, b, seconds)` in edl.py). If that cannot work, shorten the pause.
+- Never splice a different moment into a pause. The original plays forward once and slows to a stop (`p(a, b, seconds)` in edl.py); never backwards. If there is little footage, shorten the pause (2.6 s).
 - The footage Joy sends is already trimmed, so a pause can hide a cut. Keep `a`-`b` inside one unbroken moment and stop before the mouth opens for the next word.
 - After a change to edl.py, look for `SHORT` in the scene log: it means the cut-out does not cover the new range.
