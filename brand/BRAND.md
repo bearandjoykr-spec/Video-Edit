@@ -338,3 +338,8 @@ Remade from Mark's paper-collage version (Joy found its fonts 촌스러워). `re
 - Hook: a real class scene on top, caption in the middle, Mark below; cover = first frame. Class scenes are stills from the finished lesson videos, never promo cards.
 - Captions never cross his hair: text fades out first, then he moves. Small 어른이영유 blocks top-right as the programme logo throughout.
 - Do Hyeon captions, mint keywords, pink/mint chips as in the ★ proven reel; on sky blue, navy text with white keywords. Template: `remotion/src/YeongyuMark.tsx`, cut-out: `projects/2026-12-yeongyu-mark/cutout.py`.
+
+### Mark's phrase reel, "애매하다~" (Joy, approved 2 Jan 2027)
+- Same sticker layout as Joy's "아쉽다~", but the page is Oxford blue (#002147) instead of cream for Mark. Sky panel and tabs (#A9CBEE, navy type), cream title and subtitles, white boxes.
+- Mark speaks English: Korean handwriting strip plus a small English subtitle (40 px) between the box and his hair, never on his face. The box shows "애매하다 = ?" until he says the phrase.
+- Template: `remotion/src/Tricky.tsx`, `projects/2027-01-tricky/` (captions.txt, build.py, sticker.py, render.sh). render.sh bundles with a small `--public-dir`; a full bundle copies 7 GB and filled the disk.
