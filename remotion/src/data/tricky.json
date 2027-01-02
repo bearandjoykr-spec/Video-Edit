@@ -1,0 +1,95 @@
+{
+"frames": 938,
+"sec": [
+4.213,
+7.273,
+11.667,
+16.173,
+22.507
+],
+"word": [
+10.113,
+14.787,
+20.873
+],
+"caps": [
+{
+"s": 0.007,
+"ko": "-",
+"en": "How do you say 애매하다 in English?",
+"e": 4.213
+},
+{
+"s": 4.213,
+"ko": "-",
+"en": "It can mean different things",
+"e": 5.553
+},
+{
+"s": 5.553,
+"ko": "-",
+"en": "depending on the situation.",
+"e": 7.273
+},
+{
+"s": 7.273,
+"ko": "아직 결정을 못 했다면",
+"en": "If you haven't decided yet, you can say,",
+"e": 10.033
+},
+{
+"s": 10.033,
+"ko": "“아직 잘 모르겠어요”",
+"en": "“I'm not sure yet.”",
+"e": 11.667
+},
+{
+"s": 11.667,
+"ko": "판단하기 어렵다면",
+"en": "If it's difficult to judge, you can say,",
+"e": 14.717
+},
+{
+"s": 14.717,
+"ko": "“딱 잘라 말하기 어려워요”",
+"en": "“It's hard to tell.”",
+"e": 16.173
+},
+{
+"s": 16.173,
+"ko": "누가 어려운 질문을 하면",
+"en": "And if someone asks you a difficult question,",
+"e": 19.213
+},
+{
+"s": 19.213,
+"ko": "이렇게 말해 보세요",
+"en": "you can say,",
+"e": 20.133
+},
+{
+"s": 20.133,
+"ko": "“음… 애매한 질문이네요”",
+"en": "“Hmm, that's a tricky question.”",
+"e": 22.507
+},
+{
+"s": 22.507,
+"ko": "딱 하나의 번역은 없어요",
+"en": "So 애매하다 doesn't always have",
+"e": 25.567
+},
+{
+"s": 25.567,
+"ko": "딱 하나의 번역은 없어요",
+"en": "just one English translation.",
+"e": 27.867
+},
+{
+"s": 27.867,
+"ko": "상황에 맞게 골라 쓰세요",
+"en": "The best expression depends on what you need.",
+"e": 31.266666666666666
+}
+]
+}

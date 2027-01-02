@@ -1,3 +1,4 @@
+import {Tricky, TR_FRAMES} from './Tricky';
 import {ThatsAShame, TS_FRAMES} from './ThatsAShame';
 import {YeongyuMark, YM_FRAMES} from './YeongyuMark';
 import {ItHappens, IH_FRAMES} from './ItHappens';
@@ -181,6 +182,7 @@ export const Root: React.FC = () => (
       <Composition id="HtmlShot" component={HtmlShot} durationInFrames={1} fps={30} width={2000} height={1700} defaultProps={{name: 'Main', w: 2000, h: 1700}}
         calculateMetadata={({props}) => ({width: props.w, height: props.h})} />
       <Composition id="ItHappens" component={ItHappens} durationInFrames={IH_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="Tricky" component={Tricky} durationInFrames={TR_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="ThatsAShame" component={ThatsAShame} durationInFrames={TS_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="YeongyuMark" component={YeongyuMark} durationInFrames={YM_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="Christmas" component={Christmas} durationInFrames={XM_FRAMES} fps={30} width={1080} height={1920} />
