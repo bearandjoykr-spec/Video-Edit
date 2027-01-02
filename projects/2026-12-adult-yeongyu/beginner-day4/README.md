@@ -27,3 +27,7 @@ Always check Joy's shoulder and white cuff beside a raised hand (the "hello" at 
 - **Joy's shoulders and sleeves.** A hand near her shoulder made the masks eat the grey wool. `wool` in plate.py finds the wool by its brightness against the wall behind it, `wedge` clears the thin strip of wall between hand and shoulder.
 - **White flashes.** When a fast hand crossed her body, white outlines showed for one to three frames. `torso.py W` learns from built scenes where she is in over 99 % of the frames (`torso.npy`); there the picture is never see-through. Build her scenes once, run torso.py, build them again.
 - **Before every export** run on each scene: `flash.py W scene out.jpg` (holes that last a frame or two; a waving hand is a false alarm), `teeth.py W scene` (speckled teeth), `scan3.py`, `pj.py`. Stills every few seconds do not show one-frame faults.
+- Cheeks and jaw: `jawline()` smooths the face outline (the video's blocks made it saw-toothed), closes the white sliver between collar and jaw, and keeps the pale hair above the ears. Check with `jaw.py project workdir out.jpg frame:x:y ...` (source | matte | result, 4x). On Day 5 run `nochair.py` on every Mark scene afterwards.
+- `torso.py` also writes `often.npy` (where Joy is in over 55 % of the frames): it keeps her shoulder edge when a fast hand passes.
+- The Day 5 videos Joy confirmed on 2 Jan 2027 were exported before `jawline()`; the code is in their plate.py but has not been used for them.
+- Exports stop when the laptop lid closes: start them with `caffeinate -ims` and ask Joy to keep it open.
