@@ -1,4 +1,4 @@
-// '애매하다' 영어로? with Mark (2 Jan 2027). Same look as ThatsAShame: cream page, sticker cut-out on a sky panel, Oxford blue type.
+// '애매하다' 영어로? with Mark (2 Jan 2027). Mark's version of ThatsAShame: Oxford blue page (Joy, 2 Jan), sticker cut-out on a sky panel, cream and sky type.
 // Captions sit between the box and his hair (never on his face); small English subtitle under the Korean. All text stays in y 246-1450.
 import React, {useEffect, useState} from 'react';
 import {AbsoluteFill, OffthreadVideo, continueRender, delayRender, interpolate, spring, staticFile, useCurrentFrame} from 'remotion';
@@ -6,7 +6,7 @@ import plan from './data/tricky.json';
 
 export const TR_FRAMES = plan.frames;
 const EMO = "'Apple Color Emoji', sans-serif", PRE = `'Pretendard', ${EMO}`, HAND = `'Ownglyph Saehayan', '온글잎 새하얀체', 'Gaegu', ${EMO}`;
-const OX = '#002147', INK = OX, C = {page: '#F7F2E8', panel: '#A9CBEE', tab: OX, tabInk: '#fff', read: '#2F6DB5'};
+const OX = '#002147', INK = OX, CREAM = '#F7F2E8', SKY = '#A9CBEE', C = {page: OX, panel: SKY, tab: SKY, tabInk: OX, read: '#2F6DB5'};
 const useFonts = () => {
   const [h] = useState(() => delayRender('fonts'));
   useEffect(() => {
@@ -47,13 +47,13 @@ const WORD: [number, string][] = [
   [526, 'M190 8 C180 62 202 118 190 168 C186 196 192 218 196 236'], [526, 'M196 112 C214 104 228 112 246 104'],
   [800, 'M134 46 C100 38 62 52 26 44 C14 86 32 128 18 172 C58 184 104 162 146 172'], [800, 'M190 8 C180 62 202 118 190 168 C186 196 192 218 196 236'], [800, 'M196 112 C214 104 228 112 246 104'],
   [1076, 'M4 138 C22 88 62 92 84 122 C106 152 146 156 166 102']];
-const Title: React.FC = () => <div style={{position: 'absolute', left: 0, right: 0, top: 0, textAlign: 'center', color: OX, fontFamily: PRE, whiteSpace: 'pre'}}>
+const Title: React.FC = () => <div style={{position: 'absolute', left: 0, right: 0, top: 0, textAlign: 'center', color: CREAM, fontFamily: PRE, whiteSpace: 'pre'}}>
   <div style={{position: 'absolute', left: 0, right: 0, top: 246, fontWeight: 700, fontSize: 46, lineHeight: '52px'}}>Bear &amp; Joy</div>
-  <svg viewBox="-16 -16 1276 280" width={890} style={{position: 'absolute', left: 95, top: 346}} fill="none" stroke={OX} strokeWidth={29} strokeLinecap="round" strokeLinejoin="round">
+  <svg viewBox="-16 -16 1276 280" width={890} style={{position: 'absolute', left: 95, top: 346}} fill="none" stroke={CREAM} strokeWidth={29} strokeLinecap="round" strokeLinejoin="round">
     {WORD.map(([x, d], k) => <path key={k} d={d} transform={`translate(${x} 0)`} />)}</svg>
   <div style={{position: 'absolute', left: 0, right: 0, top: 572, fontWeight: 600, fontSize: 96, lineHeight: '110px', letterSpacing: '-.055em'}}>영어로 뭐라고 말할까?</div>
   <div style={{position: 'absolute', left: 0, right: 0, top: 704, display: 'flex', justifyContent: 'center'}}>
-    <div style={{fontWeight: 600, fontSize: 52, lineHeight: '72px', letterSpacing: '-.04em', padding: '0 22px', background: OX, color: '#fff'}}>필수 문장 3개</div></div>
+    <div style={{fontWeight: 600, fontSize: 52, lineHeight: '72px', letterSpacing: '-.04em', padding: '0 22px', background: SKY, color: OX}}>필수 문장 3개</div></div>
 </div>;
 export const Tricky: React.FC<{cover?: boolean}> = ({cover}) => {
   useFonts();
@@ -85,6 +85,6 @@ export const Tricky: React.FC<{cover?: boolean}> = ({cover}) => {
         </div></div>)}</Box>}
     {c && !cover && <div style={{position: 'absolute', left: 0, right: 0, top: i === -1 ? 800 : i === 4 ? 780 : 620, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10}}>
       {ko && <div style={{fontFamily: HAND, fontWeight: 700, letterSpacing: '-.06em', whiteSpace: 'pre', fontSize: 74, lineHeight: '78px', padding: '0 16px', background: '#fff', color: OX, opacity: Math.min(1, sp(s0, 18, 300) * 1.8)}}>{ko}</div>}
-      <div style={{fontFamily: PRE, fontWeight: 600, fontSize: 40, lineHeight: '50px', letterSpacing: '-.02em', whiteSpace: 'pre', color: OX, marginTop: i === 0 ? 50 : 0}}>{c.en}</div></div>}
+      <div style={{fontFamily: PRE, fontWeight: 600, fontSize: 40, lineHeight: '50px', letterSpacing: '-.02em', whiteSpace: 'pre', color: CREAM, marginTop: i === 0 ? 50 : 0}}>{c.en}</div></div>}
   </AbsoluteFill>;
 };
